@@ -3464,8 +3464,10 @@
 2 SURN Weisenberg
 1 SEX M
 1 BIRT
-2 DATE 1895
+2 DATE 15 OCT 1895
 2 PLAC Tarnów
+2 SOUR @S610430@
+3 PAGE Act 430/1895, scan 96
 1 DEAT Y
 1 FAMS @F500068@
 1 FAMC @F500018@
@@ -3487,6 +3489,14 @@
 2 _DATE 1923
 2 _POSITION 55 55 752 752
 2 _PHOTO_RIN MH:P500201
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500190-2.jpg
+2 TITL Pinkas Szmelke Weisenberg - birth record, Tarnów 1895, act 430
+2 _DATE 15 OCT 1895
+2 NOTE Entry 430: Pinkas Szmelke was born on 15 October 1895 at house 122, Zawale, Tarnów, and was circumcised there on 22 October. He was the son of Chaim Weissenberg, a Torah scribe in Tarnów, and Eiga S
+3 CONC chilaj. The 1923 marriage act 106 cites this birth entry. Unclear marginal notes are not transcribed.
+3 CONT Source: https://photos.szukajwarchiwach.gov.pl/584588bc0f8a63a8c0f4d501ba28cbe1648444ab724b048c8306a3ec1c5a9173_max
 0 @I500191@ INDI
 1 _UPD 29 NOV 2026 08:53:57 GMT -0600 
 1 NAME Lea /Wachsstock/
@@ -4429,4 +4439,10 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S610430@ SOUR
+1 TITL Tarnów Jewish civil register, birth act 430/1895
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/10, unit 5832125, scan 96; https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5832125
+1 TEXT Entry 430: Pinkas Szmelke was born on 15 October 1895 at house 122, Zawale, Tarnów, and was circumcised there on 22 October. He was the son of Chaim Weissenberg, a Torah scribe in Tarnów, and Eiga S
+2 CONC chilaj. The 1923 marriage act 106 cites this birth entry. Unclear marginal notes are not transcribed.
+2 CONT Scan: https://photos.szukajwarchiwach.gov.pl/584588bc0f8a63a8c0f4d501ba28cbe1648444ab724b048c8306a3ec1c5a9173_max
 0 TRLR
