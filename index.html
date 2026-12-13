@@ -187,7 +187,8 @@ let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam=id=>F[id];
-const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.w,f.h].filter(x=>x&&P[x]):[]};
+// father first, so he is drawn on the left and the mother on the right
+const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.h,f.w].filter(x=>x&&P[x]):[]};
 const byYear=(a,b)=>(P[a].by||9999)-(P[b].by||9999);
 const kids=id=>{const out=[];for(const fid of P[id]?.fs||[])for(const c of fam(fid)?.c||[])if(P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
 const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
