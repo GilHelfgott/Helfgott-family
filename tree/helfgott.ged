@@ -184,23 +184,14 @@
 2 QUAY 4
 2 DATA
 3 DATE 1 NOV 2026
-3 TEXT אביגדור הלפגוטשנת לידה: 1920מגורים: 
-4 CONT 	
-4 CONT 	 נתניה
-4 CONT
-4 CONT
-4 CONT
-4 CONT
-4 CONT
-4 CONT 	
-4 CONT 	
-4 CONT 	
-4 CONT 		
-4 CONT 	
-4 CONT
-4 CONT
-4 CONT אב: משהקרוב/ת משפחה: &lt;br&gt;שם: יוכבד הלפגוט&lt;br&gt;לידה: 1922&lt;br&gt;מגורים: נתניהקרוב/ת משפחה: &lt;br&gt;שם: אידלה הלפגוט&lt;
-4 CONC br&gt;לידה: 1944&lt;br&gt;מגורים: נתניההוצאה לאור: 1949עמוד: 333
+3 TEXT אביגדור הלפגוט
+4 CONT שנת לידה: 1920
+4 CONT מגורים: נתניה
+4 CONT אב: משה
+4 CONT קרוב/ת משפחה: &lt;br&gt;שם: יוכבד הלפגוט&lt;br&gt;לידה: 1922&lt;br&gt;מגורים: נתניה
+4 CONT קרוב/ת משפחה: &lt;br&gt;שם: אידלה הלפגוט&lt;br&gt;לידה: 1944&lt;br&gt;מגורים: נתניה
+4 CONT הוצאה לאור: 1949
+4 CONT עמוד: 333
 2 EVEN Record
 3 ROLE 11018:459667-R21:
 1 RIN MH:I500005
