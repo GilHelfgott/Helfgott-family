@@ -207,7 +207,8 @@ function placeA(id,g,left,N,E){
     x=(xs[0]+xs[xs.length-1])/2;for(const px of xs)E.push([px,-(g+1)*SY+H/2,x,-g*SY-H/2])}
   if(g)N.push({id,x,y:-g*SY,g,a:1});return x}
 function placeD(id,g,left,N,E){
-  const ks=g<MAXG&&expD(id,g)?[...kids(id)].reverse():[];let x;
+  // children oldest first, so the eldest is drawn on the left
+  const ks=g<MAXG&&expD(id,g)?kids(id):[];let x;
   if(!ks.length)x=left+SX/2;
   else{let l=left;const xs=[];for(const c of ks){xs.push(placeD(c,g+1,l,N,E));l+=wD(c,g+1)*SX}
     x=(xs[0]+xs[xs.length-1])/2;for(const cx of xs)E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2])}
