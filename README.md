@@ -64,12 +64,24 @@ Each person's file is plain GEDCOM: one fact per line, with a level number at th
 - To change a person, edit their file in `tree/people/`.
 - If you change a person's name or birth year, rename the file to match (the automatic check will tell you the expected name, or run `python3 tools/gedtree.py rename`).
 - To add a person, add a new file there named `<name>-<birth year>.ged`, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
-- When a pull request changes these files, an automatic check makes sure every ID exists and every link between a person and a family is written on both sides. After merging, `tree/helfgott.ged` is rebuilt automatically.
+- When a pull request changes these files, an automatic check runs. After merging, `tree/helfgott.ged` is rebuilt automatically.
+
+### Automatic checks
+
+These stop a pull request from passing:
+- a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
+- two records with the same ID;
+- a person file whose name doesn't match the name and birth year inside it.
+
+These only warn, because sometimes the tree is right anyway:
+- impossible dates: death before birth, a child born before a parent, after the mother's death (or more than a year after the father's), or when a parent was under 13 or over 70;
+- possible duplicates: two people with the same name and birth year, or someone listed as their own ancestor;
+- a fact added or changed in the pull request with no source.
 
 To work on a copy of the repository on a computer (Python 3 needed):
 
 ```
-python3 tools/gedtree.py check    # check the files
+python3 tools/gedtree.py check    # run the checks (add --base main to also check new facts for sources)
 python3 tools/gedtree.py build    # rebuild tree/helfgott.ged
 python3 tools/gedtree.py split    # split tree/helfgott.ged into the files again, e.g. after a new export
 ```

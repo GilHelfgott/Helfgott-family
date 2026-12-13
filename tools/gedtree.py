@@ -14,8 +14,12 @@ Layout (all under tree/):
 Commands:
   python3 tools/gedtree.py split [FILE]     split a full GEDCOM (default tree/helfgott.ged) into the files above
   python3 tools/gedtree.py build            write tree/helfgott.ged from the files above
-  python3 tools/gedtree.py check            check the files (ids, links between people and families)
-                                            and whether tree/helfgott.ged is up to date
+  python3 tools/gedtree.py check [--base REF]
+                                            check the files and whether tree/helfgott.ged is up to date.
+                                            Fails on: duplicate ids, broken or one-sided links between
+                                            people and families, person files not named name-birthyear.
+                                            Warns on: impossible dates, likely duplicate people, and with
+                                            --base, facts added since REF without a source
   python3 tools/gedtree.py rename           rename person files to name-birthyear.ged after a name or
                                             birth date changed
   python3 tools/gedtree.py compare A B      compare two GEDCOM files record by record
@@ -28,6 +32,7 @@ Standard library only, so it runs anywhere Python 3.8+ runs.
 """
 import os
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -228,6 +233,9 @@ def record_files():
     return files
 
 
+PATHS = {}  # record id -> its file, relative to the repository
+
+
 def load_records():
     """Read every record file. Returns (records, problems)."""
     recs, problems, seen = [], [], {}
@@ -256,6 +264,7 @@ def load_records():
             if n.xref in seen:
                 problems.append(f'{rel}: id {n.xref} is also used in {seen[n.xref]}')
             seen[n.xref] = rel
+            PATHS[n.xref] = rel
         recs.append(n)
     return recs, problems
 
@@ -335,20 +344,184 @@ def cmd_build():
     return 0
 
 
-def cmd_check():
+# ---------------------------------------------------------------- checks
+
+QUAL = ('ABT', 'EST', 'CAL', 'BEF', 'AFT', 'BET', 'FROM', 'TO', 'INT')
+NOT_FACTS = {'_UPD', 'RIN', '_UID', 'FAMS', 'FAMC', 'HUSB', 'WIFE', 'CHIL', 'SOUR', 'OBJE', 'NOTE',
+             'CHAN', 'SEX', 'REFN'}
+
+
+def year_of(rec, tag):
+    """(year, exact) of the first DATE under `tag`, or (None, False)."""
+    for k in rec.kids:
+        if k.tag == tag:
+            for d in k.kids:
+                if d.tag == 'DATE':
+                    m = re.search(r'\b(\d{3,4})\b', d.val)
+                    if m:
+                        return int(m.group(1)), not d.val.strip().upper().startswith(QUAL)
+    return None, False
+
+
+def label(rec):
+    name = next((k.val for k in rec.kids if k.tag == 'NAME'), '').replace('/', '').strip()
+    name = re.sub(r'\s+', ' ', name) or 'unnamed'
+    return f'{name} ({rec.xref.strip("@")})'
+
+
+def date_warnings(recs):
+    """Check 1: dates that can't be right. Years only, since most dates here are partial;
+    approximate dates (ABT, BEF, ...) get 5 years of slack."""
+    by = {r.xref: r for r in recs}
+    out = []
+
+    def slack(*exact):
+        return 0 if all(exact) else 5
+
+    for r in recs:
+        if r.tag == 'INDI':
+            (b, be), (d, de) = year_of(r, 'BIRT'), year_of(r, 'DEAT')
+            if b and d and d + slack(be, de) < b:
+                out.append((r.xref, f'{label(r)} died ({d}) before being born ({b})'))
+    for f in recs:
+        if f.tag != 'FAM':
+            continue
+        parents = [(k.tag, by.get(k.val)) for k in f.kids if k.tag in ('HUSB', 'WIFE')]
+        kids = [by.get(k.val) for k in f.kids if k.tag == 'CHIL']
+        for c in kids:
+            if c is None:
+                continue
+            cb, ce = year_of(c, 'BIRT')
+            if not cb:
+                continue
+            for role, p in parents:
+                if p is None:
+                    continue
+                pb, pe = year_of(p, 'BIRT')
+                pd, pde = year_of(p, 'DEAT')
+                who = 'father' if role == 'HUSB' else 'mother'
+                if pb:
+                    age = cb - pb
+                    sl = slack(ce, pe)
+                    if age + sl < 0:
+                        out.append((c.xref, f'{label(c)} was born ({cb}) before their {who} {label(p)} ({pb})'))
+                    elif age + sl < 13:
+                        out.append((c.xref, f'{label(c)} was born ({cb}) when their {who} {label(p)} was {age}'))
+                    elif age - sl > 70:
+                        out.append((c.xref, f'{label(c)} was born ({cb}) when their {who} {label(p)} was {age}'))
+                if pd:
+                    late = cb - pd - (1 if role == 'HUSB' else 0)  # a father can die before the birth
+                    if late - slack(ce, pde) > 0:
+                        out.append((c.xref, f'{label(c)} was born ({cb}) after their {who} {label(p)} died ({pd})'))
+    return out
+
+
+def duplicate_warnings(recs):
+    """Check 3: two people with the same name and birth year; a person who is their own ancestor."""
+    out, seen = [], {}
+    for r in recs:
+        if r.tag != 'INDI':
+            continue
+        b, _ = year_of(r, 'BIRT')
+        name = next((k.val for k in r.kids if k.tag == 'NAME'), '').replace('/', ' ')
+        key = (' '.join(name.lower().split()), b)
+        if b and key[0]:
+            if key in seen:
+                out.append((r.xref, f'{label(r)} has the same name and birth year as {label(seen[key])}: the same person twice?'))
+            else:
+                seen[key] = r
+    # parents of each person, through their FAMC families
+    by = {r.xref: r for r in recs}
+    parents = {}
+    for f in recs:
+        if f.tag == 'FAM':
+            ps = [k.val for k in f.kids if k.tag in ('HUSB', 'WIFE')]
+            for k in f.kids:
+                if k.tag == 'CHIL':
+                    parents.setdefault(k.val, set()).update(ps)
+    for start in parents:
+        stack, seen_a = list(parents[start]), set()
+        while stack:
+            a = stack.pop()
+            if a == start:
+                if start in by:
+                    out.append((start, f'{label(by[start])} is listed as their own parent or ancestor'))
+                break
+            if a in seen_a:
+                continue
+            seen_a.add(a)
+            stack.extend(parents.get(a, ()))
+    return out
+
+
+def git_lines(*args):
+    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout
+
+
+def source_warnings(base):
+    """Check 5: facts added or changed since `base` (a git ref) that cite no source."""
+    old = {}
+    names = git_lines('ls-tree', '-r', '-z', '--name-only', base, '--', 'tree/people', 'tree/families').decode('utf-8').split('\0')
+    if not any(n.endswith('.ged') for n in names):
+        print(f'NOTE {base} has no per-person files yet, so new facts are not checked for sources')
+        return []
+    for path in names:
+        if path.endswith('.ged'):
+            try:
+                for n in parse(git_lines('show', f'{base}:{path}'), path):
+                    old[n.xref] = n
+            except (ValueError, subprocess.CalledProcessError):
+                pass
+    recs, _ = load_records()
+    out = []
+
+    def has_source(n):
+        return n.tag == 'SOUR' or any(has_source(k) for k in n.kids)
+
+    for r in recs:
+        if r.tag not in ('INDI', 'FAM'):
+            continue
+        before = {k.key() for k in old[r.xref].kids} if r.xref in old else set()
+        for k in r.kids:
+            if k.tag in NOT_FACTS or k.key() in before or has_source(k):
+                continue
+            what = k.tag + (f' {k.val}' if k.val and len(k.val) < 40 else '')
+            out.append((r.xref, f'{label(r) if r.tag == "INDI" else r.xref.strip("@")}: new or changed {what} has no source'))
+    return out
+
+
+def say(kind, xref, msg):
+    """Print a finding; inside GitHub Actions also as an annotation on the file."""
+    path = PATHS.get(xref, '')
+    print(f'{kind} {path}: {msg}' if path else f'{kind} {msg}')
+    if os.environ.get('GITHUB_ACTIONS'):
+        level = 'error' if kind == 'ERROR' else 'warning'
+        print(f'::{level} file={path}::{msg}' if path else f'::{level}::{msg}')
+
+
+def cmd_check(base=None):
+    """Errors (fail): unreadable files, duplicate ids, broken or one-sided links (check 2),
+    person files not named name-birthyear.ged (check 4).
+    Warnings (don't fail): impossible dates (1), likely duplicates (3), and with --base,
+    new facts without a source (5)."""
     recs, problems = load_records()
     for p in problems:
-        print('ERROR ' + p)
+        say('ERROR', None, p)
     if problems:
         return 1
-    links = link_problems(recs)
-    for w in links:
-        print('ERROR ' + w)
-    if links:
-        return 1
+    errors = 0
+    for w in link_problems(recs):
+        say('ERROR', None, w)
+        errors += 1
     for old, new in misnamed(recs):
-        print(f'NOTE {os.path.relpath(old, ROOT)} would be named {os.path.basename(new)}; '
-              'run: python3 tools/gedtree.py rename')
+        say('ERROR', None, f'{os.path.relpath(old, ROOT)} should be named {os.path.basename(new)} '
+                           '(its name and birth year); run: python3 tools/gedtree.py rename')
+        errors += 1
+    warnings = date_warnings(recs) + duplicate_warnings(recs)
+    if base:
+        warnings += source_warnings(base)
+    for xref, msg in warnings:
+        say('WARNING', xref, msg)
     current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
     if current != assemble(recs):
         print('NOTE tree/helfgott.ged is not up to date with the record files; '
@@ -356,8 +529,8 @@ def cmd_check():
     else:
         print('tree/helfgott.ged is up to date')
     print(f'{sum(r.tag == "INDI" for r in recs)} people, {sum(r.tag == "FAM" for r in recs)} families, '
-          f'{sum(r.tag == "SOUR" for r in recs)} sources: OK')
-    return 0
+          f'{sum(r.tag == "SOUR" for r in recs)} sources: {errors} errors, {len(warnings)} warnings')
+    return 1 if errors else 0
 
 
 def misnamed(recs):
@@ -420,7 +593,8 @@ def main(argv):
     if c == 'build':
         return cmd_build()
     if c == 'check':
-        return cmd_check()
+        base = argv[argv.index('--base') + 1] if '--base' in argv[2:-1] else None
+        return cmd_check(base)
     if c == 'rename':
         return cmd_rename()
     return cmd_compare(argv[2], argv[3])
