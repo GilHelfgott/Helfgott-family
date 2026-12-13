@@ -3061,14 +3061,17 @@ Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski, brother.
 0 @I500157@ INDI
 1 _UPD 25 SEP 2024 13:08:50 GMT -0600 
-1 NAME Eliezer /Winer/
-2 GIVN Eliezer
+1 NAME Zeev Eliezer /Winer/
+2 GIVN Zeev Eliezer
 2 SURN Winer
 1 SEX M
 1 DEAT Y
 1 FAMS @F500055@
 1 RIN MH:I500157
 1 _UID 66F451B2545A191C994890932385B876
+1 SOUR @S600022@
+2 PAGE Item 5248756: father's first name Zeev Eliezer
+2 QUAY 2
 0 @I500158@ INDI
 1 _UPD 25 SEP 2024 14:37:06 GMT -0600 
 1 NAME Pnina (Pesia) //
@@ -3088,10 +3091,90 @@ Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f
 1 _UPD 25 SEP 2024 13:10:03 GMT -0600 
 1 NAME Rachel //
 2 GIVN Rachel
+2 _MARNM Winer
 1 SEX F
+1 BIRT
+2 DATE 1879
+2 PLAC Voranava (Woronowo), Poland
+1 RESI
+2 PLAC Voranava (Woronowo), Poland
+1 DEAT Y
+2 DATE 1942
+2 PLAC Voranava (Woronowo), Poland
+2 CAUS Murdered in the Holocaust
 1 FAMS @F500055@
 1 RIN MH:I500159
 1 _UID 66F451FB90C7D7A4DA89619C48A6B4F1
+1 FAMC @F600021@
+1 SOUR @S600021@
+2 PAGE Item 1548803
+2 QUAY 2
+0 @I600021@ INDI
+1 NAME Noach //
+2 GIVN Noach
+1 SEX M
+1 FAMS @F600021@
+1 SOUR @S600021@
+2 PAGE Item 1548803: father's first name Noakh
+2 QUAY 2
+0 @I600022@ INDI
+1 NAME Hinda //
+2 GIVN Hinda
+1 SEX F
+1 FAMS @F600021@
+1 SOUR @S600021@
+2 PAGE Item 1548803: mother's first name Hinda
+2 QUAY 2
+0 @F600021@ FAM
+1 HUSB @I600021@
+1 WIFE @I600022@
+1 CHIL @I500159@
+0 @I600023@ INDI
+1 NAME Chana /Winer/
+2 GIVN Chana
+2 SURN Winer
+2 _MARNM Eishishki
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Voranava (Woronowo), Poland
+1 RESI
+2 PLAC Voranava (Woronowo), Poland
+1 DEAT Y
+2 DATE 1942
+2 PLAC Voranava (Woronowo), Poland
+2 CAUS Murdered in the Holocaust
+1 FAMS @F600022@
+1 FAMC @F500055@
+1 SOUR @S600022@
+2 PAGE Item 5248756
+2 QUAY 2
+0 @I600024@ INDI
+1 NAME Reuven /Eishishki/
+2 GIVN Reuven
+2 SURN Eishishki
+1 SEX M
+1 FAMS @F600022@
+1 SOUR @S600022@
+2 PAGE Item 5248756: spouse's first name Reuven
+2 QUAY 2
+0 @F600022@ FAM
+1 HUSB @I600024@
+1 WIFE @I600023@
+0 @S600021@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Rachel Winer (Viner), b. 1879 Woronowo
+1 AUTH Tzvi Daichowski (Dikhovski) (son-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 1548803, https://collections.yadvashem.org/en/names/1548803
+1 TEXT Rachel (Rakhel) Viner, born 1879 in Woronowo (Lida, Nowogrodek) to Noakh and Hinda; married; lived in Woronowo; murdered there in 1942. Submitted by Tzvi Dikhovski, son-in-law.
+0 @S600022@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Chana Eishishki (Hana Aishishki), b. 1903 Woronowo
+1 AUTH Tzvi Daichowski (Dikhovski) (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 5248756, https://collections.yadvashem.org/en/names/5248756
+1 TEXT Hana (Khana) Aishishki / Eishishki, born 1903 in Woronowo to Zeev Eliezer and Rakhel; married to Reuven; lived and was during the war in Woronowo; killed there in 1942. Submitted by Tzvi Dikhovski, brother-in-law.
 0 @I500160@ INDI
 1 _UPD 25 SEP 2024 13:12:32 GMT -0600 
 1 NAME Yaakov /Bochinski/
@@ -4169,6 +4252,7 @@ Transcription (En
 1 HUSB @I500157@
 1 WIFE @I500159@
 1 CHIL @I500049@
+1 CHIL @I600023@
 1 RIN MH:F500055
 1 _UID 66F451B25F15B91D994890932385B876
 0 @F500056@ FAM
