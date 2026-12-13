@@ -1,0 +1,50 @@
+0 @I500057@ INDI
+1 _UPD 1 NOV 2026 07:44:53 GMT -0600 
+1 NAME Chaim /Weisenberg/
+2 GIVN Chaim
+2 SURN Weisenberg
+1 SEX M
+1 DEAT Y
+2 DATE 16 FEB 1935
+2 PLAC ul. Sienkiewicza 5, Tarnow
+1 BIRT
+2 DATE 3 DEC 1860
+2 PLAC tarnow, poland
+1 OCCU Merchant
+2 NOTE According to his daughter's Chaya birth document
+1 FAMS @F500018@
+1 FAMC @F500045@
+1 RIN MH:I500057
+1 _UID 512C2E1F34BB4F45475DAEF2888C6A02
+1 OBJE
+2 FORM jpg
+2 FILE https://sites-cf.mhcache.com/e/1/az1zaXRlc192MSZzPTI2YTg2NzBjYmI0MjRjMGEzNGI4YzQ4YjdmNGI1NTcxYzAxMzFmYzg3ZjcyZmRlMTVkYzc5ZjBlNWZlZmZkMDEmZT0xNzk3Nzg5NjAw/020/467/6891/500060_0982781d621ob0vu8l6189_A.jpg
+2 _FILESIZE 1780900
+2 TITL 33_276_0_-_29_9574859
+2 _PHOTO_RIN MH:P500060
+1 OBJE
+2 FORM jpg
+2 FILE https://sites-cf.mhcache.com/e/1/az1zaXRlc192MSZzPWJlYjM1MTM3M2UwOWYzOGVhNzdlZTdlZGIxN2QwMDI1ZmVhMjY5MDk5ZjU4N2EzZDdjMWEwMTNmMjFhNTE4ZjAmZT0xNzk3Nzg5NjAw/020/467/6891/500062_43183416f1ad77p6gbz9pc_A.jpg
+2 _FILESIZE 2257786
+2 TITL 33_276_0_-_2_9570768
+2 _PHOTO_RIN MH:P500062
+1 OBJE
+2 FORM jpg
+2 FILE https://sites-cf.mhcache.com/e/1/az1zaXRlc192MSZzPTZhNzRmNDQ5MjhlM2FhZThjZjAwMWM3Mzg1NDc2NjRlYTg3NGEyY2Q2ZWRlZjgwYTY0NThiZDU0ZmZhN2I0MmYmZT0xNzk3Nzg5NjAw/020/467/6891/500171_506301e6hg4g8a57t034d1_A.jpg
+2 _FILESIZE 1915969
+2 TITL Weisenberg-Chaim-1935-death-akt35
+2 NOTE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19270116?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=9
+3 CONT
+3 CONT Death record No. 35, Tarnow 1935 - English translation:
+3 CONT
+3 CONT Registered: Tarnow, 16 February 1935; certificate No. L-137/35; certifying physician Dr. Bloch.
+3 CONT Death: 16 February 1935, 3 PM, ul. Sienkiewicza 5, Tarnow.
+3 CONT Burial: 17 February 1935, Tarnow.
+3 CONT Deceased: Chaim Weisenberg, son of Natan [Weisenberg] and Basia Kunstlinger.
+3 CONT Residence: Tarnow, house no. 5. Male.
+3 CONT Age: born 8 December 1860 (his birth record says 3 December - that's the stronger source for the exact day).
+3 CONT Marital status: married.
+3 CONT Cause of death: cardiac asthma.
+3 CONT Remarks: none.
+2 _DATE 1935
+2 _PHOTO_RIN MH:P500171

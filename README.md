@@ -48,9 +48,43 @@ flowchart BT
 
 ## What's here
 
-- `tree/helfgott.ged`: the whole tree in GEDCOM 5.5.1 format, exactly as exported from MyHeritage (about 190 people and 65 families).
+- `tree/people/`: one file per person, named by name and birth year (for example `tree/people/avigdor-helfgott-1920.ged`). Without a known birth year the file is named by the name alone, Hebrew names stay in Hebrew, and two people with the same name and year get `-2`, `-3` and so on. The file holds the person's tree ID (its first line, for example `0 @I500004@ INDI`), names, dates, places, notes, sources, photo links, and the families they belong to.
+- `tree/families/`: one file per family (for example `tree/families/F500001.ged`): husband, wife, children and marriage.
+- `tree/sources/`: one file per source (archive, website, record collection) that the people files cite.
+- `tree/header.ged`: the GEDCOM header.
+- `tree/helfgott.ged`: the whole tree in one GEDCOM 5.5.1 file (about 200 people and 70 families), **built automatically** from the files above. Don't edit it by hand.
+- `tools/gedtree.py`: the script that splits and builds the tree.
 - `index.html`: the web viewer linked above.
 - `photos/`: pictures of people, named by their tree ID.
+
+## Editing a person
+
+Each person's file is plain GEDCOM: one fact per line, with a level number at the start (`1 BIRT`, then `2 DATE 6 APR 1920` and `2 PLAC Tarnów, Poland` under it). A line break inside a note is written as a new line starting with `CONT`.
+
+- To change a person, edit their file in `tree/people/`.
+- If you change a person's name or birth year, rename the file to match (the automatic check will tell you the expected name, or run `python3 tools/gedtree.py rename`).
+- To add a person, add a new file there named `<name>-<birth year>.ged`, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
+- When a pull request changes these files, an automatic check runs. After merging, `tree/helfgott.ged` is rebuilt automatically.
+
+### Automatic checks
+
+These stop a pull request from passing:
+- a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
+- two records with the same ID;
+- a person file whose name doesn't match the name and birth year inside it.
+
+These only warn, because sometimes the tree is right anyway:
+- impossible dates: death before birth, a child born before a parent, after the mother's death (or more than a year after the father's), or when a parent was under 13 or over 70;
+- possible duplicates: two people with the same name and birth year, or someone listed as their own ancestor;
+- a fact added or changed in the pull request with no source.
+
+To work on a copy of the repository on a computer (Python 3 needed):
+
+```
+python3 tools/gedtree.py check    # run the checks (add --base main to also check new facts for sources)
+python3 tools/gedtree.py build    # rebuild tree/helfgott.ged
+python3 tools/gedtree.py split    # split tree/helfgott.ged into the files again, e.g. after a new export
+```
 
 ## How changes are made
 
@@ -66,4 +100,6 @@ For a browser version of Gramps there is Gramps Web, which can be self-hosted or
 
 ## Technical note
 
-The file is kept byte-for-byte as MyHeritage exported it (including CRLF line endings), so `.gitattributes` stops git from changing line endings in `.ged` files.
+The tree was split from the MyHeritage export of 13 December 2026, and nothing was lost: rebuilding gives back the same people, families, sources, notes and photo links. Two problems in the export were fixed on the way. Hebrew letters that MyHeritage had cut in half across lines are whole again, and line breaks inside some source notes, which MyHeritage wrote in a way most programs can't read, are now standard GEDCOM.
+
+`tree/helfgott.ged` is written as standard GEDCOM 5.5.1: UTF-8 with a byte order mark, CRLF line endings, and long values continued on `CONC` lines. `.gitattributes` stops git from changing line endings in `.ged` files.

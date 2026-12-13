@@ -1,0 +1,33 @@
+0 @I500074@ INDI
+1 _UPD 27 SEP 2022 06:32:28 GMT -0600 
+1 NAME אמנון /מגור/
+2 GIVN אמנון
+2 SURN מגור
+2 _FORMERNAME מגירוביץ
+1 SEX M
+1 BIRT
+2 DATE 27 NOV 1955
+2 PLAC Israel
+1 DEAT Y
+2 DATE 12 JUN 2008
+2 PLAC USA
+2 AGE 52
+2 CAUS Cancer
+1 BURI
+2 PLAC USA
+1 EVEN
+2 TYPE Name Change
+2 DATE 9 FEB 1997
+2 PLAC Israel
+2 AGE 41
+1 FAMC @F500023@
+1 SOUR @S500001@
+2 PAGE אמנון מגור
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 NOTE <p><p>אמנון היה אלוף ישראל לנוער ברכיבה על אופניים.</p></p><p><p>&nbsp;</p></p><p><p>&nbsp;</p></p><p><p><span style="font-family: Tahoma;"><span style="font-family: Tahoma, sans-serif;"><span style="font-size: medium;">אמנון נאבק במחלת הסרטן מגיל </span></span></span><span style="font-size: medium;">15 </span><span style="font-family: Tahoma;"><span style="font-family: Tahoma, sans-serif;"><span style="font-size: medium;">ועד מותו בגיל </span></span></span><span style="font-size: medium;">52, </span></p></p><p><p style="margin-bottom: 0in;" dir="rtl" align="right"><span style="font-family: Tahoma;"><span style="font-family: Tahoma, sans-serif;"><span style="font-size: medium;">כאשר נפטר מסיבוכים של ניתוח בארה</span></span></span><span style="font-size: medium;">"</span><span style="font-family: Tahoma;"><span style="font-family: Tahoma, sans-serif;"><span style="font-size: medium;">ב בשנת </span></span></span><span style="font-size: medium;">2008 </span></p>
+1 RIN MH:I500074
+1 _UID 6332DED6A82174F7F3918B784EB5F5B8
