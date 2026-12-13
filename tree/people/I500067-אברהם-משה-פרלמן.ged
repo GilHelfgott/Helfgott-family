@@ -1,0 +1,29 @@
+0 @I500067@ INDI
+1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
+1 NAME אברהם משה /פרלמן/
+2 GIVN אברהם משה
+2 SURN פרלמן
+1 SEX M
+1 BIRT
+2 DATE 14 JUL 1920
+2 PLAC Poland
+1 DEAT Y
+2 DATE 3 DEC 1996
+2 PLAC Israel
+2 AGE 76
+1 BURI
+1 EVEN
+2 TYPE עליה לישראל
+2 DATE 4 APR 1937
+2 AGE 16
+1 FAMC @F500014@
+1 SOUR @S500001@
+2 PAGE אברהם משה פרלמן
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 NOTE <p style="text-align: right;" dir="rtl"><br />פרלמן אברהם ז"ל <br />בן יחיאל <br />&nbsp;<br />נולד בפולין ב - 01/04/1920 <br />&nbsp;<br />עלה לארץ ב - 1937 <br />&nbsp;<br />נפטר בכ"ב בכסלו תשנ"ז 03/12/1996 <br />&nbsp;<br />בן 77 בפטירתו&nbsp; <br />&nbsp;<br />&nbsp;<br />נקבר בבית העלמין ירקון <br />&nbsp;<br />גוש: 9 אזור: 6 שורה: 11 מקום: 4 </p>
+1 RIN MH:I500067
+1 _UID 6332DED5AD9094D1F3918B784EB5F5B8

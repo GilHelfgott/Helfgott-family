@@ -1,0 +1,25 @@
+0 @I500092@ INDI
+1 _UPD 27 SEP 2022 06:32:29 GMT -0600 
+1 NAME הינדה הינדע /ביסקוביץ/
+2 GIVN הינדה הינדע
+2 SURN ביסקוביץ
+1 SEX F
+1 BIRT
+2 DATE 1924
+2 PLAC Poland
+1 DEAT Y
+2 DATE 1942
+2 PLAC Poland
+2 AGE 17-18
+2 CAUS Holocaust
+1 FAMC @F500027@
+1 SOUR @S500001@
+2 PAGE הינדה הינדע ביסקוביץ
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 NOTE <p style="text-align: right;" dir="rtl"><br />סיימה בית ספר עממי, בית ספר ליידיש ובית יעקוב.</p>
+1 RIN MH:I500092
+1 _UID 6332DED8B7827537F3918B784EB5F5B8

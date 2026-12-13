@@ -1,0 +1,31 @@
+0 @I500068@ INDI
+1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
+1 NAME דוב /אופגנג/
+2 GIVN דוב
+2 SURN אופגנג
+1 SEX M
+1 BIRT
+2 DATE 1875
+2 PLAC Ujazdow, Wlodawa, Lublin, Poland
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+1 OCCU Merchant
+1 RESI
+2 PLAC Warsaw, Poland
+1 FAMS @F500021@
+1 FAMC @F500026@
+1 SOUR @S500001@
+2 PAGE דוב אופגנג
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 NOTE <p style="text-align: right;" dir="rtl"><br />בן 56 במותו</p>
+1 RIN MH:I500068
+1 _UID 6332DED5C4EF04D4F3918B784EB5F5B8
+1 NOTE Yad Vashem page 1266484 gives birth year 1875 and murder in Warsaw. This does not fit the older note "בן 56 במותו" (age 56 at death); both are kept until the conflict is resolved.
+1 SOUR @S600011@
+2 PAGE Item 1266484
+2 QUAY 2

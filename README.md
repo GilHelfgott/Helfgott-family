@@ -48,9 +48,30 @@ flowchart BT
 
 ## What's here
 
-- `tree/helfgott.ged`: the whole tree in GEDCOM 5.5.1 format, exactly as exported from MyHeritage (about 190 people and 65 families).
+- `tree/people/`: one file per person, named by tree ID and name (for example `tree/people/I500004-avigdor-helfgott.ged`). It holds the person's names, dates, places, notes, sources, photo links, and the families they belong to.
+- `tree/families/`: one file per family (for example `tree/families/F500001.ged`): husband, wife, children and marriage.
+- `tree/sources/`: one file per source (archive, website, record collection) that the people files cite.
+- `tree/header.ged`: the GEDCOM header.
+- `tree/helfgott.ged`: the whole tree in one GEDCOM 5.5.1 file (about 200 people and 70 families), **built automatically** from the files above. Don't edit it by hand.
+- `tools/gedtree.py`: the script that splits and builds the tree.
 - `index.html`: the web viewer linked above.
 - `photos/`: pictures of people, named by their tree ID.
+
+## Editing a person
+
+Each person's file is plain GEDCOM: one fact per line, with a level number at the start (`1 BIRT`, then `2 DATE 6 APR 1920` and `2 PLAC Tarnów, Poland` under it). A line break inside a note is written as a new line starting with `CONT`.
+
+- To change a person, edit their file in `tree/people/`.
+- To add a person, add a new file there, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
+- When a pull request changes these files, an automatic check makes sure every ID exists and every link between a person and a family is written on both sides. After merging, `tree/helfgott.ged` is rebuilt automatically.
+
+To work on a copy of the repository on a computer (Python 3 needed):
+
+```
+python3 tools/gedtree.py check    # check the files
+python3 tools/gedtree.py build    # rebuild tree/helfgott.ged
+python3 tools/gedtree.py split    # split tree/helfgott.ged into the files again, e.g. after a new export
+```
 
 ## How changes are made
 
@@ -66,4 +87,6 @@ For a browser version of Gramps there is Gramps Web, which can be self-hosted or
 
 ## Technical note
 
-The file is kept byte-for-byte as MyHeritage exported it (including CRLF line endings), so `.gitattributes` stops git from changing line endings in `.ged` files.
+The tree was split from the MyHeritage export of 13 December 2026, and nothing was lost: rebuilding gives back the same people, families, sources, notes and photo links. Two problems in the export were fixed on the way. Hebrew letters that MyHeritage had cut in half across lines are whole again, and line breaks inside some source notes, which MyHeritage wrote in a way most programs can't read, are now standard GEDCOM.
+
+`tree/helfgott.ged` is written as standard GEDCOM 5.5.1: UTF-8 with a byte order mark, CRLF line endings, and long values continued on `CONC` lines. `.gitattributes` stops git from changing line endings in `.ged` files.
