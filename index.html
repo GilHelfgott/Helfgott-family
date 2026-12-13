@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>עץ משפחת הלפגוט</title>
+<meta name="claude:search" content="An interactive family tree viewer in Hebrew. Drag and pinch to move around a chart of ancestors above and descendants below one person, open or close branches, search by name, and tap a person to see dates, places, relatives, notes and sources. Soft cards on a light dotted ground under a deep green header, with a dark theme. Also called a genealogy chart, pedigree chart or family tree browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f6,#0e1714);--ink:light-dark(#17211d,#e4ede8);--muted:light-dark(#5a6862,#9cb0a6);--line:light-dark(#aebbb4,#3e5148);--band:light-dark(#1d4a3a,#12342a);--panel:light-dark(#ffffff,#15211c);--m:light-dark(#e8f0fa,#192838);--f:light-dark(#fbedf1,#36202a);--u:light-dark(#eef1ef,#212b27);--acc:light-dark(#b8780f,#e0a640);--chip:light-dark(#eef3f0,#1f2d27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,"Segoe UI",Arial,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+header{background:var(--band);color:#fff;padding:10px 16px 12px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;position:relative;z-index:5}
+h1{font:700 26px/1.1 "Frank Ruhl Libre",Georgia,serif;margin:0}
+.sub{font-size:13px;opacity:.85;margin-top:2px}
+.ttl{flex:1 1 220px}
+.sw{position:relative;flex:1 1 260px;max-width:440px}
+#q{width:100%;font:inherit;font-size:16px;padding:10px 14px;border-radius:10px;border:0;background:#fff;color:#17211d}
+#q:focus-visible{outline:3px solid var(--acc)}
+#res{position:absolute;inset-inline:0;top:calc(100% + 4px);background:var(--panel);color:var(--ink);border-radius:10px;box-shadow:0 8px 24px #0004;max-height:60vh;overflow:auto;display:none;margin:0;padding:4px;list-style:none}
+#res.on{display:block}
+#res button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:12px;width:100%;padding:10px 12px;border-radius:8px;cursor:pointer;min-height:44px;align-items:center}
+#res button:hover,#res button:focus-visible{background:var(--chip)}
+#res small{color:var(--muted)}
+#vp{flex:1;position:relative;overflow:hidden;touch-action:none;cursor:grab;background-image:radial-gradient(var(--line) 1px,transparent 1.2px);background-size:22px 22px;background-color:var(--bg)}
+#w{position:absolute;left:0;top:0;transform-origin:0 0;direction:ltr}
+#w svg{position:absolute;left:0;top:0;overflow:visible;width:1px;height:1px}
+#w path{fill:none;stroke:var(--line);stroke-width:1.6}
+.n{position:absolute;width:164px;height:66px;direction:rtl;border:1px solid var(--line);border-radius:12px;padding:7px 10px;background:var(--u);cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:1px;box-shadow:0 1px 2px #0001;user-select:none;-webkit-user-select:none}
+.n.M{background:var(--m)}.n.F{background:var(--f)}
+.n b{font-weight:600;font-size:14px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.n span,.n i{font-size:12px;font-style:normal;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.n.fo{border:2.5px solid var(--acc);box-shadow:0 2px 10px #0002}
+.n.sel{outline:3px solid var(--acc);outline-offset:2px}
+.n:focus-visible{outline:3px solid var(--acc)}
+.t{position:absolute;left:calc(50% - 14px);width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 17px/1 Rubik,sans-serif;padding:0;cursor:pointer}
+.t::after{content:"";position:absolute;inset:-9px}
+.t.up{top:-15px}.t.dn{bottom:-15px}
+.ctl{position:absolute;left:12px;bottom:14px;display:flex;flex-direction:column;gap:8px;z-index:3}
+.ctl button{width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 22px/1 Rubik,sans-serif;cursor:pointer;box-shadow:0 2px 6px #0002;display:grid;place-items:center}
+.ctl svg{width:22px;height:22px}
+#hint{position:absolute;right:12px;bottom:14px;margin:0;max-width:calc(100% - 90px);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--muted);z-index:3;transition:opacity .4s}
+#hint.off{opacity:0;pointer-events:none}
+#det{position:fixed;z-index:10;background:var(--panel);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 -6px 30px #0003;left:0;right:0;bottom:0;max-height:74vh;border-radius:18px 18px 0 0;padding:6px 18px 28px;transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+#det.on{transform:none;visibility:visible}
+@media(min-width:900px){#det{top:var(--ht,64px);left:auto;right:0;width:400px;max-height:none;border-radius:0;transform:translateX(105%);box-shadow:-6px 0 30px #0002}}
+.grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 8px}
+@media(min-width:900px){.grab{display:none}}
+.dh{display:flex;gap:10px;align-items:flex-start;position:sticky;top:-6px;background:var(--panel);padding:6px 0;z-index:1}
+.dh h2{flex:1;margin:0;font:700 24px/1.15 "Frank Ruhl Libre",Georgia,serif}
+.x{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:10px;font-size:26px;color:var(--muted);flex:none}
+.x:focus-visible{outline:3px solid var(--acc)}
+.alt{color:var(--muted);font-size:14px;margin:2px 0}
+.go{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:10px;background:var(--band);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer;margin:10px 0 4px}
+#det h3{font-size:14px;font-weight:600;color:var(--muted);margin:18px 0 6px}
+.ev{margin:0;display:grid;gap:8px}
+.ev div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px}
+.ev dt{color:var(--muted);font-size:14px}.ev dd{margin:0}
+.ev small{display:block;color:var(--muted);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:8px 13px;min-height:40px;cursor:pointer;text-align:start}
+.chip small{color:var(--muted);margin-inline-start:6px}
+.fam{border-inline-start:3px solid var(--line);padding-inline-start:10px;margin:8px 0 12px;display:grid;gap:6px}
+.fam p{margin:0;font-size:14px;color:var(--muted)}
+.note{white-space:pre-line;background:var(--chip);border-radius:10px;padding:10px 12px;margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.src{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.src li{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;overflow-wrap:anywhere}
+.src b{font-weight:600}
+.src p{margin:3px 0;white-space:pre-line;color:var(--muted)}
+a{color:var(--acc)}
+.priv{color:var(--muted);font-size:14px}
+.ph{display:block;max-width:150px;max-height:190px;border-radius:12px;margin:8px 0;object-fit:cover}
+@media(prefers-reduced-motion:reduce){#det,#hint{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="ttl"><h1>עץ משפחת הלפגוט</h1><div class="sub" id="sub"></div></div>
+  <div class="sw" role="search">
+    <input id="q" type="search" placeholder="חיפוש לפי שם, בעברית או באנגלית" aria-label="חיפוש אדם בעץ" autocomplete="off">
+    <ul id="res"></ul>
+  </div>
+</header>
+<main id="vp" aria-label="עץ המשפחה">
+  <div id="w"></div>
+  <p id="hint">גוררים כדי לזוז, צובטים כדי להגדיל, ונוגעים באדם כדי לראות את הפרטים שלו.</p>
+  <div class="ctl">
+    <button id="zi" type="button" aria-label="הגדלה">+</button>
+    <button id="zo" type="button" aria-label="הקטנה">−</button>
+    <button id="ho" type="button" aria-label="חזרה לנקודת ההתחלה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
+  </div>
+</main>
+<aside id="det" aria-label="פרטי אדם"></aside>
+<script>
+// GEDCOM -> viewer data, the same rules as genealogy/tree-viewer/build_tree_page.py
+function parseGed(buf,homeName){
+const MON={JAN:'ינואר',FEB:'פברואר',MAR:'מרץ',APR:'אפריל',MAY:'מאי',JUN:'יוני',JUL:'יולי',AUG:'אוגוסט',SEP:'ספטמבר',OCT:'אוקטובר',NOV:'נובמבר',DEC:'דצמבר'};
+const EVL={BIRT:'לידה',DEAT:'פטירה',BURI:'קבורה',CREM:'שריפה',RESI:'מגורים',OCCU:'עיסוק',IMMI:'הגירה',EMIG:'יציאה מהארץ',NATU:'התאזרחות',EDUC:'השכלה',TITL:'תואר',RELI:'דת',CHR:'טבילה',BAPM:'טבילה',BARM:'בר מצווה',BASM:'בת מצווה',GRAD:'סיום לימודים',MILI:'שירות צבאי',MARR:'נישואין',DIV:'גירושין',MARC:'חוזה נישואין',ENGA:'אירוסין',CENS:'מפקד',PROB:'צוואה',WILL:'צוואה',EVEN:'אירוע',FACT:'פרט'};
+const TYL={'Death of Spouse':'פטירת בן/בת הזוג','Name Change':'שינוי שם','MYHERITAGE:REL_UNKNOWN':'קשר לא ידוע'};
+// read lines as bytes, so a Hebrew letter split across CONC lines joins back whole
+const b=new Uint8Array(buf),dec=new TextDecoder('utf-8');
+const root={tag:'ROOT',kids:[],v:[]},stack=[[-1,root]];
+let s=(b[0]===0xEF&&b[1]===0xBB&&b[2]===0xBF)?3:0;
+const line=(a,e)=>{
+  while(e>a&&(b[e-1]===13||b[e-1]===32&&false))e--;
+  let i=a;while(i<e&&(b[i]===32||b[i]===9))i++;
+  let lv=0,d=i;while(i<e&&b[i]>=48&&b[i]<=57){lv=lv*10+b[i]-48;i++}
+  if(i===d||b[i]!==32)return;i++;
+  let xref='';if(b[i]===64){let j=i+1;while(j<e&&b[j]!==64)j++;xref=String.fromCharCode(...b.subarray(i,j+1));i=j+1;while(b[i]===32)i++}
+  let t=i;while(i<e&&b[i]!==32)i++;const tag=String.fromCharCode(...b.subarray(t,i));if(!tag)return;
+  const val=i<e?b.subarray(i+1,e):new Uint8Array(0);
+  while(stack[stack.length-1][0]>=lv)stack.pop();
+  const par=stack[stack.length-1][1];
+  if(tag==='CONC'){par.v.push(val);return}
+  if(tag==='CONT'){par.v.push(new Uint8Array([10]),val);return}
+  const n={tag,xref,kids:[],v:[val]};par.kids.push(n);stack.push([lv,n]);
+};
+for(let i=s;i<=b.length;i++)if(i===b.length||b[i]===10){if(i>s)line(s,i);s=i+1}
+const fin=n=>{let len=0;for(const x of n.v)len+=x.length;const u=new Uint8Array(len);let o=0;for(const x of n.v){u.set(x,o);o+=x.length}n.val=dec.decode(u);delete n.v;n.kids.forEach(fin)};
+fin(root);
+const kid=(n,t)=>n&&n.kids.find(k=>k.tag===t);
+const kv=(n,t)=>{const k=kid(n,t);return k?k.val.trim():''};
+const ENT={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',rsquo:'’',lsquo:'‘',rdquo:'”',ldquo:'“',ndash:'–',mdash:'—',hellip:'…',shy:''};
+const unesc=t=>t.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi,(m,c)=>{if(c[0]==='#'){const n=c[1]==='x'||c[1]==='X'?parseInt(c.slice(2),16):parseInt(c.slice(1),10);try{return String.fromCodePoint(n)}catch(e){return m}}return ENT[c.toLowerCase()]??m});
+const clean=x=>{let t=x||'';for(let i=0;i<3;i++){const u=unesc(t);if(u===t)break;t=u}
+  t=t.replace(/<br\s*\/?>|<\/p>|<\/div>|<\/li>/gi,'\n').replace(/<a\s[^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi,'$2 $1').replace(/<[^>]+>/g,'').replace(/ /g,' ');
+  const out=[];for(let l of t.split('\n')){l=l.replace(/[ \t]+/g,' ').trim();if(l||(out.length&&out[out.length-1]))out.push(l)}
+  return out.join('\n').trim()};
+const one=s=>{s=s.trim();let m=/^(\d{1,2}) ([A-Z]{3}) (\d{3,4})$/.exec(s);if(m&&MON[m[2]])return `${+m[1]} ב${MON[m[2]]} ${m[3]}`;
+  m=/^([A-Z]{3}) (\d{3,4})$/.exec(s);if(m&&MON[m[1]])return `${MON[m[1]]} ${m[2]}`;return s};
+const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d);if(m)return `בין ${one(m[1])} ל-${one(m[2])}`;
+  m=/^FROM (.+) TO (.+)$/.exec(d);if(m)return `מ-${fd(m[1])} עד ${fd(m[2])}`;
+  for(const[p,h]of[['ABT ','בערך '],['EST ','בערך '],['CAL ','בערך '],['BEF ','לפני '],['AFT ','אחרי '],['FROM ','מ-'],['TO ','עד ']])if(d.startsWith(p))return h+fd(d.slice(p.length));
+  return one(d)};
+const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
+const at=x=>(x||'').replace(/@/g,'');
+const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref)SRC[n.xref]=clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'מקור';
+const cites=(n,label)=>n.kids.filter(s=>s.tag==='SOUR').map(s=>{const v=s.val.trim();const t=v.startsWith('@')?SRC[v]||'':clean(v);
+  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'מקור'};if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
+const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Boolean);
+const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
+  if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
+  const e={k:k.tag,l};const v=k.val.trim();if(v&&v!=='Y')e.v=clean(v);
+  if(kv(k,'DATE'))e.d=fd(kv(k,'DATE'));if(kv(k,'PLAC'))e.p=clean(kv(k,'PLAC'));if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
+  const nn=notes(k);if(nn.length)e.n=nn.join('\n');srcs.push(...cites(k,l));
+  if(Object.keys(e).length>2||['DEAT','MARR','DIV'].includes(k.tag))r.push(e)}return r};
+const P={},F={};
+for(const n of root.kids){
+  if(n.tag==='INDI'){const id=at(n.xref).replace(/^I/,'');const N=[];
+    for(const k of n.kids){if(k.tag!=='NAME')continue;const raw=k.val,parts=raw.split('/');
+      const nm={g:clean(kv(k,'GIVN')||parts[0].trim()),s:clean(kv(k,'SURN')||(parts.length>=3?parts[1].trim():''))};
+      for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));N.push(nm)}
+    if(!N.length)N.push({g:'',s:''});
+    const srcs=[],ev=events(n,srcs),so=[...cites(n),...srcs];
+    const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
+    const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'ללא שם',N,s:kv(n,'SEX')||'U',
+      fc:n.kids.filter(k=>k.tag==='FAMC').map(k=>at(k.val).replace(/^F/,'')),fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
+    const by=yr(bi&&bi.d),dy=yr(de&&de.d);if(by)p.by=by;if(dy)p.dy=dy;if(de||ev.some(e=>e.k==='BURI'))p.dead=1;
+    // photos kept in the repo: OBJE FILE with a relative path (photos on other sites are skipped)
+    const ph=n.kids.filter(k=>k.tag==='OBJE').map(o=>({f:kv(o,'FILE'),pr:kv(o,'_PRIM')==='Y'}))
+      .filter(o=>/\.(jpe?g|png|gif|webp)$/i.test(o.f)&&/^[\w\-. /]+$/.test(o.f)&&!o.f.includes('..')&&!o.f.startsWith('/'))
+      .sort((a,b)=>b.pr-a.pr).map(o=>o.f.split('/').map(encodeURIComponent).join('/'));
+    if(ph.length)p.ph=ph;
+    const nn=notes(n);if(nn.length)p.no=nn;if(so.length)p.so=so;P[id]=p}
+  else if(n.tag==='FAM'){const id=at(n.xref).replace(/^F/,''),srcs=[];
+    const f={h:at(kv(n,'HUSB')).replace(/^I/,''),w:at(kv(n,'WIFE')).replace(/^I/,''),c:n.kids.filter(k=>k.tag==='CHIL').map(k=>at(k.val).replace(/^I/,'')),ev:events(n,srcs)};
+    const so=[...cites(n),...srcs],nn=notes(n);if(nn.length)f.no=nn;if(so.length)f.so=so;F[id]=f}}
+const want=(homeName||'').toLowerCase().split(/\s+/).filter(Boolean);
+const home=Object.keys(P).find(id=>want.length&&want.every(w=>P[id].n.toLowerCase().includes(w)))||Object.keys(P)[0];
+return{P,F,home,built:'',hidden:0,photos:1};
+}
+
+(async()=>{
+let D;
+try{const r=await fetch('tree/helfgott.ged',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);D=parseGed(await r.arrayBuffer(),'Gil Helfgott');const lm=r.headers.get('Last-Modified');if(lm)D.built=new Date(lm).toISOString().slice(0,10)}
+catch(e){document.getElementById('hint').textContent='לא הצלחתי לטעון את קובץ העץ (tree/helfgott.ged).';return}
+const P=D.P,F=D.F;
+const W=164,H=66,SX=W+16,SY=H+50,AD=3,DD=2,MAXG=14;
+const vp=document.getElementById('vp'),w=document.getElementById('w'),det=document.getElementById('det');
+const q=document.getElementById('q'),res=document.getElementById('res'),hint=document.getElementById('hint');
+const tog=new Map();
+let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fam=id=>F[id];
+const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.w,f.h].filter(x=>x&&P[x]):[]};
+const byYear=(a,b)=>(P[a].by||9999)-(P[b].by||9999);
+const kids=id=>{const out=[];for(const fid of P[id]?.fs||[])for(const c of fam(fid)?.c||[])if(P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
+const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
+const spouses=id=>(P[id]?.fs||[]).map(fid=>spouseOf(fam(fid),id)).filter(x=>x&&P[x]);
+const siblings=id=>{const out=[];for(const fid of P[id]?.fc||[])for(const c of fam(fid)?.c||[])if(c!==id&&P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
+const yrs=p=>p.priv?'':p.by?(p.dy?`${p.by}–${p.dy}`:p.dead?`${p.by}–?`:`נולד/ה ${p.by}`):p.dy?`נפטר/ה ${p.dy}`:'';
+const expA=(id,g)=>tog.get('a'+id)??g<AD;
+const expD=(id,g)=>tog.get('d'+id)??g<DD;
+
+function wA(id,g){const ps=g<MAXG&&expA(id,g)?parents(id):[];return ps.length?ps.reduce((s,p)=>s+wA(p,g+1),0):1}
+function wD(id,g){const ks=g<MAXG&&expD(id,g)?kids(id):[];return ks.length?ks.reduce((s,c)=>s+wD(c,g+1),0):1}
+function placeA(id,g,left,N,E){
+  const ps=g<MAXG&&expA(id,g)?parents(id):[];let x;
+  if(!ps.length)x=left+SX/2;
+  else{let l=left;const xs=[];for(const p of ps){xs.push(placeA(p,g+1,l,N,E));l+=wA(p,g+1)*SX}
+    x=(xs[0]+xs[xs.length-1])/2;for(const px of xs)E.push([px,-(g+1)*SY+H/2,x,-g*SY-H/2])}
+  if(g)N.push({id,x,y:-g*SY,g,a:1});return x}
+function placeD(id,g,left,N,E){
+  const ks=g<MAXG&&expD(id,g)?[...kids(id)].reverse():[];let x;
+  if(!ks.length)x=left+SX/2;
+  else{let l=left;const xs=[];for(const c of ks){xs.push(placeD(c,g+1,l,N,E));l+=wD(c,g+1)*SX}
+    x=(xs[0]+xs[xs.length-1])/2;for(const cx of xs)E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2])}
+  if(g)N.push({id,x,y:g*SY,g,d:1});return x}
+
+function render(){
+  const NA=[],EA=[],ND=[],ED=[];
+  const xa=placeA(focus,0,0,NA,EA),xd=placeD(focus,0,0,ND,ED);
+  const N=[...NA.map(n=>({...n,x:n.x-xa})),...ND.map(n=>({...n,x:n.x-xd})),{id:focus,x:0,y:0,g:0,a:1,d:1,f:1}];
+  const E=[...EA.map(e=>[e[0]-xa,e[1],e[2]-xa,e[3]]),...ED.map(e=>[e[0]-xd,e[1],e[2]-xd,e[3]])];
+  box={x0:Math.min(...N.map(n=>n.x))-W/2,x1:Math.max(...N.map(n=>n.x))+W/2,y0:Math.min(...N.map(n=>n.y))-H/2,y1:Math.max(...N.map(n=>n.y))+H/2};
+  const paths=E.map(([x1,y1,x2,y2])=>{const ym=(y1+y2)/2;return `<path d="M${x1} ${y1}V${ym}H${x2}V${y2}"/>`}).join('');
+  w.innerHTML=`<svg aria-hidden="true">${paths}</svg>`+N.map(n=>{
+    const p=P[n.id];
+    const ua=n.a&&parents(n.id).length?expA(n.id,n.g):null,dd=n.d&&kids(n.id).length?expD(n.id,n.g):null;
+    const up=ua===null?'':`<button class="t up" type="button" data-k="a${esc(n.id)}" data-g="${n.g}" aria-label="${ua?'הסתרת ההורים':'הצגת ההורים'}">${ua?'−':'+'}</button>`;
+    const dn=dd===null?'':`<button class="t dn" type="button" data-k="d${esc(n.id)}" data-g="${n.g}" aria-label="${dd?'הסתרת הילדים':'הצגת הילדים'}">${dd?'−':'+'}</button>`;
+    const sp=n.d?spouses(n.id).map(s=>P[s].n).join(', '):'';
+    return `<div class="n ${esc(p.s)}${n.f?' fo':''}${n.id===sel?' sel':''}" data-id="${esc(n.id)}" role="button" tabindex="0" style="left:${n.x-W/2}px;top:${n.y-H/2}px"><b dir="auto">${esc(p.n)}</b><span>${esc(yrs(p))}</span>${sp?`<i dir="auto">+ ${esc(sp)}</i>`:''}${up}${dn}</div>`}).join('');
+  apply();
+}
+function apply(){w.style.transform=`translate(${tx}px,${ty}px) scale(${k})`}
+function center(){
+  const vw=vp.clientWidth,vh=vp.clientHeight;
+  k=Math.min(1.1,Math.max(.5,Math.min((vw-24)/(box.x1-box.x0),(vh-40)/(box.y1-box.y0))));
+  tx=vw/2;
+  ty=vh/2-k*(box.y0+box.y1)/2;
+  ty=Math.min(vh-k*H-70,Math.max(k*H+20,ty));
+  apply();
+}
+function zoomAt(cx,cy,f,dx=0,dy=0){
+  const r=vp.getBoundingClientRect(),sx=cx-r.left,sy=cy-r.top;
+  const nk=Math.min(2.5,Math.max(.2,k*f));f=nk/k;
+  tx=sx-(sx-tx)*f+dx;ty=sy-(sy-ty)*f+dy;k=nk;apply();
+}
+function setFocus(id){
+  if(!P[id])return;focus=id;tog.clear();
+  try{history.replaceState(null,'','#p'+id)}catch(e){}
+  render();center();
+}
+
+// pan and pinch
+const pts=new Map();let moved=0;
+const snap=()=>{const a=[...pts.values()];if(a.length<2)return{x:a[0].x,y:a[0].y,d:1};const[p,o]=a;return{x:(p.x+o.x)/2,y:(p.y+o.y)/2,d:Math.hypot(p.x-o.x,p.y-o.y)||1}};
+vp.addEventListener('pointerdown',e=>{if(e.target.closest('.ctl'))return;if(!pts.size)moved=0;pts.set(e.pointerId,{x:e.clientX,y:e.clientY})});
+addEventListener('pointermove',e=>{
+  if(!pts.has(e.pointerId))return;
+  const a=snap();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const b=snap();
+  if(pts.size>1){moved+=99;zoomAt(b.x,b.y,b.d/a.d,b.x-a.x,b.y-a.y)}
+  else{tx+=b.x-a.x;ty+=b.y-a.y;moved+=Math.abs(b.x-a.x)+Math.abs(b.y-a.y);apply()}
+  if(moved>20)hint.classList.add('off');
+});
+const lift=e=>pts.delete(e.pointerId);
+addEventListener('pointerup',lift);addEventListener('pointercancel',lift);
+vp.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.clientX,e.clientY,Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)))},{passive:false});
+const mid=f=>{const r=vp.getBoundingClientRect();zoomAt(r.left+r.width/2,r.top+r.height/2,f)};
+document.getElementById('zi').onclick=()=>mid(1.25);
+document.getElementById('zo').onclick=()=>mid(.8);
+document.getElementById('ho').onclick=()=>setFocus(D.home);
+w.addEventListener('click',e=>{
+  if(moved>8)return;
+  const t=e.target.closest('.t');
+  if(t){const key=t.dataset.k,g=+t.dataset.g,id=key.slice(1);tog.set(key,!(key[0]==='a'?expA(id,g):expD(id,g)));render();return}
+  const n=e.target.closest('.n');if(n)show(n.dataset.id);
+});
+w.addEventListener('keydown',e=>{const n=e.target.closest('.n');if(n&&e.target===n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(n.dataset.id)}});
+
+// details panel
+function el(tag,attrs,...kids){const x=document.createElement(tag);for(const[a,v]of Object.entries(attrs||{}))if(a==='on')x.onclick=v;else x.setAttribute(a,v);for(const c of kids.flat())if(c!=null&&c!=='')x.append(c);return x}
+function linkify(text){
+  const out=[];
+  for(const part of String(text).split(/(https?:\/\/[^\s<>"]+)/)){
+    if(/^https?:\/\//.test(part)){let host='';try{host=new URL(part).hostname.replace(/^www\./,'')}catch(e){}
+      out.push(el('a',{href:part,target:'_blank',rel:'noopener noreferrer'},'קישור למקור'+(host?` (${host})`:'')))}
+    else if(part)out.push(document.createTextNode(part))}
+  return out}
+const chip=id=>el('button',{class:'chip',type:'button',dir:'auto',on:()=>show(id)},P[id].n,yrs(P[id])?el('small',{},yrs(P[id])):null);
+function events(list){
+  if(!list?.length)return null;
+  return el('dl',{class:'ev'},list.map(e=>el('div',{},el('dt',{},e.l),el('dd',{},
+    [e.d,e.v].filter(Boolean).join(' · ')||(e.p?'':'—'),
+    e.p?el('small',{dir:'auto'},e.p):null,
+    e.a?el('small',{},'גיל: '+e.a):null,
+    e.c?el('small',{},'סיבה: '+e.c):null,
+    e.n?el('small',{},linkify(e.n)):null))))}
+function sources(list){
+  if(!list?.length)return null;
+  return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
+    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null)))}
+const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
+function show(id){
+  const p=P[id];if(!p)return;sel=id;
+  for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel');
+  w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
+  const alt=[];
+  p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
+    if(i&&full)alt.push('שם נוסף: '+full);else if(n.x)alt.push('תואר: '+n.x);
+    if(n.m)alt.push('שם נישואין: '+n.m);if(n.k)alt.push('כינוי: '+n.k);if(n.f)alt.push('שם קודם: '+n.f)});
+  const par=parents(id),sib=siblings(id);
+  const famBlocks=(p.fs||[]).map(fid=>{const f=fam(fid);if(!f)return null;const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
+    return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'בן או בת זוג לא ידועים'),
+      events(f.ev),ch.length?el('p',{},'ילדים:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
+  det.replaceChildren(
+    el('div',{class:'grab'}),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'סגירה',on:hide},'×')),
+    yrs(p)?el('div',{class:'alt'},yrs(p)):null,
+    photo(id,p),
+    alt.map(a=>el('div',{class:'alt',dir:'auto'},a)),
+    id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide()}},'להציג את העץ סביב '+p.n):null,
+    p.priv?el('p',{class:'priv'},'הפרטים של אנשים חיים מוסתרים בגרסה הזו.'):null,
+    p.ev?.length?el('h3',{},'אירועים'):null,events(p.ev),
+    par.length?el('h3',{},'הורים'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
+    sib.length?el('h3',{},'אחים ואחיות'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
+    famBlocks.length?el('h3',{},'בני זוג וילדים'):null,famBlocks,
+    p.no?.length?el('h3',{},'הערות'):null,notes(p.no),
+    p.so?.length?el('h3',{},'מקורות'):null,sources(p.so),
+    D.photos?el('p',{class:'priv'},'מזהה בעץ: I'+id):null);
+  det.scrollTop=0;det.classList.add('on');
+}
+function photo(id,p){
+  if(!D.photos)return null;
+  const srcs=[...(p.ph||[]),`photos/I${id}.jpg`];let i=0;
+  const img=el('img',{class:'ph',alt:p.n,loading:'lazy'});
+  img.onerror=()=>{if(++i<srcs.length)img.src=srcs[i];else img.remove()};img.src=srcs[0];return img}
+function hide(){det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
+addEventListener('keydown',e=>{if(e.key==='Escape'){hide();res.classList.remove('on')}});
+
+// search
+const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ł/g,'l').replace(/[׳'"״]/g,'');
+const idx=Object.entries(P).map(([id,p])=>[id,norm([p.n,...p.N.flatMap(n=>[n.g,n.s,n.m,n.k,n.f])].join(' '))]);
+q.addEventListener('input',()=>{
+  const t=norm(q.value).trim().split(/\s+/).filter(Boolean);
+  if(!t.length){res.classList.remove('on');res.innerHTML='';return}
+  const hits=idx.filter(([,s])=>t.every(x=>s.includes(x))).slice(0,40);
+  res.innerHTML=hits.length?hits.map(([id])=>`<li><button type="button" data-id="${esc(id)}"><span dir="auto">${esc(P[id].n)}</span><small>${esc(yrs(P[id]))}</small></button></li>`).join(''):'<li style="padding:10px 12px">לא נמצאו אנשים בשם הזה</li>';
+  res.classList.add('on');
+});
+res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();setFocus(b.dataset.id);show(b.dataset.id)});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.classList.remove('on')});
+
+// start
+document.getElementById('sub').textContent=`${Object.keys(P).length} אנשים`+(D.built?` · הקובץ עודכן ${new Date(D.built+'T12:00').toLocaleDateString('he-IL',{day:'numeric',month:'long',year:'numeric'})}`:'')+(D.hidden?' · פרטי אנשים חיים מוסתרים':'');
+const setHt=()=>document.documentElement.style.setProperty('--ht',document.querySelector('header').offsetHeight+'px');
+setHt();
+const m=/^#p(\d+)$/.exec(location.hash);
+setFocus(m&&P[m[1]]?m[1]:D.home);
+let rw=vp.clientWidth;
+const ro=new ResizeObserver(()=>{setHt();if(Math.abs(vp.clientWidth-rw)>40){rw=vp.clientWidth;center()}});
+ro.observe(vp);
+setTimeout(()=>hint.classList.add('off'),9000);
+})();
+</script>
+</body>
+</html>
