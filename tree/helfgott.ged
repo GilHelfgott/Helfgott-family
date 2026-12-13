@@ -1017,6 +1017,7 @@
 2 DATE 16 FEB 1935
 2 PLAC ul. Sienkiewicza 5, Tarnow
 2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500057-3.jpg
 5 FORM jpg
@@ -1080,6 +1081,7 @@
 2 DATE 12 OCT 1938
 2 PLAC Brodzinskiego 15, Tarnow
 2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500058-2.jpg
 5 FORM jpg
@@ -2181,6 +2183,7 @@
 2 DATE 27 MAR 1941
 2 PLAC Jewish hospital, Tanow
 2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500103.jpg
 5 FORM jpg
@@ -2264,6 +2267,7 @@
 2 DATE 18 SEP 1896
 2 PLAC ul. Grabówka 163, Tarnów, Poland
 2 SOUR Birth record
+3 NOTE The register supports the date and house 163, but reads the area as Strusina, not ul. Grabówka.
 3 OBJE
 4 FILE photos/I500106.jpg
 5 FORM jpg
@@ -2414,6 +2418,7 @@
 2 DATE 9 DEC 1908
 2 PLAC ul. Żydowska 20, Tarnów, Poland
 2 SOUR Birth record
+3 NOTE The register supports the date, but gives the address as Pl. Rybny 7, not ul. Żydowska 20.
 3 OBJE
 4 FILE photos/I500112.jpg
 5 FORM jpg
@@ -2439,6 +2444,7 @@
 2 DATE 17 JUL 1911
 2 PLAC Spytkowska 2, Tarnow
 2 SOUR Birth record
+3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
 3 OBJE
 4 FILE photos/I500113.jpg
 5 FORM jpg
@@ -3622,6 +3628,7 @@
 2 DATE 10 MAY 1890
 2 PLAC Tarnow, Poland
 2 SOUR Birth record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500188.jpg
 5 FORM jpg
@@ -3740,6 +3747,7 @@
 2 DATE 23 NOV 1887
 2 PLAC Tarnów
 2 SOUR Birth record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500192-2.jpg
 5 FORM jpg
@@ -4548,6 +4556,7 @@
 2 DATE 19 APR 1925
 2 PLAC Tarnow, Poland
 2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500188-2.jpg
 5 FORM jpg
@@ -4562,6 +4571,7 @@
 2 DATE 21 OCT 1923
 2 PLAC Tarnów
 2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500190.jpg
 5 FORM jpg
@@ -4576,6 +4586,7 @@
 2 DATE 16 OCT 1910
 2 PLAC Tarnów
 2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
 3 OBJE
 4 FILE photos/I500192.jpg
 5 FORM jpg
