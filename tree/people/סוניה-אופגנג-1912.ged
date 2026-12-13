@@ -1,0 +1,33 @@
+0 @I600052@ INDI
+1 NAME סוניה /אופגנג/
+2 GIVN סוניה
+2 SURN אופגנג
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 NAME סוניה /גוברג/
+2 GIVN סוניה
+2 SURN גוברג
+2 TYPE married
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 SEX F
+1 BIRT
+2 DATE 1912
+2 PLAC Warsaw, Poland
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 NOTE Married name spelled Gubereg in Yad Vashem's English transcription (page 342898); husband Meir Shalom.
+1 FAMC @F500021@
+1 FAMS @F600045@
+1 SOUR @S600050@
+2 PAGE Item 342898
+2 QUAY 2

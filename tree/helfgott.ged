@@ -3839,6 +3839,51 @@
 1 SOUR @S600041@
 2 PAGE Item 579052
 2 QUAY 2
+0 @I600052@ INDI
+1 NAME סוניה /אופגנג/
+2 GIVN סוניה
+2 SURN אופגנג
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 NAME סוניה /גוברג/
+2 GIVN סוניה
+2 SURN גוברג
+2 TYPE married
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 SEX F
+1 BIRT
+2 DATE 1912
+2 PLAC Warsaw, Poland
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 NOTE Married name spelled Gubereg in Yad Vashem's English transcription (page 342898); husband Meir Shalom.
+1 FAMC @F500021@
+1 FAMS @F600045@
+1 SOUR @S600050@
+2 PAGE Item 342898
+2 QUAY 2
+0 @I600053@ INDI
+1 NAME מאיר שלום /גוברג/
+2 GIVN מאיר שלום
+2 SURN גוברג
+2 SOUR @S600050@
+3 PAGE Item 342898
+1 SEX M
+1 NOTE Husband of Sonia Aufgang, named on her Yad Vashem page 342898. No other details.
+1 FAMS @F600045@
+1 SOUR @S600050@
+2 PAGE Item 342898
+2 QUAY 2
 0 @F500001@ FAM
 1 _UPD 7 FEB 2013 13:50:27 GMT -0600
 1 HUSB @I500001@
@@ -4035,6 +4080,7 @@
 1 CHIL @I500079@
 1 CHIL @I600041@
 1 CHIL @I600042@
+1 CHIL @I600052@
 1 CHIL @I600043@
 1 RIN MH:F500021
 1 _UID 6332DED5C5CEF4D5F3918B784EB5F5B8
@@ -4441,6 +4487,11 @@
 1 WIFE @I600044@
 1 SOUR @S600041@
 2 PAGE Item 579052
+0 @F600045@ FAM
+1 HUSB @I600053@
+1 WIFE @I600052@
+1 SOUR @S600050@
+2 PAGE Item 342898
 0 @S500001@ SOUR
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 AUTH נורית ברנד
@@ -4555,4 +4606,12 @@
 1 AUTH Meir Yekhiel Perlman (brother-in-law)
 1 PUBL Central Database of Shoah Victims' Names, item 579053, https://collections.yadvashem.org/en/names/579053
 1 TEXT Bella (Bela) Aufgang, born 1914 in Warsaw to Dov and Yosefa; single; pupil; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
+0 @S600050@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Sonia Gubereg nee Aufgang, b. 1912 Warsaw
+1 AUTH Meir Yekhiel Perlman (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 342898, https://collections.yadvashem.org/en/names/342898
+1 TEXT Sonia Gubereg nee Aufgang, born 1912 in Warsaw to Dov and Yosefa; married to Meir Shalom; lived and was during the war in Warsaw; murdered in the Shoah, place of death Warsaw. Submitted by Meir Yekhie
+2 CONC l Perlman, brother-in-law.
 0 TRLR
