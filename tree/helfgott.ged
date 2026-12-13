@@ -3646,9 +3646,17 @@
 2 PLAC Warsaw, Poland
 2 CAUS Murdered in the Holocaust
 1 NOTE Single (per Yad Vashem page 1487870).
+1 OCCU Seamstress
+2 SOUR @S600060@
+3 PAGE Item 1826534
+1 NOTE A second Yad Vashem page (1826534, by her sister Khana Rutenberg) gives her birth year as 1910 and her mother as Yosefa nee Volman. Page 1487870 (by brother-in-law Meir Yekhiel Perlman) gives 1904. Bi
+2 CONC rth year kept as 1904; the two pages disagree.
 1 FAMC @F500021@
 1 SOUR @S600012@
 2 PAGE Item 1487870
+2 QUAY 2
+1 SOUR @S600060@
+2 PAGE Item 1826534
 2 QUAY 2
 0 @I600021@ INDI
 1 NAME Noach //
@@ -3795,9 +3803,17 @@
 2 SOUR @S600042@
 3 PAGE Item 762316
 1 NOTE Single (per Yad Vashem page 762316).
+1 OCCU Sales person
+2 SOUR @S600061@
+3 PAGE Item 1375806
+1 NOTE A second Yad Vashem page (1375806, by her sister Khana Rutenberg, spelled Leia) gives her birth year as 1913 and her occupation as sales person; page 762316 (by Meir Yekhiel Perlman) gives 1910 and te
+2 CONC xtile worker. Birth year kept as 1910; the two pages disagree.
 1 FAMC @F500021@
 1 SOUR @S600042@
 2 PAGE Item 762316
+2 QUAY 2
+1 SOUR @S600061@
+2 PAGE Item 1375806
 2 QUAY 2
 0 @I600043@ INDI
 1 NAME בלה /אופגנג/
@@ -3824,9 +3840,13 @@
 2 SOUR @S600043@
 3 PAGE Item 579053
 1 NOTE Single (per Yad Vashem page 579053).
+1 NOTE A second Yad Vashem page (1375803, by her sister Khana Rutenberg) gives her birth year as 1916; page 579053 (by Meir Yekhiel Perlman) gives 1914. Birth year kept as 1914; the two pages disagree.
 1 FAMC @F500021@
 1 SOUR @S600043@
 2 PAGE Item 579053
+2 QUAY 2
+1 SOUR @S600062@
+2 PAGE Item 1375803
 2 QUAY 2
 0 @I600044@ INDI
 1 NAME שפרה //
@@ -3867,10 +3887,18 @@
 2 SOUR @S600050@
 3 PAGE Item 342898
 1 NOTE Married name spelled Gubereg in Yad Vashem's English transcription (page 342898); husband Meir Shalom.
+1 OCCU Teacher
+2 SOUR @S600063@
+3 PAGE Item 1266495
+1 NOTE A second Yad Vashem page (1266495, by her sister Khana Rutenberg) gives her birth year as 1914, her husband as Shalom, and her occupation as teacher; page 342898 (by Meir Yekhiel Perlman) gives 1912 a
+2 CONC nd husband Meir Shalom. Birth year kept as 1912; the two pages disagree.
 1 FAMC @F500021@
 1 FAMS @F600045@
 1 SOUR @S600050@
 2 PAGE Item 342898
+2 QUAY 2
+1 SOUR @S600063@
+2 PAGE Item 1266495
 2 QUAY 2
 0 @I600053@ INDI
 1 NAME מאיר שלום /גוברג/
@@ -4614,4 +4642,33 @@
 1 PUBL Central Database of Shoah Victims' Names, item 342898, https://collections.yadvashem.org/en/names/342898
 1 TEXT Sonia Gubereg nee Aufgang, born 1912 in Warsaw to Dov and Yosefa; married to Meir Shalom; lived and was during the war in Warsaw; murdered in the Shoah, place of death Warsaw. Submitted by Meir Yekhie
 2 CONC l Perlman, brother-in-law.
+0 @S600060@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Sara Aufgang, b. 1910
+1 AUTH Khana Rutenberg (sister)
+1 PUBL Central Database of Shoah Victims' Names, item 1826534, https://collections.yadvashem.org/en/names/1826534
+1 TEXT Sara Aufgang, born 1910 in Poland to Dow/Dov and Yosefa nee Volman; seamstress; single; lived and was during the war in Warsaw; murdered in the Shoah, age 29. Submitted by Khana Rutenberg, sister.
+0 @S600061@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Leia Aufgang, b. 1913
+1 AUTH Khana Rutenberg (sister)
+1 PUBL Central Database of Shoah Victims' Names, item 1375806, https://collections.yadvashem.org/en/names/1375806
+1 TEXT Leia Aufgang, born 1913 in Poland to Dow/Dov and Yosefa nee Volman; sales person; single; lived and was during the war in Warsaw; murdered in the Shoah, age 25. Submitted by Khana Rutenberg, sister.
+0 @S600062@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Bela Aufgang, b. 1916 Warsaw
+1 AUTH Khana Rutenberg (sister)
+1 PUBL Central Database of Shoah Victims' Names, item 1375803, https://collections.yadvashem.org/en/names/1375803
+1 TEXT Bela Aufgang, born 1916 in Warszawa to Dow/Dov and Yosefa nee Volman; pupil; single; lived and was during the war in Warszawa; murdered in the Shoah. Submitted by Khana Rutenberg, sister.
+0 @S600063@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Sonia Aufgang, b. 1914
+1 AUTH Khana Rutenberg (sister)
+1 PUBL Central Database of Shoah Victims' Names, item 1266495, https://collections.yadvashem.org/en/names/1266495
+1 TEXT Sonia Aufgang, born 1914 in Poland to Dow/Dov and Yosefa nee Volman; teacher; married to Shalom; lived and was during the war in Warszawa; murdered in the Shoah, age 20. Submitted by Khana Rutenberg
+2 CONC , sister.
 0 TRLR
