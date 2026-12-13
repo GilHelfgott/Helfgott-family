@@ -1,23 +1,27 @@
-# עץ משפחת הלפגוט
+# Helfgott Family Tree
 
-הריפו הזה מחזיק את עץ המשפחה של גיל הלפגוט, שיוצא מ-MyHeritage ב-13 בדצמבר 2026.
+This repository holds Gil Helfgott's family tree, exported from MyHeritage on 13 December 2026.
 
-## מה יש כאן
+## What's here
 
-- `tree/helfgott.ged`: העץ כולו בפורמט GEDCOM 5.5.1, כמו שיצא מ-MyHeritage (כ-190 אנשים ו-65 משפחות).
+- `tree/helfgott.ged`: the whole tree in GEDCOM 5.5.1 format, exactly as exported from MyHeritage (about 190 people and 65 families).
 
-## איך עובדים
+## How changes are made
 
-- כל שינוי בעץ מגיע כ-Pull Request נפרד, עם מקור לכל פרט שנוסף או השתנה.
-- רק גיל ממזג PRs. אף אחד לא כותב ישירות ל-`main`.
-- קומיטים ש-Claude כתב מסומנים כך בבירור.
-- PR אחד לכל ענף משפחה, כדי שיהיה קל לבדוק.
+- Every change to the tree comes as a separate pull request, with a source for every fact added or changed.
+- Only Gil merges pull requests. Nobody writes directly to `main`.
+- Commits written by Claude are clearly marked as such.
+- One pull request per family branch, so each is easy to review.
 
-## איך לראות את העץ
+## Photos
 
-אפשר לפתוח את `tree/helfgott.ged` בתוכנת Gramps החינמית (gramps-project.org): ‏Family Trees ← Import.
-לגרסה בדפדפן יש את Gramps Web, שאפשר להריץ לבד או בשירות מתארח.
+The export does not contain the photos themselves. Each photo in the GEDCOM is a link to MyHeritage's servers, and those links stop working on 20 December 2026. To keep the photos, they need to be downloaded and added to this repository.
 
-## הערה טכנית
+## Viewing the tree
 
-הקובץ שמור בדיוק בבתים שבהם יצא מ-MyHeritage (כולל שורות CRLF), ולכן `.gitattributes` מונע מ-git לשנות סופי שורות בקבצי `.ged`.
+Open `tree/helfgott.ged` in the free Gramps program (gramps-project.org): Family Trees → Import.
+For a browser version there is Gramps Web, which can be self-hosted or used through a hosted service.
+
+## Technical note
+
+The file is kept byte-for-byte as MyHeritage exported it (including CRLF line endings), so `.gitattributes` stops git from changing line endings in `.ged` files.
