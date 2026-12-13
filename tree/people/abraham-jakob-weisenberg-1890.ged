@@ -3,11 +3,26 @@
 1 NAME Abraham Jakob /Weisenberg/
 2 GIVN Abraham Jakob
 2 SURN Weisenberg
+1 NAME Yakov /Weisenberg/
+2 GIVN Yakov
+2 SURN Weisenberg
+2 TYPE aka
+2 SOUR @S600056@
+3 PAGE Item 10106808
 1 SEX M
 1 BIRT
 2 DATE 10 MAY 1890
 2 PLAC Tarnow, Poland
 1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600056@
+3 PAGE Item 10106808
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600056@
+3 PAGE Item 10106808
 1 FAMS @F500067@
 1 FAMC @F500018@
 1 RIN MH:I500188
@@ -28,3 +43,7 @@
 2 _DATE 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
+1 NOTE Yad Vashem page 10106808, filed by his niece Malka Berglas Glickstein, records "Yakov Weisenberg", son of Chaim and Agee (Eiga), husband of Freda (Freude Honigwachs), of Tarnów, murdered in Tarnów in 1943.
+1 SOUR @S600056@
+2 PAGE Item 10106808
+2 QUAY 2

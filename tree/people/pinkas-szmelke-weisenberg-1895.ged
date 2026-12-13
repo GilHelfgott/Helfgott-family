@@ -3,11 +3,26 @@
 1 NAME Pinkas Szmelke /Weisenberg/
 2 GIVN Pinkas Szmelke
 2 SURN Weisenberg
+1 NAME Pinchas /Weisenberg/
+2 GIVN Pinchas
+2 SURN Weisenberg
+2 TYPE aka
+2 SOUR @S600058@
+3 PAGE Item 10106819
 1 SEX M
 1 BIRT
 2 DATE 1895
 2 PLAC Tarnów
 1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust (liquidation)
+2 SOUR @S600058@
+3 PAGE Item 10106819
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600058@
+3 PAGE Item 10106819
 1 FAMS @F500068@
 1 FAMC @F500018@
 1 RIN MH:I500190
@@ -24,3 +39,7 @@
 2 _DATE 1923
 2 _POSITION 55 55 752 752
 2 _PHOTO_RIN MH:P500201
+1 NOTE Yad Vashem page 10106819, filed by his niece Malka Berglas Glickstein, records Pinchas Weisenberg, son of Chaim and Agee (Eiga), of Tarnów, murdered at a murder site in Tarnów in 1943. The page gives the death date as "10/09/1943", which can be read as 10 September or 9 October 1943, so only the year is entered. Chaya Frymet's death in the tree is ABT SEP 1943 in Tarnów.
+1 SOUR @S600058@
+2 PAGE Item 10106819
+2 QUAY 2
