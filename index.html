@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>עץ משפחת הלפגוט</title>
-<meta name="claude:search" content="An interactive family tree viewer in Hebrew. Drag and pinch to move around a chart of ancestors above and descendants below one person, open or close branches, search by name, and tap a person to see dates, places, relatives, notes and sources. Soft cards on a light dotted ground under a deep green header, with a dark theme. Also called a genealogy chart, pedigree chart or family tree browser.">
+<title>Helfgott Family Tree</title>
+<meta name="claude:search" content="An interactive family tree viewer in English. Drag and pinch to move around a chart of ancestors above and descendants below one person, open or close branches, search by name, and tap a person to see dates, places, relatives, notes and sources. Soft cards on a light dotted ground under a deep green header, with a dark theme. Also called a genealogy chart, pedigree chart or family tree browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Rubik:wght@400;500;600&display=swap">
 <style>
@@ -29,7 +29,7 @@ h1{font:700 26px/1.1 "Frank Ruhl Libre",Georgia,serif;margin:0}
 #w{position:absolute;left:0;top:0;transform-origin:0 0;direction:ltr}
 #w svg{position:absolute;left:0;top:0;overflow:visible;width:1px;height:1px}
 #w path{fill:none;stroke:var(--line);stroke-width:1.6}
-.n{position:absolute;width:164px;height:66px;direction:rtl;border:1px solid var(--line);border-radius:12px;padding:7px 10px;background:var(--u);cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:1px;box-shadow:0 1px 2px #0001;user-select:none;-webkit-user-select:none}
+.n{position:absolute;width:164px;height:66px;direction:ltr;border:1px solid var(--line);border-radius:12px;padding:7px 10px;background:var(--u);cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:1px;box-shadow:0 1px 2px #0001;user-select:none;-webkit-user-select:none}
 .n.M{background:var(--m)}.n.F{background:var(--f)}
 .n b{font-weight:600;font-size:14px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .n span,.n i{font-size:12px;font-style:normal;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
@@ -78,28 +78,29 @@ a{color:var(--acc)}
 </head>
 <body>
 <header>
-  <div class="ttl"><h1>עץ משפחת הלפגוט</h1><div class="sub" id="sub"></div></div>
+  <div class="ttl"><h1>Helfgott Family Tree</h1><div class="sub" id="sub"></div></div>
   <div class="sw" role="search">
-    <input id="q" type="search" placeholder="חיפוש לפי שם, בעברית או באנגלית" aria-label="חיפוש אדם בעץ" autocomplete="off">
+    <input id="q" type="search" placeholder="Search by name, in English or Hebrew" aria-label="Search for a person in the tree" autocomplete="off">
     <ul id="res"></ul>
   </div>
 </header>
-<main id="vp" aria-label="עץ המשפחה">
+<main id="vp" aria-label="Family tree">
   <div id="w"></div>
-  <p id="hint">גוררים כדי לזוז, צובטים כדי להגדיל, ונוגעים באדם כדי לראות את הפרטים שלו.</p>
+  <p id="hint">Drag to move around, pinch to zoom, and tap a person to see their details.</p>
   <div class="ctl">
-    <button id="zi" type="button" aria-label="הגדלה">+</button>
-    <button id="zo" type="button" aria-label="הקטנה">−</button>
-    <button id="ho" type="button" aria-label="חזרה לנקודת ההתחלה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
+    <button id="zi" type="button" aria-label="Zoom in">+</button>
+    <button id="zo" type="button" aria-label="Zoom out">−</button>
+    <button id="ho" type="button" aria-label="Back to the start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
   </div>
 </main>
-<aside id="det" aria-label="פרטי אדם"></aside>
+<aside id="det" aria-label="Person details"></aside>
 <script>
 // GEDCOM -> viewer data, the same rules as genealogy/tree-viewer/build_tree_page.py
 function parseGed(buf,homeName){
-const MON={JAN:'ינואר',FEB:'פברואר',MAR:'מרץ',APR:'אפריל',MAY:'מאי',JUN:'יוני',JUL:'יולי',AUG:'אוגוסט',SEP:'ספטמבר',OCT:'אוקטובר',NOV:'נובמבר',DEC:'דצמבר'};
-const EVL={BIRT:'לידה',DEAT:'פטירה',BURI:'קבורה',CREM:'שריפה',RESI:'מגורים',OCCU:'עיסוק',IMMI:'הגירה',EMIG:'יציאה מהארץ',NATU:'התאזרחות',EDUC:'השכלה',TITL:'תואר',RELI:'דת',CHR:'טבילה',BAPM:'טבילה',BARM:'בר מצווה',BASM:'בת מצווה',GRAD:'סיום לימודים',MILI:'שירות צבאי',MARR:'נישואין',DIV:'גירושין',MARC:'חוזה נישואין',ENGA:'אירוסין',CENS:'מפקד',PROB:'צוואה',WILL:'צוואה',EVEN:'אירוע',FACT:'פרט'};
-const TYL={'Death of Spouse':'פטירת בן/בת הזוג','Name Change':'שינוי שם','MYHERITAGE:REL_UNKNOWN':'קשר לא ידוע'};
+const MON={JAN:'January',FEB:'February',MAR:'March',APR:'April',MAY:'May',JUN:'June',JUL:'July',AUG:'August',SEP:'September',OCT:'October',NOV:'November',DEC:'December'};
+const EVL={BIRT:'Birth',DEAT:'Death',BURI:'Burial',CREM:'Cremation',RESI:'Residence',OCCU:'Occupation',IMMI:'Immigration',EMIG:'Emigration',NATU:'Naturalization',EDUC:'Education',TITL:'Title',RELI:'Religion',CHR:'Christening',BAPM:'Baptism',BARM:'Bar mitzvah',BASM:'Bat mitzvah',GRAD:'Graduation',MILI:'Military service',MARR:'Marriage',DIV:'Divorce',MARC:'Marriage contract',ENGA:'Engagement',CENS:'Census',PROB:'Probate',WILL:'Will',EVEN:'Event',FACT:'Fact'};
+// event types written in Hebrew in the data, shown in English
+const TYL={'MYHERITAGE:REL_UNKNOWN':'Relationship unknown','עליה לישראל':'Aliyah to Israel'};
 // read lines as bytes, so a Hebrew letter split across CONC lines joins back whole
 const b=new Uint8Array(buf),dec=new TextDecoder('utf-8');
 const root={tag:'ROOT',kids:[],v:[]},stack=[[-1,root]];
@@ -129,17 +130,17 @@ const clean=x=>{let t=x||'';for(let i=0;i<3;i++){const u=unesc(t);if(u===t)break
   t=t.replace(/<br\s*\/?>|<\/p>|<\/div>|<\/li>/gi,'\n').replace(/<a\s[^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi,'$2 $1').replace(/<[^>]+>/g,'').replace(/ /g,' ');
   const out=[];for(let l of t.split('\n')){l=l.replace(/[ \t]+/g,' ').trim();if(l||(out.length&&out[out.length-1]))out.push(l)}
   return out.join('\n').trim()};
-const one=s=>{s=s.trim();let m=/^(\d{1,2}) ([A-Z]{3}) (\d{3,4})$/.exec(s);if(m&&MON[m[2]])return `${+m[1]} ב${MON[m[2]]} ${m[3]}`;
+const one=s=>{s=s.trim();let m=/^(\d{1,2}) ([A-Z]{3}) (\d{3,4})$/.exec(s);if(m&&MON[m[2]])return `${+m[1]} ${MON[m[2]]} ${m[3]}`;
   m=/^([A-Z]{3}) (\d{3,4})$/.exec(s);if(m&&MON[m[1]])return `${MON[m[1]]} ${m[2]}`;return s};
-const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d);if(m)return `בין ${one(m[1])} ל-${one(m[2])}`;
-  m=/^FROM (.+) TO (.+)$/.exec(d);if(m)return `מ-${fd(m[1])} עד ${fd(m[2])}`;
-  for(const[p,h]of[['ABT ','בערך '],['EST ','בערך '],['CAL ','בערך '],['BEF ','לפני '],['AFT ','אחרי '],['FROM ','מ-'],['TO ','עד ']])if(d.startsWith(p))return h+fd(d.slice(p.length));
+const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d);if(m)return `between ${one(m[1])} and ${one(m[2])}`;
+  m=/^FROM (.+) TO (.+)$/.exec(d);if(m)return `from ${fd(m[1])} to ${fd(m[2])}`;
+  for(const[p,h]of[['ABT ','about '],['EST ','about '],['CAL ','about '],['BEF ','before '],['AFT ','after '],['FROM ','from '],['TO ','to ']])if(d.startsWith(p))return h+fd(d.slice(p.length));
   return one(d)};
 const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
 const at=x=>(x||'').replace(/@/g,'');
-const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref)SRC[n.xref]=clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'מקור';
+const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref)SRC[n.xref]=clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'Source';
 const cites=(n,label)=>n.kids.filter(s=>s.tag==='SOUR').map(s=>{const v=s.val.trim();const t=v.startsWith('@')?SRC[v]||'':clean(v);
-  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'מקור'};if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
+  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'Source'};if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
 const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Boolean);
 const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
   if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
@@ -156,7 +157,7 @@ for(const n of root.kids){
     if(!N.length)N.push({g:'',s:''});
     const srcs=[],ev=events(n,srcs),so=[...cites(n),...srcs];
     const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
-    const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'ללא שם',N,s:kv(n,'SEX')||'U',
+    const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'No name',N,s:kv(n,'SEX')||'U',
       fc:n.kids.filter(k=>k.tag==='FAMC').map(k=>at(k.val).replace(/^F/,'')),fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
     const by=yr(bi&&bi.d),dy=yr(de&&de.d);if(by)p.by=by;if(dy)p.dy=dy;if(de||ev.some(e=>e.k==='BURI'))p.dead=1;
     // photos kept in the repo: OBJE FILE with a relative path (photos on other sites are skipped)
@@ -176,7 +177,7 @@ return{P,F,home,built:'',hidden:0,photos:1};
 (async()=>{
 let D;
 try{const r=await fetch('tree/helfgott.ged',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);D=parseGed(await r.arrayBuffer(),'Gil Helfgott');const lm=r.headers.get('Last-Modified');if(lm)D.built=new Date(lm).toISOString().slice(0,10)}
-catch(e){document.getElementById('hint').textContent='לא הצלחתי לטעון את קובץ העץ (tree/helfgott.ged).';return}
+catch(e){document.getElementById('hint').textContent='Could not load the tree file (tree/helfgott.ged).';return}
 const P=D.P,F=D.F;
 const W=164,H=66,SX=W+16,SY=H+50,AD=3,DD=2,MAXG=14;
 const vp=document.getElementById('vp'),w=document.getElementById('w'),det=document.getElementById('det');
@@ -192,7 +193,7 @@ const kids=id=>{const out=[];for(const fid of P[id]?.fs||[])for(const c of fam(f
 const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
 const spouses=id=>(P[id]?.fs||[]).map(fid=>spouseOf(fam(fid),id)).filter(x=>x&&P[x]);
 const siblings=id=>{const out=[];for(const fid of P[id]?.fc||[])for(const c of fam(fid)?.c||[])if(c!==id&&P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
-const yrs=p=>p.priv?'':p.by?(p.dy?`${p.by}–${p.dy}`:p.dead?`${p.by}–?`:`נולד/ה ${p.by}`):p.dy?`נפטר/ה ${p.dy}`:'';
+const yrs=p=>p.priv?'':p.by?(p.dy?`${p.by}–${p.dy}`:p.dead?`${p.by}–?`:`born ${p.by}`):p.dy?`died ${p.dy}`:'';
 const expA=(id,g)=>tog.get('a'+id)??g<AD;
 const expD=(id,g)=>tog.get('d'+id)??g<DD;
 
@@ -221,8 +222,8 @@ function render(){
   w.innerHTML=`<svg aria-hidden="true">${paths}</svg>`+N.map(n=>{
     const p=P[n.id];
     const ua=n.a&&parents(n.id).length?expA(n.id,n.g):null,dd=n.d&&kids(n.id).length?expD(n.id,n.g):null;
-    const up=ua===null?'':`<button class="t up" type="button" data-k="a${esc(n.id)}" data-g="${n.g}" aria-label="${ua?'הסתרת ההורים':'הצגת ההורים'}">${ua?'−':'+'}</button>`;
-    const dn=dd===null?'':`<button class="t dn" type="button" data-k="d${esc(n.id)}" data-g="${n.g}" aria-label="${dd?'הסתרת הילדים':'הצגת הילדים'}">${dd?'−':'+'}</button>`;
+    const up=ua===null?'':`<button class="t up" type="button" data-k="a${esc(n.id)}" data-g="${n.g}" aria-label="${ua?'Hide parents':'Show parents'}">${ua?'−':'+'}</button>`;
+    const dn=dd===null?'':`<button class="t dn" type="button" data-k="d${esc(n.id)}" data-g="${n.g}" aria-label="${dd?'Hide children':'Show children'}">${dd?'−':'+'}</button>`;
     const sp=n.d?spouses(n.id).map(s=>P[s].n).join(', '):'';
     return `<div class="n ${esc(p.s)}${n.f?' fo':''}${n.id===sel?' sel':''}" data-id="${esc(n.id)}" role="button" tabindex="0" style="left:${n.x-W/2}px;top:${n.y-H/2}px"><b dir="auto">${esc(p.n)}</b><span>${esc(yrs(p))}</span>${sp?`<i dir="auto">+ ${esc(sp)}</i>`:''}${up}${dn}</div>`}).join('');
   apply();
@@ -279,7 +280,7 @@ function linkify(text){
   const out=[];
   for(const part of String(text).split(/(https?:\/\/[^\s<>"]+)/)){
     if(/^https?:\/\//.test(part)){let host='';try{host=new URL(part).hostname.replace(/^www\./,'')}catch(e){}
-      out.push(el('a',{href:part,target:'_blank',rel:'noopener noreferrer'},'קישור למקור'+(host?` (${host})`:'')))}
+      out.push(el('a',{href:part,target:'_blank',rel:'noopener noreferrer'},'Link to source'+(host?` (${host})`:'')))}
     else if(part)out.push(document.createTextNode(part))}
   return out}
 const chip=id=>el('button',{class:'chip',type:'button',dir:'auto',on:()=>show(id)},P[id].n,yrs(P[id])?el('small',{},yrs(P[id])):null);
@@ -288,8 +289,8 @@ function events(list){
   return el('dl',{class:'ev'},list.map(e=>el('div',{},el('dt',{},e.l),el('dd',{},
     [e.d,e.v].filter(Boolean).join(' · ')||(e.p?'':'—'),
     e.p?el('small',{dir:'auto'},e.p):null,
-    e.a?el('small',{},'גיל: '+e.a):null,
-    e.c?el('small',{},'סיבה: '+e.c):null,
+    e.a?el('small',{},'Age: '+e.a):null,
+    e.c?el('small',{},'Cause: '+e.c):null,
     e.n?el('small',{},linkify(e.n)):null))))}
 function sources(list){
   if(!list?.length)return null;
@@ -302,28 +303,28 @@ function show(id){
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
-    if(i&&full)alt.push('שם נוסף: '+full);else if(n.x)alt.push('תואר: '+n.x);
-    if(n.m)alt.push('שם נישואין: '+n.m);if(n.k)alt.push('כינוי: '+n.k);if(n.f)alt.push('שם קודם: '+n.f)});
+    if(i&&full)alt.push('Also known as: '+full);else if(n.x)alt.push('Title: '+n.x);
+    if(n.m)alt.push('Married name: '+n.m);if(n.k)alt.push('Nickname: '+n.k);if(n.f)alt.push('Former name: '+n.f)});
   const par=parents(id),sib=siblings(id);
   const famBlocks=(p.fs||[]).map(fid=>{const f=fam(fid);if(!f)return null;const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
-    return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'בן או בת זוג לא ידועים'),
-      events(f.ev),ch.length?el('p',{},'ילדים:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
+    return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'Spouse unknown'),
+      events(f.ev),ch.length?el('p',{},'Children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
   // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
   det.replaceChildren(...[
     el('div',{class:'grab'}),
-    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'סגירה',on:hide},'×')),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'Close',on:hide},'×')),
     yrs(p)?el('div',{class:'alt'},yrs(p)):null,
     photo(id,p),
     alt.map(a=>el('div',{class:'alt',dir:'auto'},a)),
-    id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide()}},'להציג את העץ סביב '+p.n):null,
-    p.priv?el('p',{class:'priv'},'הפרטים של אנשים חיים מוסתרים בגרסה הזו.'):null,
-    p.ev?.length?el('h3',{},'אירועים'):null,events(p.ev),
-    par.length?el('h3',{},'הורים'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
-    sib.length?el('h3',{},'אחים ואחיות'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
-    famBlocks.length?el('h3',{},'בני זוג וילדים'):null,famBlocks,
-    p.no?.length?el('h3',{},'הערות'):null,notes(p.no),
-    p.so?.length?el('h3',{},'מקורות'):null,sources(p.so),
-    D.photos?el('p',{class:'priv'},'מזהה בעץ: I'+id):null].flat().filter(c=>c!=null&&c!==''));
+    id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide()}},'Show the tree around '+p.n):null,
+    p.priv?el('p',{class:'priv'},'Details of living people are hidden in this version.'):null,
+    p.ev?.length?el('h3',{},'Events'):null,events(p.ev),
+    par.length?el('h3',{},'Parents'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
+    sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
+    famBlocks.length?el('h3',{},'Spouses and children'):null,famBlocks,
+    p.no?.length?el('h3',{},'Notes'):null,notes(p.no),
+    p.so?.length?el('h3',{},'Sources'):null,sources(p.so),
+    D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
   det.scrollTop=0;det.classList.add('on');
 }
 function photo(id,p){
@@ -341,14 +342,14 @@ q.addEventListener('input',()=>{
   const t=norm(q.value).trim().split(/\s+/).filter(Boolean);
   if(!t.length){res.classList.remove('on');res.innerHTML='';return}
   const hits=idx.filter(([,s])=>t.every(x=>s.includes(x))).slice(0,40);
-  res.innerHTML=hits.length?hits.map(([id])=>`<li><button type="button" data-id="${esc(id)}"><span dir="auto">${esc(P[id].n)}</span><small>${esc(yrs(P[id]))}</small></button></li>`).join(''):'<li style="padding:10px 12px">לא נמצאו אנשים בשם הזה</li>';
+  res.innerHTML=hits.length?hits.map(([id])=>`<li><button type="button" data-id="${esc(id)}"><span dir="auto">${esc(P[id].n)}</span><small>${esc(yrs(P[id]))}</small></button></li>`).join(''):'<li style="padding:10px 12px">No one found with that name</li>';
   res.classList.add('on');
 });
 res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();setFocus(b.dataset.id);show(b.dataset.id)});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.classList.remove('on')});
 
 // start
-document.getElementById('sub').textContent=`${Object.keys(P).length} אנשים`+(D.built?` · הקובץ עודכן ${new Date(D.built+'T12:00').toLocaleDateString('he-IL',{day:'numeric',month:'long',year:'numeric'})}`:'')+(D.hidden?' · פרטי אנשים חיים מוסתרים':'');
+document.getElementById('sub').textContent=`${Object.keys(P).length} people`+(D.built?` · updated ${new Date(D.built+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`:'')+(D.hidden?' · living people hidden':'');
 const setHt=()=>document.documentElement.style.setProperty('--ht',document.querySelector('header').offsetHeight+'px');
 setHt();
 const m=/^#p(\d+)$/.exec(location.hash);
