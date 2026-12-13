@@ -1,6 +1,6 @@
 # Helfgott Family Tree
 
-This repository holds Gil Helfgott's family tree, exported from MyHeritage on 13 December 2026.
+This repository holds Gil Helfgott's family tree. It started as an export from MyHeritage on 13 December 2026 and is kept up to date here.
 
 ## View the tree
 
@@ -84,8 +84,9 @@ To work on a copy of the repository on a computer (Python 3 needed):
 ```
 python3 tools/gedtree.py check    # run the checks (add --base main to also check new facts for sources)
 python3 tools/gedtree.py build    # rebuild tree/helfgott.ged
-python3 tools/gedtree.py split    # split tree/helfgott.ged into the files again, e.g. after a new export
 ```
+
+This repository is now the source of truth for the tree, not MyHeritage. Don't split a new MyHeritage export into these files: it would overwrite every change made here.
 
 ## How changes are made
 
