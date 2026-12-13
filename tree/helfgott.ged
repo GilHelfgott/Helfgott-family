@@ -2994,6 +2994,71 @@ Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f
 1 FAMS @F500054@
 1 RIN MH:I500156
 1 _UID 66F4510F1F0FE60A7FB17C9375984F0A
+0 @I600031@ INDI
+1 NAME Yaakov /Daichowski/
+2 GIVN Yaakov
+2 SURN Daichowski
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Vasilishki, Poland
+1 OCCU Shochet (ritual slaughterer)
+1 RESI
+2 PLAC Vasilishki, Poland
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+1 NOTE Married; his wife's name is not given in the testimony.
+1 FAMC @F500054@
+1 SOUR @S600031@
+2 PAGE Item 1496084
+2 QUAY 2
+0 @I600032@ INDI
+1 NAME Israel Mordechai /Daichowski/
+2 GIVN Israel Mordechai
+2 SURN Daichowski
+1 SEX M
+1 BIRT
+2 DATE 1904
+2 PLAC Vasilishki, Poland
+1 OCCU Shoemaker
+1 RESI
+2 PLAC Vasilishki, Poland
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+1 FAMS @F600031@
+1 FAMC @F500054@
+1 SOUR @S600032@
+2 PAGE Item 1496085
+2 QUAY 2
+0 @I600033@ INDI
+1 NAME Rivka //
+2 GIVN Rivka
+1 SEX F
+1 FAMS @F600031@
+1 SOUR @S600032@
+2 PAGE Item 1496085: spouse's first name Rivka
+2 QUAY 2
+0 @F600031@ FAM
+1 HUSB @I600032@
+1 WIFE @I600033@
+0 @S600031@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Yaakov (Jacob) Daichowski, b. 1901 Wasiliszki
+1 AUTH Tzvi Daichowski (Deikhovski) (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1496084, https://collections.yadvashem.org/en/names/1496084
+1 TEXT Jacob (Yaakov) Dichovsky / Deikhovski, born 1901 in Wasiliszki to Shlomo Khaim and Pesia; ritual slaughterer; married; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Deikhovski, brother.
+0 @S600032@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Israel Mordechai Daichowski, b. 1904 Wasiliszki
+1 AUTH Tzvi Daichowski (Dikhovski) (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
+1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski, brother.
 0 @I500157@ INDI
 1 _UPD 25 SEP 2024 13:08:50 GMT -0600 
 1 NAME Eliezer /Winer/
@@ -4095,6 +4160,8 @@ Transcription (En
 1 HUSB @I500156@
 1 WIFE @I500158@
 1 CHIL @I500048@
+1 CHIL @I600031@
+1 CHIL @I600032@
 1 RIN MH:F500054
 1 _UID 66F4510F2D0FB60B7FB17C9375984F0A
 0 @F500055@ FAM
