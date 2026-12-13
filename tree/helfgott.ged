@@ -1215,7 +1215,14 @@ Remarks: none.
 2 SURN אופגנג
 1 SEX M
 1 BIRT
+2 DATE 1875
+2 PLAC Ujazdow, Wlodawa, Lublin, Poland
 1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+1 OCCU Merchant
+1 RESI
+2 PLAC Warsaw, Poland
 1 FAMS @F500021@
 1 FAMC @F500026@
 1 SOUR @S500001@
@@ -1228,6 +1235,50 @@ Remarks: none.
 1 NOTE <p style="text-align: right;" dir="rtl"><br />בן 56 במותו</p>
 1 RIN MH:I500068
 1 _UID 6332DED5C4EF04D4F3918B784EB5F5B8
+1 NOTE Yad Vashem page 1266484 gives birth year 1875 and murder in Warsaw. This does not fit the older note "בן 56 במותו" (age 56 at death); both are kept until the conflict is resolved.
+1 SOUR @S600011@
+2 PAGE Item 1266484
+2 QUAY 2
+0 @I600011@ INDI
+1 NAME לאה //
+2 GIVN לאה
+1 SEX F
+1 FAMS @F500026@
+1 SOUR @S600011@
+2 PAGE Item 1266484: mother's first name Lea
+2 QUAY 2
+0 @I600012@ INDI
+1 NAME שרה /אופגנג/
+2 GIVN שרה
+2 SURN אופגנג
+1 SEX F
+1 BIRT
+2 DATE 1904
+2 PLAC Warsaw, Poland
+1 RESI
+2 PLAC Warsaw, Poland
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+1 NOTE Single (per Yad Vashem page 1487870).
+1 FAMC @F500021@
+1 SOUR @S600012@
+2 PAGE Item 1487870
+2 QUAY 2
+0 @S600011@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Dov (Dow) Aufgang, b. 1875 Ujazdow
+1 AUTH Meir Yekhiel Perlman (son-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 1266484, https://collections.yadvashem.org/en/names/1266484
+1 TEXT Dov Aufgang, born 1875 in Ujazdow (Wlodawa, Lublin) to Shlomo / Zalman and Lea; married to Josefa (Yosefa); merchant; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, son-in-law.
+0 @S600012@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Sarah Aufgang, b. 1904 Warsaw
+1 AUTH Meir Yekhiel Perlman (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 1487870, https://collections.yadvashem.org/en/names/1487870
+1 TEXT Sarah (Sara) Aufgang, born 1904 in Warsaw to Dov and Yosefa; single; lived and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
 0 @I500069@ INDI
 1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
 1 NAME יוספה /וולמר/
@@ -1619,8 +1670,8 @@ Remarks: none.
 1 _UID 6332DED6E0FF34FFF3918B784EB5F5B8
 0 @I500077@ INDI
 1 _UPD 27 SEP 2022 06:32:28 GMT -0600 
-1 NAME שלמה /אופגנג/
-2 GIVN שלמה
+1 NAME שלמה זלמן /אופגנג/
+2 GIVN שלמה זלמן
 2 SURN אופגנג
 1 SEX M
 1 BIRT
@@ -1635,6 +1686,9 @@ Remarks: none.
 2 EVEN Discovery
 1 RIN MH:I500077
 1 _UID 6332DED711869505F3918B784EB5F5B8
+1 SOUR @S600011@
+2 PAGE Item 1266484: father's first name Shlomo / Zalman
+2 QUAY 2
 0 @I500078@ INDI
 1 _UPD 27 SEP 2022 06:32:28 GMT -0600 
 1 NAME חנה /אופגנג/
@@ -3968,6 +4022,7 @@ Transcription (En
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600
 1 HUSB @I500068@
 1 WIFE @I500069@
+1 CHIL @I600012@
 1 CHIL @I500078@
 1 CHIL @I500047@
 1 CHIL @I500079@
@@ -4014,6 +4069,7 @@ Transcription (En
 0 @F500026@ FAM
 1 _UPD 27 SEP 2022 06:30:31 GMT -0600
 1 HUSB @I500077@
+1 WIFE @I600011@
 1 CHIL @I500068@
 1 CHIL @I500085@
 1 RIN MH:F500026
