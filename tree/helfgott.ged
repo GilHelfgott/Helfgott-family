@@ -3488,8 +3488,23 @@
 2 GIVN Freude
 2 SURN Hönigwachs
 2 _MARNM Weisenberg
+1 NAME Freda /Weisenberg/
+2 GIVN Freda
+2 SURN Weisenberg
+2 TYPE aka
+2 SOUR @S600059@
+3 PAGE Item 10106809
 1 SEX F
 1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600059@
+3 PAGE Item 10106809
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600059@
+3 PAGE Item 10106809
 1 FAMS @F500067@
 1 RIN MH:I500189
 1 _UID 6B09FF391717C2CD354BC6CF5D357263
@@ -3501,6 +3516,11 @@
 2 _DATE 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
+1 NOTE Yad Vashem page 10106809, filed by Malka Berglas Glickstein (niece), records "Freda Weisenberg", wife of Yakov, of Tarnów, murdered in Tarnów in 1943. The page names her parents as Chaim and Agee, w
+2 CONC hich are her husband's parents (Chaim Weisenberg and Eiga Schilley); this is probably a slip on the page, so her own parents are not taken from it.
+1 SOUR @S600059@
+2 PAGE Item 10106809
+2 QUAY 2
 0 @I500190@ INDI
 1 _UPD 29 NOV 2026 08:53:18 GMT -0600 
 1 NAME Pinkas Szmelke /Weisenberg/
@@ -4515,4 +4535,11 @@
 1 AUTH Malka Berglas Glickstein (niece)
 1 PUBL Central Database of Shoah Victims' Names, item 10106819, https://collections.yadvashem.org/en/names/10106819
 1 TEXT Pinchas Weisenberg, born to Chaim and Agee; lived and was during the war in Tarnów; murdered at a murder site in Tarnów, 10/09/1943 (liquidation). Submitted by Malka Berglas Glickstein, niece.
+0 @S600059@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Freda Weisenberg, Tarnów
+1 AUTH Malka Berglas Glickstein (niece)
+1 PUBL Central Database of Shoah Victims' Names, item 10106809, https://collections.yadvashem.org/en/names/10106809
+1 TEXT Freda Weisenberg, married to Yakov; parents given as Chaim and Agee; lived and was during the war in Tarnów; murdered in Tarnów, 1943 (killing). Submitted by Malka Berglas Glickstein, niece.
 0 TRLR
