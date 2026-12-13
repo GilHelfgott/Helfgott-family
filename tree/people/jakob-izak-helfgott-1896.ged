@@ -7,6 +7,11 @@
 1 BIRT
 2 DATE 18 SEP 1896
 2 PLAC ul. Grabówka 163, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500106.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500106
@@ -17,3 +22,4 @@
 2 _FILESIZE 2260096
 2 TITL 1000099316
 2 _PHOTO_RIN MH:P500138
+2 _TYPE Birth record
