@@ -11,7 +11,8 @@
 1 DEAT Y
 2 DATE 4 JAN 2016
 1 RESI
-2 DATE FROM ABT 1925 TO 1946
+2 DATE FROM 1925 TO 1946
+2 NOTE The start year is approximate: about 1925.
 2 ADDR
 3 ADR1 Kfar Ganim
 3 ADR2 כפר גנים
