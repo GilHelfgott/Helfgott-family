@@ -221,7 +221,7 @@ const W=196,H=72,SX=W+18,SY=H+56,AD=3,DD=2,MAXG=14;
 const vp=document.getElementById('vp'),w=document.getElementById('w'),det=document.getElementById('det');
 const q=document.getElementById('q'),res=document.getElementById('res'),hint=document.getElementById('hint');
 const tog=new Map();
-let focus=D.home,sel=null,tx=0,ty=0,k=1,near=0,box={x0:0,x1:0,y0:0,y1:0};
+let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam=id=>F[id];
@@ -257,7 +257,6 @@ function render(){
   const xa=placeA(focus,0,0,NA,EA),xd=placeD(focus,0,0,ND,ED);
   const N=[...NA.map(n=>({...n,x:n.x-xa})),...ND.map(n=>({...n,x:n.x-xd})),{id:focus,x:0,y:0,g:0,a:1,d:1,f:1}];
   const E=[...EA.map(e=>[e[0]-xa,e[1],e[2]-xa,e[3]]),...ED.map(e=>[e[0]-xd,e[1],e[2]-xd,e[3]])];
-  near=Math.max(0,...N.filter(n=>n.g===1&&n.a).map(n=>Math.abs(n.x)));
   box={x0:Math.min(...N.map(n=>n.x))-W/2,x1:Math.max(...N.map(n=>n.x))+W/2,y0:Math.min(...N.map(n=>n.y))-H/2,y1:Math.max(...N.map(n=>n.y))+H/2};
   // elbow lines with rounded corners
   const paths=E.map(([x1,y1,x2,y2])=>{const ym=(y1+y2)/2,r=Math.min(10,Math.abs(x2-x1)/2,Math.abs(ym-y1)),sx=Math.sign(x2-x1),sy=Math.sign(y2-y1);
@@ -281,8 +280,7 @@ function glide(){w.classList.add('anim');clearTimeout(glide.t);glide.t=setTimeou
 function center(){
   const vw=vp.clientWidth,vh=vp.clientHeight;
   k=Math.min(1.1,Math.max(.5,Math.min((vw-24)/(box.x1-box.x0),(vh-40)/(box.y1-box.y0))));
-  // on a phone, readable cards around the person and their parents rather than the whole chart
-  if(vw<600)k=Math.max(k,near?Math.min(.72,Math.max(.6,(vw/2-8)/(near+W/2))):.72);
+  if(vw<600)k=Math.max(k,.72);  // on a phone, readable cards around the person rather than the whole chart
   tx=vw/2;
   ty=vh/2-k*(box.y0+box.y1)/2;
   ty=Math.min(vh-k*H-70,Math.max(k*H+20,ty));
