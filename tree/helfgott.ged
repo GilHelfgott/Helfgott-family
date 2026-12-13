@@ -3743,6 +3743,102 @@
 1 SOUR @S600032@
 2 PAGE Item 1496085: spouse's first name Rivka
 2 QUAY 2
+0 @I600041@ INDI
+1 NAME אברהם /אופגנג/
+2 GIVN אברהם
+2 SURN אופגנג
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 SEX M
+1 BIRT
+2 DATE 1908
+2 PLAC Warsaw, Poland
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 NOTE Married to Shifra (per Yad Vashem page 579052).
+1 FAMC @F500021@
+1 FAMS @F600041@
+1 SOUR @S600041@
+2 PAGE Item 579052
+2 QUAY 2
+0 @I600042@ INDI
+1 NAME לאה /אופגנג/
+2 GIVN לאה
+2 SURN אופגנג
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Warsaw, Poland
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 OCCU Textile worker
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 NOTE Single (per Yad Vashem page 762316).
+1 FAMC @F500021@
+1 SOUR @S600042@
+2 PAGE Item 762316
+2 QUAY 2
+0 @I600043@ INDI
+1 NAME בלה /אופגנג/
+2 GIVN בלה
+2 SURN אופגנג
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 SEX F
+1 BIRT
+2 DATE 1914
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 OCCU Pupil
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 NOTE Single (per Yad Vashem page 579053).
+1 FAMC @F500021@
+1 SOUR @S600043@
+2 PAGE Item 579053
+2 QUAY 2
+0 @I600044@ INDI
+1 NAME שפרה //
+2 GIVN שפרה
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 SEX F
+1 NOTE Wife of Abraham Aufgang, named on his Yad Vashem page 579052. No other details.
+1 FAMS @F600041@
+1 SOUR @S600041@
+2 PAGE Item 579052
+2 QUAY 2
 0 @F500001@ FAM
 1 _UPD 7 FEB 2013 13:50:27 GMT -0600
 1 HUSB @I500001@
@@ -3937,6 +4033,9 @@
 1 CHIL @I500078@
 1 CHIL @I500047@
 1 CHIL @I500079@
+1 CHIL @I600041@
+1 CHIL @I600042@
+1 CHIL @I600043@
 1 RIN MH:F500021
 1 _UID 6332DED5C5CEF4D5F3918B784EB5F5B8
 1 MARR
@@ -4337,6 +4436,11 @@
 0 @F600031@ FAM
 1 HUSB @I600032@
 1 WIFE @I600033@
+0 @F600041@ FAM
+1 HUSB @I600041@
+1 WIFE @I600044@
+1 SOUR @S600041@
+2 PAGE Item 579052
 0 @S500001@ SOUR
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 AUTH נורית ברנד
@@ -4429,4 +4533,26 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600041@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Abraham (Avraham) Aufgang, b. 1908 Warsaw
+1 AUTH Meir Yekhiel Perlman (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 579052, https://collections.yadvashem.org/en/names/579052
+1 TEXT Abraham (Avraham) Aufgang, born 1908 in Warsaw to Dov and Yosefa; married to Shifra; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-
+2 CONC law.
+0 @S600042@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Lea Aufgang, b. 1910 Warsaw
+1 AUTH Meir Yekhiel Perlman (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 762316, https://collections.yadvashem.org/en/names/762316
+1 TEXT Lea Aufgang, born 1910 in Warsaw to Dov and Yosefa; single; textile worker; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
+0 @S600043@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Bella (Bela) Aufgang, b. 1914 Warsaw
+1 AUTH Meir Yekhiel Perlman (brother-in-law)
+1 PUBL Central Database of Shoah Victims' Names, item 579053, https://collections.yadvashem.org/en/names/579053
+1 TEXT Bella (Bela) Aufgang, born 1914 in Warsaw to Dov and Yosefa; single; pupil; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
 0 TRLR

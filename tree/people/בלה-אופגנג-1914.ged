@@ -1,0 +1,29 @@
+0 @I600043@ INDI
+1 NAME בלה /אופגנג/
+2 GIVN בלה
+2 SURN אופגנג
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 SEX F
+1 BIRT
+2 DATE 1914
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 OCCU Pupil
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 NOTE Single (per Yad Vashem page 579053).
+1 FAMC @F500021@
+1 SOUR @S600043@
+2 PAGE Item 579053
+2 QUAY 2

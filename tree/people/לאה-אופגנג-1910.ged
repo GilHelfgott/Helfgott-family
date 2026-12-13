@@ -1,0 +1,29 @@
+0 @I600042@ INDI
+1 NAME לאה /אופגנג/
+2 GIVN לאה
+2 SURN אופגנג
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Warsaw, Poland
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 OCCU Textile worker
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600042@
+3 PAGE Item 762316
+1 NOTE Single (per Yad Vashem page 762316).
+1 FAMC @F500021@
+1 SOUR @S600042@
+2 PAGE Item 762316
+2 QUAY 2
