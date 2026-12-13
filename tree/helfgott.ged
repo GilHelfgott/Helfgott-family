@@ -3743,6 +3743,66 @@
 1 SOUR @S600032@
 2 PAGE Item 1496085: spouse's first name Rivka
 2 QUAY 2
+0 @I600045@ INDI
+1 NAME Feigel /Daichowski/
+2 GIVN Feigel
+2 SURN Daichowski
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Vasilishki, Poland
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 RESI
+2 PLAC Vasilishki, Poland
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 NOTE Yad Vashem spells the surname Daichovsky / Deikhovski. The page gives no marital status.
+1 FAMC @F500054@
+1 SOUR @S600044@
+2 PAGE Item 1542576
+2 QUAY 2
+0 @I600046@ INDI
+1 NAME Chaya /Daichowski/
+2 GIVN Chaya
+2 SURN Daichowski
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 NAME Chaya /Marshansky/
+2 GIVN Chaya
+2 SURN Marshansky
+2 TYPE married
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Vasilishki, Poland
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 RESI
+2 PLAC Vasilishki, Poland
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 NOTE Married (per Yad Vashem page 1330999, where she is listed under her married name Haia Marshansky / Khaia Mereshenski). Her husband's first name is not given.
+1 FAMC @F500054@
+1 SOUR @S600045@
+2 PAGE Item 1330999
+2 QUAY 2
 0 @F500001@ FAM
 1 _UPD 7 FEB 2013 13:50:27 GMT -0600
 1 HUSB @I500001@
@@ -4210,7 +4270,9 @@
 1 HUSB @I500156@
 1 WIFE @I500158@
 1 CHIL @I500048@
+1 CHIL @I600045@
 1 CHIL @I600031@
+1 CHIL @I600046@
 1 CHIL @I600032@
 1 RIN MH:F500054
 1 _UID 66F4510F2D0FB60B7FB17C9375984F0A
@@ -4429,4 +4491,20 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600044@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Feigel Daichovsky (Deikhovski), b. 1898 Wasiliszki
+1 AUTH Tzvi Deikhovski (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1542576, https://collections.yadvashem.org/en/names/1542576
+1 TEXT Feigel Daichovsky (Deikhovski), born 1898 in Wasiliszki (Szczuczyn, Nowogrodek) to Shlomo Khaim and Pesia; lived and was during the war in Wasiliszki; murdered there in 1942. Submitted by Tzvi Deikhov
+2 CONC ski, brother.
+0 @S600045@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Haia (Khaia) Marshansky (Mereshenski), b. 1903 Wasiliszki
+1 AUTH Tzvi Deikhovski (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1330999, https://collections.yadvashem.org/en/names/1330999
+1 TEXT Haia (Khaia) Marshansky (Mereshenski), born 1903 in Wasiliszki (Szczuczyn, Nowogrodek) to Shlomo Khaim and Pesia; married; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Deikhovski, br
+2 CONC other.
 0 TRLR

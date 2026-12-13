@@ -1,0 +1,27 @@
+0 @I600045@ INDI
+1 NAME Feigel /Daichowski/
+2 GIVN Feigel
+2 SURN Daichowski
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Vasilishki, Poland
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 RESI
+2 PLAC Vasilishki, Poland
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600044@
+3 PAGE Item 1542576
+1 NOTE Yad Vashem spells the surname Daichovsky / Deikhovski. The page gives no marital status.
+1 FAMC @F500054@
+1 SOUR @S600044@
+2 PAGE Item 1542576
+2 QUAY 2
