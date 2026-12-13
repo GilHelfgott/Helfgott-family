@@ -79,12 +79,15 @@ These stop a pull request from passing:
 - a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
 - two records with the same ID;
 - a person file whose name doesn't match the name and birth year inside it;
-- `tree/helfgott.ged` not rebuilt from the per-person files.
+- `tree/helfgott.ged` not rebuilt from the per-person files;
+- a file that isn't valid GEDCOM 5.5.1: not UTF-8, a line that isn't a level number, an optional `@ID@`, a tag and a value, a level that goes up by more than one, a tag that is neither a standard GEDCOM tag nor a custom one starting with `_`, or `tree/helfgott.ged` without `HEAD` first and `TRLR` last;
+- `tree/helfgott.ged` not readable by a second, independent GEDCOM parser ([python-gedcom](https://pypi.org/project/python-gedcom/) in strict mode), or that parser finding a different number of people, families or sources.
 
 These only warn, because sometimes the tree is right anyway:
 - impossible dates: death before birth, a child born before a parent, after the mother's death (or more than a year after the father's), or when a parent was under 13 or over 70;
 - possible duplicates: two people with the same name and birth year, or someone listed as their own ancestor;
-- a fact added or changed in the pull request with no source.
+- a fact added or changed in the pull request with no source;
+- a date not written in GEDCOM date format (for example `12 MAR 1920`, `ABT 1890`, `BET 1917 AND 1920`), which other programs may not understand.
 
 To work on a copy of the repository on a computer (Python 3 needed):
 
