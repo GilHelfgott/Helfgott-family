@@ -73,6 +73,11 @@ h1{font:700 26px/1.1 "Frank Ruhl Libre",Georgia,serif;margin:0}
 a{color:var(--acc)}
 .priv{color:var(--muted);font-size:14px}
 .ph{display:block;max-width:150px;max-height:190px;border-radius:12px;margin:8px 0;object-fit:cover}
+.gi{margin:0 0 14px;display:grid;gap:6px}
+.gp{display:block;max-width:100%;max-height:320px;border-radius:10px;border:1px solid var(--line);background:var(--chip)}
+.gi figcaption{font-size:14px;display:grid;gap:2px}.gi b{font-weight:600}.gi small{color:var(--muted)}
+.gi p{margin:2px 0;white-space:pre-line;color:var(--muted);overflow-wrap:anywhere}
+.doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:500}
 @media(prefers-reduced-motion:reduce){#det,#hint{transition:none}}
 </style>
 </head>
@@ -160,10 +165,12 @@ for(const n of root.kids){
     const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'No name',N,s:kv(n,'SEX')||'U',
       fc:n.kids.filter(k=>k.tag==='FAMC').map(k=>at(k.val).replace(/^F/,'')),fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
     const by=yr(bi&&bi.d),dy=yr(de&&de.d);if(by)p.by=by;if(dy)p.dy=dy;if(de||ev.some(e=>e.k==='BURI'))p.dead=1;
-    // photos kept in the repo: OBJE FILE with a relative path (photos on other sites are skipped)
-    const ph=n.kids.filter(k=>k.tag==='OBJE').map(o=>({f:kv(o,'FILE'),pr:kv(o,'_PRIM')==='Y'}))
-      .filter(o=>/\.(jpe?g|png|gif|webp)$/i.test(o.f)&&/^[\w\-. /]+$/.test(o.f)&&!o.f.includes('..')&&!o.f.startsWith('/'))
-      .sort((a,b)=>b.pr-a.pr).map(o=>o.f.split('/').map(encodeURIComponent).join('/'));
+    // photos and documents kept in the repo: OBJE FILE with a relative path (files on other sites are skipped),
+    // with their caption (TITL), date and notes; the profile photo (_PRIM) is shown at the top
+    const ph=n.kids.filter(k=>k.tag==='OBJE').map(o=>({f:kv(o,'FILE'),pr:kv(o,'_PRIM')==='Y',t:clean(kv(o,'TITL')),
+        d:fd(kv(o,'DATE')||kv(o,'_DATE')),n:notes(o).join('\n')}))
+      .filter(o=>/\.(jpe?g|png|gif|webp|pdf|docx?)$/i.test(o.f)&&/^[\w\-. /]+$/.test(o.f)&&!o.f.includes('..')&&!o.f.startsWith('/'))
+      .map(o=>({...o,img:/\.(jpe?g|png|gif|webp)$/i.test(o.f),f:o.f.split('/').map(encodeURIComponent).join('/')}));
     if(ph.length)p.ph=ph;
     const nn=notes(n);if(nn.length)p.no=nn;if(so.length)p.so=so;P[id]=p}
   else if(n.tag==='FAM'){const id=at(n.xref).replace(/^F/,''),srcs=[];
@@ -312,6 +319,7 @@ function show(id){
     return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'Spouse unknown'),
       events(f.ev),ch.length?el('p',{},'Children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
   // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
+  const gal=gallery(p);
   det.replaceChildren(...[
     el('div',{class:'grab'}),
     el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'Close',on:hide},'×')),
@@ -325,15 +333,23 @@ function show(id){
     sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
     famBlocks.length?el('h3',{},'Spouses and children'):null,famBlocks,
     p.no?.length?el('h3',{},'Notes'):null,notes(p.no),
+    gal.length?el('h3',{},'Photos and documents'):null,gal,
     p.so?.length?el('h3',{},'Sources'):null,sources(p.so),
     D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
   det.scrollTop=0;det.classList.add('on');
 }
+// profile photo at the top of the details
 function photo(id,p){
-  if(!D.photos)return null;
-  const srcs=[...(p.ph||[]),`photos/I${id}.jpg`];let i=0;
-  const img=el('img',{class:'ph',alt:p.n,loading:'lazy'});
-  img.onerror=()=>{if(++i<srcs.length)img.src=srcs[i];else img.remove()};img.src=srcs[0];return img}
+  const o=(p.ph||[]).find(o=>o.pr&&o.img);if(!o)return null;
+  const img=el('img',{class:'ph',alt:p.n,loading:'lazy',src:o.f});img.onerror=()=>img.remove();return img}
+// every other photo and document, each with its caption, date and notes
+function gallery(p){
+  return (p.ph||[]).filter(o=>!o.pr).map(o=>{
+    const kind=o.f.split('.').pop().toUpperCase();
+    const media=o.img?el('a',{href:o.f,target:'_blank',rel:'noopener'},el('img',{class:'gp',alt:o.t||p.n,loading:'lazy',src:o.f}))
+      :el('a',{class:'doc',href:o.f,target:'_blank',rel:'noopener'},`Open the document (${kind==='DOC'||kind==='DOCX'?'Word':kind})`);
+    return el('figure',{class:'gi'},media,el('figcaption',{},
+      o.t?el('b',{dir:'auto'},o.t):null,o.d?el('small',{},o.d):null,o.n?el('p',{dir:'auto'},linkify(o.n)):null))})}
 function hide(){det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
 addEventListener('keydown',e=>{if(e.key==='Escape'){hide();res.classList.remove('on')}});
 
