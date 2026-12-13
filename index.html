@@ -187,7 +187,8 @@ let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam=id=>F[id];
-const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.w,f.h].filter(x=>x&&P[x]):[]};
+// father first, so he is drawn on the left and the mother on the right
+const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.h,f.w].filter(x=>x&&P[x]):[]};
 const byYear=(a,b)=>(P[a].by||9999)-(P[b].by||9999);
 const kids=id=>{const out=[];for(const fid of P[id]?.fs||[])for(const c of fam(fid)?.c||[])if(P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
 const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
@@ -206,7 +207,8 @@ function placeA(id,g,left,N,E){
     x=(xs[0]+xs[xs.length-1])/2;for(const px of xs)E.push([px,-(g+1)*SY+H/2,x,-g*SY-H/2])}
   if(g)N.push({id,x,y:-g*SY,g,a:1});return x}
 function placeD(id,g,left,N,E){
-  const ks=g<MAXG&&expD(id,g)?[...kids(id)].reverse():[];let x;
+  // children oldest first, so the eldest is drawn on the left
+  const ks=g<MAXG&&expD(id,g)?kids(id):[];let x;
   if(!ks.length)x=left+SX/2;
   else{let l=left;const xs=[];for(const c of ks){xs.push(placeD(c,g+1,l,N,E));l+=wD(c,g+1)*SX}
     x=(xs[0]+xs[xs.length-1])/2;for(const cx of xs)E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2])}
