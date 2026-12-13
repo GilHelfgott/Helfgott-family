@@ -104,6 +104,7 @@ a{color:var(--acc)}
 .gi p{margin:2px 0;white-space:pre-line;color:var(--muted);overflow-wrap:anywhere}
 .tag{justify-self:start;font-size:12px;font-weight:600;line-height:1.4;padding:2px 9px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--muted)}
 .ev a.sl{display:inline-block;font-size:13px;margin-top:3px}
+.ev small.sn{font-style:italic}
 .doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:500}
 @media(prefers-reduced-motion:reduce){#det,#hint,#w.anim,.n{transition:none}}
 </style>
@@ -174,7 +175,7 @@ const at=x=>(x||'').replace(/@/g,'');
 const safe=f=>/\.(jpe?g|png|gif|webp|pdf|docx?)$/i.test(f||'')&&/^[\w\-. /]+$/.test(f)&&!f.includes('..')&&!f.startsWith('/')?f.split('/').map(encodeURIComponent).join('/'):'';
 const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref)SRC[n.xref]=clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'Source';
 const cites=(n,label)=>n.kids.filter(s=>s.tag==='SOUR').map(s=>{const v=s.val.trim();const t=v.startsWith('@')?SRC[v]||'':clean(v);
-  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'Source'};const o=kid(s,'OBJE'),f=o?safe(kv(o,'FILE')):'';if(f)c.f=f;if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
+  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'Source'};const o=kid(s,'OBJE'),f=o?safe(kv(o,'FILE')):'';if(f)c.f=f;const cn=notes(s);if(cn.length)c.n=cn.join(' ');if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
 const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Boolean);
 const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
   if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
@@ -182,7 +183,7 @@ const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continu
   if(kv(k,'DATE'))e.d=fd(kv(k,'DATE'));if(kv(k,'PLAC'))e.p=clean(kv(k,'PLAC'));if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
   const nn=notes(k);if(nn.length)e.n=nn.join('\n');const cs=cites(k,l);srcs.push(...cs);
   // the document that proves this fact (SOUR with an OBJE under the event): shown as a Source link next to it
-  const cf=cs.find(c=>c.f);if(cf){e.f=cf.f;e.ft=cf.t}
+  const cf=cs.find(c=>c.f);if(cf){e.f=cf.f;e.ft=cf.t;if(cf.n)e.fn=cf.n}
   if(Object.keys(e).length>2||['DEAT','MARR','DIV'].includes(k.tag))r.push(e)}return r};
 const P={},F={};
 for(const n of root.kids){
@@ -341,11 +342,12 @@ function events(list){
     e.a?el('small',{},'Age: '+e.a):null,
     e.c?el('small',{},'Cause: '+e.c):null,
     e.n?el('small',{},linkify(e.n)):null,
-    e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft):null))))}
+    e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft):null,
+    e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))))}
 function sources(list){
   if(!list?.length)return null;
   return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
-    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,
+    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
     s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)))}
 const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
 function show(id){
