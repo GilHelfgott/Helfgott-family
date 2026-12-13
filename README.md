@@ -48,7 +48,7 @@ flowchart BT
 
 ## What's here
 
-- `tree/people/`: one file per person, named by tree ID and name (for example `tree/people/I500004-avigdor-helfgott.ged`). It holds the person's names, dates, places, notes, sources, photo links, and the families they belong to.
+- `tree/people/`: one file per person, named by name and birth year (for example `tree/people/avigdor-helfgott-1920.ged`). Without a known birth year the file is named by the name alone, Hebrew names stay in Hebrew, and two people with the same name and year get `-2`, `-3` and so on. The file holds the person's tree ID (its first line, for example `0 @I500004@ INDI`), names, dates, places, notes, sources, photo links, and the families they belong to.
 - `tree/families/`: one file per family (for example `tree/families/F500001.ged`): husband, wife, children and marriage.
 - `tree/sources/`: one file per source (archive, website, record collection) that the people files cite.
 - `tree/header.ged`: the GEDCOM header.
@@ -62,7 +62,8 @@ flowchart BT
 Each person's file is plain GEDCOM: one fact per line, with a level number at the start (`1 BIRT`, then `2 DATE 6 APR 1920` and `2 PLAC Tarnów, Poland` under it). A line break inside a note is written as a new line starting with `CONT`.
 
 - To change a person, edit their file in `tree/people/`.
-- To add a person, add a new file there, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
+- If you change a person's name or birth year, rename the file to match (the automatic check will tell you the expected name, or run `python3 tools/gedtree.py rename`).
+- To add a person, add a new file there named `<name>-<birth year>.ged`, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
 - When a pull request changes these files, an automatic check makes sure every ID exists and every link between a person and a family is written on both sides. After merging, `tree/helfgott.ged` is rebuilt automatically.
 
 To work on a copy of the repository on a computer (Python 3 needed):

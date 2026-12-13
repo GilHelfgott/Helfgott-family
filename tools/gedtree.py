@@ -3,7 +3,10 @@
 
 Layout (all under tree/):
   header.ged                 the GEDCOM HEAD record
-  people/I<id>-<name>.ged    one file per person (INDI record)
+  people/<name>-<birth year>.ged
+                             one file per person (INDI record), e.g. avigdor-helfgott-1920.ged.
+                             No birth year: just the name. Same name and year: -2, -3 ... in tree-ID
+                             order. Hebrew names stay in Hebrew. The tree ID is inside the file.
   families/F<id>.ged         one file per family (FAM record: husband, wife, children, marriage)
   sources/S<id>.ged          one file per source (SOUR record)
   helfgott.ged               the full tree, generated from the files above; do not edit it by hand
@@ -13,6 +16,8 @@ Commands:
   python3 tools/gedtree.py build            write tree/helfgott.ged from the files above
   python3 tools/gedtree.py check            check the files (ids, links between people and families)
                                             and whether tree/helfgott.ged is up to date
+  python3 tools/gedtree.py rename           rename person files to name-birthyear.ged after a name or
+                                            birth date changed
   python3 tools/gedtree.py compare A B      compare two GEDCOM files record by record
 
 The record files keep each value on one line: no CONC splitting, and a line break inside a
@@ -163,20 +168,46 @@ def slug(text):
     return text[:60].strip('-')
 
 
-def person_file(node):
+def birth_year(node):
+    for k in node.kids:
+        if k.tag == 'BIRT':
+            for d in k.kids:
+                if d.tag == 'DATE':
+                    m = re.search(r'\b(\d{4})\b', d.val)
+                    if m:
+                        return m.group(1)
+    return ''
+
+
+def person_base(node):
+    """name-birthyear, e.g. avigdor-helfgott-1920; just the name when the birth year is unknown."""
     name = next((k.val for k in node.kids if k.tag == 'NAME'), '')
-    s = slug(name.replace('/', ' '))
-    base = node.xref.strip('@')
-    return f'{base}-{s}.ged' if s else f'{base}.ged'
+    s = slug(name.replace('/', ' ')) or 'unnamed'
+    y = birth_year(node)
+    return f'{s}-{y}' if y else s
 
 
-def record_path(node):
+def person_names(nodes):
+    """File name for every person. When two people share a name and birth year, the one with
+    the higher tree ID gets -2 (then -3 ...), so names stay the same from one run to the next."""
+    out, used = {}, {}
+    for n in sorted((n for n in nodes if n.tag == 'INDI'), key=lambda n: num(n.xref)):
+        b = person_base(n)
+        used[b] = used.get(b, 0) + 1
+        out[n.xref] = f'{b}.ged' if used[b] == 1 else f'{b}-{used[b]}.ged'
+    return out
+
+
+def record_path(node, names=None):
     if node.tag == 'HEAD':
         return os.path.join(TREE, 'header.ged')
     d = DIRS.get(node.tag)
     if not d:
         raise ValueError(f'no folder for {node.tag} records ({node.xref})')
-    name = person_file(node) if node.tag == 'INDI' else node.xref.strip('@') + '.ged'
+    if node.tag == 'INDI':
+        name = (names or person_names([node]))[node.xref]
+    else:
+        name = node.xref.strip('@') + '.ged'
     return os.path.join(TREE, d, name)
 
 
@@ -220,9 +251,8 @@ def load_records():
         if n.tag != 'HEAD':
             if not n.xref:
                 problems.append(f'{rel}: record has no @id@')
-            elif not os.path.basename(path).startswith(n.xref.strip('@') + ('-' if n.tag == 'INDI' else '.')) \
-                    and os.path.basename(path) != n.xref.strip('@') + '.ged':
-                problems.append(f'{rel}: file name does not start with the record id {n.xref.strip("@")}')
+            elif n.tag != 'INDI' and os.path.basename(path) != n.xref.strip('@') + '.ged':
+                problems.append(f'{rel}: file name should be {n.xref.strip("@")}.ged')
             if n.xref in seen:
                 problems.append(f'{rel}: id {n.xref} is also used in {seen[n.xref]}')
             seen[n.xref] = rel
@@ -281,10 +311,11 @@ def cmd_split(src=FULL):
             for f in os.listdir(p):
                 if f.endswith('.ged'):
                     os.remove(os.path.join(p, f))
+    names = person_names(nodes)
     for n in nodes:
         if n.tag == 'TRLR':
             continue
-        write_record(n, record_path(n))
+        write_record(n, record_path(n, names))
         written += 1
     print(f'wrote {written} record files from {os.path.relpath(src, ROOT)}')
 
@@ -315,6 +346,9 @@ def cmd_check():
         print('ERROR ' + w)
     if links:
         return 1
+    for old, new in misnamed(recs):
+        print(f'NOTE {os.path.relpath(old, ROOT)} would be named {os.path.basename(new)}; '
+              'run: python3 tools/gedtree.py rename')
     current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
     if current != assemble(recs):
         print('NOTE tree/helfgott.ged is not up to date with the record files; '
@@ -323,6 +357,41 @@ def cmd_check():
         print('tree/helfgott.ged is up to date')
     print(f'{sum(r.tag == "INDI" for r in recs)} people, {sum(r.tag == "FAM" for r in recs)} families, '
           f'{sum(r.tag == "SOUR" for r in recs)} sources: OK')
+    return 0
+
+
+def misnamed(recs):
+    """(current path, expected path) for person files not named name-birthyear.ged."""
+    names = person_names(recs)
+    out = []
+    for path in record_files():
+        if os.path.basename(os.path.dirname(path)) != 'people':
+            continue
+        try:
+            n = read(path)[0]
+        except (ValueError, IndexError):
+            continue
+        want = os.path.join(TREE, 'people', names.get(n.xref, os.path.basename(path)))
+        if os.path.basename(path) != os.path.basename(want):
+            out.append((path, want))
+    return out
+
+
+def cmd_rename():
+    recs, problems = load_records()
+    if problems:
+        print('\n'.join('ERROR ' + p for p in problems))
+        return 1
+    moves = misnamed(recs)
+    tmp = []
+    for old, new in moves:  # two steps, so that swapping two names works
+        t = old + '.renaming'
+        os.rename(old, t)
+        tmp.append((t, new, old))
+    for t, new, old in tmp:
+        os.rename(t, new)
+        print(f'{os.path.relpath(old, ROOT)} -> {os.path.relpath(new, ROOT)}')
+    print(f'renamed {len(moves)} files')
     return 0
 
 
@@ -342,7 +411,7 @@ def cmd_compare(a, b):
 
 
 def main(argv):
-    if len(argv) < 2 or argv[1] not in ('split', 'build', 'check', 'compare'):
+    if len(argv) < 2 or argv[1] not in ('split', 'build', 'check', 'rename', 'compare'):
         print(__doc__)
         return 2
     c = argv[1]
@@ -352,6 +421,8 @@ def main(argv):
         return cmd_build()
     if c == 'check':
         return cmd_check()
+    if c == 'rename':
+        return cmd_rename()
     return cmd_compare(argv[2], argv[3])
 
 
