@@ -308,7 +308,8 @@ function show(id){
   const famBlocks=(p.fs||[]).map(fid=>{const f=fam(fid);if(!f)return null;const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
     return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'בן או בת זוג לא ידועים'),
       events(f.ev),ch.length?el('p',{},'ילדים:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
-  det.replaceChildren(
+  // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
+  det.replaceChildren(...[
     el('div',{class:'grab'}),
     el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'סגירה',on:hide},'×')),
     yrs(p)?el('div',{class:'alt'},yrs(p)):null,
@@ -322,7 +323,7 @@ function show(id){
     famBlocks.length?el('h3',{},'בני זוג וילדים'):null,famBlocks,
     p.no?.length?el('h3',{},'הערות'):null,notes(p.no),
     p.so?.length?el('h3',{},'מקורות'):null,sources(p.so),
-    D.photos?el('p',{class:'priv'},'מזהה בעץ: I'+id):null);
+    D.photos?el('p',{class:'priv'},'מזהה בעץ: I'+id):null].flat().filter(c=>c!=null&&c!==''));
   det.scrollTop=0;det.classList.add('on');
 }
 function photo(id,p){
