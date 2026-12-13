@@ -703,6 +703,10 @@
 1 NOTE <p>Lived in HaQishon 82, Tel Aviv<br />הקישון 82, תל אביב</p>
 1 RIN MH:I500046
 1 _UID 512BC604CE96186DBBFFAC5D195217C8
+1 NOTE In the Yad Vashem Pages of Testimony he submitted, he signed as Meir Yekhiel Perlman (son of Esther Malka; son-in-law of Dov Aufgang).
+1 SOUR @S600001@
+2 PAGE Item 1029509: submitter Meir Yekhiel Perlman, relationship: son
+2 QUAY 2
 0 @I500047@ INDI
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 NAME Zipora //
@@ -1089,7 +1093,8 @@ Remarks: none.
 1 _UID 512D4CE76FC420541DB8EACF420CD915
 0 @I500063@ INDI
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
-1 NAME  /פרלמן/
+1 NAME עזריאל /פרלמן/
+2 GIVN עזריאל
 2 SURN פרלמן
 1 SEX M
 1 FAMS @F500020@
@@ -1102,6 +1107,54 @@ Remarks: none.
 2 EVEN Discovery
 1 RIN MH:I500063
 1 _UID 6332DED5329084C5F3918B784EB5F5B8
+1 SOUR @S600001@
+2 PAGE Item 1029509: spouse's first name Azriel
+2 QUAY 2
+0 @I600001@ INDI
+1 NAME אסתר מלכה /פרלמן/
+2 GIVN אסתר מלכה
+2 SURN פרלמן
+1 SEX F
+1 BIRT
+2 DATE 1863
+2 PLAC Minsk Mazowiecki, Poland
+1 RESI
+2 PLAC Minsk Mazowiecki, Poland
+1 DEAT Y
+2 PLAC Minsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+1 FAMS @F500020@
+1 FAMC @F600001@
+1 SOUR @S600001@
+2 PAGE Item 1029509
+2 QUAY 2
+0 @I600002@ INDI
+1 NAME ישראל //
+2 GIVN ישראל
+1 SEX M
+1 FAMS @F600001@
+1 SOUR @S600001@
+2 PAGE Item 1029509: father's first name Yisrael
+2 QUAY 2
+0 @I600003@ INDI
+1 NAME הניה רחל //
+2 GIVN הניה רחל
+1 SEX F
+1 FAMS @F600001@
+1 SOUR @S600001@
+2 PAGE Item 1029509: mother's first name Henia Rakhel
+2 QUAY 2
+0 @F600001@ FAM
+1 HUSB @I600002@
+1 WIFE @I600003@
+1 CHIL @I600001@
+0 @S600001@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Esther Malka Perlman (Perelman), b. 1863 Minsk Mazowiecki
+1 AUTH Meir Yekhiel Perlman (son)
+1 PUBL Central Database of Shoah Victims' Names, item 1029509, https://collections.yadvashem.org/en/names/1029509
+1 TEXT Esther Malka Perlman, born 1863 in Minsk Mazowiecki to Yisrael and Henia Rakhel; married to Azriel; homemaker; lived, was during the war and died in Minsk Mazowiecki; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, son.
 0 @I500064@ INDI
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 NAME  /פרלמן/
@@ -4013,6 +4066,7 @@ Transcription (En
 0 @F500020@ FAM
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600
 1 HUSB @I500063@
+1 WIFE @I600001@
 1 CHIL @I500046@
 1 CHIL @I500070@
 1 CHIL @I500071@
