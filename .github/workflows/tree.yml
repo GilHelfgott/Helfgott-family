@@ -4,9 +4,10 @@ name: Family tree
 # dates, duplicates, sources) and that tree/helfgott.ged was rebuilt from them in the same pull request.
 # Nothing here pushes to main: main changes only when a pull request is merged.
 
+# Runs on every pull request, not only ones that touch the tree, because `check` is a required
+# check on main: a pull request where it never ran could not be merged.
 on:
   pull_request:
-    paths: ['tree/**', 'tools/gedtree.py', '.github/workflows/tree.yml']
 
 permissions:
   contents: read
