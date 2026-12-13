@@ -64,14 +64,15 @@ Each person's file is plain GEDCOM: one fact per line, with a level number at th
 - To change a person, edit their file in `tree/people/`.
 - If you change a person's name or birth year, rename the file to match (the automatic check will tell you the expected name, or run `python3 tools/gedtree.py rename`).
 - To add a person, add a new file there named `<name>-<birth year>.ged`, starting with `0 @I<new number>@ INDI`, and add them to their family in `tree/families/` (`CHIL`, `HUSB` or `WIFE`). Their own file lists the same family with `FAMC` (family they were born into) or `FAMS` (family they married into).
-- When a pull request changes these files, an automatic check runs. After merging, `tree/helfgott.ged` is rebuilt automatically.
+- After any change, run `python3 tools/gedtree.py build` and commit the updated `tree/helfgott.ged` in the same pull request. When a pull request changes these files, an automatic check runs.
 
 ### Automatic checks
 
 These stop a pull request from passing:
 - a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
 - two records with the same ID;
-- a person file whose name doesn't match the name and birth year inside it.
+- a person file whose name doesn't match the name and birth year inside it;
+- `tree/helfgott.ged` not rebuilt from the per-person files.
 
 These only warn, because sometimes the tree is right anyway:
 - impossible dates: death before birth, a child born before a parent, after the mother's death (or more than a year after the father's), or when a parent was under 13 or over 70;

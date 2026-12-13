@@ -524,8 +524,9 @@ def cmd_check(base=None):
         say('WARNING', xref, msg)
     current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
     if current != assemble(recs):
-        print('NOTE tree/helfgott.ged is not up to date with the record files; '
-              'it is rebuilt automatically after merging, or run: python3 tools/gedtree.py build')
+        say('ERROR', None, 'tree/helfgott.ged is not up to date with the record files; '
+                           'run: python3 tools/gedtree.py build, and commit tree/helfgott.ged')
+        errors += 1
     else:
         print('tree/helfgott.ged is up to date')
     print(f'{sum(r.tag == "INDI" for r in recs)} people, {sum(r.tag == "FAM" for r in recs)} families, '
