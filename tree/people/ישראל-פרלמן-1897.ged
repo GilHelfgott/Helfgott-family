@@ -1,0 +1,30 @@
+0 @I600049@ INDI
+1 NAME ישראל /פרלמן/
+2 GIVN ישראל
+2 SURN פרלמן
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 SEX M
+1 BIRT
+2 DATE 1897
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 OCCU Merchant
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 DEAT Y
+2 PLAC Mińsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 NOTE Married to Nekhama nee Aufgang (per Yad Vashem page 1020805). How she relates to the Aufgang family of Dov Aufgang is not known.
+1 FAMC @F500020@
+1 FAMS @F600043@
+1 SOUR @S600047@
+2 PAGE Item 1020805
+2 QUAY 2

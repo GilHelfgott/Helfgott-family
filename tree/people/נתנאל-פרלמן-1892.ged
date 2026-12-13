@@ -1,0 +1,30 @@
+0 @I600047@ INDI
+1 NAME נתנאל /פרלמן/
+2 GIVN נתנאל
+2 SURN פרלמן
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 SEX M
+1 BIRT
+2 DATE 1892
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 OCCU Merchant
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 DEAT Y
+2 PLAC Mińsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 NOTE Married to Bluma (per Yad Vashem page 1017378).
+1 FAMC @F500020@
+1 FAMS @F600042@
+1 SOUR @S600046@
+2 PAGE Item 1017378
+2 QUAY 2

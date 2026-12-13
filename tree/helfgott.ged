@@ -1250,9 +1250,26 @@
 2 SURN פרלמן
 1 SEX M
 1 BIRT
+2 DATE 1903
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600048@
+3 PAGE Item 1020024
+1 OCCU Waggoner
+2 SOUR @S600048@
+3 PAGE Item 1020024
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600048@
+3 PAGE Item 1020024
 1 DEAT Y
 2 DATE 1941
+2 PLAC Mińsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600048@
+3 PAGE Item 1020024
+1 NOTE The death year 1941 was already in the tree; Yad Vashem page 1020024 gives the place (Mińsk Mazowiecki) but no date.
 1 FAMC @F500020@
+1 FAMS @F600044@
 1 SOUR @S500001@
 2 PAGE מרדכי פרלמן
 2 QUAY 3
@@ -1269,8 +1286,23 @@
 2 SURN פרלמן
 1 SEX F
 1 BIRT
+2 DATE 1908
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600049@
+3 PAGE Item 1020764
+1 OCCU Seamstress
+2 SOUR @S600049@
+3 PAGE Item 1020764
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600049@
+3 PAGE Item 1020764
 1 DEAT Y
-2 PLAC France
+2 PLAC Paris, France
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600049@
+3 PAGE Item 1020764
+1 NOTE Married, per Yad Vashem page 1020764; her husband is not named there. She was in Paris during the war.
 1 FAMC @F500020@
 1 SOUR @S500001@
 2 PAGE הניה פרלמן
@@ -3743,6 +3775,100 @@
 1 SOUR @S600032@
 2 PAGE Item 1496085: spouse's first name Rivka
 2 QUAY 2
+0 @I600047@ INDI
+1 NAME נתנאל /פרלמן/
+2 GIVN נתנאל
+2 SURN פרלמן
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 SEX M
+1 BIRT
+2 DATE 1892
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 OCCU Merchant
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 DEAT Y
+2 PLAC Mińsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 NOTE Married to Bluma (per Yad Vashem page 1017378).
+1 FAMC @F500020@
+1 FAMS @F600042@
+1 SOUR @S600046@
+2 PAGE Item 1017378
+2 QUAY 2
+0 @I600048@ INDI
+1 NAME בלומה //
+2 GIVN בלומה
+2 SOUR @S600046@
+3 PAGE Item 1017378
+1 SEX F
+1 NOTE Wife of Nathaniel Perelman, named on his Yad Vashem page 1017378. No other details.
+1 FAMS @F600042@
+1 SOUR @S600046@
+2 PAGE Item 1017378
+2 QUAY 2
+0 @I600049@ INDI
+1 NAME ישראל /פרלמן/
+2 GIVN ישראל
+2 SURN פרלמן
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 SEX M
+1 BIRT
+2 DATE 1897
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 OCCU Merchant
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 RESI
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 DEAT Y
+2 PLAC Mińsk Mazowiecki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 NOTE Married to Nekhama nee Aufgang (per Yad Vashem page 1020805). How she relates to the Aufgang family of Dov Aufgang is not known.
+1 FAMC @F500020@
+1 FAMS @F600043@
+1 SOUR @S600047@
+2 PAGE Item 1020805
+2 QUAY 2
+0 @I600050@ INDI
+1 NAME נחמה /אופגנג/
+2 GIVN נחמה
+2 SURN אופגנג
+2 SOUR @S600047@
+3 PAGE Item 1020805
+1 SEX F
+1 NOTE Wife of Israel Perelman; maiden name Aufgang, per his Yad Vashem page 1020805. No other details.
+1 FAMS @F600043@
+1 SOUR @S600047@
+2 PAGE Item 1020805
+2 QUAY 2
+0 @I600051@ INDI
+1 NAME מאשה //
+2 GIVN מאשה
+2 SOUR @S600048@
+3 PAGE Item 1020024
+1 SEX F
+1 NOTE Wife of Mordechai Perelman, named on his Yad Vashem page 1020024. No other details.
+1 FAMS @F600044@
+1 SOUR @S600048@
+2 PAGE Item 1020024
+2 QUAY 2
 0 @F500001@ FAM
 1 _UPD 7 FEB 2013 13:50:27 GMT -0600
 1 HUSB @I500001@
@@ -3924,6 +4050,8 @@
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600
 1 HUSB @I500063@
 1 WIFE @I600001@
+1 CHIL @I600047@
+1 CHIL @I600049@
 1 CHIL @I500046@
 1 CHIL @I500070@
 1 CHIL @I500071@
@@ -4337,6 +4465,21 @@
 0 @F600031@ FAM
 1 HUSB @I600032@
 1 WIFE @I600033@
+0 @F600042@ FAM
+1 HUSB @I600047@
+1 WIFE @I600048@
+1 SOUR @S600046@
+2 PAGE Item 1017378
+0 @F600043@ FAM
+1 HUSB @I600049@
+1 WIFE @I600050@
+1 SOUR @S600047@
+2 PAGE Item 1020805
+0 @F600044@ FAM
+1 HUSB @I500070@
+1 WIFE @I600051@
+1 SOUR @S600048@
+2 PAGE Item 1020024
 0 @S500001@ SOUR
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 AUTH נורית ברנד
@@ -4429,4 +4572,36 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600046@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Nathaniel (Nataniel) Perelman, b. 1892 Mińsk Mazowiecki
+1 AUTH Meir Yekhiel Perlman (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1017378, https://collections.yadvashem.org/en/names/1017378
+1 TEXT Nathaniel (Nataniel) Perelman, born 1892 in Mińsk Mazowiecki to Azriel and Ester Malka; merchant; married to Bluma; lived and was during the war in Mińsk Mazowiecki; murdered in the Shoah, place o
+2 CONC f death Mińsk Mazowiecki. Submitted by Meir Yekhiel Perlman, brother.
+0 @S600047@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Israel (Yisrael) Perelman, b. 1897 Mińsk Mazowiecki
+1 AUTH Meir Yekhiel Perlman (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1020805, https://collections.yadvashem.org/en/names/1020805
+1 TEXT Israel (Yisrael) Perelman, born 1897 in Mińsk Mazowiecki to Azriel and Ester Malka; merchant; married to Nekhama nee Aufgang; lived and was during the war in Mińsk Mazowiecki; murdered in the Shoah
+2 CONC , place of death Mińsk Mazowiecki. Submitted by Meir Yekhiel Perlman, brother.
+0 @S600048@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Mordechaj (Mordekhai) Perelman, b. 1903 Mińsk Mazowiecki
+1 AUTH Meir Yekhiel Perlman (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1020024, https://collections.yadvashem.org/en/names/1020024
+1 TEXT Mordechaj (Mordekhai) Perelman, born 1903 in Mińsk Mazowiecki to Azriel and Ester Malka; waggoner; married to Masha; lived and was during the war in Mińsk Mazowiecki; murdered in the Shoah, place o
+2 CONC f death Mińsk Mazowiecki. Submitted by Meir Yekhiel Perlman, brother.
+0 @S600049@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Henia Perelman, b. 1908 Mińsk Mazowiecki
+1 AUTH Meir Yekhiel Perlman (brother)
+1 PUBL Central Database of Shoah Victims' Names, item 1020764, https://collections.yadvashem.org/en/names/1020764
+1 TEXT Henia Perelman, born 1908 in Mińsk Mazowiecki to Azriel and Ester Malka; seamstress; married (husband not named); lived in Mińsk Mazowiecki before the war; during the war in Paris, France; murdere
+2 CONC d in the Shoah, place of death Paris, France. Submitted by Meir Yekhiel Perlman, brother.
 0 TRLR
