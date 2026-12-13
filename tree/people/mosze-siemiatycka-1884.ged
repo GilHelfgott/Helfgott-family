@@ -7,11 +7,27 @@
 1 DEAT Y
 2 DATE ABT 1942
 2 PLAC Legionow, Lviv
+2 SOUR @S600051@
+3 PAGE Item 9419773
 1 BIRT
 2 DATE 1884
 2 PLAC Drohiczyn, Poland
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 OCCU Workshop owner
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 RESI
+2 ADDR סטבקי 77
+2 PLAC Warsaw, Poland
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 NOTE Yad Vashem page 9419773 (filed by his daughter Yocheved) gives his age as 58, his pre-war home in Warsaw (street written in Hebrew as סטבקי 77, probably ul. Stawki) and his wartime address as Legionow Street in Lwow, which matches the tree's "Legionow, Lviv". It indexes his birthplace as Drohiczyn Poleski (Polesie), not Drohiczyn on the Bug; his wife's page says only "Drohiczyn". The surname is also written Shamitetzki.
 1 FAMS @F500017@
 1 RIN MH:I500052
+1 SOUR @S600051@
+2 PAGE Item 9419773
+2 QUAY 2
 1 _UID 512BC74883429EB7ADE213449EB09317
 1 OBJE
 2 FORM jpg

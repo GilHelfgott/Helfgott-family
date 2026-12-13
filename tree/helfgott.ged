@@ -897,11 +897,29 @@
 1 DEAT Y
 2 DATE ABT 1942
 2 PLAC Legionow, Lviv
+2 SOUR @S600051@
+3 PAGE Item 9419773
 1 BIRT
 2 DATE 1884
 2 PLAC Drohiczyn, Poland
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 OCCU Workshop owner
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 RESI
+2 ADDR סטבקי 77
+2 PLAC Warsaw, Poland
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 NOTE Yad Vashem page 9419773 (filed by his daughter Yocheved) gives his age as 58, his pre-war home in Warsaw (street written in Hebrew as סטבקי 77, probably ul. Stawki) and his wartime address as Leg
+2 CONC ionow Street in Lwow, which matches the tree's "Legionow, Lviv". It indexes his birthplace as Drohiczyn Poleski (Polesie), not Drohiczyn on the Bug; his wife's page says only "Drohiczyn". The surnam
+2 CONC e is also written Shamitetzki.
 1 FAMS @F500017@
 1 RIN MH:I500052
+1 SOUR @S600051@
+2 PAGE Item 9419773
+2 QUAY 2
 1 _UID 512BC74883429EB7ADE213449EB09317
 1 OBJE
 2 FORM jpg
@@ -914,15 +932,41 @@
 1 NAME Feiga /Levital/
 2 GIVN Feiga
 2 SURN Levital
+1 NAME Feiga /Levitan/
+2 GIVN Feiga
+2 SURN Levitan
+2 TYPE aka
+2 SOUR @S600052@
+3 PAGE Item 1665150
+1 NAME Feiga /Siemiatycka/
+2 GIVN Feiga
+2 SURN Siemiatycka
+2 TYPE married
+2 SOUR @S600052@
+3 PAGE Item 1665150
 1 SEX F
 1 DEAT Y
 2 PLAC Lviv
 1 BIRT
 2 DATE 1890
 2 PLAC Drohiczyn, Poland
+2 SOUR @S600052@
+3 PAGE Item 1665150
+1 OCCU Seamstress
+2 SOUR @S600052@
+3 PAGE Item 1665150
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600052@
+3 PAGE Item 1665150
+1 NOTE Yad Vashem page 1665150 (filed by her daughter Yocheved) gives her parents as Hilel and Khana, her age as 50, and says she was in Lwow during the war. It gives no death place or date; the tree's deat
+2 CONC h place Lviv is kept as it was.
 1 FAMS @F500017@
 1 FAMC @F500047@
 1 RIN MH:I500053
+1 SOUR @S600052@
+2 PAGE Item 1665150
+2 QUAY 2
 1 _UID 512BC7546E7D24A11E433C717BE76E13
 1 OBJE
 2 FORM jpg
@@ -4429,4 +4473,20 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600051@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Moshe Siemiatycki, b. 1884 Drohiczyn
+1 AUTH Yokheved Helfgot Siemiatycka (daughter)
+1 PUBL Central Database of Shoah Victims' Names, item 9419773, https://collections.yadvashem.org/en/names/9419773
+1 TEXT Moshe Siemiatycki (also Shamitetzki), born 1884 in Drohiczyn (indexed as Drohiczyn Poleski, Polesie), age 58; workshop owner; married to Feiga nee Levitan; lived in Warsaw, address given in Hebrew a
+2 CONC s Stawki 77; during the war in Lwow, wartime address Legionow Street; murdered in the Shoah. Submitted by Yokheved Helfgot Siemiatycka, daughter.
+0 @S600052@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Feiga Siemiatycka nee Levitan, b. 1890 Drohiczyn
+1 AUTH Yokheved Helfgot Shemiatitzka (daughter)
+1 PUBL Central Database of Shoah Victims' Names, item 1665150, https://collections.yadvashem.org/en/names/1665150
+1 TEXT Feiga Siemiatycka nee Levitan, born 1890 in Drohiczyn to Hilel and Khana, age 50; seamstress; married to Moshe; lived in Warsaw; during the war in Lwow; murdered in the Shoah. Submitted by Yokheved He
+2 CONC lfgot Shemiatitzka, daughter.
 0 TRLR
