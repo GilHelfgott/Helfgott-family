@@ -7,6 +7,11 @@
 1 BIRT
 2 DATE 17 JUL 1911
 2 PLAC Spytkowska 2, Tarnow
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500113.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 OCCU tailor
 1 RESI
@@ -22,6 +27,7 @@
 2 _FILESIZE 2383436
 2 TITL 1000099092
 2 _PHOTO_RIN MH:P500126
+2 _TYPE Birth record
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500113-2.pdf
@@ -29,6 +35,7 @@
 2 TITL W_4549_272_0970 (1)
 2 NOTE https://search.archives.jdc.org/pdf_viewer.asp?lang=ENG&dlang=ENG&module=search&page=pdf_viewer&rsvr=NAMES@NAMES&param=%3Cpdf_path%3Emultimedia/Documents/W_4549/W_4549_272/W_4549_272_0970.pdf%3C/%3E%3Cbook_id%3E1120309%3C/%3E&param2=&site=ideaalm
 2 _PHOTO_RIN MH:P500162
+2 _TYPE Emigration card
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500113-3.pdf
@@ -37,3 +44,4 @@
 2 NOTE A.J.D.C. Emigration Service, Vienna, file 946, opened 28 December 1946. Chaskel Helfgott: born 17 July 1911 in Tarnow, Poland; address Camp Wegscheid 24, Linz; occupation tailor. Accompanied by Rachela, wife, and Feiga Inda, daughter. Paraguay is recorded as the country of destination, not proof of arrival.
 3 CONT Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f09864f0f122
 2 _PHOTO_RIN MH:P500196
+2 _TYPE Emigration card
