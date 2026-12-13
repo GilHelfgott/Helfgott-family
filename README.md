@@ -8,7 +8,14 @@ This repository holds Gil Helfgott's family tree, exported from MyHeritage on 13
 
 The viewer (`index.html`) reads `tree/helfgott.ged` straight from this repository, so it shows the current tree as soon as a change is merged.
 
-**Photos:** the MyHeritage export does not contain the photos themselves; each photo in the GEDCOM is a link to MyHeritage's servers, and those links stop working on 20 December 2026. To keep a photo, download it and put it in `photos/`, named by the person's tree ID (for example `photos/I500003.jpg`; the viewer shows each person's ID at the bottom of their details). Pictures linked from the GEDCOM with a relative path are shown too.
+**Photos:** all 97 photos and documents from the MyHeritage tree are in `photos/`, and each person's file links to theirs (`2 FILE photos/I500004.jpg`), with the caption, date and notes MyHeritage had for it. The viewer shows them in each person's details, under "Photos and documents", and the profile photo at the top. To add one, put the file in `photos/` and add a `1 OBJE` block to the person's file:
+
+```
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500004-4.jpg
+2 TITL What the photo shows
+```
 
 ### Direct line
 
@@ -55,7 +62,7 @@ flowchart BT
 - `tree/helfgott.ged`: the whole tree in one GEDCOM 5.5.1 file (about 200 people and 70 families), **built automatically** from the files above. Don't edit it by hand.
 - `tools/gedtree.py`: the script that splits and builds the tree.
 - `index.html`: the web viewer linked above.
-- `photos/`: pictures of people, named by their tree ID.
+- `photos/`: photos and documents, named by the tree ID of the person they belong to (`I500004.jpg`, then `I500004-2.jpg` and so on).
 
 ## Editing a person
 
