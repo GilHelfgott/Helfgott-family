@@ -1,4 +1,6 @@
-# עץ משפחת הלפגוט
+# Helfgott Family Tree
+
+This repository holds Gil Helfgott's family tree, exported from MyHeritage on 13 December 2026.
 
 ## View the tree
 
@@ -6,7 +8,7 @@
 
 The viewer (`index.html`) reads `tree/helfgott.ged` straight from this repository, so it shows the current tree as soon as a change is merged.
 
-**Photos:** put a picture in `photos/`, named by the person's tree ID (for example `photos/I500003.jpg`; the viewer shows each person's ID at the bottom of their details). Pictures linked from the GEDCOM with a relative path are shown too.
+**Photos:** the MyHeritage export does not contain the photos themselves; each photo in the GEDCOM is a link to MyHeritage's servers, and those links stop working on 20 December 2026. To keep a photo, download it and put it in `photos/`, named by the person's tree ID (for example `photos/I500003.jpg`; the viewer shows each person's ID at the bottom of their details). Pictures linked from the GEDCOM with a relative path are shown too.
 
 ### Direct line
 
@@ -44,24 +46,24 @@ flowchart BT
   style I500003 stroke-width:3px
 ```
 
-הריפו הזה מחזיק את עץ המשפחה של גיל הלפגוט, שיוצא מ-MyHeritage ב-13 בדצמבר 2026.
+## What's here
 
-## מה יש כאן
+- `tree/helfgott.ged`: the whole tree in GEDCOM 5.5.1 format, exactly as exported from MyHeritage (about 190 people and 65 families).
+- `index.html`: the web viewer linked above.
+- `photos/`: pictures of people, named by their tree ID.
 
-- `tree/helfgott.ged`: העץ כולו בפורמט GEDCOM 5.5.1, כמו שיצא מ-MyHeritage (כ-190 אנשים ו-65 משפחות).
+## How changes are made
 
-## איך עובדים
+- Every change to the tree comes as a separate pull request, with a source for every fact added or changed.
+- Only Gil merges pull requests. Nobody writes directly to `main`.
+- Commits written by Claude are clearly marked as such.
+- One pull request per family branch, so each is easy to review.
 
-- כל שינוי בעץ מגיע כ-Pull Request נפרד, עם מקור לכל פרט שנוסף או השתנה.
-- רק גיל ממזג PRs. אף אחד לא כותב ישירות ל-`main`.
-- קומיטים ש-Claude כתב מסומנים כך בבירור.
-- PR אחד לכל ענף משפחה, כדי שיהיה קל לבדוק.
+## Other ways to view the tree
 
-## איך לראות את העץ
+Open `tree/helfgott.ged` in the free Gramps program (gramps-project.org): Family Trees → Import.
+For a browser version of Gramps there is Gramps Web, which can be self-hosted or used through a hosted service.
 
-אפשר לפתוח את `tree/helfgott.ged` בתוכנת Gramps החינמית (gramps-project.org): ‏Family Trees ← Import.
-לגרסה בדפדפן יש את Gramps Web, שאפשר להריץ לבד או בשירות מתארח.
+## Technical note
 
-## הערה טכנית
-
-הקובץ שמור בדיוק בבתים שבהם יצא מ-MyHeritage (כולל שורות CRLF), ולכן `.gitattributes` מונע מ-git לשנות סופי שורות בקבצי `.ged`.
+The file is kept byte-for-byte as MyHeritage exported it (including CRLF line endings), so `.gitattributes` stops git from changing line endings in `.ged` files.
