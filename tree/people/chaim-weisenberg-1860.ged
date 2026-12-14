@@ -36,14 +36,14 @@
 4 FILE photos/I500057-2.jpg
 5 FORM jpg
 4 TITL Birth record
-1 OCCU Merchant
-2 NOTE According to his daughter's Chaya birth document
 1 OCCU Torah scribe (pisarz Tory)
 2 DATE 1889
 2 PLAC Tarnów, Poland
-2 NOTE His daughter Chaja Frymet's birth act of 1889 calls him "pisarz Tory", a Torah scribe. The tree's occupation "Merchant" above also cites her birth document; it is left as it was for review.
+2 NOTE His daughter Chaja Frymet's birth act of 1889 and his own marriage act of 1887 both call him "pisarz Tory", a Torah scribe. The tree earlier gave "Merchant", citing her birth document, which the act does not support; it was replaced on review.
 2 SOUR @S600089@
 3 PAGE Act 42/1889
+2 SOUR @S600090@
+3 PAGE Act 57/1887
 1 FAMS @F500018@
 1 FAMC @F500045@
 1 NOTE His marriage act (57/1887) says he was born in Tarnów and was a Torah scribe ("pisarz Tory") living in Tarnów, aged 26 years 6 months in June 1887, which fits his birth in December 1860.
