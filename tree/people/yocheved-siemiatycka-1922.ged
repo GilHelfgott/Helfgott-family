@@ -11,6 +11,9 @@
 2 SOUR @S600088@
 3 PAGE Serial no. 81.062/3
 3 NOTE The IRO card gives born Warszawa, 15.4.1922.
+2 SOUR @S600116@
+3 PAGE Page 46
+3 NOTE The survivor list gives only the year, 1922.
 1 IMMI
 2 DATE OCT 1947
 2 PLAC Austria
@@ -40,6 +43,25 @@
 2 NOTE The name on her 1948 JDC emigration card.
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01070
+1 NAME Julia /Siemiatycka/
+2 GIVN Julia
+2 SURN Siemiatycka
+2 TYPE aka
+2 NOTE Her name on the post-war list of survivors registered in Poland, the same first name as on her 1948 JDC card (Julja).
+2 SOUR @S600116@
+3 PAGE Page 46
+1 RESI
+2 DATE 1939
+2 PLAC Warsaw, Poland
+2 NOTE Her address in 1939, from the post-war survivor list
+2 SOUR @S600116@
+3 PAGE Page 46
+1 RESI
+2 DATE BET 1945 AND OCT 1947
+2 PLAC Warsaw, Poland
+2 NOTE Registered as a survivor in Warsaw after the war: "Siemiatycka Julia, 1922, Mojżesz, Fejga", present address Warsaw. Her IRO card says she entered Austria in October 1947.
+2 SOUR @S600116@
+3 PAGE Page 46
 1 NOTE Her JDC emigration card gives her birth as 15 April 1922 in Drohiczyn. The tree's Warsaw is kept: her 1948 IRO statistical card (photos/I500005.jpg) also says Warsaw, while her father's Yad Vashem page gives Drohiczyn as his own birthplace.
 1 SOUR @S600087@
 2 PAGE File AUS 96, card 31157_176235-01070
