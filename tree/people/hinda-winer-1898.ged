@@ -5,7 +5,15 @@
 2 SURN Winer
 1 SEX F
 1 DEAT Y
-2 DATE 29 FEB 1984
+2 DATE 30 MAR 1984
+2 NOTE Her gravestone gives the date of death as Friday, the eve of the Sabbath, 26 Adar II 5744, which is 30 March 1984. The tree had 29 February 1984, which is 26 Adar I 5744 and a Wednesday: most likely the Hebrew date converted with the wrong Adar. The stone also says she died in her 86th year, which fits a birth about 1898, and names her father Eliezer.
+2 SOUR @S600100@
+3 QUAY 2
+1 BURI
+2 PLAC Sgula, Petah Tiqwa, Israel
+2 NOTE Her gravestone stands next to her husband Zvi's in the same photo. The photo doesn't name the cemetery; the place is the one the tree gives for his burial.
+2 SOUR @S600100@
+3 QUAY 2
 1 BIRT
 2 DATE ABT 1898
 2 PLAC Voranava, Poland
@@ -13,3 +21,8 @@
 1 FAMC @F500055@
 1 RIN MH:I500049
 1 _UID 512BC6442982FC1EA52C3D57B92EDB42
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500048-2.jpg
+2 TITL Gravestones of Zvi and Hinda Daichowski
+2 _TYPE Grave
