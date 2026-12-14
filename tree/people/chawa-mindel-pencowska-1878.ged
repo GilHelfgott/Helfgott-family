@@ -12,6 +12,16 @@
 1 FAMC @F500041@
 1 RIN MH:I500167
 1 _UID 69F5289C34C95473FD52BD30F0529A29
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 11 MAY 1878
+2 PLAC Zawale 289, Tarnów, Poland
+2 SOUR @S600077@
+3 PAGE Act 192/1878
+1 NOTE Birth act 192/1878 names Chaskel Helfgott, unmarried, attendant (obsługacz) in Tarnów, as father; he acknowledged paternity before the witnesses. A pencil note "m. 23/8 904" stands beside the entry; its meaning is not stated.
+1 SOUR @S600077@
+2 PAGE Act 192/1878
+2 QUAY 3
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500167.jpg
