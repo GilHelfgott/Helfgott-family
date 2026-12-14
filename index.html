@@ -173,9 +173,10 @@ const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
 const at=x=>(x||'').replace(/@/g,'');
 // a file kept in the repo (relative path, a photo or document type), made safe for a link; '' otherwise
 const safe=f=>/\.(jpe?g|png|gif|webp|pdf|docx?)$/i.test(f||'')&&/^[\w\-. /]+$/.test(f)&&!f.includes('..')&&!f.startsWith('/')?f.split('/').map(encodeURIComponent).join('/'):'';
-const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref)SRC[n.xref]=clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'Source';
-const cites=(n,label)=>n.kids.filter(s=>s.tag==='SOUR').map(s=>{const v=s.val.trim();const t=v.startsWith('@')?SRC[v]||'':clean(v);
-  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'Source'};const o=kid(s,'OBJE'),f=o?safe(kv(o,'FILE')):'';if(f)c.f=f;const cn=notes(s);if(cn.length)c.n=cn.join(' ');if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
+// source records: title, the copy kept in this repository (1 OBJE / 2 FILE) and where it was published (PUBL, often the original web address)
+const SRC={};for(const n of root.kids)if(n.tag==='SOUR'&&n.xref){const o=kid(n,'OBJE');SRC[n.xref]={t:clean(kv(n,'TITL'))||clean(kv(n,'AUTH'))||'Source',f:o?safe(kv(o,'FILE')):'',u:clean(kv(n,'PUBL'))}}
+const cites=(n,label)=>n.kids.filter(s=>s.tag==='SOUR').map(s=>{const v=s.val.trim();const R=v.startsWith('@')?SRC[v]:null;const t=R?R.t:v.startsWith('@')?'':clean(v);
+  const data=kid(s,'DATA'),x=data?clean(kv(data,'TEXT')):'',p=clean(kv(s,'PAGE'));const c={t:t||'Source'};const o=kid(s,'OBJE'),f=(o?safe(kv(o,'FILE')):'')||(R?R.f:'');if(f)c.f=f;if(R&&R.u)c.u=R.u;const cn=notes(s);if(cn.length)c.n=cn.join(' ');if(p)c.p=p;if(x)c.x=x;if(label)c.e=label;return c});
 const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Boolean);
 const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
   if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
@@ -347,7 +348,7 @@ function events(list){
 function sources(list){
   if(!list?.length)return null;
   return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
-    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
+    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.u?el('p',{dir:'auto'},linkify(s.u)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
     s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)))}
 const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
 function show(id){
