@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 5 MAY 1878
 2 PLAC Zawale 289, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500167.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600077@
+3 PAGE Act 192/1878
 1 DEAT Y
 1 FAMS @F500059@
 1 FAMC @F500041@

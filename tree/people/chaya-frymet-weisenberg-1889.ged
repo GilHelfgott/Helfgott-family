@@ -14,11 +14,8 @@
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500051-3.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600089@
+3 PAGE Act 42/1889
 1 FAMS @F500016@
 1 FAMC @F500018@
 1 EVEN
