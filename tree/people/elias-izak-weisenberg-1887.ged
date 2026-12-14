@@ -6,14 +6,17 @@
 1 SEX M
 1 BIRT
 2 DATE 23 NOV 1887
-2 PLAC Tarnów
-2 SOUR Birth record
-3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
-3 OBJE
-4 FILE photos/I500192-2.jpg
-5 FORM jpg
-4 TITL Birth record
+2 PLAC Zawale 122, Tarnów, Poland
+2 NOTE The act gives the house: Tarnów, suburb of Zawale, no. 122, the same house where his brother Pinkas was born in 1895. He was named on 30 November 1887.
+2 SOUR @S600104@
+3 PAGE Act 489/1887
+3 QUAY 3
 1 DEAT Y
+1 RESI
+2 DATE 1910
+2 PLAC Tarnów, Poland
+2 SOUR @S600105@
+3 PAGE Act 74/1910
 1 FAMS @F500069@
 1 FAMC @F500018@
 1 RIN MH:I500192
@@ -26,7 +29,7 @@
 2 NOTE Source: Marriage record (akt malzenstwa) no. 74, Tarnow 1910. Archiwum Panstwowe w Krakowie, Oddzial w Tarnowie, ref. 33/276/0/-/43, via szukajwarchiwach.gov.pl unit 5832189, scan 30. Scan: https://photos.szukajwarchiwach.gov.pl/27e664307bc371d018c8ac9f074160e91cdfc7b62838cc8e9d6dfac7d00d3c04_max 
 3 CONT  JRI-Poland: https://jri-poland.org/record?id=15ce547e-c0a7-4ac6-b764-503806546a36
 3 CONT
-3 CONT Transcription (English, certain details only): Groom: Elias Izak Weyssenberg, born and residing in Tarnow, legitimate son of Chaim Weyssenberg, a clerk, and Eiga nee Schilaj of Tarnow; 22 years 11 months, single. Bride: Chaje Blaugrund, born in Tuchow, residing in Tarnow, daughter of the married couple Jozef Samuel Blaugrund and Chana Feiga (maiden name reading uncertain) of Tuchow; 22 years 3.5 months, single. Marriage: 16 October 1910, Tarnow. Officiant: Abraham (surname uncertain), on behalf of the rabbi of Tarnow. Witnesses: Moses Feldbaum, Leib Isler, of Tarnow. Register note: groom's birth entry Tarnow no. 489/87; bride's birth entry Tuchow no. 24/88; certificate of the imperial-royal district office (c.k. Starostwo) in Tarnow dated 3 Oct 1910.
+3 CONT Transcription (English, certain details only): Groom: Elias Izak Weyssenberg, born and residing in Tarnow, legitimate son of Chaim Weyssenberg, a Torah scribe (pisarz Tory), and Eiga nee Schilaj of Tarnow; 22 years 11 months, single. Bride: Chaje Blaugrund, born in Tuchow, residing in Tarnow, daughter of the married couple Jozef Samuel Blaugrund and Chana Feiga (maiden name reading uncertain) of Tuchow; 22 years 3.5 months, single. Marriage: 16 October 1910, Tarnow. Officiant: Abraham (surname uncertain), on behalf of the rabbi of Tarnow. Witnesses: Moses Feldbaum, Leib Isler, of Tarnow. Register note: groom's birth entry Tarnow no. 489/87; bride's birth entry Tuchow no. 24/88; certificate of the imperial-royal district office (c.k. Starostwo) in Tarnow dated 3 Oct 1910.
 2 _DATE 1910
 2 _POSITION 59 59 801 801
 2 _PHOTO_RIN MH:P500202
@@ -38,7 +41,7 @@
 2 TITL Elias Izak Weisenberg - birth record, Tarnow 1887, akt 489
 2 NOTE Source: Birth record (akt urodzenia) no. 489, Tarnow 1887. Archiwum Panstwowe w Krakowie, Oddzial w Tarnowie, ref. 33/276/0/-/8 (Ksiega urodzen 1887-1891), via szukajwarchiwach.gov.pl unit 5832229, scan 80. Scan: https://photos.szukajwarchiwach.gov.pl/2a2a3ace8b27dc567dc3194ba38237b0904f83ee8bf33023fe72fad154e84621_max
 3 CONT
-3 CONT Transcription (English, certain details only): Elias Izak, male, legitimate, born 23 November 1887 in Tarnow, house no. 122; circumcision/naming 30 November 1887, Tarnow. Father: Chaim Weyssenberg, a clerk, of Tarnow; the parents' marriage certificate reference from 1887, no. 113, position 57, is recorded. Mother: Eiga Schilaj of Tarnow, daughter of Wigdor Schilaj and Sara Feiga Schilaj of Tarnow. Witnesses/godparents: Jakob Weltsch and Lowi Bilel of Tarnow. The 1910 marriage record of Elias Izak Weyssenberg (akt 74, ref. 33/276/0/-/43) cites this birth entry as no. 489/87.
+3 CONT Transcription (English, certain details only): Elias Izak, male, legitimate, born 23 November 1887 in Tarnow, house no. 122; circumcision/naming 30 November 1887, Tarnow. Father: Chaim Weyssenberg, a Torah scribe (pisarz Tory), of Tarnow; the parents' marriage certificate reference from 1887, no. 113, position 57, is recorded. Mother: Eiga Schilaj of Tarnow, daughter of Wigdor Schilaj and Sara Feiga Schilaj of Tarnow. Witnesses/godparents: Jakob Weltsch and Lowi Bilel of Tarnow. The 1910 marriage record of Elias Izak Weyssenberg (akt 74, ref. 33/276/0/-/43) cites this birth entry as no. 489/87.
 2 _DATE 1887
 2 _POSITION 57 57 770 770
 2 _PHOTO_RIN MH:P500203

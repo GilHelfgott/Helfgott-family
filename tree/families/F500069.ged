@@ -7,9 +7,7 @@
 1 MARR
 2 DATE 16 OCT 1910
 2 PLAC Tarnów
-2 SOUR Marriage record
-3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
-3 OBJE
-4 FILE photos/I500192.jpg
-5 FORM jpg
-4 TITL Marriage record
+2 NOTE This is the date of the civil registration, before Abraham Sch...r (surname hard to read), deputy rabbi in Tarnów, with Moses Feldbaum and Leib Isler as witnesses. The act says it was entered on the rabbi's report of an earlier marriage, so they had married religiously before; the act does not give that earlier date.
+2 SOUR @S600105@
+3 PAGE Act 74/1910
+3 QUAY 3
