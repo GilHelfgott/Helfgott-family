@@ -985,6 +985,11 @@
 2 TITL 48
 2 _PHOTO_RIN MH:P500066
 2 _TYPE Page of Testimony
+1 OBJE
+2 FORM png
+2 FILE photos/I500052-2.png
+2 TITL Yad Vashem Page of Testimony, item 9419773
+2 _TYPE Testimony record
 0 @I500053@ INDI
 1 _UPD 1 NOV 2026 07:54:44 GMT -0600 
 1 NAME Feiga /Levital/
@@ -1033,6 +1038,11 @@
 2 TITL 178
 2 _PHOTO_RIN MH:P500098
 2 _TYPE Page of Testimony
+1 OBJE
+2 FORM png
+2 FILE photos/I500053-2.png
+2 TITL Yad Vashem Page of Testimony, item 1665150
+2 _TYPE Testimony record
 0 @I500054@ INDI
 1 _UPD 25 FEB 2013 21:40:03 GMT -0600 
 1 NAME Nute Menachem /Helfgott/
@@ -4757,6 +4767,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 9419773, https://collections.yadvashem.org/en/names/9419773
 1 TEXT Moshe Siemiatycki (also Shamitetzki), born 1884 in Drohiczyn (indexed as Drohiczyn Poleski, Polesie), age 58; workshop owner; married to Feiga nee Levitan; lived in Warsaw, address given in Hebrew a
 2 CONC s Stawki 77; during the war in Lwow, wartime address Legionow Street; murdered in the Shoah. Submitted by Yokheved Helfgot Siemiatycka, daughter.
+1 OBJE
+2 FORM png
+2 FILE photos/I500052-2.png
+2 TITL Yad Vashem Page of Testimony, item 9419773
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600052@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4765,4 +4780,9 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1665150, https://collections.yadvashem.org/en/names/1665150
 1 TEXT Feiga Siemiatycka nee Levitan, born 1890 in Drohiczyn to Hilel and Khana, age 50; seamstress; married to Moshe; lived in Warsaw; during the war in Lwow; murdered in the Shoah. Submitted by Yokheved He
 2 CONC lfgot Shemiatitzka, daughter.
+1 OBJE
+2 FORM png
+2 FILE photos/I500053-2.png
+2 TITL Yad Vashem Page of Testimony, item 1665150
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 TRLR
