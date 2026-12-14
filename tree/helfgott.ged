@@ -2100,11 +2100,36 @@
 1 NAME Józef /Fertig/
 2 GIVN Józef
 2 SURN Fertig
+1 BURI
+2 DATE 28 MAR 1941
+2 PLAC Tarnów, Poland
+2 SOUR @S600095@
+3 PAGE Act 139/1941
+1 OCCU Commercial broker (pośrednik handlowy)
+2 DATE 1941
+2 PLAC Tarnów, Poland
+2 SOUR @S600095@
+3 PAGE Act 139/1941
+1 RESI
+2 DATE 1941
+2 ADDR Rybna 2
+3 CITY Tarnów
+2 PLAC Tarnów, Poland
+2 SOUR @S600095@
+3 PAGE Act 139/1941
+1 NOTE His 1941 death act names his parents as Chaim Leib Fertig and Sosche Tepper and gives his birth date as 15 October 1863, the date the tree already has. It calls him a widower, which fits the death o
+2 CONC f his wife Hinda Lea in 1922. The tree gives the place of death as "Jewish hospital, Tanow"; the act says the Jewish hospital in Tarnów.
+1 SOUR @S600095@
+2 PAGE Act 139/1941
+2 QUAY 3
 1 SEX M
 1 BIRT
 2 DATE 15 OCT 1863
 1 DEAT Y
 2 DATE 27 MAR 1941
+2 CAUS Diabetes mellitus
+2 SOUR @S600095@
+3 PAGE Act 139/1941
 2 PLAC Jewish hospital, Tanow
 1 FAMS @F500040@
 1 FAMC @F500062@
@@ -3303,6 +3328,10 @@
 1 SEX M
 1 DEAT Y
 1 FAMS @F500062@
+1 NOTE Named as "Chaim Leib", the father of Józef Fertig, in Józef's 1941 death act in Tarnów.
+1 SOUR @S600095@
+2 PAGE Act 139/1941
+2 QUAY 3
 1 RIN MH:I500178
 1 _UID 6AE74034F01CE6133EB61584E83218E1
 0 @I500179@ INDI
@@ -3313,6 +3342,14 @@
 1 SEX F
 1 DEAT Y
 1 FAMS @F500062@
+1 NAME Sosche /Tepper/
+2 TYPE aka
+2 SOUR @S600095@
+3 PAGE Act 139/1941
+1 NOTE Named as "Sosche Tepper", the mother of Józef Fertig, in Józef's 1941 death act in Tarnów.
+1 SOUR @S600095@
+2 PAGE Act 139/1941
+2 QUAY 3
 1 RIN MH:I500179
 1 _UID 6AE74059CFC18F6CC8E872EE9E6EA6DD
 0 @I500182@ INDI
@@ -4429,4 +4466,13 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600095@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, death act 139/1941 (Józef Fertig)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of deaths 1941, pp. 24-25, entry 139; scan kept in this repo as photos/I500103.jpg (from szukajwarchiwach.gov.pl, unit 396547
+2 CONC 31, scan 26)
+1 TEXT Entry 139, registered in Tarnów on 28 March 1941; death card no. F-16/41, Dr. Lustig. Józef Fertig, commercial broker ("pośrednik handlowy"), son of Chaim Leib and Sosche Tepper, died on 27 March 1
+2 CONC 941 at 19:00 in Tarnów, at the Jewish hospital ("Szpital Żydowski"), and was buried in Tarnów on 28 March 1941. Residence Tarnów, Rybna 2; male; born 15.X.1863 (written in the age column); widowe
+2 CONC r ("wdowiec"); cause of death "Diabetes mel[litus]". Remarks column empty.
 0 TRLR
