@@ -11,9 +11,14 @@
 2 SOUR @S600082@
 3 PAGE Item 493571
 3 NOTE Supports only the murder; the page gives no date or place of death. The date and place above are earlier tree data.
+1 EVEN
+2 TYPE Deportation
+2 DATE SEP 1943
+2 PLAC Tarnów ghetto, Tarnów, Poland
+2 NOTE Her niece's memoir places her with three of her children, Hinda, Sasia and Mendel, in the non-working part of the Tarnów ghetto, which was marched out first at the ghetto's liquidation in September 1943; most of those deported were shot in a nearby forest. This is the last trace of her; the memoir does not say what happened to each person afterwards (p. 59), so it does not by itself confirm the death date above, which is earlier tree data.
 2 SOUR @S600118@
 3 PAGE p. 26-27
-3 NOTE Her niece's memoir places her with three of her children, Hinda, Sasia and Mendel, in the non-working part of the Tarnów ghetto, which was marched out first at the ghetto's liquidation; most of those deported in September 1943 were shot in a nearby forest. This supports the date and place above.
+3 QUAY 2
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
