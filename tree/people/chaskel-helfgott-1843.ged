@@ -7,8 +7,12 @@
 1 DEAT Y
 2 DATE 5 JUL 1905
 2 PLAC ul. Grabówka 63, Tarnów, Poland
+2 NOTE Death act 140/1905 gives the date of death as 4 July 1905 (5 p.m.) and the burial as 5 July 1905. The date here may be the burial date. It is left unchanged for review; the act's own date is in the next death event.
+1 DEAT
+2 DATE 4 JUL 1905
+2 PLAC ul. Grabówka 63, Tarnów, Poland
 2 CAUS General dropsy (opuchlina ogólna)
-2 NOTE Death act 140/1905 gives the date of death as 4 July 1905 (5 p.m.) and the burial as 5 July 1905. The date here may be the burial date. Left unchanged for review.
+2 NOTE Date of death as written in act 140/1905 (5 p.m.). The burial and the registration were on 5 July 1905.
 2 SOUR @S600064@
 3 PAGE Act 140/1905
 1 BURI
