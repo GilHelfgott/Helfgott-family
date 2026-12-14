@@ -11,6 +11,17 @@
 1 FAMC @F500041@
 1 RIN MH:I500170
 1 _UID 69F52ED3D2FF9ECA751371826F7B4D9D
+1 BIRT
+2 DATE 21 OCT 1883
+2 PLAC Pogwizdów 72, Tarnów, Poland
+2 NOTE Date as written in birth act 436/1883 (month column: Październik, October). The tree's 21 September date above is left for review.
+2 SOUR @S600080@
+3 PAGE Act 436/1883
+1 DEAT
+2 DATE 24 OCT 1883
+2 NOTE From the remark in birth act 436/1883: "umarło bez imienia dnia 24/10 1883", with a reference to the death register, entry 214. The separate death entry has not been read. The tree's 24 September date above is left for review.
+2 SOUR @S600080@
+3 PAGE Act 436/1883, remarks
 1 NOTE Birth act 436/1883 gives her birth as 21 October 1883 and her death, without a name, as 24 October 1883; the tree has September for both. The register column reads Październik (October), and the neighbouring entries are October births. The tree's dates are left unchanged for review.
 1 SOUR @S600080@
 2 PAGE Act 436/1883
