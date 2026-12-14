@@ -1010,7 +1010,35 @@
 2 GIVN Eiga
 2 SURN Schilley
 1 SEX F
+1 BURI
+2 DATE 13 OCT 1938
+2 PLAC Tarnów, Poland
+2 NOTE Her gravestone, numbered 1210, is in the photo photos/I500058.jpg. The file doesn't name the cemetery; a burial in Tarnów in 1938 would be in its Jewish cemetery on ul. Szpitalna, but that is not sta
+3 CONC ted in either source.
+2 SOUR @S600093@
+3 PAGE Act 192/1938
+3 QUAY 3
+2 SOUR @S600094@
+3 QUAY 2
 1 DEAT Y
+2 CAUS Volvulus, a twisted bowel (skręt kiszek)
+2 NOTE Her death act (192/1938) confirms the date, 1 a.m., and the address, Brodzińskiego 15. It calls her a widow and gives her birth as 12 June 1861. Her gravestone gives the Hebrew date, the first interm
+3 CONC ediate day of Sukkot 5699 (17 Tishrei), which matches.
+2 SOUR @S600093@
+3 PAGE Act 192/1938
+3 QUAY 3
+2 SOUR @S600094@
+3 QUAY 2
+1 NAME Eiga /Weissenberg/
+2 TYPE married
+2 GIVN Eiga
+2 SURN Weissenberg
+2 SOUR @S600093@
+3 PAGE Act 192/1938
+1 NAME אייגא /ווייסענבערג/
+2 TYPE married
+2 NOTE Hebrew name on her gravestone, "Eiga daughter of Avigdor".
+2 SOUR @S600094@
 2 DATE 12 OCT 1938
 2 PLAC Brodzinskiego 15, Tarnow
 1 BIRT
@@ -4429,4 +4457,18 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600093@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, death act 192/1938 (Eiga Weissenberg)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of deaths 1938, p. 32 (also numbered 64-65), entry 192; scan kept in this repo as photos/I500058-2.jpg
+1 TEXT Entry 192. "Eiga Weissenberg, córka Wigdora i Sary Feigi Landau" (daughter of Wigdor and Sara Feiga Landau); female; born "12.VI.1861"; widow ("wdowa"). Died 12 October 1938 at 1 a.m. in Tarnów, ul
+2 CONC . Brodzińskiego 15; buried 13 October 1938 in Tarnów. Cause of death: "Skręt kiszek" (volvulus, a twisted bowel), on post-mortem card N-54/38 of 12 October 1938, Dr. Edelstein.
+0 @S600094@ SOUR
+1 TITL Gravestone of Eiga Weissenberg (photograph)
+1 PUBL Photograph kept in this repo as photos/I500058.jpg (dated 2012 in the file's data; the cemetery is not named in the file). Stone numbered 1210.
+1 TEXT Hebrew inscription, as read from the photograph: "האשה הזקנה הצנועה / ויראת ה' ומצוות שמרה / אשת חבר ובת טובים / ... החשובה והישרה / מרת א
+2 CONC ייגא בת מו"ה / אביגדור ז"ל נפטרה ... / א' דחוה"מ סוכות תרצ"ט / תנצב"ה" (the elderly, modest woman, who feared God and kept His commandments, wife of a learne
+2 CONC d man and of a good family, ... worthy and upright, Mrs. Eiga daughter of Avigdor of blessed memory, died on the first day of the intermediate days of Sukkot 5699). Lower panel: "אייגא ווייס
+2 CONC ענבערג" (Eiga Weissenberg). The first intermediate day of Sukkot 5699 is 17 Tishrei 5699, which ran from the evening of 11 October to the evening of 12 October 1938.
 0 TRLR
