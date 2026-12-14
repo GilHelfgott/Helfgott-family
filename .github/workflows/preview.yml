@@ -43,7 +43,7 @@ jobs:
           python3 tools/preview.py ids "$BASE" > /tmp/ids.txt
           python3 tools/preview.py documents "$BASE" > /tmp/docs.txt
           # a change to the preview itself shows the start person, so it can be seen working
-          if [ ! -s /tmp/ids.txt ] && git diff --name-only "$BASE" -- tools/preview.py .github/workflows/preview.yml index.html | grep -q .; then
+          if [ ! -s /tmp/ids.txt ] && git diff --name-only "$BASE" -- tools/preview.py tools/gedtree.py .github/workflows/preview.yml index.html | grep -q .; then
             echo 500003 > /tmp/ids.txt
           fi
           echo "People: $(tr '\n' ' ' < /tmp/ids.txt)"; echo "Documents: $(tr '\n' ' ' < /tmp/docs.txt)"
@@ -60,6 +60,9 @@ jobs:
         if: steps.what.outputs.any == 'yes'
         run: |
           if [ -s /tmp/ids.txt ]; then
+            # the viewer reads the full tree, which is not kept in the repository: build it on both sides
+            (cd /tmp/before && python3 tools/gedtree.py build)
+            python3 tools/gedtree.py build
             python3 tools/preview.py shoot /tmp/before "$PWD" /tmp/shots $(cat /tmp/ids.txt)
           fi
       - name: Publish the pictures and the comment
