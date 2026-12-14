@@ -171,6 +171,10 @@ const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d
   return one(d)};
 const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
 const at=x=>(x||'').replace(/@/g,'');
+// one Sources entry per document: when several facts cite the same source (same record, page and copy), it is listed once with all of them
+const grouped=list=>{const m=new Map();for(const s of list){const k=[s.t,s.p,s.f,s.u,s.x,s.n].join('\u0001'),g=m.get(k);
+  if(!g)m.set(k,{...s,es:s.e?[s.e]:[]});else if(s.e&&!g.es.includes(s.e))g.es.push(s.e)}
+  return[...m.values()].map(({es,...g})=>es.length?{...g,e:es.join(', ')}:g)};
 // a file kept in the repo (relative path, a photo or document type), made safe for a link; '' otherwise
 const safe=f=>/\.(jpe?g|png|gif|webp|pdf|docx?)$/i.test(f||'')&&/^[\w\-. /]+$/.test(f)&&!f.includes('..')&&!f.startsWith('/')?f.split('/').map(encodeURIComponent).join('/'):'';
 // source records: title, the copy kept in this repository (1 OBJE / 2 FILE) and where it was published (PUBL, often the original web address)
@@ -205,10 +209,10 @@ for(const n of root.kids){
       .filter(o=>safe(o.f))
       .map(o=>({...o,img:/\.(jpe?g|png|gif|webp)$/i.test(o.f),f:safe(o.f)}));
     if(ph.length)p.ph=ph;
-    const nn=notes(n);if(nn.length)p.no=nn;if(so.length)p.so=so;P[id]=p}
+    const nn=notes(n);if(nn.length)p.no=nn;if(so.length)p.so=grouped(so);P[id]=p}
   else if(n.tag==='FAM'){const id=at(n.xref).replace(/^F/,''),srcs=[];
     const f={h:at(kv(n,'HUSB')).replace(/^I/,''),w:at(kv(n,'WIFE')).replace(/^I/,''),c:n.kids.filter(k=>k.tag==='CHIL').map(k=>at(k.val).replace(/^I/,'')),ev:events(n,srcs)};
-    const so=[...cites(n),...srcs],nn=notes(n);if(nn.length)f.no=nn;if(so.length)f.so=so;F[id]=f}}
+    const so=[...cites(n),...srcs],nn=notes(n);if(nn.length)f.no=nn;if(so.length)f.so=grouped(so);F[id]=f}}
 const want=(homeName||'').toLowerCase().split(/\s+/).filter(Boolean);
 const home=Object.keys(P).find(id=>want.length&&want.every(w=>P[id].n.toLowerCase().includes(w)))||Object.keys(P)[0];
 return{P,F,home,built:'',hidden:0,photos:1};
@@ -345,12 +349,8 @@ function events(list){
     e.n?el('small',{},linkify(e.n)):null,
     e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft):null,
     e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))))}
-// one entry per document: when several facts cite the same source (same record, page and copy), list it once with all of them
-function grouped(list){const m=new Map();for(const s of list){const k=[s.t,s.p,s.f,s.u,s.x,s.n].join('\u0001'),g=m.get(k);
-  if(!g)m.set(k,{...s,es:s.e?[s.e]:[]});else if(s.e&&!g.es.includes(s.e))g.es.push(s.e)}
-  return[...m.values()].map(({es,...g})=>es.length?{...g,e:es.join(', ')}:g)}
 function sources(list){
-  if(!list?.length)return null;list=grouped(list);
+  if(!list?.length)return null;
   return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
     s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.u?el('p',{dir:'auto'},linkify(s.u)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
     s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)))}
