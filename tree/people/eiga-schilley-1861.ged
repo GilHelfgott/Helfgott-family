@@ -33,6 +33,12 @@
 2 SOUR @S600094@
 2 DATE 12 OCT 1938
 2 PLAC Brodzinskiego 15, Tarnow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500058-2.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE 12 JUN 1861
 2 NOTE http://db.yadvashem.org/names/nameDetails.html?itemId=8771614&language=en#!prettyPhoto
@@ -47,6 +53,7 @@
 2 TITL download (1)
 2 _DATE 1 JAN 2012
 2 _PHOTO_RIN MH:P500050
+2 _TYPE Grave
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500058-2.jpg
@@ -67,6 +74,7 @@
 3 CONT Remarks: none.
 2 _DATE 1938
 2 _PHOTO_RIN MH:P500173
+2 _TYPE Death record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500058-3.jpg
@@ -75,3 +83,4 @@
 2 _DATE 1887
 2 _POSITION 57 57 778 778
 2 _PHOTO_RIN MH:P500192
+2 _TYPE Marriage record
