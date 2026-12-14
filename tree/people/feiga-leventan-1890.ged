@@ -1,8 +1,11 @@
 0 @I500053@ INDI
 1 _UPD 1 NOV 2026 07:54:44 GMT -0600 
-1 NAME Feiga /Levital/
+1 NAME Feiga /Leventan/
 2 GIVN Feiga
-2 SURN Levital
+2 SURN Leventan
+2 SOUR @S600129@
+3 PAGE Personal communication, 14 Dec 2026
+2 NOTE The tree used to spell the surname Levital.
 1 NAME Feiga /Levitan/
 2 GIVN Feiga
 2 SURN Levitan
@@ -21,6 +24,9 @@
 1 BIRT
 2 DATE 1890
 2 PLAC Drohiczyn, Poland
+2 SOUR @S600052@
+3 PAGE Item 1665150
+1 NCHI 4
 2 SOUR @S600052@
 3 PAGE Item 1665150
 1 OCCU Seamstress
