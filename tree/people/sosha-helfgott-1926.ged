@@ -5,8 +5,25 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600085@
+3 PAGE Item 8771616
+3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 BIRT
 2 DATE ABT 1926
 1 FAMC @F500016@
 1 RIN MH:I500056
 1 _UID 512C2D04C519888854E146D2262F3A8D
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600085@
+3 PAGE Item 8771616
+1 NOTE Yad Vashem page 8771616, filed by her brother Avigdor Helfgot, records Sosha Helfgott Fertig, daughter of Moshe and Chaja Frimet née Veisenberg, of Tarnów, murdered in the Shoah, age 13. The page gives no date of death. The page records Sosha as female, and Malka Glikstein's memoir calls Chaya's daughter Sasia; the tree has SEX M, which is left unchanged here for Gil to decide. Age 13 fits the tree's ABT 1926 if counted in 1939; at death in 1943 it would point to about 1930, so the tree's year is kept. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943.
+1 SOUR @S600085@
+2 PAGE Item 8771616
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771616
+2 _TYPE Testimony record
