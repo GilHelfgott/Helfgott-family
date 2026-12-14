@@ -7,6 +7,12 @@
 1 BIRT
 2 DATE 9 DEC 1908
 2 PLAC ul. Żydowska 20, Tarnów, Poland
+2 SOUR Birth record
+3 NOTE The register supports the date, but gives the address as Pl. Rybny 7, not ul. Żydowska 20.
+3 OBJE
+4 FILE photos/I500112.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500112
@@ -17,3 +23,4 @@
 2 _FILESIZE 2270625
 2 TITL 1000099322
 2 _PHOTO_RIN MH:P500150
+2 _TYPE Birth record
