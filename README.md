@@ -109,6 +109,7 @@ The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 - Every change to the tree comes as a separate pull request, with a source for every fact added or changed.
 - Every pull request title starts with its kind: `[New fact]`, `[Correction]`, `[Sources]` or `[Technical]`.
 - Every external document a fact rests on is kept in this repository, with its original web address as the reference, because links break.
+- Every pull request shows the documents it rests on in its description, and an automatic comment shows each changed person in the viewer before and after the change.
 - Only Gil merges pull requests. Nobody writes directly to `main`.
 - Commits written by Claude are clearly marked as such.
 - One pull request per family branch, so each is easy to review.
