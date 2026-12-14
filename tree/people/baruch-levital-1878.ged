@@ -3,10 +3,36 @@
 1 NAME Baruch /Levital/
 2 GIVN Baruch
 2 SURN Levital
+2 SOUR @S600113@
+3 PAGE Page of Testimony
 1 SEX M
 1 BIRT
 2 DATE 1878
+2 PLAC Drohiczyn, Poland
+2 SOUR @S600113@
+3 PAGE Page of Testimony
 1 DEAT Y
+2 SOUR @S600113@
+3 PAGE Page of Testimony
+2 NOTE His Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. He lived in Drohiczyn until the deportation.
+1 OCCU Eulogist
+2 NOTE Written מספדן
+2 PLAC Drohiczyn, Poland
+2 SOUR @S600113@
+3 PAGE Page of Testimony
+1 FACT Hasid (חסיד)
+2 TYPE Religious movement
+2 SOUR @S600113@
+3 PAGE Page of Testimony
+1 RESI
+2 PLAC Drohiczyn, Poland
+2 NOTE Permanent residence and residence before deportation
+2 SOUR @S600113@
+3 PAGE Page of Testimony
+1 NCHI 3
+2 SOUR @S600113@
+3 PAGE Page of Testimony
+2 NOTE The tree has two of the three children, Lea and Feiga.
 1 FAMS @F500050@
 1 FAMC @F500047@
 1 RIN MH:I500131

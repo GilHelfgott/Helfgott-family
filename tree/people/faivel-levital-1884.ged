@@ -3,10 +3,35 @@
 1 NAME Faivel /Levital/
 2 GIVN Faivel
 2 SURN Levital
+2 SOUR @S600114@
+3 PAGE Page of Testimony
 1 SEX M
 1 BIRT
 2 DATE 1884
+2 SOUR @S600114@
+3 PAGE Page of Testimony
+2 NOTE His Page of Testimony writes the place of birth as "Warsaw, Grzybowska", the same street as his home. That may be his later address written in the wrong field, since his brothers Baruch and Shalom and his sister Feiga were born in Drohiczyn. The birth place is left blank here until another source settles it.
 1 DEAT Y
+2 SOUR @S600114@
+3 PAGE Page of Testimony
+2 NOTE His Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank.
+1 OCCU Carpenter
+2 NOTE Written נגר
+2 SOUR @S600114@
+3 PAGE Page of Testimony
+1 FACT Hasid (חסיד)
+2 TYPE Religious movement
+2 SOUR @S600114@
+3 PAGE Page of Testimony
+1 RESI
+2 ADDR Grzybowska 12
+2 PLAC Warsaw, Poland
+2 NOTE Permanent residence, written גרזיבסקי 12
+2 SOUR @S600114@
+3 PAGE Page of Testimony
+1 NCHI 3
+2 SOUR @S600114@
+3 PAGE Page of Testimony
 1 FAMS @F500048@
 1 FAMC @F500047@
 1 RIN MH:I500132
