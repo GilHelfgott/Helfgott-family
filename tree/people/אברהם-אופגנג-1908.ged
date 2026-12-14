@@ -1,0 +1,32 @@
+0 @I600041@ INDI
+1 NAME אברהם /אופגנג/
+2 GIVN אברהם
+2 SURN אופגנג
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 SEX M
+1 BIRT
+2 DATE 1908
+2 PLAC Warsaw, Poland
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600041@
+3 PAGE Item 579052
+1 NOTE Married to Shifra (per Yad Vashem page 579052).
+1 FAMC @F500021@
+1 FAMS @F600041@
+1 SOUR @S600041@
+2 PAGE Item 579052
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600041.png
+2 TITL Yad Vashem Page of Testimony, item 579052
+2 _TYPE Testimony record

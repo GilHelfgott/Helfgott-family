@@ -4,16 +4,56 @@
 2 GIVN Chaskel
 2 SURN Helfgott
 1 SEX M
+1 OCCU Synagogue servant (sługa bóżniczny)
+2 DATE 1893
+2 PLAC Tarnów, Poland
+2 SOUR @S600070@
+3 PAGE Act 9/1893, mother's column
 1 DEAT Y
 2 DATE 5 JUL 1905
 2 PLAC ul. Grabówka 63, Tarnów, Poland
+2 CAUS General dropsy (opuchlina ogólna)
+2 NOTE Death act 140/1905 gives the date of death as 4 July 1905, at 5 p.m., and the burial and registration as 5 July 1905. The tree's 5 July may be the burial date. It is left unchanged for review; the act's 4 July is kept here in this note.
+2 SOUR @S600064@
+3 PAGE Act 140/1905
+3 NOTE Supports the death, the address and the cause; the act's date of death is 4 July 1905, not 5 July.
+1 BURI
+2 DATE 5 JUL 1905
+2 PLAC Tarnów, Poland
+2 SOUR @S600064@
+3 PAGE Act 140/1905
+1 OCCU Synagogue servant (sługa bóżniczy)
+2 DATE 1905
+2 PLAC Tarnów, Poland
+2 SOUR @S600064@
+3 PAGE Act 140/1905
 1 BIRT
 2 DATE ABT 1843
 2 PLAC Stobnica, Poland
+1 NOTE Death act 140/1905 (Tarnów) names him as son of Ksiel and Chawa Helfgott "z Stobnicy (Król. Polskie)", i.e. of Stobnica in the Kingdom of Poland (Russian Poland), and marks him "Obcy" (not a local subject) and a widower at 62. "Stobnica" is most likely Stopnica, the Jewish town in the Busko district of Kielce gubernia, about 20 km from Chmielnik, which the tree gives as his wife Gitel's birthplace. This is a reading, not a proven fact; the birthplace above is left as it was.
+1 SOUR @S600064@
+2 PAGE Act 140/1905
+2 QUAY 3
 1 FAMS @F500041@
 1 FAMC @F500044@
+1 OCCU Poultry dealer (handlarz drobiu)
+2 DATE 1896
+2 PLAC Tarnów, Poland
+2 SOUR @S600067@
+3 PAGE Act 391/1896, mother's column
+1 SOUR @S600067@
+2 PAGE Act 391/1896, mother's column
+2 QUAY 3
 1 RIN MH:I500114
 1 _UID 66D18C9E97B615C9B81344F35749CF65
+1 OCCU Synagogue attendant (obsługacz bóżnicy)
+2 DATE FROM 1898 TO 1900
+2 PLAC Tarnów, Poland
+2 NOTE Chaskel and his wife are called "obsługacze" (attendants) in their grandson's 1898 birth act and "obsługacze bóżnicy" (synagogue attendants) in the 1900 act. The 1898 act gives her name as Chana; every other record calls her Gitel or Gitla.
+2 SOUR @S600068@
+3 PAGE Act 403/1898, mother's column
+2 SOUR @S600069@
+3 PAGE Act 241/1900, mother's column
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500114.jpg

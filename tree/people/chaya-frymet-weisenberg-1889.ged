@@ -8,6 +8,9 @@
 2 DATE ABT SEP 1943
 2 PLAC Tarnow, Poland
 2 CAUS Murdered by the Nazis
+2 SOUR @S600082@
+3 PAGE Item 493571
+3 NOTE Supports only the murder; the page gives no date or place of death. The date and place above are earlier tree data.
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
@@ -30,6 +33,16 @@
 2 QUAY 3
 1 RIN MH:I500051
 1 _UID 512BC7349B62CA6AFDD80BD34CF1A300
+1 NAME Chaja Frimet /Helfgott Fertig/
+2 GIVN Chaja Frimet
+2 SURN Helfgott Fertig
+2 TYPE married
+2 SOUR @S600082@
+3 PAGE Item 493571
+1 NOTE Yad Vashem page 493571, filed by her son Avigdor Helfgot, records Chaja Frimet Helfgott Fertig née Veisenberg, born 1889 in Poland to Khaim and Eige, married to Moshe, of Tarnów, murdered in the Shoah. The page gives no date or place of death. Its parents' names match her parents in the tree, Chaim Weisenberg and Eiga Schilley. Avigdor also filed pages for three of her children: Hinde Lea (8771614), Nute Menakhem (8771615) and Sosha (8771616).
+1 SOUR @S600082@
+2 PAGE Item 493571
+2 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051.jpg
@@ -71,3 +84,8 @@
 3 CONT "It was only after the war, I heard that most of the people deported from the Tarnow ghetto in September 1943 were driven to a nearby forest and shot – men, women and children. I did not have the courage or means to search and find out exactly what happened to my family there."
 2 _PHOTO_RIN MH:P500125
 2 _TYPE Book excerpt
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 493571
+2 _TYPE Testimony record

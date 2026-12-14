@@ -5,8 +5,23 @@
 2 SURN Helfgott
 2 _MARNM Peres
 1 SEX F
+1 NAME Adela /Helfgott/
+2 GIVN Adela
+2 TYPE aka
+2 NOTE The name on her 1948 JDC emigration card.
+2 SOUR @S600087@
+3 PAGE File AUS 96, card 31157_176235-01070
 1 BIRT
 2 DATE 21 JUL 1944
+2 PLAC Gorky (now Nizhny Novgorod), USSR
+2 SOUR @S600087@
+3 PAGE File AUS 96, card 31157_176235-01070
+1 RESI
+2 DATE 1948
+2 PLAC Linz-Ebelsberg, Austria
+2 NOTE With her parents, at Linz Ebelsberg Bl.1/312: the address on the JDC card, recorded when the file was opened on 17 November 1948. The card does not say how long they lived there.
+2 SOUR @S600087@
+3 PAGE File AUS 96, card 31157_176235-01070
 1 FAMS @F500006@
 1 FAMC @F500002@
 1 RIN MH:I500018

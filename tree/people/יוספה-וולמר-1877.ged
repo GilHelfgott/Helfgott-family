@@ -1,0 +1,61 @@
+0 @I500069@ INDI
+1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
+1 NAME יוספה /וולמר/
+2 GIVN יוספה
+2 SURN וולמר
+2 _MARNM אופגנג
+1 NAME Yosefa (Josefa) /Volman/
+2 GIVN Yosefa (Josefa)
+2 SURN Volman
+2 TYPE aka
+2 SOUR @S600053@
+3 PAGE Item 579054
+2 SOUR @S600055@
+3 PAGE Item 1266492
+1 SEX F
+1 BIRT
+2 DATE 1877
+2 PLAC Warsaw, Poland
+2 SOUR @S600053@
+3 PAGE Item 579054
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600053@
+3 PAGE Item 579054
+1 OCCU Housewife
+2 SOUR @S600053@
+3 PAGE Item 579054
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600053@
+3 PAGE Item 579054
+1 FAMC @F600046@
+1 FAMS @F500021@
+1 SOUR @S500001@
+2 PAGE יוספה אופגנג (לבית וולמר)
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 NOTE <p style="text-align: right;" dir="rtl"><br />בת 60 במותה</p>
+1 RIN MH:I500069
+1 _UID 6332DED5DD2934D8F3918B784EB5F5B8
+1 NOTE Two Yad Vashem pages name her parents as Meir and Rakhel (Rachel) and her maiden name as Volman (the tree has וולמר). Her son-in-law Meir Yekhiel Perlman (page 579054) gives birth 1877 in Warsaw; her daughter Chana Rutenberg (page 1266492) gives age 58 and no birth year. The older note "בת 60 במותה" (age 60 at death) is kept. Neither age fits a 1877 birth with death in the Holocaust (she would have been about 63-65), so at least one figure is off.
+1 SOUR @S600053@
+2 PAGE Item 579054
+2 QUAY 2
+1 SOUR @S600055@
+2 PAGE Item 1266492
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500069.png
+2 TITL Yad Vashem Page of Testimony, item 579054
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I500069-2.png
+2 TITL Yad Vashem Page of Testimony, item 1266492
+2 _TYPE Testimony record

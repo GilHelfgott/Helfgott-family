@@ -3,6 +3,12 @@
 1 NAME דוב /אופגנג/
 2 GIVN דוב
 2 SURN אופגנג
+1 NAME Berak Dov /Ofgang/
+2 GIVN Berak Dov
+2 SURN Ofgang
+2 TYPE aka
+2 SOUR @S600054@
+3 PAGE Item 606978
 1 SEX M
 1 BIRT
 2 DATE 1875
@@ -29,3 +35,12 @@
 1 SOUR @S600011@
 2 PAGE Item 1266484
 2 QUAY 2
+1 NOTE His daughter Chana Rutenberg's Yad Vashem page 606978 names him "Berak Dov Ofgang" (Berek is a Yiddish form of Dov/Ber), son of Zalman and Lea, husband of Yosefa née Volman, of Warsaw, and gives his age at death as 60. So there are now three figures: born 1875 (page 1266484), age 60 (page 606978) and the older note's age 56. If he died in 1942, age 60 points to a birth around 1882.
+1 SOUR @S600054@
+2 PAGE Item 606978
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500068.png
+2 TITL Yad Vashem Page of Testimony, item 606978
+2 _TYPE Testimony record
