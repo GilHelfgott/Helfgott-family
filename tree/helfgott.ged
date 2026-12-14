@@ -2376,6 +2376,20 @@
 1 BIRT
 2 DATE ABT 1848
 2 PLAC Stobnica/Chmielnik, Poland
+2 SOUR @S600065@
+3 PAGE Act 81/1902
+3 NOTE Age 54 at death in April 1902.
+1 BURI
+2 DATE 23 APR 1902
+2 PLAC Tarnów, Poland
+2 SOUR @S600065@
+3 PAGE Act 81/1902
+1 NOTE Death act 81/1902 (Tarnów) names her as wife of Chaskel Helfgott and daughter of Moses Wolf and Rachel Pinczowski "z Stobnicy (Król. Polskie)", of Stobnica in the Kingdom of Poland, the same place h
+2 CONC er husband's 1905 death act gives for his parents. She died of pulmonary tuberculosis ("gruźlica płuc"). "Stobnica" is most likely Stopnica in the Busko district of Kielce gubernia; the birthplace a
+2 CONC bove is left as it was.
+1 SOUR @S600065@
+2 PAGE Act 81/1902
+2 QUAY 3
 1 FAMS @F500041@
 1 FAMC @F500042@
 1 RIN MH:I500115
@@ -4429,4 +4443,12 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600065@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, death act 81/1902 (Gitel Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of deaths 1902, pp. 28-29; scan kept in this repo as photos/I500115.jpg
+1 TEXT Entry 81: Gitel Helfgott, wife of Chaskel Helfgott ("żona Chaskla Helfgotta"), daughter of Moses Wolf and Racheli Pinczowski of Stobnica, Kingdom of Poland ("córka Mosesa Wolfa i Racheli Pinczowskic
+2 CONC h z Stobnicy, Król. Polskie"), died on 21 April 1902 at 12 o'clock at Tarnów, suburb of Pogwizdów no. 43, and was buried in Tarnów on 23 April 1902. Residence Tarnów, Pogwizdów 43; female; age 5
+2 CONC 4; married ("zamężna"); cause of death pulmonary tuberculosis ("gruźlica płuc"). Death card no. 279 dated 21 April 1902, Dr. Metzger.
 0 TRLR
