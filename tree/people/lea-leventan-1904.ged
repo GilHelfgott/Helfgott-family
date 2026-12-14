@@ -3,13 +3,39 @@
 1 NAME Lea /Leventan/
 2 GIVN Lea
 2 SURN Leventan
+2 SOUR @S600125@
+3 PAGE Page of Testimony
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
 2 NOTE The tree used to spell the surname Levital.
+1 NAME Lea /Levitan/
+2 GIVN Lea
+2 SURN Levitan
+2 TYPE aka
+2 NOTE The spelling on her Page of Testimony, written לויטן.
+2 SOUR @S600125@
+3 PAGE Page of Testimony
 1 SEX F
 1 BIRT
 2 DATE 1904
+2 PLAC Drohiczyn, Poland
+2 SOUR @S600125@
+3 PAGE Page of Testimony
 1 DEAT Y
+2 SOUR @S600125@
+3 PAGE Page of Testimony
+2 SOUR @S600127@
+3 PAGE Necrology index, under Lamed: "Levetan, Leah"
+2 NOTE Her Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. The Drohiczyn memorial book's necrology lists a Leah Levetan, probably her, together with Baruch, Esther-Peshe, Feiga and Yosef of the same surname.
+1 OCCU Hairdresser
+2 NOTE Written מספרנית
+2 SOUR @S600125@
+3 PAGE Page of Testimony
+1 RESI
+2 PLAC Drohiczyn, Poland
+2 NOTE Permanent residence
+2 SOUR @S600125@
+3 PAGE Page of Testimony
 1 FAMC @F500050@
 1 RIN MH:I500143
 1 _UID 66D4A81626D7700342769FB1F2276ECC

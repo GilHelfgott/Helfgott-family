@@ -3,12 +3,43 @@
 1 NAME Feiga /Leventan/
 2 GIVN Feiga
 2 SURN Leventan
+2 SOUR @S600126@
+3 PAGE Page of Testimony, maiden name
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
 2 NOTE The tree used to spell the surname Levital.
+1 NAME Feiga /Levitan/
+2 GIVN Feiga
+2 SURN Levitan
+2 TYPE aka
+2 NOTE The spelling on her Page of Testimony, written לויטן.
+2 SOUR @S600126@
+3 PAGE Page of Testimony
 1 SEX F
 1 BIRT
 2 DATE 1900
+2 PLAC Drohiczyn, Poland
+2 SOUR @S600126@
+3 PAGE Page of Testimony
+1 DEAT Y
+2 SOUR @S600126@
+3 PAGE Page of Testimony
+2 SOUR @S600127@
+3 PAGE Necrology index, under Lamed: "Leventan, Feiga"
+2 NOTE Her Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. The Drohiczyn memorial book's necrology lists a Feiga Leventan beside Baruch and Esther-Peshe; it is probably her, though her uncle Faivel's wife was also called Feiga.
+1 OCCU Hairdresser (probably)
+2 NOTE Written with what looks like מספרות
+2 SOUR @S600126@
+3 PAGE Page of Testimony
+1 RESI
+2 PLAC Drohiczyn, Poland
+2 NOTE Permanent residence
+2 SOUR @S600126@
+3 PAGE Page of Testimony
+1 NCHI 2
+2 SOUR @S600126@
+3 PAGE Page of Testimony
+2 NOTE The children's names are not given, and they are not in the tree.
 1 FAMS @F500065@
 1 FAMC @F500050@
 1 RIN MH:I500146
