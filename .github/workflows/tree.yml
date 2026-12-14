@@ -25,10 +25,18 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check the tree files
-        # fails on broken or one-sided links, misnamed person files, linked files missing from the
-        # repository, external sources cited without a copy in the repository and a stale tree/helfgott.ged;
-        # warns on impossible dates, likely duplicates and new facts without a source
+        # fails on broken or one-sided links, misnamed person files, a stale tree/helfgott.ged,
+        # linked files missing from the repository, external sources cited without a copy in the
+        # repository, and files that are not valid GEDCOM 5.5.1 (encoding, line grammar, levels, tags, HEAD and
+        # TRLR, pointers); warns on impossible dates, likely duplicates, dates not in GEDCOM date
+        # format and new facts without a source
         run: python3 tools/gedtree.py check --base "origin/${{ github.base_ref }}"
+      - name: Read the tree with a second GEDCOM parser
+        # an independent parser (python-gedcom, strict mode) must read tree/helfgott.ged without
+        # errors and find the same number of people, families and sources
+        run: |
+          python3 -m pip install --quiet python-gedcom==1.0.0
+          python3 tools/parse_check.py
       - name: Check the pull request title
         # every title starts with its kind (CONTRIBUTING.md): [New fact], [Correction], [Sources] or [Technical]
         if: ${{ !cancelled() }}
