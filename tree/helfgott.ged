@@ -779,13 +779,39 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
+2 CAUS Diabetes and pulmonary tuberculosis (cukrzyca, gruźlica płuc)
+2 SOUR @S600071@
+3 PAGE Act 103/1936
+3 NOTE Died at 21:00; registered 10 June 1936.
 2 DATE 9 JUN 1936
 2 PLAC ul. Rybna 2, Tarnów, Poland
 1 BIRT
+2 SOUR @S600070@
+3 PAGE Act 9/1893
 2 DATE 7 JAN 1893
 2 PLAC ul. Zawale 181, Tarnów, Poland
 1 FAMS @F500016@
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 14 JAN 1893
+2 PLAC Zawale 181, Tarnów, Poland
+2 SOUR @S600070@
+3 PAGE Act 9/1893
+1 BURI
+2 DATE 11 JUN 1936
+2 PLAC Tarnów, Poland
+2 SOUR @S600071@
+3 PAGE Act 103/1936
+1 NOTE His 1893 birth act registers him as the illegitimate son of Hinda Lea Helfgott, daughter of Chaskel Helfgott, synagogue servant, and Gitla. In the remarks Józef Fertig, an eating-house keeper ("trakt
+2 CONC yernik") in Tarnów, acknowledges before witnesses that he is the father, and signs. His 1936 death act gives the death as 9 June 1936 at 9 in the evening, at pl. Rybna 2, the same address his fathe
+2 CONC r Józef still gave in 1941, and names only his mother. The newspaper notice among his photos dates the death to Wednesday, 10 June 1936; the act's date is kept.
+1 SOUR @S600070@
+2 PAGE Act 9/1893
+2 QUAY 3
+1 SOUR @S600071@
+2 PAGE Act 103/1936
+2 QUAY 3
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: לפי הארכיון, באקט הנישואין שלו מ-1923 (
 2 CONC מס' 81) הוא רשום כילד שנולד מחוץ לנישואין אזרחיים. כמו כן נמסר שהניירת הנלווית לפנקסי המועד המטריקלי היהודי בטר
 2 CONC נוב לא שרדה (הושמדה במלחמה).</p>
@@ -2113,6 +2139,12 @@
 2 CONC ימים בארכיון.</p>
 1 RIN MH:I500103
 1 _UID 66CDFE793035565916B77271F49C685C
+1 OCCU Eating-house keeper (traktyernik)
+2 DATE 1893
+2 PLAC Tarnów, Poland
+2 NOTE From his acknowledgement of paternity, signed, in his son Mojżesz's 1893 birth act. Hand-written; "traktyernik" is my reading.
+2 SOUR @S600070@
+3 PAGE Act 9/1893, remarks
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500103.jpg
@@ -2348,6 +2380,11 @@
 2 GIVN Chaskel
 2 SURN Helfgott
 1 SEX M
+1 OCCU Synagogue servant (sługa bóżniczny)
+2 DATE 1893
+2 PLAC Tarnów, Poland
+2 SOUR @S600070@
+3 PAGE Act 9/1893, mother's column
 1 DEAT Y
 2 DATE 5 JUL 1905
 2 PLAC ul. Grabówka 63, Tarnów, Poland
@@ -4429,4 +4466,22 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600070@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 9/1893 (Mojżesz Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1893, pp. 232-233, entry 9; scan kept in this repo as photos/I500050-3.jpg
+1 TEXT Entry 9: Mojżesz, male, born on 7 January 1893 at Tarnów, suburb Zawale, house 181, circumcised and named there on 14 January 1893; illegitimate ("nieślubne"). Father's column empty. Mother: "Hind
+2 CONC a Lea Helfgott w Tarnowie, córka Chaskla Helfgotta, sługi bóżnicznego, i Gitli Helfgott w Tarnowie" (daughter of Chaskel Helfgott, synagogue servant, and Gitla Helfgott, of Tarnów). Sandek and wi
+2 CONC tnesses: Moses Neugosser, synagogue servant; Löwi Bild, clerk of the Jewish community; Meyer Arzt, synagogue cantor ("kantor bóżniczny"), all of Tarnów. Mohel: Pinkas Goldwasser, oil merchant. Mid
+2 CONC wife: Reizel Korn of Tarnów, signed for by Löwi Bild. Remarks: "Józef Fertig traktyernik w Tarnowie przyznaje się do ojcowstwa tego dziecka wobec świadków pod rub. 8" (Józef Fertig, eating-hous
+2 CONC e keeper in Tarnów, acknowledges paternity of this child before the witnesses in column 8), signed "Józef Fertig", "podpisujący Löwi Bild". Pencil: "zmarł dnia 9/VI 936, vide ks. zm. 103/36" (die
+2 CONC d 9 June 1936, see death register 103/1936); certificate notes 1909 to 1922.
+0 @S600071@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, death act 103/1936 (Mojżesz Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of deaths 1936, p. 18, entry 103; scan kept in this repo as photos/I500050-4.jpg
+1 TEXT Entry 103, registered in Tarnów on 10 June 1936; death card no. 428/36, Dr. Weiss. Mojżesz Helfgott, son of Hinda Lea Helfgott ("syn Hindy Lei Helfgott"), died on 9 June 1936 at 21:00 in Tarnów, pl
+2 CONC . Rybna 2, and was buried in Tarnów on 11 June 1936. Residence Tarnów; male; born 1893; married ("żonaty"); cause of death "Cukrzyca, gruźlica płuc" (diabetes, pulmonary tuberculosis).
 0 TRLR
