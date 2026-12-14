@@ -3394,9 +3394,10 @@
 1 SEX F
 1 BIRT
 2 DATE 1895
+2 PLAC Tarnow, Poland
 2 SOUR @S600057@
 3 PAGE Item 10106818
-2 PLAC Tarnow, Poland
+3 NOTE Supports the birth year 1895 only. The page gives no birthplace; Tarnow was already in the tree before this source was added.
 1 DEAT Y
 2 DATE 1943
 2 PLAC Tarnów, Poland
