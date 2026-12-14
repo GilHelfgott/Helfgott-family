@@ -21,6 +21,14 @@ Every title starts with one of these labels, so it is clear at a glance what kin
 
 When one pull request does two kinds of thing, use the label of the main one, and say in the description what else it does. The automatic check fails when a title doesn't start with one of these labels.
 
+### Pull request descriptions
+
+Gil should be able to review a change without opening any files:
+
+- **Show the document.** Put each document the change rests on in the description as a picture, from its copy in this repository at the pull request's latest commit: `![Death act 140/1905](https://raw.githubusercontent.com/GilHelfgott/Helfgott-family/<commit>/photos/I500114.jpg)`. A PDF gets a link instead. This holds also when the document was already in the repository and the change only links it.
+- **Say what changes in the tree**, person by person: what is added, what is corrected, and from which document.
+- **Check the preview.** On every pull request an automatic comment, "How this looks in the tree", shows each changed person in the viewer before (`main`) and after (with the change), with their details open, and every document the change links. It updates on every push. Look at it before asking for review: if the "after" picture doesn't show the change as intended, fix the change. Changes to the viewer itself (`index.html`) also need before and after pictures in the description, since the comment shows only one person.
+
 ## Sources: keep a copy of every document
 
 Links break and archives take pages down, so every external source used in the tree is kept **in this repository**, not only as a link.
@@ -73,6 +81,6 @@ The automatic check enforces this: a linked `FILE` must be a file in this reposi
 
 ## Editing the tree
 
-How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, then run `python3 tools/gedtree.py build` and commit the rebuilt `tree/helfgott.ged` in the same pull request.
+How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, and commit only those files. Don't commit `tree/helfgott.ged`: the whole tree is built automatically after a merge, so pull requests never conflict over it, and the check fails if a pull request includes it.
 
 Every fact added or changed needs a source. When the tree and a document disagree, say so in a note on the fact, and change the fact only in a `[Correction]` pull request.

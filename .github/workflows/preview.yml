@@ -1,0 +1,105 @@
+name: Tree preview
+
+# On every pull request: picture each person the pull request changes, in the viewer, before (main)
+# and after (main with the pull request merged in), and show the documents it links. The pictures
+# are stored on the `pr-previews` branch and shown in one comment on the pull request, which is
+# updated on every push. This is for review only: it is not a required check and never changes main.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    # only pull requests from this repository: a fork's pull request gets no token that can comment
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write        # push the pictures to the pr-previews branch
+      pull-requests: write   # post or update the comment
+    env:
+      PR: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+      BASE: origin/${{ github.base_ref }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Find the people and documents this pull request changes
+        id: what
+        run: |
+          python3 tools/preview.py ids "$BASE" > /tmp/ids.txt
+          python3 tools/preview.py documents "$BASE" > /tmp/docs.txt
+          # a change to the preview itself shows the start person, so it can be seen working
+          if [ ! -s /tmp/ids.txt ] && git diff --name-only "$BASE" -- tools/preview.py tools/gedtree.py .github/workflows/preview.yml index.html | grep -q .; then
+            echo 500003 > /tmp/ids.txt
+          fi
+          echo "People: $(tr '\n' ' ' < /tmp/ids.txt)"; echo "Documents: $(tr '\n' ' ' < /tmp/docs.txt)"
+          if [ -s /tmp/ids.txt ] || [ -s /tmp/docs.txt ]; then echo "any=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Check out main for the "before" pictures
+        if: steps.what.outputs.any == 'yes'
+        run: git worktree add --detach /tmp/before "$BASE"
+      - name: Install a headless browser
+        if: steps.what.outputs.any == 'yes'
+        run: |
+          python3 -m pip install --quiet playwright==1.49.1
+          python3 -m playwright install --with-deps chromium
+      - name: Take the pictures
+        if: steps.what.outputs.any == 'yes'
+        run: |
+          if [ -s /tmp/ids.txt ]; then
+            # the viewer reads the full tree, which is not kept in the repository: build it on both sides
+            (cd /tmp/before && python3 tools/gedtree.py build)
+            python3 tools/gedtree.py build
+            python3 tools/preview.py shoot /tmp/before "$PWD" /tmp/shots $(cat /tmp/ids.txt)
+          fi
+      - name: Publish the pictures and the comment
+        if: steps.what.outputs.any == 'yes'
+        run: |
+          set -e
+          DIR="pr-$PR/${SHA:0:7}"
+          if [ -d /tmp/shots ] && ls /tmp/shots/*.jpg >/dev/null 2>&1; then
+            git clone --quiet --no-checkout "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/pub
+            cd /tmp/pub
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            if git ls-remote --exit-code origin refs/heads/pr-previews >/dev/null; then
+              git checkout --quiet -B pr-previews origin/pr-previews
+            else
+              git checkout --quiet --orphan pr-previews
+              git rm -rf --quiet . || true
+              printf '# Tree previews\n\nPictures for the preview comments on pull requests, written by .github/workflows/preview.yml. Not part of the tree.\n' > README.md
+              git add README.md
+            fi
+            mkdir -p "$DIR" && cp /tmp/shots/*.jpg "$DIR/"
+            git add "$DIR"
+            git commit --quiet -m "Preview pictures for #$PR at ${SHA:0:7}"
+            for i in 1 2 3 4 5; do
+              git push --quiet origin pr-previews && break
+              sleep $((i * 3)); git pull --quiet --rebase origin pr-previews
+            done
+            cd "$GITHUB_WORKSPACE"
+          fi
+          python3 tools/preview.py comment /tmp/shots \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/pr-previews/${DIR}" \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${SHA}" \
+            $(cat /tmp/docs.txt) > /tmp/comment.md
+          ID=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments?per_page=100" \
+                 --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- tree-preview -->")))][0].id // empty')
+          if [ -n "$ID" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/comments/${ID}" -F body=@/tmp/comment.md >/dev/null
+          else
+            gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" -F body=@/tmp/comment.md >/dev/null
+          fi
