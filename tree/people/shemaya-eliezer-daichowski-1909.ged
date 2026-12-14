@@ -1,0 +1,29 @@
+0 @I600058@ INDI
+1 NAME Shemaya Eliezer /Daichowski/
+2 NPFX Rabbi
+2 GIVN Shemaya Eliezer
+2 SURN Daichowski
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 SEX M
+1 BIRT
+2 DATE 16 DEC 1909
+2 NOTE The book gives the Hebrew date, 4 Tevet 5670, which is 16 December 1909. It gives no place.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 IMMI
+2 DATE 30 NOV 1932
+2 PLAC Israel
+2 NOTE The book gives 1 Kislev 5693 (30.11.1932).
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 EDUC Hebron yeshiva
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 NOTE The book says he married Sarah-Gitel and had five children. They are not added here.
+1 FAMC @F500054@
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt
