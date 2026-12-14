@@ -8,6 +8,8 @@ name: Family tree
 # check on main: a pull request where it never ran could not be merged.
 on:
   pull_request:
+    # edited: run again when the title changes, so a fixed title clears the title check
+    types: [opened, synchronize, reopened, edited]
 
 permissions:
   contents: read
@@ -23,8 +25,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check the tree files
-        # fails on broken or one-sided links, misnamed person files, a stale tree/helfgott.ged and
-        # files that are not valid GEDCOM 5.5.1 (encoding, line grammar, levels, tags, HEAD and
+        # fails on broken or one-sided links, misnamed person files, a stale tree/helfgott.ged,
+        # linked files missing from the repository, external sources cited without a copy in the
+        # repository, and files that are not valid GEDCOM 5.5.1 (encoding, line grammar, levels, tags, HEAD and
         # TRLR, pointers); warns on impossible dates, likely duplicates, dates not in GEDCOM date
         # format and new facts without a source
         run: python3 tools/gedtree.py check --base "origin/${{ github.base_ref }}"
@@ -34,3 +37,15 @@ jobs:
         run: |
           python3 -m pip install --quiet python-gedcom==1.0.0
           python3 tools/parse_check.py
+      - name: Check the pull request title
+        # every title starts with its kind (CONTRIBUTING.md): [New fact], [Correction], [Sources] or [Technical]
+        if: ${{ !cancelled() }}
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if printf '%s' "$TITLE" | grep -Eq '^\[(New fact|Correction|Sources|Technical)\] '; then
+            echo "Title OK: $TITLE"
+          else
+            echo "::error::The title should start with [New fact], [Correction], [Sources] or [Technical] and a space (see CONTRIBUTING.md): $TITLE"
+            exit 1
+          fi
