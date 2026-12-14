@@ -507,7 +507,7 @@ TEMP TEXT TIME TITL TRLR TYPE VERS WIFE WILL WWW
 """.split())
 STRICT_LINE = re.compile(r'(0|[1-9][0-9]?) (?:(@[A-Za-z0-9_][^@]*@) )?([A-Za-z0-9_]+)(?: (.*))?')
 POINTER = re.compile(r'@[A-Za-z0-9_][^@#]*@')
-MAX_LINE = 255  # bytes, GEDCOM 5.5.1
+MAX_LINE = 255  # GEDCOM 5.5.1: characters, counting the line terminator
 
 _MONTHS = 'JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC'
 _HEB = 'TSH|CSH|KSL|TVT|SHV|ADR|ADS|NSN|IYR|SVN|TMZ|AAV|ELL'
@@ -525,8 +525,10 @@ def gedcom_problems(data, name, full=False):
     Errors: not UTF-8, a line that breaks the line grammar (level, optional @id@, tag, value),
     a level that jumps by more than one, an @id@ below level 0, a tag that is neither standard
     nor custom (_TAG), CONC or CONT at level 0. With full=True (the whole tree) also: HEAD first
-    and TRLR last, each once, lines over 255 bytes, and pointers to records that don't exist.
-    Warnings: dates that are not in GEDCOM date format, SEX other than M, F or U."""
+    and TRLR last, each once, lines over 255 characters with their terminator, and pointers to
+    records that don't exist.
+    Warnings: dates that are not in GEDCOM date format, SEX other than M, F or U, and (whole tree)
+    lines over 255 bytes with their terminator, which programs that count bytes may cut."""
     errors, warnings = [], []
     if data.startswith(BOM):
         data = data[3:]
@@ -539,10 +541,14 @@ def gedcom_problems(data, name, full=False):
         lines.pop()
     prev, defined, used, top = -1, set(), [], []
     for n, line in enumerate(lines, 1):
-        line = line[:-1] if line.endswith('\r') else line
+        end = 2 if line.endswith('\r') else 1  # CR LF or LF
+        line = line[:-1] if end == 2 else line
         where = f'{name}:{n}'
-        if full and len(line.encode('utf-8')) > MAX_LINE:
-            errors.append(f'{where}: line is longer than {MAX_LINE} bytes')
+        if full and len(line) + end > MAX_LINE:
+            errors.append(f'{where}: line is longer than {MAX_LINE} characters with its line ending')
+        elif full and len(line.encode('utf-8')) + end > MAX_LINE:
+            warnings.append(f'{where}: line is longer than {MAX_LINE} bytes with its line ending; '
+                            'valid GEDCOM, but programs that count bytes may cut it')
         m = STRICT_LINE.fullmatch(line)
         if m is None:
             errors.append(f'{where}: not a GEDCOM line (level, optional @id@, tag, value): {line[:60]!r}')
@@ -606,7 +612,7 @@ def cmd_check(base=None):
         errs, warns = gedcom_problems(open(path, 'rb').read(), os.path.relpath(path, ROOT), full=whole)
         if whole:
             errs = [e for e in errs if any(w in e for w in ('longer than', 'must start', 'must end', 'should be one', 'points to'))]
-            warns = []
+            warns = [w for w in warns if 'longer than' in w]
         for e in errs:
             say('ERROR', None, e)
             format_errors += 1
