@@ -7,6 +7,11 @@
 1 BIRT
 2 DATE 6 APR 1920
 2 PLAC ul. Brudzińskiego, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500004.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 26 AUG 1991
 2 PLAC Kibbutz Zikim, Israel
@@ -45,7 +50,7 @@
 2 PAGE Avigdor Helfgott
 2 QUAY 3
 2 DATA
-3 DATE 27 בספט’ 2022
+3 DATE 27 SEP 2022
 3 TEXT התווסף על ידי אישור ™Smart Match
 2 EVEN Smart Matching
 3 ROLE 1500097
@@ -58,6 +63,7 @@
 2 TITL Wiktor Leib
 2 _DATE 23 AUG 2024
 2 _PHOTO_RIN MH:P500034
+2 _TYPE Birth record
 1 OBJE
 2 FORM docx
 2 FILE photos/I500004-2.docx
@@ -65,9 +71,11 @@
 2 TITL Wiktor Leib
 2 NOTE Translation to English
 2 _PHOTO_RIN MH:P500039
+2 _TYPE Translation
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500004-3.jpg
 2 _FILESIZE 171154
 2 TITL 31157_176235-01069
 2 _PHOTO_RIN MH:P500112
+2 _TYPE Emigration card

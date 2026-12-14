@@ -1,0 +1,78 @@
+# How to change the tree
+
+These rules hold for everyone who changes this repository, people and AI agents alike.
+
+## Pull requests
+
+- Every change comes as its own pull request. Only Gil merges, and nobody writes directly to `main`.
+- One pull request per finding or per family branch, so each is easy to review.
+- Commits written by an AI agent say so (for example a `Co-Authored-By` line).
+
+### Pull request titles
+
+Every title starts with one of these labels, so it is clear at a glance what kind of change it is:
+
+| Label | Use it for | Example |
+|---|---|---|
+| `[New fact]` | a fact or a person that isn't in the tree yet, with the document that shows it | `[New fact] Chaskel Helfgott's death in Tarnów, 1905` |
+| `[Correction]` | fixing something in the tree that is wrong | `[Correction] Cypora Pincowska was born on 28 July 1880` |
+| `[Sources]` | a document or a source for a fact that is already in the tree, without changing the fact | `[Sources] Link the birth record scans to the births` |
+| `[Technical]` | anything that isn't the tree itself: the viewer, the checks, the tools, these instructions | `[Technical] Check that GEDCOM files are valid` |
+
+When one pull request does two kinds of thing, use the label of the main one, and say in the description what else it does. The automatic check fails when a title doesn't start with one of these labels.
+
+## Sources: keep a copy of every document
+
+Links break and archives take pages down, so every external source used in the tree is kept **in this repository**, not only as a link.
+
+When a fact comes from a document outside the repository (a scan in an archive, a Yad Vashem Page of Testimony, a record on a website):
+
+1. **Check that copies are allowed.** Read the site's terms of use. The repository is public, so a document goes in only if the terms allow copies of it to be kept and shared. If they don't, keep the link only and write why in the source record (step 3).
+2. **Save the document in `photos/`**, named by the tree ID of the person it is mostly about: `photos/I500114.jpg`, then `photos/I500114-2.jpg` and so on. JPG, PNG or PDF.
+3. **Describe it in a source record** in `tree/sources/`, with the original web address kept as the reference, and link the copy:
+
+   ```
+   0 @S600064@ SOUR
+   1 TITL Tarnów Jewish civil register, death act 140/1905 (Chaskel Helfgott)
+   1 PUBL Archiwum Narodowe w Krakowie, Tarnów Jewish register of deaths 1905, https://www.szukajwarchiwach.gov.pl/...
+   1 TEXT What the document says, in English
+   1 OBJE
+   2 FORM jpg
+   2 FILE photos/I500114.jpg
+   2 TITL Death act 140/1905
+   ```
+
+   If the terms don't allow a copy, leave out the `OBJE` and write instead:
+
+   ```
+   1 NOTE Not stored in this repository: <why, for example "the site's terms don't allow copies">
+   ```
+
+4. **Cite it on the fact**, in the person's (or family's) file, so the fact links to the copy:
+
+   ```
+   1 DEAT Y
+   2 DATE 4 JUL 1905
+   2 SOUR @S600064@
+   3 PAGE Act 140/1905
+   ```
+
+5. **Link it to the person** too, so it shows under "Photos and documents" in the viewer:
+
+   ```
+   1 OBJE
+   2 FORM jpg
+   2 FILE photos/I500114.jpg
+   2 TITL Death act 140/1905
+   2 _TYPE Death record
+   ```
+
+The viewer then shows a "Source" link next to the fact that opens the copy in this repository, and the original web address in the person's sources.
+
+The automatic check enforces this: a linked `FILE` must be a file in this repository, and a source with a web address that a pull request adds or cites needs a copy in the repository or a `Not stored in this repository` note.
+
+## Editing the tree
+
+How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, then run `python3 tools/gedtree.py build` and commit the rebuilt `tree/helfgott.ged` in the same pull request.
+
+Every fact added or changed needs a source. When the tree and a document disagree, say so in a note on the fact, and change the fact only in a `[Correction]` pull request.
