@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 12 MAY 1902
 2 PLAC ul. Grabówka 25, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500109.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600072@
+3 PAGE Act 175/1902
 1 DEAT Y
 1 FAMC @F500040@
 1 EVEN

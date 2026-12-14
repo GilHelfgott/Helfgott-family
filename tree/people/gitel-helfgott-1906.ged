@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 21 APR 1906
 2 PLAC ul. Nowa 12, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500111.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600074@
+3 PAGE Act 151/1906
 1 DEAT Y
 1 FAMC @F500040@
 1 EVEN

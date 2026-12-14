@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 27 OCT 1886
 2 PLAC Pogwizdów 91, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500171.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600081@
+3 PAGE Act 401/1886
 1 DEAT Y
 2 DATE 9 MAY 1887
 1 FAMC @F500041@
