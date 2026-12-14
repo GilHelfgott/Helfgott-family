@@ -116,7 +116,7 @@
 2 PAGE Avigdor Helfgott
 2 QUAY 3
 2 DATA
-3 DATE 27 בספט’ 2022
+3 DATE 27 SEP 2022
 3 TEXT התווסף על ידי אישור ™Smart Match
 2 EVEN Smart Matching
 3 ROLE 1500097
@@ -313,7 +313,8 @@
 1 DEAT Y
 2 DATE 4 JAN 2016
 1 RESI
-2 DATE FROM ABT 1925 TO 1946
+2 DATE FROM 1925 TO 1946
+2 NOTE The start year is approximate: about 1925.
 2 ADDR
 3 ADR1 Kfar Ganim
 3 ADR2 כפר גנים
@@ -721,7 +722,7 @@
 1 SOUR @S500003@
 2 QUAY 4
 2 DATA
-3 DATE בין 1921 ו-1925
+3 DATE BET 1921 AND 1925
 3 TEXT צבי דיכובסקי&amp;lt;br&amp;gt;שנת לידה: סביבות 1891&amp;lt;br&amp;gt;גיל: 34&amp;lt;br&amp;gt;הגעה: 27 באוק’ 1925
 4 CONT 	
 4 CONT 	 חיפה
