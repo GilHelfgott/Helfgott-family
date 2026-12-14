@@ -72,7 +72,7 @@ jobs:
             cd /tmp/pub
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            if git ls-remote --exit-code origin pr-previews >/dev/null; then
+            if git ls-remote --exit-code origin refs/heads/pr-previews >/dev/null; then
               git checkout --quiet -B pr-previews origin/pr-previews
             else
               git checkout --quiet --orphan pr-previews
