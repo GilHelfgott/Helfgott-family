@@ -116,6 +116,8 @@ a{color:var(--acc)}
 .ev .age{color:var(--muted);font-size:14px;white-space:nowrap}
 .ev .lk{all:unset;cursor:pointer;color:var(--acc);font-size:14px}.ev .lk:hover{text-decoration:underline}.ev .lk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .ev small.sn{font-style:italic}
+.ev small.pn{font-size:12px}
+.ev a.map{display:inline-block;vertical-align:-3px;width:16px;height:16px;color:var(--acc);border-radius:4px}.ev a.map svg{width:16px;height:16px}.ev a.map:hover{color:var(--ink)}.ev a.map:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:500}
 @media(prefers-reduced-motion:reduce){#det,#scrim,#hint,#w.anim,.n{transition:none}}
 </style>
@@ -197,7 +199,7 @@ const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Bool
 const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
   if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
   const e={k:k.tag,l};const v=k.val.trim();if(v&&v!=='Y')e.v=clean(v);
-  if(kv(k,'DATE')){e.d=fd(kv(k,'DATE'));e.r=kv(k,'DATE')}if(kv(k,'PLAC'))e.p=clean(kv(k,'PLAC'));if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
+  if(kv(k,'DATE')){e.d=fd(kv(k,'DATE'));e.r=kv(k,'DATE')}const pl=kid(k,'PLAC');if(pl&&pl.val.trim()){e.p=clean(pl.val);const pn=notes(pl);if(pn.length)e.pn=pn.join(' ')}if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
   const nn=notes(k);if(nn.length)e.n=nn.join('\n');const cs=cites(k,l);srcs.push(...cs);
   // the document that proves this fact (SOUR with an OBJE under the event): shown as a Source link next to it
   const cf=cs.find(c=>c.f);if(cf){e.f=cf.f;e.ft=cf.t;if(cf.n)e.fn=cf.n}
@@ -386,7 +388,8 @@ function events(list,born){
     [e.d,e.v].filter(Boolean).join(' · ')||(e.p||e.who?'':'—'),
     age?el('span',{class:'age'},(e.d?' · ':'')+age):null,
     e.who&&P[e.who]?el('div',{},el('button',{class:'lk',type:'button',dir:'auto',on:()=>show(e.who)},P[e.who].n)):null,
-    e.p?el('small',{dir:'auto'},e.p):null,
+    e.p?el('small',{dir:'auto'},e.p,' ',mapLink(e.p,e.pn)):null,
+    e.pn?el('small',{class:'pn',dir:'auto'},e.pn):null,
     e.a?el('small',{},'Age: '+e.a):null,
     e.c?el('small',{},'Cause: '+e.c):null,
     e.n?el('small',{},linkify(e.n)):null,
@@ -396,12 +399,28 @@ function events(list,born){
 // births of their children. Undated events keep their place: birth first, death and burial last,
 // anything else just before the death.
 const RANK={BIRT:0,CHR:0,BAPM:0,DEAT:3,CREM:4,BURI:4};
+// A Google Maps search for a place. Places are written as they were at the time ("Tarnów, Galicia,
+// Austria-Hungary"), which Maps often can't find, so when the place has a note "Today: …" the search uses
+// that name, keeping a street or building written before the town ("ul. Zawale 181, Tarnów, …").
+function mapQuery(place,note){
+  const m=/(?:^|\.\s)Today: (.+?)\.?$/.exec(note||'');if(!m)return place;
+  // two places ("Stopnica …, and Chmielnik …"): search for the first
+  const today=m[1].split(/,? and /)[0].trim(),tp=today.split(/,\s*/),pp=place.split(/,\s*/);
+  const i=pp.findIndex(x=>x.toLowerCase()===tp[0].toLowerCase());
+  if(i>=0)return[...pp.slice(0,i),today].join(', ');
+  // only the country is given for today: keep the town and street, change the country
+  if(tp.length===1&&pp.length>1)return[...pp.slice(0,-1),today].join(', ');
+  return today}
+const PIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+function mapLink(place,note){const q=mapQuery(place,note);
+  const a=el('a',{class:'map',href:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q),target:'_blank',rel:'noopener noreferrer',
+    title:'Show '+q+' on Google Maps','aria-label':'Show '+q+' on Google Maps'});a.innerHTML=PIN;return a}
 function timeline(id){
   const p=P[id],out=(p.ev||[]).map(e=>({...e}));
   for(const fid of p.fs||[]){const f=fam(fid);if(!f)continue;const sp=spouseOf(f,id);
     for(const e of f.ev||[])if(e.r&&['MARR','ENGA','MARC','DIV'].includes(e.k))out.push({...e,who:sp&&P[sp]?sp:''});
     for(const c of f.c||[]){const b=(P[c]?.ev||[]).find(e=>e.k==='BIRT');if(!b?.r||out.some(e=>e.k==='CB'&&e.who===c))continue;
-      out.push({k:'CB',l:P[c].s==='F'?'Birth of daughter':P[c].s==='M'?'Birth of son':'Birth of child',d:b.d,r:b.r,p:b.p,who:c})}}
+      out.push({k:'CB',l:P[c].s==='F'?'Birth of daughter':P[c].s==='M'?'Birth of son':'Birth of child',d:b.d,r:b.r,p:b.p,pn:b.pn,who:c})}}
   const birth=gdate(out.find(e=>e.k==='BIRT')?.r),death=gdate(out.find(e=>e.k==='DEAT')?.r);
   // nothing comes before the birth: a year-only birth ("1924") would otherwise sort after "27 October 1924"
   const key=e=>{const g=gdate(e.r);if(g)return birth&&RANK[e.k]!==0?Math.max(g.k,birth.k):g.k;const r=RANK[e.k];
