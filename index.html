@@ -72,6 +72,15 @@ img.av{background:var(--chip)}
 .x{all:unset;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;font-size:24px;color:var(--muted);flex:none;background:var(--chip)}
 .x:hover{color:var(--ink)}
 .x:focus-visible{outline:3px solid var(--acc)}
+.x svg{width:20px;height:20px}
+#scrim{position:fixed;inset:0;z-index:9;background:#0006;opacity:0;visibility:hidden;transition:opacity .2s}
+#scrim.on{opacity:1;visibility:visible}
+#det.big{top:4vh;bottom:4vh;left:max(12px,calc(50vw - 480px));right:max(12px,calc(50vw - 480px));width:auto;max-height:none;border-radius:20px;border:1px solid var(--line);box-shadow:0 16px 60px #0005;padding:6px 32px 36px}
+#det.big .grab{display:none}
+#det.big .ph{width:160px;height:196px}
+#det.big .gp{max-height:72vh}
+#det.big .ev div{grid-template-columns:8em minmax(0,1fr)}
+@media(max-width:600px){#det.big{inset:0;border-radius:0;border:0;padding:6px 16px 30px}}
 .hero{display:flex;gap:16px;align-items:center;margin:6px 0 4px}
 .hero>div{flex:1}
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
@@ -108,7 +117,7 @@ a{color:var(--acc)}
 .ev .lk{all:unset;cursor:pointer;color:var(--acc);font-size:14px}.ev .lk:hover{text-decoration:underline}.ev .lk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .ev small.sn{font-style:italic}
 .doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:500}
-@media(prefers-reduced-motion:reduce){#det,#hint,#w.anim,.n{transition:none}}
+@media(prefers-reduced-motion:reduce){#det,#scrim,#hint,#w.anim,.n{transition:none}}
 </style>
 </head>
 <body>
@@ -128,6 +137,7 @@ a{color:var(--acc)}
     <button id="ho" type="button" aria-label="Back to the start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
   </div>
 </main>
+<div id="scrim"></div>
 <aside id="det" aria-label="Person details"></aside>
 <script>
 // GEDCOM -> viewer data, the same rules as genealogy/tree-viewer/build_tree_page.py
@@ -417,9 +427,9 @@ function show(id){
   const gal=gallery(p);
   det.replaceChildren(...[
     el('div',{class:'grab'}),
-    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),el('button',{class:'x',type:'button','aria-label':'Close',on:hide},'×')),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt.map(a=>el('div',{class:'alt',dir:'auto'},a)))),
-    id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide()}},'Show the tree around '+p.n):null,
+    id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide();else setBig(false)}},'Show the tree around '+p.n):null,
     p.priv?el('p',{class:'priv'},'Details of living people are hidden in this version.'):null,
     tl.length?el('h3',{},'Events'):null,events(tl,born),
     par.length?el('h3',{},'Parents'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
@@ -443,8 +453,19 @@ function gallery(p){
       :el('a',{class:'doc',href:o.f,target:'_blank',rel:'noopener'},`Open the document (${kind==='DOC'||kind==='DOCX'?'Word':kind})`);
     return el('figure',{class:'gi'},media,el('figcaption',{},
       o.ty?el('span',{class:'tag'},o.ty):null,o.t?el('b',{dir:'auto'},o.t):null,o.d?el('small',{},o.d):null,o.n?el('p',{dir:'auto'},linkify(o.n)):null))})}
-function hide(){det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
-addEventListener('keydown',e=>{if(e.key==='Escape'){hide();res.classList.remove('on')}});
+// the details can grow from the side panel into a large window in the middle of the screen, and back
+const scrim=document.getElementById('scrim');
+const ICON_GROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>';
+const ICON_SHRINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4l-6 6M14 4v6h6M4 20l6-6M10 20v-6H4"/></svg>';
+function bigBtn(){const on=det.classList.contains('big'),label=on?'Back to the side panel':'Open in a large window';
+  const b=el('button',{class:'x xb',type:'button','aria-label':label,title:label,'aria-pressed':on?'true':'false',on:()=>setBig(!det.classList.contains('big'))});
+  b.innerHTML=on?ICON_SHRINK:ICON_GROW;return b}
+function setBig(on){det.classList.toggle('big',on);scrim.classList.toggle('on',on);
+  if(on)det.setAttribute('aria-modal','true');else det.removeAttribute('aria-modal');
+  const old=det.querySelector('.xb');if(old){const b=bigBtn();old.replaceWith(b);b.focus()}}
+scrim.addEventListener('click',()=>setBig(false));
+function hide(){setBig(false);det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(det.classList.contains('big'))setBig(false);else hide();res.classList.remove('on')}});
 
 // search
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ł/g,'l').replace(/[׳'"״]/g,'');
