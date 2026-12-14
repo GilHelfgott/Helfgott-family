@@ -2108,6 +2108,15 @@
 2 PLAC Jewish hospital, Tanow
 1 FAMS @F500040@
 1 FAMC @F500062@
+1 OCCU Peddler (domokrążca)
+2 DATE 1896
+2 PLAC Tarnów, Poland
+2 NOTE From his acknowledgement of paternity in his son Jakób Izak's birth act. The word is hand-written; "domokrążca" is my reading. By 1941 his death act calls him a commercial broker.
+2 SOUR @S600067@
+3 PAGE Act 391/1896, remarks
+1 SOUR @S600067@
+2 PAGE Act 391/1896, remarks (signed acknowledgement of paternity)
+2 QUAY 3
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: הניירת הנלווית לפנקסי המועד המטריקל
 2 CONC י היהודי בטרנוב לא שרדה (הושמדה במלחמה). לפיכך תיק הצהרת האבהות מ-1896 וצו הסטארוסטווה מ-13 בדצמבר 1909 (L. 20/R) אינם קי
 2 CONC ימים בארכיון.</p>
@@ -2145,6 +2154,12 @@
 2 DATE ABT 1869
 1 FAMS @F500040@
 1 FAMC @F500041@
+1 NOTE A later pencil note in the margin of her son Jakób Izak's 1896 birth act reads "matka rodem z Stobnic" (the mother is a native of Stobnica). Her father's 1905 and her mother's 1902 death acts give St
+2 CONC obnica, Kingdom of Poland, as their parents' home, most likely Stopnica near Chmielnik. So she was probably born there about 1869, and the family moved to Tarnów before 1878, when the first of her si
+2 CONC blings was born there. The note is in pencil and is not part of the original entry, so her birthplace is not set from it.
+1 SOUR @S600067@
+2 PAGE Act 391/1896, mother's column and pencil margin note
+2 QUAY 2
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: הניירת הנלווית לפנקסי המועד המטריקל
 2 CONC י היהודי בטרנוב לא שרדה (הושמדה במלחמה). לפיכך תיק הצהרת האבהות מ-1896 וצו הסטארוסטווה מ-13 בדצמבר 1909 (L. 20/R) אינם קי
 2 CONC ימים בארכיון.</p>
@@ -2178,6 +2193,17 @@
 2 DATE 18 SEP 1896
 2 PLAC ul. Grabówka 163, Tarnów, Poland
 1 DEAT Y
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 25 SEP 1896
+2 PLAC Strusina 163, Tarnów, Poland
+2 SOUR @S600067@
+3 PAGE Act 391/1896
+1 NOTE His 1896 birth act registers him as illegitimate under his mother's name, Hinda Lea Helfgott (the parents had only a religious marriage). In the remarks Józef Fertig, a peddler in Tarnów, acknowledg
+2 CONC es before witnesses that he is the father, and signs. The sandek was Moses Neugosser, a synagogue servant, and the mohel Pinkas Goldwasser, an oil merchant.
+1 SOUR @S600067@
+2 PAGE Act 391/1896
+2 QUAY 3
 1 FAMC @F500040@
 1 RIN MH:I500106
 1 _UID 66CDFFBAE05B941E36C28CE34D5ACD3C
@@ -2356,6 +2382,14 @@
 2 PLAC Stobnica, Poland
 1 FAMS @F500041@
 1 FAMC @F500044@
+1 OCCU Poultry dealer (handlarz drobiu)
+2 DATE 1896
+2 PLAC Tarnów, Poland
+2 SOUR @S600067@
+3 PAGE Act 391/1896, mother's column
+1 SOUR @S600067@
+2 PAGE Act 391/1896, mother's column
+2 QUAY 3
 1 RIN MH:I500114
 1 _UID 66D18C9E97B615C9B81344F35749CF65
 1 OBJE
@@ -4429,4 +4463,15 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600067@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 391/1896 (Jakób Izak Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1896, pp. 368-369, entry 391; scan kept in this repo as photos/I500106.jpg
+1 TEXT Entry 391: Jakób Izak, male, born on 18 September 1896 at Tarnów, suburb Strusina ("przedmieście Strusina") house 163, circumcised and named there on 25 September 1896; illegitimate ("nieślubne")
+2 CONC . Father's column empty. Mother: "Hinda Lea Helfgott w Tarnowie, córka Chaskla Helfgotta, handlarz drobiu, i Gitel Helfgott w Tarnowie" (daughter of Chaskel Helfgott, poultry dealer, and Gitel Helfgo
+2 CONC tt, of Tarnów). Sandek: Moses Neugosser, synagogue servant ("sługa bóżniczy") in Tarnów. Witness: Löwi Bilt, clerk of the Jewish community ("pisarz zboru izr.") in Tarnów. Mohel: Pinkas Goldwas
+2 CONC ser, oil merchant ("kupiec nafty") in Tarnów. Midwife's signature not read with confidence. Remarks: "Józef Fertig domokrążca w Tarnowie przyznaje się do ojcowstwa tego dziecka wobec świadków a
+2 CONC d poz. 8" (Józef Fertig, peddler in Tarnów, acknowledges paternity of this child before the witnesses in column 8), signed "Josef Fertig" and "podpisujący Levi Bilt". Later pencil notes: in the mar
+2 CONC gin of the father's column "matka rodem z Stobnic" (the mother is a native of Stobnica); in the midwife's column "m 24/XII 929" (probably a certificate issued on 24 December 1929).
 0 TRLR
