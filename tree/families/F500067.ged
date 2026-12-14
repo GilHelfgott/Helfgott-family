@@ -7,8 +7,8 @@
 1 MARR
 2 DATE 19 APR 1925
 2 PLAC Tarnow, Poland
-2 SOUR Marriage record
-3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+2 SOUR @S610038@
+3 PAGE Act 38/1925, scan 17
 3 OBJE
 4 FILE photos/I500188-2.jpg
 5 FORM jpg
