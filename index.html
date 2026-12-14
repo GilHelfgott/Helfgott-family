@@ -104,6 +104,8 @@ a{color:var(--acc)}
 .gi p{margin:2px 0;white-space:pre-line;color:var(--muted);overflow-wrap:anywhere}
 .tag{justify-self:start;font-size:12px;font-weight:600;line-height:1.4;padding:2px 9px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--muted)}
 .ev a.sl{display:inline-block;font-size:13px;margin-top:3px}
+.ev .age{color:var(--muted);font-size:14px;white-space:nowrap}
+.ev .lk{all:unset;cursor:pointer;color:var(--acc);font-size:14px}.ev .lk:hover{text-decoration:underline}.ev .lk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .ev small.sn{font-style:italic}
 .doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:500}
 @media(prefers-reduced-motion:reduce){#det,#hint,#w.anim,.n{transition:none}}
@@ -181,7 +183,7 @@ const notes=n=>n.kids.filter(k=>k.tag==='NOTE').map(k=>clean(k.val)).filter(Bool
 const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continue;let l=EVL[k.tag];const ty=kv(k,'TYPE');
   if(ty)l=(k.tag==='EVEN'||k.tag==='FACT')?(TYL[ty]||ty):`${l} (${ty})`;
   const e={k:k.tag,l};const v=k.val.trim();if(v&&v!=='Y')e.v=clean(v);
-  if(kv(k,'DATE'))e.d=fd(kv(k,'DATE'));if(kv(k,'PLAC'))e.p=clean(kv(k,'PLAC'));if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
+  if(kv(k,'DATE')){e.d=fd(kv(k,'DATE'));e.r=kv(k,'DATE')}if(kv(k,'PLAC'))e.p=clean(kv(k,'PLAC'));if(kv(k,'AGE'))e.a=kv(k,'AGE');if(kv(k,'CAUS'))e.c=clean(kv(k,'CAUS'));
   const nn=notes(k);if(nn.length)e.n=nn.join('\n');const cs=cites(k,l);srcs.push(...cs);
   // the document that proves this fact (SOUR with an OBJE under the event): shown as a Source link next to it
   const cf=cs.find(c=>c.f);if(cf){e.f=cf.f;e.ft=cf.t;if(cf.n)e.fn=cf.n}
@@ -213,6 +215,32 @@ const want=(homeName||'').toLowerCase().split(/\s+/).filter(Boolean);
 const home=Object.keys(P).find(id=>want.length&&want.every(w=>P[id].n.toLowerCase().includes(w)))||Object.keys(P)[0];
 return{P,F,home,built:'',hidden:0,photos:1};
 }
+
+// A GEDCOM date as {y,m,d,q,k,e}: the first date in it (month and day 0 when unknown), whether it is
+// approximate (ABT, BEF, BET, FROM ...), a key to sort events by, and for a range the date it ends.
+// All worked out when the page shows a person; nothing is written back to the tree files.
+const MI={JAN:1,FEB:2,MAR:3,APR:4,MAY:5,JUN:6,JUL:7,AUG:8,SEP:9,OCT:10,NOV:11,DEC:12};
+const DRE=/(?:(\d{1,2}) )?(?:([A-Z]{3}) )?(\d{3,4})\b/;
+function gdate(raw){
+  raw=(raw||'').trim().toUpperCase();const m=DRE.exec(raw);if(!m)return null;
+  const one=m=>{const mo=m[2]?MI[m[2]]||0:0;return{y:+m[3],m:mo,d:mo&&m[1]?+m[1]:0}};
+  const g=one(m);g.q=/^(ABT|EST|CAL|BEF|AFT|BET|FROM|TO|INT)\b|^\(/.test(raw);
+  // an unknown month or day sorts at the end of its year or month: "1920" comes after "6 April 1920"
+  g.k=g.y*10000+(g.m||13)*100+(g.d||32)+(/^BEF\b/.test(raw)?-0.5:/^AFT\b/.test(raw)?0.5:0);
+  const r=/ (?:TO|AND) (.+)$/.exec(raw),e=r&&DRE.exec(r[1]);if(e)g.e=one(e);
+  return g}
+// whole years between a birth date and a later date: [years, exact?]
+function yearsAt(b,e){
+  let a=e.y-b.y;if(b.m&&e.m&&(e.m<b.m||e.m===b.m&&b.d&&e.d&&e.d<b.d))a--;
+  return[a,!!(b.m&&b.d&&e.m&&e.d&&!b.q&&!e.q)]}
+// "age 34", "age about 34", "age 1–22" for a span, or '' (no birth date, or an age that can't be right)
+function ageText(b,raw){
+  // a bound (before 1930, after 1925) says too little for an age
+  const e=/^(BEF|AFT)\b/i.test((raw||'').trim())?null:gdate(raw);if(!b||!e)return '';
+  const[a,x]=yearsAt(b,e);if(a<0||a>125)return '';
+  if(e.e){const[a2]=yearsAt(b,e.e);if(a2>a&&a2<=125)return `age ${a}–${a2}`}
+  if(a===0)return 'age under 1';
+  return x?`age ${a}`:`age about ${a}`}
 
 (async()=>{
 let D;
@@ -335,16 +363,34 @@ function linkify(text){
     else if(part)out.push(document.createTextNode(part))}
   return out}
 const chip=id=>el('button',{class:'chip',type:'button',dir:'auto',on:()=>show(id)},P[id].n,yrs(P[id])?el('small',{},yrs(P[id])):null);
-function events(list){
+function events(list,born){
   if(!list?.length)return null;
-  return el('dl',{class:'ev'},list.map(e=>el('div',{},el('dt',{},e.l),el('dd',{},
-    [e.d,e.v].filter(Boolean).join(' · ')||(e.p?'':'—'),
+  return el('dl',{class:'ev'},list.map(e=>{const age=born&&e.k!=='BIRT'&&!e.a?ageText(born,e.r):'';
+    return el('div',{},el('dt',{},e.l),el('dd',{},
+    [e.d,e.v].filter(Boolean).join(' · ')||(e.p||e.who?'':'—'),
+    age?el('span',{class:'age'},(e.d?' · ':'')+age):null,
+    e.who&&P[e.who]?el('div',{},el('button',{class:'lk',type:'button',dir:'auto',on:()=>show(e.who)},P[e.who].n)):null,
     e.p?el('small',{dir:'auto'},e.p):null,
     e.a?el('small',{},'Age: '+e.a):null,
     e.c?el('small',{},'Cause: '+e.c):null,
     e.n?el('small',{},linkify(e.n)):null,
     e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft):null,
-    e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))))}
+    e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))}))}
+// a person's life in date order: their own events, and from their families the marriage and the
+// births of their children. Undated events keep their place: birth first, death and burial last,
+// anything else just before the death.
+const RANK={BIRT:0,CHR:0,BAPM:0,DEAT:3,CREM:4,BURI:4};
+function timeline(id){
+  const p=P[id],out=(p.ev||[]).map(e=>({...e}));
+  for(const fid of p.fs||[]){const f=fam(fid);if(!f)continue;const sp=spouseOf(f,id);
+    for(const e of f.ev||[])if(e.r&&['MARR','ENGA','MARC','DIV'].includes(e.k))out.push({...e,who:sp&&P[sp]?sp:''});
+    for(const c of f.c||[]){const b=(P[c]?.ev||[]).find(e=>e.k==='BIRT');if(!b?.r||out.some(e=>e.k==='CB'&&e.who===c))continue;
+      out.push({k:'CB',l:P[c].s==='F'?'Birth of daughter':P[c].s==='M'?'Birth of son':'Birth of child',d:b.d,r:b.r,p:b.p,who:c})}}
+  const birth=gdate(out.find(e=>e.k==='BIRT')?.r),death=gdate(out.find(e=>e.k==='DEAT')?.r);
+  // nothing comes before the birth: a year-only birth ("1924") would otherwise sort after "27 October 1924"
+  const key=e=>{const g=gdate(e.r);if(g)return birth&&RANK[e.k]!==0?Math.max(g.k,birth.k):g.k;const r=RANK[e.k];
+    return r===0?-1e9:r>=3?1e9+r:death?death.k-0.01:1e9};
+  return out.map((e,i)=>({e,i,k:key(e),r:RANK[e.k]??1})).sort((a,b)=>a.k-b.k||a.r-b.r||a.i-b.i).map(x=>x.e)}
 function sources(list){
   if(!list?.length)return null;
   return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
@@ -359,10 +405,10 @@ function show(id){
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
     if(i&&full)alt.push('Also known as: '+full);else if(n.x)alt.push('Title: '+n.x);
     if(n.m)alt.push('Married name: '+n.m);if(n.k)alt.push('Nickname: '+n.k);if(n.f)alt.push('Former name: '+n.f)});
-  const par=parents(id),sib=siblings(id);
+  const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
   const famBlocks=(p.fs||[]).map(fid=>{const f=fam(fid);if(!f)return null;const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
     return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'Spouse unknown'),
-      events(f.ev),ch.length?el('p',{},'Children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
+      events(f.ev,born),ch.length?el('p',{},'Children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
   // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
   const gal=gallery(p);
   det.replaceChildren(...[
@@ -371,7 +417,7 @@ function show(id){
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt.map(a=>el('div',{class:'alt',dir:'auto'},a)))),
     id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide()}},'Show the tree around '+p.n):null,
     p.priv?el('p',{class:'priv'},'Details of living people are hidden in this version.'):null,
-    p.ev?.length?el('h3',{},'Events'):null,events(p.ev),
+    tl.length?el('h3',{},'Events'):null,events(tl,born),
     par.length?el('h3',{},'Parents'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
     sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
     famBlocks.length?el('h3',{},'Spouses and children'):null,famBlocks,
