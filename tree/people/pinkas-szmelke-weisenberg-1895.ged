@@ -11,8 +11,11 @@
 3 PAGE Item 10106819
 1 SEX M
 1 BIRT
-2 DATE 1895
-2 PLAC Tarnów
+2 DATE 15 OCT 1895
+2 PLAC Zawale 122, Tarnów, Poland
+2 SOUR @S610430@
+3 PAGE Act 430/1895
+3 QUAY 3
 1 DEAT Y
 2 DATE 1943
 2 PLAC Tarnów, Poland
@@ -41,11 +44,13 @@
 2 _PHOTO_RIN MH:P500201
 2 _TYPE Marriage record
 1 NOTE Yad Vashem page 10106819, filed by his niece Malka Berglas Glickstein, records Pinchas Weisenberg, son of Chaim and Agee (Eiga), of Tarnów, murdered at a murder site in Tarnów in 1943. The page gives the death date as "10/09/1943", which can be read as 10 September or 9 October 1943, so only the year is entered. Chaya Frymet's death in the tree is ABT SEP 1943 in Tarnów.
-1 SOUR @S600058@
-2 PAGE Item 10106819
-2 QUAY 2
 1 OBJE
 2 FORM png
 2 FILE photos/I500190-2.png
 2 TITL Yad Vashem Page of Testimony, item 10106819
 2 _TYPE Testimony record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500190-3.jpg
+2 TITL Tarnów birth register, act 430/1895
+2 _TYPE Birth record
