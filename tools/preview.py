@@ -97,6 +97,7 @@ def cmd_shoot(base_dir, head_dir, out_dir, ids):
         for pid in ids:
             for side, httpd in servers.items():
                 url = f'http://127.0.0.1:{httpd.server_address[1]}/index.html#p{pid}'
+                page.set_viewport_size({'width': 1440, 'height': 1100})
                 page.goto('about:blank')
                 page.goto(url, wait_until='networkidle')
                 card = page.locator(f'.n[data-id="{pid}"]')
@@ -108,6 +109,13 @@ def cmd_shoot(base_dir, head_dir, out_dir, ids):
                 card.click()
                 page.wait_for_timeout(700)  # the details panel slides in
                 page.wait_for_load_state('networkidle')
+                # make the window tall enough for the whole details panel, so no fact is cut off
+                tall = page.evaluate("(() => { const d = document.getElementById('det'); "
+                                     "return d ? d.scrollHeight + d.getBoundingClientRect().top + 20 : 0 })()")
+                if tall > 1100:
+                    page.set_viewport_size({'width': 1440, 'height': min(int(tall), 6000)})
+                    page.wait_for_timeout(400)
+                    page.wait_for_load_state('networkidle')
                 path = os.path.join(out_dir, f'{pid}-{side}.jpg')
                 page.screenshot(path=path, type='jpeg', quality=80)
                 print(f'{pid} {side}: {path}')
