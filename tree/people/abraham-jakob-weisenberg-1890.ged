@@ -13,6 +13,12 @@
 1 BIRT
 2 DATE 10 MAY 1890
 2 PLAC Tarnow, Poland
+2 SOUR Birth record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500188.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 1943
 2 PLAC Tarnów, Poland
@@ -35,6 +41,7 @@
 2 _DATE 1890
 2 _POSITION 57 57 770 770
 2 _PHOTO_RIN MH:P500197
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500188-2.jpg
@@ -43,6 +50,7 @@
 2 _DATE 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
+2 _TYPE Marriage record
 1 NOTE Yad Vashem page 10106808, filed by his niece Malka Berglas Glickstein, records "Yakov Weisenberg", son of Chaim and Agee (Eiga), husband of Freda (Freude Honigwachs), of Tarnów, murdered in Tarnów in 1943.
 1 SOUR @S600056@
 2 PAGE Item 10106808
