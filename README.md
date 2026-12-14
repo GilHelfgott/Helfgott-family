@@ -79,6 +79,9 @@ These stop a pull request from passing:
 - a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
 - two records with the same ID;
 - a person file whose name doesn't match the name and birth year inside it;
+- a linked file (`FILE`) that isn't in the repository;
+- an external source, added or cited in the pull request, with no copy of the document in the repository (see [CONTRIBUTING.md](CONTRIBUTING.md#sources-keep-a-copy-of-every-document));
+- a pull request title that doesn't start with one of the labels in [CONTRIBUTING.md](CONTRIBUTING.md#pull-request-titles);
 - `tree/helfgott.ged` not rebuilt from the per-person files.
 
 These only warn, because sometimes the tree is right anyway:
@@ -97,7 +100,11 @@ This repository is now the source of truth for the tree, not MyHeritage. Don't s
 
 ## How changes are made
 
+The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
+
 - Every change to the tree comes as a separate pull request, with a source for every fact added or changed.
+- Every pull request title starts with its kind: `[New fact]`, `[Correction]`, `[Sources]` or `[Technical]`.
+- Every external document a fact rests on is kept in this repository, with its original web address as the reference, because links break.
 - Only Gil merges pull requests. Nobody writes directly to `main`.
 - Commits written by Claude are clearly marked as such.
 - One pull request per family branch, so each is easy to review.

@@ -17,7 +17,9 @@ Commands:
   python3 tools/gedtree.py check [--base REF]
                                             check the files and whether tree/helfgott.ged is up to date.
                                             Fails on: duplicate ids, broken or one-sided links between
-                                            people and families, person files not named name-birthyear.
+                                            people and families, person files not named name-birthyear,
+                                            linked files missing from the repository, and with --base,
+                                            external sources cited since REF without a copy in the repo.
                                             Warns on: impossible dates, likely duplicate people, and with
                                             --base, facts added since REF without a source
   python3 tools/gedtree.py rename           rename person files to name-birthyear.ged after a name or
@@ -490,6 +492,106 @@ def source_warnings(base):
     return out
 
 
+URL_RE = re.compile(r'https?://', re.I)
+NOT_STORED = 'Not stored in this repository'
+
+
+def stored_copy(n):
+    """True if n (a source record or a citation) links a file kept in this repository, or says
+    in a NOTE why it can't be kept here ("Not stored in this repository: ...")."""
+    return any(k.tag == 'OBJE' and any(f.tag == 'FILE' for f in k.kids) for k in n.kids) or \
+        any(k.tag == 'NOTE' and k.val.startswith(NOT_STORED) for k in n.kids)
+
+
+def has_url(n):
+    return bool(URL_RE.search(n.val)) or any(has_url(k) for k in n.kids)
+
+
+def missing_files(recs):
+    """Check 6: every OBJE FILE must be a file in this repository (a path like photos/I500004.jpg,
+    not a web address), so a link that breaks or a page that is taken down loses nothing."""
+    out = []
+
+    def walk(n, owner):
+        if n.tag == 'OBJE':
+            for f in n.kids:
+                if f.tag != 'FILE':
+                    continue
+                path = f.val.strip()
+                if URL_RE.match(path) or path.startswith('/') or '..' in path.split('/'):
+                    out.append((owner.xref, f'FILE {path} should be a file in this repository, not a web address; '
+                                            'save the document in photos/ and link that'))
+                elif not os.path.isfile(os.path.join(ROOT, path)):
+                    out.append((owner.xref, f'FILE {path} is not in the repository'))
+        for k in n.kids:
+            walk(k, owner)
+
+    for r in recs:
+        if r.tag != 'HEAD':
+            for k in r.kids:
+                walk(k, r)
+    return out
+
+
+def source_copy_problems(base):
+    """Check 7: an external source cited by a fact added or changed since `base` must have a copy
+    in this repository. A source with a web address in it (a new or changed SOUR record, or a
+    citation written out in full) needs an OBJE with a FILE in the repository, next to the
+    address it came from, or a NOTE starting "Not stored in this repository:" saying why not
+    (for example, the site's terms don't allow copies)."""
+    old = {}
+    names = git_lines('ls-tree', '-r', '-z', '--name-only', base, '--', 'tree/people', 'tree/families',
+                      'tree/sources').decode('utf-8').split('\0')
+    for path in names:
+        if path.endswith('.ged'):
+            try:
+                for n in parse(git_lines('show', f'{base}:{path}'), path):
+                    old[n.xref] = n
+            except (ValueError, subprocess.CalledProcessError):
+                pass
+    recs, _ = load_records()
+    by = {r.xref: r for r in recs if r.xref}
+    out, flagged = [], set()
+
+    def need_copy(src):
+        return src is not None and has_url(src) and not stored_copy(src)
+
+    for r in recs:
+        if r.tag == 'SOUR' and (r.xref not in old or old[r.xref].key() != r.key()) and need_copy(r):
+            flagged.add(r.xref)
+            out.append((r.xref, f'source {r.xref.strip("@")} has a web address but no copy in the repository: '
+                                'add the document to photos/ and link it with 1 OBJE / 2 FILE, or add '
+                                f'1 NOTE {NOT_STORED}: <why>'))
+
+    def citations(n):
+        if n.tag == 'SOUR':
+            yield n
+        for k in n.kids:
+            yield from citations(k)
+
+    for r in recs:
+        if r.tag not in ('INDI', 'FAM'):
+            continue
+        before = {k.key() for k in old[r.xref].kids} if r.xref in old else set()
+        who = label(r) if r.tag == 'INDI' else r.xref.strip('@')
+        for k in r.kids:
+            if k.key() in before:
+                continue
+            for c in citations(k):
+                v = c.val.strip()
+                if re.fullmatch(r'@[^@ ]+@', v):
+                    if v not in flagged and need_copy(by.get(v)):
+                        flagged.add(v)
+                        out.append((r.xref, f'{who}: new or changed {k.tag} cites {v.strip("@")}, which has a web '
+                                            'address but no copy in the repository; add the document to photos/ '
+                                            f'and link it from {v.strip("@")} with 1 OBJE / 2 FILE'))
+                elif need_copy(c):
+                    out.append((r.xref, f'{who}: new or changed {k.tag} cites a web address with no copy in the '
+                                        'repository; add the document to photos/ and link it under the citation '
+                                        'with OBJE / FILE'))
+    return out
+
+
 def say(kind, xref, msg):
     """Print a finding; inside GitHub Actions also as an annotation on the file."""
     path = PATHS.get(xref, '')
@@ -501,7 +603,9 @@ def say(kind, xref, msg):
 
 def cmd_check(base=None):
     """Errors (fail): unreadable files, duplicate ids, broken or one-sided links (check 2),
-    person files not named name-birthyear.ged (check 4).
+    person files not named name-birthyear.ged (check 4), an OBJE FILE that is not a file in the
+    repository (check 6), and with --base, an external source cited since REF with no copy in the
+    repository (check 7).
     Warnings (don't fail): impossible dates (1), likely duplicates (3), and with --base,
     new facts without a source (5)."""
     recs, problems = load_records()
@@ -518,8 +622,14 @@ def cmd_check(base=None):
                            '(its name and birth year); run: python3 tools/gedtree.py rename')
         errors += 1
     warnings = date_warnings(recs) + duplicate_warnings(recs)
+    for xref, msg in missing_files(recs):
+        say('ERROR', xref, msg)
+        errors += 1
     if base:
         warnings += source_warnings(base)
+        for xref, msg in source_copy_problems(base):
+            say('ERROR', xref, msg)
+            errors += 1
     for xref, msg in warnings:
         say('WARNING', xref, msg)
     current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
