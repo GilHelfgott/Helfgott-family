@@ -14,6 +14,14 @@
 1 FAMC @F500042@
 1 RIN MH:I500115
 1 _UID 66D18CD1CAACE377C13EEEC5C53AD856
+1 OCCU Synagogue attendant (obsługacz bóżnicy)
+2 DATE FROM 1898 TO 1900
+2 PLAC Tarnów, Poland
+2 NOTE Chaskel and his wife are called "obsługacze" (attendants) in their grandson's 1898 birth act and "obsługacze bóżnicy" (synagogue attendants) in the 1900 act. The 1898 act gives her name as Chana; every other record calls her Gitel or Gitla.
+2 SOUR @S600068@
+3 PAGE Act 403/1898, mother's column
+2 SOUR @S600069@
+3 PAGE Act 241/1900, mother's column
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500115.jpg

@@ -2103,6 +2103,14 @@
 1 SEX M
 1 BIRT
 2 DATE 15 OCT 1863
+1 OCCU Peddler (domokrążnik), later merchant (kupiec)
+2 DATE FROM 1898 TO 1900
+2 PLAC Tarnów, Poland
+2 NOTE Pencil notes in the remarks of his sons' birth acts: "Józef Fertig domokrążnik" (act 403/1898) and "Józef Fertig kupiec" (act 241/1900).
+2 SOUR @S600068@
+3 PAGE Act 403/1898, remarks
+2 SOUR @S600069@
+3 PAGE Act 241/1900, remarks
 1 DEAT Y
 2 DATE 27 MAR 1941
 2 PLAC Jewish hospital, Tanow
@@ -2198,6 +2206,17 @@
 2 PLAC ul. Zawale 38, Tarnów, Poland
 1 DEAT Y
 2 DATE 7 OCT 1899
+2 SOUR @S600068@
+3 PAGE Act 403/1898, remarks (death register 1899, p. 46, entry 277)
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 20 SEP 1898
+2 PLAC Zawale 38/163, Tarnów, Poland
+2 SOUR @S600068@
+3 PAGE Act 403/1898
+1 SOUR @S600068@
+2 PAGE Act 403/1898
+2 QUAY 3
 1 FAMC @F500040@
 1 RIN MH:I500107
 1 _UID 66CDFFF9BE7C3481F59ACD7D6514097E
@@ -2217,6 +2236,17 @@
 2 DATE 9 JUN 1900
 2 PLAC ul. Zawale 186, Tarnów, Poland
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 16 JUN 1900
+2 PLAC Zawale 186, Tarnów, Poland
+2 SOUR @S600069@
+3 PAGE Act 241/1900
+1 NOTE Registered at birth under his mother's name, as the illegitimate son of Hinda Lea Helfgott; a pencil note in the remarks names the father, Józef Fertig, merchant. A death note on his entry is struc
+2 CONC k through: it belongs to entry 243 on the same page.
+1 SOUR @S600069@
+2 PAGE Act 241/1900
+2 QUAY 3
 1 RIN MH:I500108
 1 _UID 66CE003756065088A192B1BBF63A251F
 1 OBJE
@@ -2358,6 +2388,15 @@
 1 FAMC @F500044@
 1 RIN MH:I500114
 1 _UID 66D18C9E97B615C9B81344F35749CF65
+1 OCCU Synagogue attendant (obsługacz bóżnicy)
+2 DATE FROM 1898 TO 1900
+2 PLAC Tarnów, Poland
+2 NOTE Chaskel and his wife are called "obsługacze" (attendants) in their grandson's 1898 birth act and "obsługacze bóżnicy" (synagogue attendants) in the 1900 act. The 1898 act gives her name as Chana
+3 CONC ; every other record calls her Gitel or Gitla.
+2 SOUR @S600068@
+3 PAGE Act 403/1898, mother's column
+2 SOUR @S600069@
+3 PAGE Act 241/1900, mother's column
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500114.jpg
@@ -2380,6 +2419,15 @@
 1 FAMC @F500042@
 1 RIN MH:I500115
 1 _UID 66D18CD1CAACE377C13EEEC5C53AD856
+1 OCCU Synagogue attendant (obsługacz bóżnicy)
+2 DATE FROM 1898 TO 1900
+2 PLAC Tarnów, Poland
+2 NOTE Chaskel and his wife are called "obsługacze" (attendants) in their grandson's 1898 birth act and "obsługacze bóżnicy" (synagogue attendants) in the 1900 act. The 1898 act gives her name as Chana
+3 CONC ; every other record calls her Gitel or Gitla.
+2 SOUR @S600068@
+3 PAGE Act 403/1898, mother's column
+2 SOUR @S600069@
+3 PAGE Act 241/1900, mother's column
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500115.jpg
@@ -4429,4 +4477,23 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600068@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 403/1898 (Ksiel Wolf Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1898, pp. 136-137, entry 403; scan kept in this repo as photos/I500107.jpg
+1 TEXT Entry 403: Ksiel Wolf, male, born on 13 September 1898 at Tarnów, suburb Zawale, house 38/163, circumcised and named there on 20 September 1898; illegitimate ("nieślubne"). Father's column empty. Mo
+2 CONC ther: "Hinda Lea Helfgot w Tarnowie, córka Chaskla i Chany Helfgot, obsługacze w Tarnowie" (daughter of Chaskel and Chana [sic] Helfgot, attendants, in Tarnów). Sandek and witness: Mendel Müller a
+2 CONC nd Pinkas Unterberger, both servants of the Jewish community ("sługa zboru izr.") in Tarnów. Mohel: Pinkas Goldwasser, oil dealer ("handlarz naftą"). Midwife: Sara Reinhold of Tarnów. Remarks: i
+2 CONC n pencil "Józef Fertig domokrążnik" (Józef Fertig, peddler); in ink "umarło dnia 7/10 1899, metr. zm. str. 46 poz. 277" (died on 7 October 1899, death register p. 46, entry 277).
+0 @S600069@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 241/1900 (Munisz Helfgott, later Fertig)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1900, pp. 86-87, entry 241; scan kept in this repo as photos/I500108.jpg
+1 TEXT Entry 241: Munisz, male, born on 9 June 1900 at Tarnów, suburb Zawale, house 186, circumcised and named there on 16 June 1900; illegitimate ("nieślubne"). The mother was first written in the wrong c
+2 CONC olumn and moved: "Hinda Lea Helfgott w Tarnowie, córka Chaskla i Gitli Helfgott, obsługacze bóżnicy w Tarnowie" (daughter of Chaskel and Gitla Helfgott, synagogue attendants, in Tarnów); the tex
+2 CONC t first written in the mother's column belongs to entry 243 and is struck through with the note "omyłkowo wpisano" (entered by mistake). Sandek and witnesses: Leib Halberstam and Mendel Müller, serv
+2 CONC ant of the Jewish community. Mohel: Mayer Horn. Midwife: Sara Reinhold of Tarnów. Remarks: in pencil "Józef Fertig kupiec" (Józef Fertig, merchant); a death note "umarło dnia 24/6 1900" is struc
+2 CONC k through (it matches entry 243 on the same page, not Munisz).
 0 TRLR
