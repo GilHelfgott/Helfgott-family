@@ -3,9 +3,13 @@
 1 NAME Rosa /Goldfarb/
 2 GIVN Rosa
 2 SURN Goldfarb
+2 SOUR @S600133@
+3 PAGE The victim, in her own page
 1 SEX F
 1 BIRT
 2 DATE 1913
+2 SOUR @S600133@
+3 PAGE Date and place of birth
 1 DEAT Y
 1 FAMC @F500053@
 1 RIN MH:I500155

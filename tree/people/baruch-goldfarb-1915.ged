@@ -3,9 +3,13 @@
 1 NAME Baruch /Goldfarb/
 2 GIVN Baruch
 2 SURN Goldfarb
+2 SOUR @S600134@
+3 PAGE The victim, in his own page
 1 SEX M
 1 BIRT
 2 DATE 1915
+2 SOUR @S600134@
+3 PAGE Date and place of birth
 1 DEAT Y
 1 FAMC @F500053@
 1 RIN MH:I500154

@@ -3,10 +3,16 @@
 1 NAME Yehuda /Kovalski/
 2 GIVN Yehuda
 2 SURN Kovalski
+2 SOUR @S600138@
+3 PAGE The victim, in his own page
+2 SOUR @S600140@
+3 PAGE Named as a brother, "Yidel"
 1 SEX M
 1 DEAT Y
 1 BIRT
 2 DATE 1910
+2 SOUR @S600138@
+3 PAGE Date and place of birth
 1 FAMC @F500049@
 1 RIN MH:I500139
 1 _UID 66D49FBFBCB37B7C4DBD2C82396B23EA
