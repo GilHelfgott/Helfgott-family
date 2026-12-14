@@ -8,9 +8,20 @@
 2 DATE 28 JUL 1880
 2 PLAC ul. Zawale 18, Tarnów, Poland
 2 NOTE Birth act 402/1880 of the Tarnów Jewish birth register (photos/I500168.jpg) gives 28 July 1880. The MyHeritage tree had 23 July.
+2 SOUR Birth record
+3 NOTE The register (act 402, 1880) gives the birth as 28 July 1880, at Zawale 18. The naming day is written as 24 July, crossed out and corrected to 31.
+3 OBJE
+4 FILE photos/I500168.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 28 DEC 1880
 2 PLAC Pogwizdow
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500168-2.jpg
+5 FORM jpg
+4 TITL Death record
 1 FAMC @F500041@
 1 RIN MH:I500168
 1 _UID 69F529E51B0987D05015BFB3A29E1146
@@ -20,6 +31,7 @@
 2 _FILESIZE 2206045
 2 TITL 1000099325
 2 _PHOTO_RIN MH:P500154
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500168-2.jpg
@@ -39,3 +51,4 @@
 3 CONT Remarks: none.
 2 _DATE 1880
 2 _PHOTO_RIN MH:P500175
+2 _TYPE Death record
