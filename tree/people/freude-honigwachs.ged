@@ -4,8 +4,23 @@
 2 GIVN Freude
 2 SURN Hönigwachs
 2 _MARNM Weisenberg
+1 NAME Freda /Weisenberg/
+2 GIVN Freda
+2 SURN Weisenberg
+2 TYPE aka
+2 SOUR @S600059@
+3 PAGE Item 10106809
 1 SEX F
 1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600059@
+3 PAGE Item 10106809
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600059@
+3 PAGE Item 10106809
 1 FAMS @F500067@
 1 RIN MH:I500189
 1 _UID 6B09FF391717C2CD354BC6CF5D357263
@@ -18,3 +33,12 @@
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
 2 _TYPE Marriage record
+1 NOTE Yad Vashem page 10106809, filed by Malka Berglas Glickstein (niece), records "Freda Weisenberg", wife of Yakov, of Tarnów, murdered in Tarnów in 1943. The page names her parents as Chaim and Agee, which are her husband's parents (Chaim Weisenberg and Eiga Schilley); this is probably a slip on the page, so her own parents are not taken from it.
+1 SOUR @S600059@
+2 PAGE Item 10106809
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500189-2.png
+2 TITL Yad Vashem Page of Testimony, item 10106809
+2 _TYPE Testimony record
