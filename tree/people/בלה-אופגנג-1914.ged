@@ -1,0 +1,43 @@
+0 @I600043@ INDI
+1 NAME בלה /אופגנג/
+2 GIVN בלה
+2 SURN אופגנג
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 SEX F
+1 BIRT
+2 DATE 1914
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 OCCU Pupil
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 RESI
+2 PLAC Warsaw, Poland
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 DEAT Y
+2 PLAC Warsaw, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600043@
+3 PAGE Item 579053
+1 NOTE Single (per Yad Vashem page 579053).
+1 NOTE A second Yad Vashem page (1375803, by her sister Khana Rutenberg) gives her birth year as 1916; page 579053 (by Meir Yekhiel Perlman) gives 1914. Birth year kept as 1914; the two pages disagree.
+1 FAMC @F500021@
+1 SOUR @S600043@
+2 PAGE Item 579053
+2 QUAY 2
+1 SOUR @S600062@
+2 PAGE Item 1375803
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600043.png
+2 TITL Yad Vashem Page of Testimony, item 579053
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I600043-2.png
+2 TITL Yad Vashem Page of Testimony, item 1375803
+2 _TYPE Testimony record

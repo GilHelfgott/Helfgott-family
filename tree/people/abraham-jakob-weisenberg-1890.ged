@@ -3,17 +3,32 @@
 1 NAME Abraham Jakob /Weisenberg/
 2 GIVN Abraham Jakob
 2 SURN Weisenberg
+1 NAME Yakov /Weisenberg/
+2 GIVN Yakov
+2 SURN Weisenberg
+2 TYPE aka
+2 SOUR @S600056@
+3 PAGE Item 10106808
 1 SEX M
 1 BIRT
 2 DATE 10 MAY 1890
 2 PLAC Tarnow, Poland
-2 SOUR Birth record
-3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+2 SOUR @S610174@
+3 PAGE Act 174/1890, scan 301
 3 OBJE
 4 FILE photos/I500188.jpg
 5 FORM jpg
 4 TITL Birth record
 1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600056@
+3 PAGE Item 10106808
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600056@
+3 PAGE Item 10106808
 1 FAMS @F500067@
 1 FAMC @F500018@
 1 RIN MH:I500188
@@ -23,16 +38,33 @@
 2 FILE photos/I500188.jpg
 2 _FILESIZE 2271357
 2 TITL Abraham Jakob Weisenberg - birth record, Tarnow 1890, akt 174
-2 _DATE 1890
+2 _DATE 10 MAY 1890
 2 _POSITION 57 57 770 770
 2 _PHOTO_RIN MH:P500197
 2 _TYPE Birth record
+2 NOTE Document place: Tarnow.
+2 NOTE Source: Birth record (akt urodzenia) no. 174, Tarnow 1890. Archiwum Narodowe w Krakowie, Oddział w Tarnowie, ref. 33/276/0/-/8 (Ksiega urodzen 1887-1891), via szukajwarchiwach.gov.pl unit 5832229, scan 301. Scan: https://photos.szukajwarchiwach.gov.pl/653b5e45d58de4775af721622a099b29b8ee45051a5d75b08fa62bfe1b0e5e83_max
+3 CONT
+3 CONT English reading: Abraham Jakob, son of Chaim Weissenberg and Eiga Schilaj, was born on 10 May 1890 at house 122, Zawale, Tarnów. He was circumcised on 17 May 1890. His father is recorded as a Torah scribe. The 1925 marriage act 38 cites this birth as entry 174/1890.
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500188-2.jpg
 2 _FILESIZE 2169808
-2 TITL Abraham Jakob Weisenberg &amp;amp; Freude Honigwachs - marriage record, Tarnow 1925, akt 38
-2 _DATE 1925
+2 TITL Abraham Jakob Weisenberg & Freude Honigwachs - marriage record, Tarnow 1925, akt 38
+2 _DATE 19 APR 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
 2 _TYPE Marriage record
+2 NOTE Document place: Tarnow.
+2 NOTE Source: Marriage record (akt malzenstwa) no. 38, Tarnow 1925. Archiwum Narodowe w Krakowie, Oddział w Tarnowie, ref. 33/276/0/-/116, via szukajwarchiwach.gov.pl, scan 17. Scan: https://photos.szukajwarchiwach.gov.pl/2751229d2e06d7f3a67ca24aa3b7c5ea2d2b5406aec8b7a83508923b4cf59bc4_max
+3 CONT
+3 CONT English reading: Abraham Jakob Weissenberg and Freude Honigwachs married on 19 April 1925 in Tarnów. The groom, age 34 years and 11 months, is recorded as the son of Chaim Weissenberg and Eiga née Schilaj. The bride is recorded as age 42 years and 7½ months and as the daughter of Josef and Elka Honigwachs. Josef Chaim Kirschenbaum officiated. The groom’s birth entry is cited as 174/1890. The marriage register cites Tarnów birth entry 221/1876 for the bride. That birth entry names Freude Hönigwachs and the same parents, Josef and Elka, but the 1876 register year conflicts with the age stated at marriage.
+1 NOTE Yad Vashem page 10106808, filed by his niece Malka Berglas Glickstein, records "Yakov Weisenberg", son of Chaim and Agee (Eiga), husband of Freda (Freude Honigwachs), of Tarnów, murdered in Tarnów in 1943.
+1 SOUR @S600056@
+2 PAGE Item 10106808
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500188-3.png
+2 TITL Yad Vashem Page of Testimony, item 10106808
+2 _TYPE Testimony record

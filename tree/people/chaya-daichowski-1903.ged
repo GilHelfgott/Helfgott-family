@@ -1,0 +1,38 @@
+0 @I600046@ INDI
+1 NAME Chaya /Daichowski/
+2 GIVN Chaya
+2 SURN Daichowski
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 NAME Chaya /Marshansky/
+2 GIVN Chaya
+2 SURN Marshansky
+2 TYPE married
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Vasilishki, Poland
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 RESI
+2 PLAC Vasilishki, Poland
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 DEAT Y
+2 DATE 1942
+2 PLAC Vasilishki, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600045@
+3 PAGE Item 1330999
+1 NOTE Married (per Yad Vashem page 1330999, where she is listed under her married name Haia Marshansky / Khaia Mereshenski). Her husband's first name is not given.
+1 FAMC @F500054@
+1 SOUR @S600045@
+2 PAGE Item 1330999
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600046.png
+2 TITL Yad Vashem Page of Testimony, item 1330999
+2 _TYPE Testimony record

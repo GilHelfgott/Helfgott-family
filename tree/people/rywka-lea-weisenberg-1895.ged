@@ -1,0 +1,45 @@
+0 @I500186@ INDI
+1 _UPD 2 NOV 2026 13:02:29 GMT -0600 
+1 NAME Rywka Lea /Weisenberg/
+2 GIVN Rywka Lea
+2 SURN Weisenberg
+2 _MARNM Berglas
+1 NAME Rivka Leah /Berglas/
+2 GIVN Rivka Leah
+2 SURN Berglas
+2 TYPE married
+2 SOUR @S600057@
+3 PAGE Item 10106818
+1 SEX F
+1 BIRT
+2 DATE 1895
+2 PLAC Tarnow, Poland
+2 SOUR @S600057@
+3 PAGE Item 10106818
+3 NOTE Supports the birth year 1895 only. The page gives no birthplace; Tarnow was already in the tree before this source was added.
+1 DEAT Y
+2 DATE 1943
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust (liquidation)
+2 SOUR @S600057@
+3 PAGE Item 10106818
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600057@
+3 PAGE Item 10106818
+1 FAMS @F500066@
+1 FAMC @F500018@
+1 SOUR @S500005@
+2 PAGE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832141 scan 8 (sygn. 114, akt 11/1923)
+2 QUAY 4
+1 RIN MH:I500186
+1 _UID 6AE8DE44E8D6E684C986FD07DCC9DCF5
+1 NOTE Yad Vashem page 10106818, filed by her daughter Malka Berglas Glickstein, records Rivka Leah Berglas née Weisenberg, born 1895 to Chaim and Agee (Eiga), of Tarnów, murdered at a murder site in Tarnów in 1943. The page gives the death date as "10/09/1943", which can be read as 10 September or 9 October 1943, so only the year is entered. Chaya Frymet's death in the tree is ABT SEP 1943 in Tarnów. Her brother Pinkas is also recorded as born in 1895 (Tarnów birth entry 430/1895), so one of the two years may be approximate. Her daughter Malka survived and is not in the tree.
+1 SOUR @S600057@
+2 PAGE Item 10106818
+2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500186.png
+2 TITL Yad Vashem Page of Testimony, item 10106818
+2 _TYPE Testimony record
