@@ -5,6 +5,10 @@
 2 SURN Helfgott
 1 SEX F
 1 DEAT Y
+2 PLAC General hospital (szpital powszechny), Tarnów, Poland
+2 CAUS Crushing injury (zmiażdżenie)
+2 SOUR @S600066@
+3 PAGE Act 117/1922
 2 DATE 6 JUL 1922
 2 SOUR Death record
 3 OBJE
@@ -13,6 +17,18 @@
 4 TITL Death record
 1 BIRT
 2 DATE ABT 1869
+2 SOUR @S600066@
+3 PAGE Act 117/1922
+3 NOTE Age 53 at death in July 1922.
+1 BURI
+2 DATE 6 JUL 1922
+2 PLAC Tarnów, Poland
+2 SOUR @S600066@
+3 PAGE Act 117/1922
+1 NOTE Her 1922 death act registers her as Hinda Fertig, married, and names her parents as Chaskel Helfgott and Gitla Pinczowska, which confirms her place in the Helfgott family. The act gives the death and the burial on the same day, 6 July 1922, with the death at 9 in the evening; both dates are kept as written.
+1 SOUR @S600066@
+2 PAGE Act 117/1922
+2 QUAY 3
 1 FAMS @F500040@
 1 FAMC @F500041@
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: הניירת הנלווית לפנקסי המועד המטריקלי היהודי בטרנוב לא שרדה (הושמדה במלחמה). לפיכך תיק הצהרת האבהות מ-1896 וצו הסטארוסטווה מ-13 בדצמבר 1909 (L. 20/R) אינם קיימים בארכיון.</p>
