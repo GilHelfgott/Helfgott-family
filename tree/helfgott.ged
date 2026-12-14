@@ -3634,6 +3634,11 @@
 1 SOUR @S600057@
 2 PAGE Item 10106818
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500186.png
+2 TITL Yad Vashem Page of Testimony, item 10106818
+2 _TYPE Testimony record
 0 @I500187@ INDI
 1 _UPD 2 NOV 2026 13:04:35 GMT -0600 
 1 NAME Baruch /Berglas/
@@ -3704,6 +3709,11 @@
 1 SOUR @S600056@
 2 PAGE Item 10106808
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500188-3.png
+2 TITL Yad Vashem Page of Testimony, item 10106808
+2 _TYPE Testimony record
 0 @I500189@ INDI
 1 _UPD 27 NOV 2026 16:14:10 GMT -0600 
 1 NAME Freude /Hönigwachs/
@@ -3744,6 +3754,11 @@
 1 SOUR @S600059@
 2 PAGE Item 10106809
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500189-2.png
+2 TITL Yad Vashem Page of Testimony, item 10106809
+2 _TYPE Testimony record
 0 @I500190@ INDI
 1 _UPD 29 NOV 2026 08:53:18 GMT -0600 
 1 NAME Pinkas Szmelke /Weisenberg/
@@ -3795,6 +3810,11 @@
 1 SOUR @S600058@
 2 PAGE Item 10106819
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500190-2.png
+2 TITL Yad Vashem Page of Testimony, item 10106819
+2 _TYPE Testimony record
 0 @I500191@ INDI
 1 _UPD 29 NOV 2026 08:53:57 GMT -0600 
 1 NAME Lea /Wachsstock/
@@ -4792,6 +4812,11 @@
 1 AUTH Malka Berglas Glickstein (niece)
 1 PUBL Central Database of Shoah Victims' Names, item 10106808, https://collections.yadvashem.org/en/names/10106808
 1 TEXT Yakov Weisenberg, born to Chaim and Agee; married to Freda; lived and was during the war in Tarnów; murdered in Tarnów, 1943 (killing). Submitted by Malka Berglas Glickstein, niece.
+1 OBJE
+2 FORM png
+2 FILE photos/I500188-3.png
+2 TITL Yad Vashem Page of Testimony, item 10106808
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600057@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4800,6 +4825,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 10106818, https://collections.yadvashem.org/en/names/10106818
 1 TEXT Rivka Leah Berglas née Weisenberg, born 1895 to Chaim and Agee; married; lived and was during the war in Tarnów; murdered at a murder site in Tarnów, 10/09/1943 (liquidation). Submitted by Malka Be
 2 CONC rglas Glickstein, daughter.
+1 OBJE
+2 FORM png
+2 FILE photos/I500186.png
+2 TITL Yad Vashem Page of Testimony, item 10106818
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600058@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4807,6 +4837,11 @@
 1 AUTH Malka Berglas Glickstein (niece)
 1 PUBL Central Database of Shoah Victims' Names, item 10106819, https://collections.yadvashem.org/en/names/10106819
 1 TEXT Pinchas Weisenberg, born to Chaim and Agee; lived and was during the war in Tarnów; murdered at a murder site in Tarnów, 10/09/1943 (liquidation). Submitted by Malka Berglas Glickstein, niece.
+1 OBJE
+2 FORM png
+2 FILE photos/I500190-2.png
+2 TITL Yad Vashem Page of Testimony, item 10106819
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600059@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4814,4 +4849,9 @@
 1 AUTH Malka Berglas Glickstein (niece)
 1 PUBL Central Database of Shoah Victims' Names, item 10106809, https://collections.yadvashem.org/en/names/10106809
 1 TEXT Freda Weisenberg, married to Yakov; parents given as Chaim and Agee; lived and was during the war in Tarnów; murdered in Tarnów, 1943 (killing). Submitted by Malka Berglas Glickstein, niece.
+1 OBJE
+2 FORM png
+2 FILE photos/I500189-2.png
+2 TITL Yad Vashem Page of Testimony, item 10106809
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 TRLR
