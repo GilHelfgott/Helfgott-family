@@ -3891,6 +3891,11 @@
 1 SOUR @S600060@
 2 PAGE Item 1826534
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600012.png
+2 TITL Yad Vashem Page of Testimony, item 1826534
+2 _TYPE Testimony record
 0 @I600021@ INDI
 1 NAME Noach //
 2 GIVN Noach
@@ -4011,6 +4016,11 @@
 1 SOUR @S600041@
 2 PAGE Item 579052
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600041.png
+2 TITL Yad Vashem Page of Testimony, item 579052
+2 _TYPE Testimony record
 0 @I600042@ INDI
 1 NAME לאה /אופגנג/
 2 GIVN לאה
@@ -4048,6 +4058,16 @@
 1 SOUR @S600061@
 2 PAGE Item 1375806
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600042.png
+2 TITL Yad Vashem Page of Testimony, item 762316
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I600042-2.png
+2 TITL Yad Vashem Page of Testimony, item 1375806
+2 _TYPE Testimony record
 0 @I600043@ INDI
 1 NAME בלה /אופגנג/
 2 GIVN בלה
@@ -4081,6 +4101,16 @@
 1 SOUR @S600062@
 2 PAGE Item 1375803
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600043.png
+2 TITL Yad Vashem Page of Testimony, item 579053
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I600043-2.png
+2 TITL Yad Vashem Page of Testimony, item 1375803
+2 _TYPE Testimony record
 0 @I600044@ INDI
 1 NAME שפרה //
 2 GIVN שפרה
@@ -4133,6 +4163,16 @@
 1 SOUR @S600063@
 2 PAGE Item 1266495
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I600052.png
+2 TITL Yad Vashem Page of Testimony, item 342898
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I600052-2.png
+2 TITL Yad Vashem Page of Testimony, item 1266495
+2 _TYPE Testimony record
 0 @I600053@ INDI
 1 NAME מאיר שלום /גוברג/
 2 GIVN מאיר שלום
@@ -4891,6 +4931,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 579052, https://collections.yadvashem.org/en/names/579052
 1 TEXT Abraham (Avraham) Aufgang, born 1908 in Warsaw to Dov and Yosefa; married to Shifra; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-
 2 CONC law.
+1 OBJE
+2 FORM png
+2 FILE photos/I600041.png
+2 TITL Yad Vashem Page of Testimony, item 579052
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600042@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4898,6 +4943,11 @@
 1 AUTH Meir Yekhiel Perlman (brother-in-law)
 1 PUBL Central Database of Shoah Victims' Names, item 762316, https://collections.yadvashem.org/en/names/762316
 1 TEXT Lea Aufgang, born 1910 in Warsaw to Dov and Yosefa; single; textile worker; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
+1 OBJE
+2 FORM png
+2 FILE photos/I600042.png
+2 TITL Yad Vashem Page of Testimony, item 762316
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600043@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4905,6 +4955,11 @@
 1 AUTH Meir Yekhiel Perlman (brother-in-law)
 1 PUBL Central Database of Shoah Victims' Names, item 579053, https://collections.yadvashem.org/en/names/579053
 1 TEXT Bella (Bela) Aufgang, born 1914 in Warsaw to Dov and Yosefa; single; pupil; lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel Perlman, brother-in-law.
+1 OBJE
+2 FORM png
+2 FILE photos/I600043.png
+2 TITL Yad Vashem Page of Testimony, item 579053
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600050@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4913,6 +4968,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 342898, https://collections.yadvashem.org/en/names/342898
 1 TEXT Sonia Gubereg nee Aufgang, born 1912 in Warsaw to Dov and Yosefa; married to Meir Shalom; lived and was during the war in Warsaw; murdered in the Shoah, place of death Warsaw. Submitted by Meir Yekhie
 2 CONC l Perlman, brother-in-law.
+1 OBJE
+2 FORM png
+2 FILE photos/I600052.png
+2 TITL Yad Vashem Page of Testimony, item 342898
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600060@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4920,6 +4980,11 @@
 1 AUTH Khana Rutenberg (sister)
 1 PUBL Central Database of Shoah Victims' Names, item 1826534, https://collections.yadvashem.org/en/names/1826534
 1 TEXT Sara Aufgang, born 1910 in Poland to Dow/Dov and Yosefa nee Volman; seamstress; single; lived and was during the war in Warsaw; murdered in the Shoah, age 29. Submitted by Khana Rutenberg, sister.
+1 OBJE
+2 FORM png
+2 FILE photos/I600012.png
+2 TITL Yad Vashem Page of Testimony, item 1826534
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600061@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4927,6 +4992,11 @@
 1 AUTH Khana Rutenberg (sister)
 1 PUBL Central Database of Shoah Victims' Names, item 1375806, https://collections.yadvashem.org/en/names/1375806
 1 TEXT Leia Aufgang, born 1913 in Poland to Dow/Dov and Yosefa nee Volman; sales person; single; lived and was during the war in Warsaw; murdered in the Shoah, age 25. Submitted by Khana Rutenberg, sister.
+1 OBJE
+2 FORM png
+2 FILE photos/I600042-2.png
+2 TITL Yad Vashem Page of Testimony, item 1375806
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600062@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4934,6 +5004,11 @@
 1 AUTH Khana Rutenberg (sister)
 1 PUBL Central Database of Shoah Victims' Names, item 1375803, https://collections.yadvashem.org/en/names/1375803
 1 TEXT Bela Aufgang, born 1916 in Warszawa to Dow/Dov and Yosefa nee Volman; pupil; single; lived and was during the war in Warszawa; murdered in the Shoah. Submitted by Khana Rutenberg, sister.
+1 OBJE
+2 FORM png
+2 FILE photos/I600043-2.png
+2 TITL Yad Vashem Page of Testimony, item 1375803
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600063@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4942,4 +5017,9 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1266495, https://collections.yadvashem.org/en/names/1266495
 1 TEXT Sonia Aufgang, born 1914 in Poland to Dow/Dov and Yosefa nee Volman; teacher; married to Shalom; lived and was during the war in Warszawa; murdered in the Shoah, age 20. Submitted by Khana Rutenberg
 2 CONC , sister.
+1 OBJE
+2 FORM png
+2 FILE photos/I600052-2.png
+2 TITL Yad Vashem Page of Testimony, item 1266495
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 TRLR
