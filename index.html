@@ -217,7 +217,7 @@ return{P,F,home,built:'',hidden:0,photos:1};
 (async()=>{
 let D;
 try{const r=await fetch('tree/helfgott.ged',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);D=parseGed(await r.arrayBuffer(),'Gil Helfgott');const lm=r.headers.get('Last-Modified');if(lm)D.built=new Date(lm).toISOString().slice(0,10)}
-catch(e){document.getElementById('hint').textContent='Could not load the tree file (tree/helfgott.ged).';return}
+catch(e){document.getElementById('hint').textContent='Could not load the tree file (tree/helfgott.ged). On your own computer, run: python3 tools/gedtree.py build';return}
 const P=D.P,F=D.F;
 const W=196,H=72,SX=W+18,SY=H+56,AD=3,DD=2,MAXG=14;
 const vp=document.getElementById('vp'),w=document.getElementById('w'),det=document.getElementById('det');
