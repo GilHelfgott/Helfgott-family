@@ -1311,6 +1311,11 @@
 1 SOUR @S600054@
 2 PAGE Item 606978
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500068.png
+2 TITL Yad Vashem Page of Testimony, item 606978
+2 _TYPE Testimony record
 0 @I500069@ INDI
 1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
 1 NAME יוספה /וולמר/
@@ -1364,6 +1369,16 @@
 1 SOUR @S600055@
 2 PAGE Item 1266492
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500069.png
+2 TITL Yad Vashem Page of Testimony, item 579054
+2 _TYPE Testimony record
+1 OBJE
+2 FORM png
+2 FILE photos/I500069-2.png
+2 TITL Yad Vashem Page of Testimony, item 1266492
+2 _TYPE Testimony record
 0 @I500070@ INDI
 1 _UPD 27 SEP 2022 06:32:27 GMT -0600 
 1 NAME מרדכי /פרלמן/
@@ -4787,6 +4802,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 579054, https://collections.yadvashem.org/en/names/16251748
 1 TEXT Josefa (Yosefa) Aufgang, born 1877 in Warsaw to Meir and Rakhel; married to Dov; household (housewife); lived, was during the war and died in Warsaw; murdered in the Shoah. Submitted by Meir Yekhiel P
 2 CONC erlman, son-in-law.
+1 OBJE
+2 FORM png
+2 FILE photos/I500069.png
+2 TITL Yad Vashem Page of Testimony, item 579054
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600054@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4795,6 +4815,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 606978, https://collections.yadvashem.org/en/names/606978
 1 TEXT Berak Dov Ofgang (Aufgang), age 60, born in Poland to Zalman and Lea; married to Yosefa née Volman; lived and was during the war in Warsaw; murdered in the Shoah. Submitted by Khana Rutenberg, daught
 2 CONC er.
+1 OBJE
+2 FORM png
+2 FILE photos/I500068.png
+2 TITL Yad Vashem Page of Testimony, item 606978
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600055@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4802,4 +4827,9 @@
 1 AUTH Khana Rutenberg (daughter)
 1 PUBL Central Database of Shoah Victims' Names, item 1266492, https://collections.yadvashem.org/en/names/16251748
 1 TEXT Yosefa Aufgang née Volman, age 58, born in Poland to Meir and Rakhel; married to Dov (Dow); housewife; in Warsaw during the war; murdered. Submitted by Khana Rutenberg, daughter.
+1 OBJE
+2 FORM png
+2 FILE photos/I500069-2.png
+2 TITL Yad Vashem Page of Testimony, item 1266492
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 TRLR
