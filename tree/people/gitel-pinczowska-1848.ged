@@ -7,6 +7,11 @@
 1 DEAT Y
 2 DATE 21 APR 1902
 2 PLAC Pogwizdów 43, Tarnów, Poland
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500115.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE ABT 1848
 2 PLAC Stobnica/Chmielnik, Poland
@@ -28,3 +33,4 @@
 2 _FILESIZE 2377912
 2 TITL a29e263611567b210bac05f2c61d08c4aec2c5508e2f5574299e61874dd07856_max
 2 _PHOTO_RIN MH:P500054
+2 _TYPE Death record

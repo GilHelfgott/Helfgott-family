@@ -7,6 +7,11 @@
 1 BIRT
 2 DATE 13 SEP 1898
 2 PLAC ul. Zawale 38, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500107.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 7 OCT 1899
 2 SOUR @S600068@
@@ -29,3 +34,4 @@
 2 _FILESIZE 2351393
 2 TITL 1000099317
 2 _PHOTO_RIN MH:P500140
+2 _TYPE Birth record
