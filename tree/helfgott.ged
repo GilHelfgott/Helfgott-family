@@ -970,6 +970,10 @@
 2 NOTE According to his daughter's Chaya birth document
 1 FAMS @F500018@
 1 FAMC @F500045@
+1 NOTE His marriage act (57/1887) says he was born in Tarnów and was a Torah scribe ("pisarz Tory") living in Tarnów, aged 26 years 6 months in June 1887, which fits his birth in December 1860.
+1 SOUR @S600090@
+2 PAGE Act 57/1887
+2 QUAY 3
 1 RIN MH:I500057
 1 _UID 512C2E1F34BB4F45475DAEF2888C6A02
 1 OBJE
@@ -1018,6 +1022,10 @@
 2 NOTE http://db.yadvashem.org/names/nameDetails.html?itemId=8771614&language=en#!prettyPhoto
 1 FAMS @F500018@
 1 FAMC @F500043@
+1 NOTE Her marriage act (57/1887) says she was born in Tarnów and was 25 in June 1887, which fits her birth in June 1861.
+1 SOUR @S600090@
+2 PAGE Act 57/1887
+2 QUAY 3
 1 RIN MH:I500058
 1 _UID 512C2E2A14FE5530AF67AE873827AB85
 1 OBJE
@@ -2467,6 +2475,13 @@
 2 GIVN Sara Feige
 2 SURN Landau
 1 SEX F
+1 NAME Sara Feiga /Schillaj/
+2 GIVN Sara Feiga
+2 SURN Schillaj
+2 TYPE married
+2 NOTE Her daughter Eiga's marriage act names her as Sara Feiga née Landau, wife of Wigdor Schillaj, of Tarnów.
+2 SOUR @S600090@
+3 PAGE Act 57/1887
 1 DEAT Y
 1 FAMS @F500043@
 1 RIN MH:I500122
@@ -2479,6 +2494,12 @@
 1 SEX M
 1 DEAT Y
 1 FAMS @F500045@
+1 OCCU Synagogue servant (sługa bóżniczy)
+2 DATE 1887
+2 PLAC Tarnów, Poland
+2 NOTE From his son Chaim's marriage act, which names him Natan Mendel Weissenberg, of Tarnów.
+2 SOUR @S600090@
+3 PAGE Act 57/1887
 1 RIN MH:I500123
 1 _UID 66D1BB28CF3BEFE7E2EB49F11B81B57F
 0 @I500124@ INDI
@@ -2490,6 +2511,12 @@
 1 DEAT Y
 1 FAMS @F500045@
 1 FAMC @F500046@
+1 RESI
+2 DATE 1887
+2 PLAC Tarnów, Poland
+2 NOTE Her son Chaim's marriage act names her as Basia née Kunstlinger, of Tarnów.
+2 SOUR @S600090@
+3 PAGE Act 57/1887
 1 RIN MH:I500124
 1 _UID 66D1BB883185D8EC11EB93A0B476BE39
 0 @I500125@ INDI
@@ -3909,6 +3936,11 @@
 1 _UID 512BC7488AE03EB8ADE213449EB09317
 0 @F500018@ FAM
 1 _UPD 25 FEB 2013 21:38:18 GMT -0600
+1 NOTE Their marriage act, 57/1887 of the Tarnów Jewish register, gives the marriage on 16 June 1887 in Tarnów, as in the tree. It was performed by Pesach Kohane, with Moses Neugasser, synagogue servant, a
+2 CONC nd Majer Wasserreich, innkeeper, as witnesses.
+1 SOUR @S600090@
+2 PAGE Act 57/1887
+2 QUAY 3
 1 HUSB @I500057@
 1 WIFE @I500058@
 1 CHIL @I500192@
@@ -4429,4 +4461,15 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600090@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, marriage act 57/1887 (Chaim Weissenberg and Eiga Schillaj)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of marriages 1887, pp. 234-235 (also numbered 112-113), entry 57; scan kept in this repo as photos/I500057.jpg (a full-page c
+2 CONC opy is photos/I500058-3.jpg)
+1 TEXT Entry 57. Groom: "Chaim Weissenberg rodem z Tarnowa, pisarz Tory, zamieszkały w Tarnowie, syn Natana Mendla Weissenberga, sługi bóżniczego, i Basi z domu Kunstlinger w Tarnowie" (born in Tarnów
+2 CONC , Torah scribe, living in Tarnów, son of Natan Mendel Weissenberg, synagogue servant, and Basia née Kunstlinger, of Tarnów); age 26 years 6 months; single. Bride: "Eiga Schillaj rodem z Tarnowa, c
+2 CONC órka Wigdora Schillaja, nauczyciela prywatnego, i Sary Feigi z domu Landau w Tarnowie" (born in Tarnów, daughter of Wigdor Schillaj, private teacher, and Sara Feiga née Landau, of Tarnów); age 25
+2 CONC ; single. Married on 16 June 1887 in Tarnów by P. Kohane, for Pesach Kohane, religious functionary ("szkólnik") in Tarnów. Witnesses: Moses Neugasser, synagogue servant, and Majer Wasserreich, innk
+2 CONC eeper ("szynkarz"), of Tarnów. Pencil note: "m. 4/7 915". The page number 113 matches the reference in Chaja Frymet's birth act 42/1889 ("1887 str. 113 poz. 57").
 0 TRLR
