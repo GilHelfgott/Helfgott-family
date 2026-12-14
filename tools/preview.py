@@ -29,7 +29,8 @@ MAX_PEOPLE = 8
 
 
 def git(*args):
-    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout.decode('utf-8', 'replace')
+    # core.quotePath=false: file names in Hebrew come out as they are, not quoted and escaped
+    return subprocess.run(['git', '-c', 'core.quotePath=false', *args], cwd=ROOT, capture_output=True, check=True).stdout.decode('utf-8', 'replace')
 
 
 def changed_files(base, *paths):
