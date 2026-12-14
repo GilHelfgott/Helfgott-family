@@ -8,7 +8,8 @@
 1 SEX M
 1 BIRT
 2 DATE 17 JUL 1911
-2 PLAC Spytkowska 2, Tarnow
+2 PLAC Spytkowska 2, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600076@
 3 PAGE Act 295/1911
 3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
@@ -22,7 +23,8 @@
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 24 JUL 1911
-2 PLAC Tarnów, Poland
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600076@
 3 PAGE Act 295/1911
 1 NOTE Named after his grandfather Chaskel Helfgott, who died in 1905.

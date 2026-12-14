@@ -8,7 +8,8 @@
 1 SEX M
 1 BIRT
 2 DATE 13 SEP 1898
-2 PLAC ul. Zawale 38, Tarnów, Poland
+2 PLAC ul. Zawale 38, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600068@
 3 PAGE Act 403/1898
 1 DEAT Y
@@ -18,7 +19,8 @@
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 20 SEP 1898
-2 PLAC Zawale 38/163, Tarnów, Poland
+2 PLAC Zawale 38/163, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600068@
 3 PAGE Act 403/1898
 1 FAMC @F500040@

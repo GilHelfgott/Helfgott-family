@@ -8,13 +8,15 @@
 1 SEX F
 1 BIRT
 2 DATE 28 JUL 1880
-2 PLAC ul. Zawale 18, Tarnów, Poland
+2 PLAC ul. Zawale 18, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 NOTE Birth act 402/1880 of the Tarnów Jewish birth register (photos/I500168.jpg) gives 28 July 1880. The MyHeritage tree had 23 July.
 2 SOUR @S600078@
 3 PAGE Act 402/1880
 1 DEAT Y
 2 DATE 28 DEC 1880
-2 PLAC Zawale 18, Tarnów, Poland
+2 PLAC Zawale 18, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 CAUS Smallpox (ospa)
 2 NOTE The death register gives 3 p.m. on 28 December 1880, at home at Zawale 18. The tree had Pogwizdów as the place of death; Pogwizdów is where she was buried. The register writes her age as 6 in the years column; her birth act (402/1880) makes her 5 months old, so the 6 is most likely her age in months written in the wrong column.
 2 SOUR @S600106@
@@ -22,7 +24,8 @@
 3 QUAY 3
 1 BURI
 2 DATE 30 DEC 1880
-2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Poland
+2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600106@
 3 PAGE Entry 460/1880
 3 QUAY 3
@@ -32,7 +35,8 @@
 1 EVEN
 2 TYPE Naming
 2 DATE 31 JUL 1880
-2 PLAC Zawale 18, Tarnów, Poland
+2 PLAC Zawale 18, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 NOTE Uncertain: the day is written as 31 over 24 in the act.
 2 SOUR @S600078@
 3 PAGE Act 402/1880

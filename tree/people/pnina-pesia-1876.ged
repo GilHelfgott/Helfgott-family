@@ -13,7 +13,8 @@
 3 PAGE 1923, entry 3
 1 BIRT
 2 DATE 1876
-2 PLAC Grodno, Russian Empire
+2 PLAC Grodno, Grodno Governorate, Russian Empire
+3 NOTE Today: Hrodna, Belarus.
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
 1 BURI
@@ -30,7 +31,8 @@
 3 PAGE Chapter 8, pp. 131-137
 1 IMMI
 2 DATE 1935
-2 PLAC Israel
+2 PLAC Mandatory Palestine
+3 NOTE Today: Israel.
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
 1 RESI

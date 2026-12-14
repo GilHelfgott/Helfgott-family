@@ -6,18 +6,24 @@
 1 SEX F
 1 BIRT
 2 DATE 1908
-2 PLAC Mińsk Mazowiecki, Poland
+2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600049@
 3 PAGE Item 1020764
 1 OCCU Seamstress
 2 SOUR @S600049@
 3 PAGE Item 1020764
 1 RESI
-2 PLAC Mińsk Mazowiecki, Poland
+2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600049@
 3 PAGE Item 1020764
 1 DEAT Y
-2 PLAC Paris, France
+2 PLAC Paris, German-occupied France
+3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
+3 NOTE Today: Paris, France.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600049@
 3 PAGE Item 1020764

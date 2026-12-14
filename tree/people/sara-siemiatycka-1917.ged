@@ -11,14 +11,16 @@
 1 SEX F
 1 BIRT
 2 DATE BET 1917 AND 1920
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600110@
 3 PAGE Item 488141
 2 SOUR @S600111@
 3 PAGE Item 11672776
 2 NOTE Her 1950s page gives 1920 (age 20) and her 1999 page gives 1917 (age 23), both from her sister Yocheved.
 1 DEAT Y
-2 PLAC Lviv
+2 PLAC Lwów, occupied Poland
+3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600110@
 3 PAGE Item 488141
@@ -37,12 +39,15 @@
 3 PAGE Item 11672776
 1 RESI
 2 ADDR Stawki
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Warsaw, Poland.
 2 NOTE Permanent residence
 2 SOUR @S600111@
 3 PAGE Item 11672776
 1 RESI
-2 PLAC Lwów, Poland
+2 PLAC Lwów, occupied Poland
+3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
 2 NOTE During the war; residence before deportation
 2 SOUR @S600110@
 3 PAGE Item 488141

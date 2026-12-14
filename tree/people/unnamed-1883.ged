@@ -7,13 +7,15 @@
 1 SEX F
 1 BIRT
 2 DATE 21 OCT 1883
-2 PLAC Pogwizdów 72, Tarnów, Poland
+2 PLAC Pogwizdów 72, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600080@
 3 PAGE Act 436/1883
 3 QUAY 3
 1 DEAT Y
 2 DATE 21 OCT 1883
-2 PLAC Pogwizdów 72, Tarnów, Poland
+2 PLAC Pogwizdów 72, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 CAUS Convulsions (Drgawki)
 2 NOTE Died at 7 a.m., aged 17 hours.
 2 SOUR @S600096@
@@ -24,7 +26,8 @@
 3 QUAY 3
 1 BURI
 2 DATE 23 OCT 1883
-2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Poland
+2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600096@
 3 PAGE Entry 214/1883
 3 QUAY 3
