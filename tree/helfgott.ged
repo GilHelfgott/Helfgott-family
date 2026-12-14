@@ -2101,6 +2101,21 @@
 2 GIVN Józef
 2 SURN Fertig
 1 SEX M
+1 OCCU Broker (pośrednik), then merchant (kupiec)
+2 DATE FROM 1902 TO 1911
+2 PLAC Tarnów, Poland
+2 NOTE Pencil notes next to his name in the remarks of his children's birth acts: "pośrednik" in 1902, "kupiec" in 1904, 1906, 1908 and 1911. With the 1893 to 1900 acts: eating-house keeper (1893), peddle
+3 CONC r (1896, 1898), merchant (1900 onward), and commercial broker at his death in 1941.
+2 SOUR @S600072@
+3 PAGE Act 175/1902, remarks
+2 SOUR @S600073@
+3 PAGE Act 162/1904, remarks
+2 SOUR @S600074@
+3 PAGE Act 151/1906, remarks
+2 SOUR @S600075@
+3 PAGE Act 541/1908, remarks
+2 SOUR @S600076@
+3 PAGE Act 295/1911, remarks
 1 BIRT
 2 DATE 15 OCT 1863
 1 DEAT Y
@@ -2236,6 +2251,15 @@
 2 PLAC ul. Grabówka 25, Tarnów, Poland
 1 DEAT Y
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 19 MAY 1902
+2 PLAC Grabówka 25, Tarnów, Poland
+2 SOUR @S600072@
+3 PAGE Act 175/1902
+1 SOUR @S600072@
+2 PAGE Act 175/1902
+2 QUAY 3
 1 RIN MH:I500109
 1 _UID 66CE005E06D05C7D3E3285B95B6630CD
 1 OBJE
@@ -2255,6 +2279,16 @@
 2 PLAC ul. Szeroka 7, Tarnów, Poland
 1 DEAT Y
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 5 MAY 1904
+2 PLAC Szeroka 7, Tarnów, Poland
+2 SOUR @S600073@
+3 PAGE Act 162/1904
+1 NOTE His grandfather Chaskel Helfgott was one of the two men who signed as sandek or witness at his circumcision in May 1904, a year before Chaskel died.
+1 SOUR @S600073@
+2 PAGE Act 162/1904
+2 QUAY 3
 1 RIN MH:I500110
 1 _UID 66CE008B406D613898A94E06C6B42E1B
 1 OBJE
@@ -2274,6 +2308,16 @@
 2 PLAC ul. Nowa 12, Tarnów, Poland
 1 DEAT Y
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Naming in the synagogue
+2 DATE 24 APR 1906
+2 PLAC Synagogue, Tarnów, Poland
+2 SOUR @S600074@
+3 PAGE Act 151/1906
+1 NOTE Named Gitel four years after the death of her grandmother Gitel (Gitla) Pinczowska in 1902.
+1 SOUR @S600074@
+2 PAGE Act 151/1906
+2 QUAY 3
 1 RIN MH:I500111
 1 _UID 66CE00D618F737EC0F98EE2A121CFF8E
 1 OBJE
@@ -2293,6 +2337,17 @@
 2 PLAC ul. Żydowska 20, Tarnów, Poland
 1 DEAT Y
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Naming
+2 DATE 12 DEC 1908
+2 PLAC Tarnów, Poland
+2 SOUR @S600075@
+3 PAGE Act 541/1908
+1 NOTE Her birth act notes that the entry was completed by order of the District Office (c.k. Starostwo) in Tarnów of 13 December 1909, no. 20/R, the decree that the archive's 2026 letter mentions. Józef F
+2 CONC ertig's name stands in the remarks in pencil.
+1 SOUR @S600075@
+2 PAGE Act 541/1908
+2 QUAY 3
 1 RIN MH:I500112
 1 _UID 66CE010B6A3CE4143DEEC2DE750F5906
 1 OBJE
@@ -2317,6 +2372,16 @@
 3 ADR1 Camp Wegscheid 24
 3 CITY Linz
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 24 JUL 1911
+2 PLAC Tarnów, Poland
+2 SOUR @S600076@
+3 PAGE Act 295/1911
+1 NOTE Named after his grandfather Chaskel Helfgott, who died in 1905.
+1 SOUR @S600076@
+2 PAGE Act 295/1911
+2 QUAY 3
 1 RIN MH:I500113
 1 _UID 66CE01415490C321E4FC491136A24BDC
 1 OBJE
@@ -4429,4 +4494,45 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600072@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 175/1902 (Aron Helfgott (later Fertig))
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1902, pp. 62-63, entry 175; scan kept in this repo as photos/I500109.jpg
+1 TEXT Entry 175: Aron, male, born on 12 May 1902 at Tarnów, suburb Grabówka, house 25, circumcised and named there on 19 May 1902; illegitimate ("nieślubne"). Father's column empty. Mother: "Hinda Lea He
+2 CONC lfgott w Tarnowie, córka Chaskla i Gitli Helfgott w Tarnowie". Sandek and witnesses: Leib Halberstam, Talmud scholar ("talmudysta"), and Pinkas Unterberger, synagogue servant, of Tarnów. Mohel: Pink
+2 CONC as Goldwasser. Midwife: Rachela Kasten of Tarnów. Remarks, in pencil: "Józef Fertig"; in the outer margin, in pencil: "pośrednik" (broker). Certificate notes 1919 and 1923.
+0 @S600073@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 162/1904 (Dawid Leser Helfgott (later Fertig))
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1904, pp. 54-55, entry 162; scan kept in this repo as photos/I500110.jpg
+1 TEXT Entry 162: Dawid Leser (two names), male, born on 28 April 1904 at Tarnów, ul. Szeroka 7, circumcised and named there on 5 May 1904; illegitimate. Father's column empty. Mother: "Hinda Lea Helfgot
+2 CONC t w Tarnowie, córka Chaskela i Gitli Helfgottów w Tarnowie". Sandek and witnesses: Chaskel Helfgott and S. Ungar, servant of the Jewish community ("sługa zbor. izr."), of Tarnów. Mohel: Pinkas Gol
+2 CONC dwasser. Midwife: Rosa Kasten of Tarnów. Remarks, in pencil: "Józef Fertig kupiec" (merchant). Certificate notes 1922.
+0 @S600074@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 151/1906 (Gitel Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1906, pp. 56-57, entry 151; scan kept in this repo as photos/I500111.jpg
+1 TEXT Entry 151: Gitel, female, born on 21 April 1906 at Tarnów, ul. Nowa 12, named on 24 April 1906 in Tarnów in the synagogue ("w Bóżnicy"); illegitimate. Father's column empty. Mother: "Hinda Lea Hel
+2 CONC fgott w Tarnowie, córka Chaskla i Gitli Helfgottów w Tarnowie". Witnesses: Benzion Bochner and Sender Spielman of Tarnów. Midwife: Rosa Kasten. Remarks, in pencil: "Józef Fertig kupiec" (merchant)
+2 CONC .
+0 @S600075@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 541/1908 (Chana Fradel Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1908, pp. 183-184, entry 541; scan kept in this repo as photos/I500112.jpg
+1 TEXT Entry 541: Chana Fradel (two names), female, born on 9 December 1908 at Tarnów, Pl. Rybny 7, named in Tarnów on 12 December 1908; illegitimate ("nieślubne"). Father's column empty. Mother: "Hinda L
+2 CONC ea Helfgott w Tarnowie, córka Chaskla i Gitli Helfgottów w Tarnowie". Witnesses: Naftali Ungar and Berisch Blumner of Tarnów. Midwife: Sara Leister. Remarks: in pencil "Józef Fertig" (outer margi
+2 CONC n "kupiec", merchant); in ink "dodatkowo zapisano na mocy polecenia c.k. Starostwa w Tarnowie z d. 13/12 1909 L. 20/R" (entered additionally by order of the Imperial-Royal District Office in Tarnów o
+2 CONC f 13 December 1909, no. 20/R).
+0 @S600076@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 295/1911 (Chaskel Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1911, pp. 108-109, entry 295; scan kept in this repo as photos/I500113.jpg
+1 TEXT Entry 295: Chaskel, male, born on 17 July 1911 at Tarnów, ul. Gumnicka 2, circumcised and named in Tarnów on 24 July 1911; illegitimate ("nieślubne"). Father's column empty. Mother: "Hinda Lea Helf
+2 CONC gott w Tarnowie, córka Chaskla i Gitli Helfgottów w Tarnowie". Sandek and witnesses: L. Halberstam and Alter Frenkel of Tarnów. Mohel: Chaim Halberstam. Midwife: Sara Leister. Remarks, in pencil: "
+2 CONC Józef Fertig" (outer margin "kupiec", merchant). Certificate note 1929.
 0 TRLR
