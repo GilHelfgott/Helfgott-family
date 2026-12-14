@@ -960,7 +960,19 @@
 2 GIVN Chaim
 2 SURN Weisenberg
 1 SEX M
+1 BURI
+2 DATE 17 FEB 1935
+2 PLAC Tarnów, Poland
+2 SOUR @S600091@
+3 PAGE Act 35/1935
+3 QUAY 3
 1 DEAT Y
+2 CAUS Cardiac asthma (Asthma cardiale)
+2 NOTE His death act (35/1935) confirms the date and the address, Sienkiewicza 5, and names his parents Natan and Basia née Kunstlinger. The act gives his birth as 8 December 1860; the tree's 3 December i
+3 CONC s kept (see his birth).
+2 SOUR @S600091@
+3 PAGE Act 35/1935
+3 QUAY 3
 2 DATE 16 FEB 1935
 2 PLAC ul. Sienkiewicza 5, Tarnow
 1 BIRT
@@ -4429,4 +4441,12 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600091@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, death act 35/1935 (Chaim Weisenberg)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of deaths 1935, entry 35; scan kept in this repo as photos/I500057-3.jpg
+1 TEXT Entry 35. "Chaim Weisenberg syn Natana i Basi Kunstlinger" (son of Natan and Basia née Kunstlinger); male; married ("żonaty"). Died 16 February 1935 at 3 p.m. ("15 popoł.") in Tarnów, ul. Sienkiew
+2 CONC icza 5; buried 17 February 1935 in Tarnów. Cause of death: "Asthma cardiale" (cardiac asthma), on post-mortem card L. 137/35 of 16 February 1935, Dr. Bloch. The age column gives his birth as "8/XII 1
+2 CONC 860" (8 December 1860).
 0 TRLR
