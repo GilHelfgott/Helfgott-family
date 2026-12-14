@@ -9,6 +9,12 @@
 1 DEAT Y
 2 DATE 27 MAR 1941
 2 PLAC Jewish hospital, Tanow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500103.jpg
+5 FORM jpg
+4 TITL Death record
 1 FAMS @F500040@
 1 FAMC @F500062@
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: הניירת הנלווית לפנקסי המועד המטריקלי היהודי בטרנוב לא שרדה (הושמדה במלחמה). לפיכך תיק הצהרת האבהות מ-1896 וצו הסטארוסטווה מ-13 בדצמבר 1909 (L. 20/R) אינם קיימים בארכיון.</p>
@@ -34,3 +40,4 @@
 3 CONT Remarks: none.
 2 _DATE 1941
 2 _PHOTO_RIN MH:P500169
+2 _TYPE Death record
