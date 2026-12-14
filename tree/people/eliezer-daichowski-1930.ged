@@ -1,0 +1,19 @@
+0 @I600060@ INDI
+1 NAME Eliezer /Daichowski/
+2 GIVN Eliezer
+2 SURN Daichowski
+2 NICK Leizer
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 SEX M
+1 BIRT
+2 DATE 22 NOV 1930
+2 PLAC Kfar Ganim, Petah Tikva, Israel
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 FAMC @F500015@
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt

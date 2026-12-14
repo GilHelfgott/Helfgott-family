@@ -5,11 +5,41 @@
 1 SEX F
 1 DEAT Y
 2 DATE 3 AUG 1939
+2 NOTE The book gives "10 Menachem Av 5699 - 3.8.1939" for her death and burial. 10 Av 5699 was 26 July 1939, so the two dates in the book do not agree. The tree keeps 3 August 1939.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 NOTE Her son Hirsz's 1923 marriage record names her as Pese (Hebrew פעסע), daughter of Jankiel (Yaakov). His surname is hard to read; in Polish it looks like "Bu…vinok".
+2 SOUR @S600098@
+3 PAGE 1923, entry 3
 1 BIRT
 2 DATE 1876
+2 PLAC Grodno, Russian Empire
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
 1 BURI
 2 PLAC Sgula
 1 FAMS @F500054@
 1 FAMC @F500056@
 1 RIN MH:I500158
 1 _UID 66F451EB524893CDD33D7BD1D7865C51
+1 NAME Pnina Pesia Rivka /Borinski/
+2 GIVN Pnina Pesia Rivka
+2 SURN Borinski
+2 NOTE The book gives "(Pnina-Pesia)-Rivka, daughter of R' Yaakov Borinski", from Grodno.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 IMMI
+2 DATE 1935
+2 PLAC Israel
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 RESI
+2 PLAC Petah Tikva, Israel
+2 NOTE Lived with her son Zvi-Hershel.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt

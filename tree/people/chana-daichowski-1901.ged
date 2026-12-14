@@ -1,0 +1,37 @@
+0 @I600056@ INDI
+1 NAME Chana /Daichowski/
+2 GIVN Chana
+2 SURN Daichowski
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 NAME Chana /Levin/
+2 GIVN Chana
+2 SURN Levin
+2 TYPE married
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 SEX F
+1 BIRT
+2 DATE 1901
+2 PLAC Vasilishki, Poland
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 RESI
+2 PLAC Grodno, Poland
+2 NOTE The book says she grew up at her grandmother's home in Grodno.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 IMMI
+2 DATE 1925
+2 PLAC Israel
+2 NOTE Came as a pioneer (חלוצה). She met Tuvia Levin in Jerusalem in 1926.
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 NOTE The tree gives her brother Yaakov the same birth year, 1901 (from a Page of Testimony); one of the two years may be approximate.
+1 FAMC @F500054@
+1 FAMS @F600047@
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt
