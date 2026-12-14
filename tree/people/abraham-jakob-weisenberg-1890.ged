@@ -23,12 +23,25 @@
 2 DATE 1943
 2 PLAC Tarnów, Poland
 2 CAUS Murdered in the Holocaust
+2 SOUR @S600118@
+3 PAGE p. 22
+3 NOTE His niece's memoir says he and his wife Frieda, elderly and childless, lived in the same building as her family, and that during the clearing of apartments for the ghetto (from spring 1942) they stayed in their beds and two SS men shot them there. That points to 1942 rather than the 1943 of the Yad Vashem page, which the same niece filed. The year is left as it was.
 2 SOUR @S600056@
 3 PAGE Item 10106808
 1 RESI
 2 PLAC Tarnów, Poland
 2 SOUR @S600056@
 3 PAGE Item 10106808
+1 EVEN
+2 TYPE Military service
+2 DATE BET 1914 AND 1918
+2 PLAC Italian front
+2 NOTE Served as a soldier on the Italian front in the First World War and lost a leg; an invalid afterwards.
+2 SOUR @S600118@
+3 PAGE p. 22
+1 NCHI 0
+2 SOUR @S600118@
+3 PAGE p. 22
 1 FAMS @F500067@
 1 FAMC @F500018@
 1 RIN MH:I500188

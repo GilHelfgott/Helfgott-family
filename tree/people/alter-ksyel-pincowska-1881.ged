@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 7 OCT 1881
 2 PLAC Pogwizdów 58, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500169.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600079@
+3 PAGE Act 342/1881
 1 DEAT Y
 2 DATE 24 DEC 1885
 1 FAMC @F500041@

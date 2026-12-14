@@ -1,0 +1,55 @@
+0 @I500137@ INDI
+1 _UPD 1 SEP 2024 13:01:06 GMT -0600 
+1 NAME Shalom /Leventan/
+2 GIVN Shalom
+2 SURN Leventan
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+2 SOUR @S600129@
+3 PAGE Personal communication, 14 Dec 2026
+2 NOTE The tree used to spell the surname Levital.
+1 NAME Shalom /Levitan/
+2 GIVN Shalom
+2 SURN Levitan
+2 TYPE aka
+2 NOTE The spelling on his Page of Testimony, written לויטן.
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Drohiczyn, Poland
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 DEAT Y
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+2 NOTE His Page of Testimony gives the circumstances as the Shoah, circles "ghetto" among the wartime events, and leaves the date and place of death blank.
+1 OCCU Craftsman
+2 NOTE Written בעל מלאכה. Place of work Stawki 69, Warsaw.
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 FACT Hasid (חסיד)
+2 TYPE Religious movement
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 RESI
+2 ADDR Stawki 77
+2 PLAC Warsaw, Poland
+2 NOTE Permanent residence and residence before deportation. It is the same address as his sister Feiga and her husband Mosze Siemiatycki.
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 NCHI 2
+2 SOUR @S600115@
+3 PAGE Page of Testimony
+1 FAMS @F500051@
+1 FAMC @F500047@
+1 RIN MH:I500137
+1 _UID 66D3A5349FD69DB759B4851270601FA1
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500137.jpg
+2 _FILESIZE 3841331
+2 TITL 59
+2 _PHOTO_RIN MH:P500080
+2 _TYPE Page of Testimony

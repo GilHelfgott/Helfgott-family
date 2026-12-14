@@ -14,6 +14,8 @@
 2 SOUR @S600094@
 3 QUAY 2
 1 DEAT Y
+2 DATE 12 OCT 1938
+2 PLAC Brodzinskiego 15, Tarnow
 2 CAUS Volvulus, a twisted bowel (skręt kiszek)
 2 NOTE Her death act (192/1938) confirms the date, 1 a.m., and the address, Brodzińskiego 15. It calls her a widow and gives her birth as 12 June 1861. Her gravestone gives the Hebrew date, the first intermediate day of Sukkot 5699 (17 Tishrei), which matches.
 2 SOUR @S600093@
@@ -31,14 +33,6 @@
 2 TYPE married
 2 NOTE Hebrew name on her gravestone, "Eiga daughter of Avigdor".
 2 SOUR @S600094@
-2 DATE 12 OCT 1938
-2 PLAC Brodzinskiego 15, Tarnow
-2 SOUR Death record
-3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
-3 OBJE
-4 FILE photos/I500058-2.jpg
-5 FORM jpg
-4 TITL Death record
 1 BIRT
 2 DATE 12 JUN 1861
 2 NOTE http://db.yadvashem.org/names/nameDetails.html?itemId=8771614&language=en#!prettyPhoto

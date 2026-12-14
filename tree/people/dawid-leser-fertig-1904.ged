@@ -7,11 +7,8 @@
 1 BIRT
 2 DATE 28 APR 1904
 2 PLAC ul. Szeroka 7, Tarnów, Poland
-2 SOUR Birth record
-3 OBJE
-4 FILE photos/I500110.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600073@
+3 PAGE Act 162/1904
 1 DEAT Y
 1 FAMC @F500040@
 1 EVEN

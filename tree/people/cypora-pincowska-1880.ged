@@ -8,20 +8,22 @@
 2 DATE 28 JUL 1880
 2 PLAC ul. Zawale 18, Tarnów, Poland
 2 NOTE Birth act 402/1880 of the Tarnów Jewish birth register (photos/I500168.jpg) gives 28 July 1880. The MyHeritage tree had 23 July.
-2 SOUR Birth record
-3 NOTE The register (act 402, 1880) gives the birth as 28 July 1880, at Zawale 18. The naming day is written as 24 July, crossed out and corrected to 31.
-3 OBJE
-4 FILE photos/I500168.jpg
-5 FORM jpg
-4 TITL Birth record
+2 SOUR @S600078@
+3 PAGE Act 402/1880
 1 DEAT Y
 2 DATE 28 DEC 1880
-2 PLAC Pogwizdow
-2 SOUR Death record
-3 OBJE
-4 FILE photos/I500168-2.jpg
-5 FORM jpg
-4 TITL Death record
+2 PLAC Zawale 18, Tarnów, Poland
+2 CAUS Smallpox (ospa)
+2 NOTE The death register gives 3 p.m. on 28 December 1880, at home at Zawale 18. The tree had Pogwizdów as the place of death; Pogwizdów is where she was buried. The register writes her age as 6 in the years column; her birth act (402/1880) makes her 5 months old, so the 6 is most likely her age in months written in the wrong column.
+2 SOUR @S600106@
+3 PAGE Entry 460/1880
+3 QUAY 3
+1 BURI
+2 DATE 30 DEC 1880
+2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Poland
+2 SOUR @S600106@
+3 PAGE Entry 460/1880
+3 QUAY 3
 1 FAMC @F500041@
 1 RIN MH:I500168
 1 _UID 69F529E51B0987D05015BFB3A29E1146
@@ -51,9 +53,9 @@
 3 CONT Registered: Tarnow, 28 December 1880; certificate No. 1146; certifying physician Dr. Metzger.
 3 CONT Death: 28 December 1880, 3 PM, Tarnow, resident at Zawale No. 18.
 3 CONT Burial: 30 December 1880, Tarnow (Pogwizdow).
-3 CONT Deceased: Cypora Helfgott, daughter of Chaskel Helfgott, laborer, and Gitla Helfgott, of Tarnow. (Her mother is written here by her married name Helfgott, not Pinczowska.)
+3 CONT Deceased: Cypora Helfgott, daughter of Chaskel Helfgott, laborer, and Gittla Helfgott, of Tarnow. (Her mother is written here by her married name Helfgott, not Pinczowska.)
 3 CONT Residence: Zawale district, house No. 18, Tarnow. Female.
-3 CONT Age: 6, unit not marked - her birth record (akt 402/1880, 23 July 1880) makes her just over 5 months old.
+3 CONT Age: 6, written in the years column - her birth record (akt 402/1880, 28 July 1880) makes her 5 months old.
 3 CONT Cause of death: smallpox (Ospa).
 3 CONT Remarks: none.
 2 _DATE 1880
