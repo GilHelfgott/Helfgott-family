@@ -50,6 +50,7 @@
 2 _PARENTRIN MH:P500130
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500131
+2 _TYPE Family photo
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500002-2.jpg
@@ -58,6 +59,7 @@
 2 _PRIM_CUTOUT Y
 2 _PARENTPHOTO Y
 2 _PHOTO_RIN MH:P500130
+2 _TYPE Family photo
 0 @I500003@ INDI
 1 _UPD 30 APR 2026 08:51:08 GMT -0600 
 1 NAME Gil /Helfgott/
@@ -80,6 +82,7 @@
 2 _PARENTRIN MH:P500133
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500134
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500003-2.jpg
@@ -89,6 +92,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 0 0 2448 2448
 2 _PHOTO_RIN MH:P500133
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500003-3.jpg
@@ -96,6 +100,7 @@
 2 TITL 33547_451164194468_1731648_n.jpg
 2 _POSITION 57 3 551 661
 2 _PHOTO_RIN MH:P500001
+2 _TYPE Portrait
 0 @I500004@ INDI
 1 _UPD 1 MAY 2026 17:08:01 GMT -0600 
 1 NAME Avigdor /Helfgott/
@@ -105,6 +110,11 @@
 1 BIRT
 2 DATE 6 APR 1920
 2 PLAC ul. Brudzińskiego, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500004.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 26 AUG 1991
 2 PLAC Kibbutz Zikim, Israel
@@ -116,7 +126,7 @@
 2 PAGE Avigdor Helfgott
 2 QUAY 3
 2 DATA
-3 DATE 27 בספט’ 2022
+3 DATE 27 SEP 2022
 3 TEXT התווסף על ידי אישור ™Smart Match
 2 EVEN Smart Matching
 3 ROLE 1500097
@@ -129,6 +139,7 @@
 2 TITL Wiktor Leib
 2 _DATE 23 AUG 2024
 2 _PHOTO_RIN MH:P500034
+2 _TYPE Birth record
 1 OBJE
 2 FORM docx
 2 FILE photos/I500004-2.docx
@@ -136,12 +147,14 @@
 2 TITL Wiktor Leib
 2 NOTE Translation to English
 2 _PHOTO_RIN MH:P500039
+2 _TYPE Translation
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500004-3.jpg
 2 _FILESIZE 171154
 2 TITL 31157_176235-01069
 2 _PHOTO_RIN MH:P500112
+2 _TYPE Emigration card
 0 @I500005@ INDI
 1 _UPD 1 NOV 2026 08:11:14 GMT -0600 
 1 NAME Yocheved /Siemiatycka/
@@ -195,6 +208,7 @@
 2 TITL 001
 2 NOTE https://collections.arolsen-archives.org/en/archive/3-1-1-1_03010101-09-121
 2 _PHOTO_RIN MH:P500123
+2 _TYPE Refugee card
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500005-2.jpg
@@ -204,6 +218,7 @@
 3 CONC %3Cnrsvr%3EY%3C/%3E%3Csort%3ERE@A%3C/%3E%3Ces_query_reuse_id%3E4%3C/%3E%3Cquantity%3E10%3C/%3E%3Cstart_entry%3E11%3C/%3E%3Cnum_of_items%3E44%3C/%3E%3Cthumb%3E0%3C/%3E%3Csmode%3Edts%3C/%3E%3Cnob%3E-2%3
 3 CONC C/%3E%3Cbook_id%3E100419%3C/%3E%3Cview%3Erecords%3C/%3E%3Cnext_litem%3Ey%3C/%3E%3Clb_file%3Emultimedia/Documents/VMB_cardindex/31157_176235/31157_176235-01070.jpg%3C/%3E&param2=&site=ideaalm
 2 _PHOTO_RIN MH:P500163
+2 _TYPE Emigration card
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500005-3.jpg
@@ -211,6 +226,7 @@
 2 TITL 1785704890-5492848-RG-15.057M.0004.00000379
 2 NOTE https://www.ushmm.org/online/hsv/person_view.php?PersonId=13670185
 2 _PHOTO_RIN MH:P500165
+2 _TYPE Name list
 0 @I500006@ INDI
 1 _UPD 30 AUG 2024 07:13:05 GMT -0600 
 1 NAME Maya /Helfgott/
@@ -236,6 +252,7 @@
 2 _PARENTRIN MH:P500056
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500057
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500006-2.jpg
@@ -245,6 +262,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 0 180 1682 1862
 2 _PHOTO_RIN MH:P500056
+2 _TYPE Portrait
 0 @I500007@ INDI
 1 _UPD 25 FEB 2013 13:35:10 GMT -0600 
 1 NAME Tal /Helfgott/
@@ -313,7 +331,8 @@
 1 DEAT Y
 2 DATE 4 JAN 2016
 1 RESI
-2 DATE FROM ABT 1925 TO 1946
+2 DATE FROM 1925 TO 1946
+2 NOTE The start year is approximate: about 1925.
 2 ADDR
 3 ADR1 Kfar Ganim
 3 ADR2 כפר גנים
@@ -334,6 +353,7 @@
 2 _PARENTRIN MH:P500117
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500118
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500011-2.jpg
@@ -343,6 +363,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 0 175 1336 1511
 2 _PHOTO_RIN MH:P500117
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500011-3.jpg
@@ -350,24 +371,28 @@
 2 TITL IMG-20210415-WA0008
 2 _DATE ABT 1960
 2 _PHOTO_RIN MH:P500114
+2 _TYPE Family photo
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500011-4.jpg
 2 _FILESIZE 122525
 2 TITL image (1)
 2 _PHOTO_RIN MH:P500135
+2 _TYPE Marriage certificate
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500011-5.pdf
 2 _FILESIZE 747364
 2 TITL 0b07170680c88f60 (1)
 2 _PHOTO_RIN MH:P500136
+2 _TYPE Citizenship file
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500011-6.pdf
 2 _FILESIZE 6171440
 2 TITL Scan010002
 2 _PHOTO_RIN MH:P500137
+2 _TYPE Book excerpt
 0 @I500012@ INDI
 1 _UPD 25 FEB 2013 13:52:57 GMT -0600 
 1 NAME Yakov /Perlman/
@@ -721,7 +746,7 @@
 1 SOUR @S500003@
 2 QUAY 4
 2 DATA
-3 DATE בין 1921 ו-1925
+3 DATE BET 1921 AND 1925
 3 TEXT צבי דיכובסקי&amp;lt;br&amp;gt;שנת לידה: סביבות 1891&amp;lt;br&amp;gt;גיל: 34&amp;lt;br&amp;gt;הגעה: 27 באוק’ 1925
 4 CONT 	
 4 CONT 	 חיפה
@@ -751,12 +776,14 @@
 2 _FILESIZE 714396
 2 TITL 102_264182_314187_284569710_288410249_PREVIEW_COPY_1_LVIA_1817_1_485_00000031.jp2 (1)
 2 _PHOTO_RIN MH:P500119
+2 _TYPE Marriage record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500048-2.jpg
 2 _FILESIZE 334821
 2 TITL IMG-20240925-WA0026
 2 _PHOTO_RIN MH:P500121
+2 _TYPE Grave
 0 @I500049@ INDI
 1 _UPD 26 SEP 2024 10:55:35 GMT -0600 
 1 NAME Hinda /Winer/
@@ -781,9 +808,19 @@
 1 DEAT Y
 2 DATE 9 JUN 1936
 2 PLAC ul. Rybna 2, Tarnów, Poland
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500050-4.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE 7 JAN 1893
 2 PLAC ul. Zawale 181, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500050-3.jpg
+5 FORM jpg
+4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500040@
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: לפי הארכיון, באקט הנישואין שלו מ-1923 (
@@ -797,6 +834,7 @@
 2 _FILESIZE 2117715
 2 TITL 33_276_0_-_114_62786817
 2 _PHOTO_RIN MH:P500036
+2 _TYPE Marriage record
 1 OBJE
 2 FORM docx
 2 FILE photos/I500050-2.docx
@@ -804,24 +842,28 @@
 2 TITL 33_276_0_-_114_62786817
 2 NOTE Translation to English
 2 _PHOTO_RIN MH:P500038
+2 _TYPE Translation
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-3.jpg
 2 _FILESIZE 2698550
 2 TITL 5d8bd3d8c0a574334c41ed7222876bf0eeafaf2fb45eed54a33e2f5777f8ca6c_max
 2 _PHOTO_RIN MH:P500042
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-4.jpg
 2 _FILESIZE 1646990
 2 TITL 33_276_0_-_134_62787866
 2 _PHOTO_RIN MH:P500048
+2 _TYPE Death record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-5.jpg
 2 _FILESIZE 94374
 2 TITL IMG-20240831-WA0002
 2 _PHOTO_RIN MH:P500064
+2 _TYPE Memorial note
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-6.jpg
@@ -831,6 +873,7 @@
 3 CONT Died on Wednesday, June 10, 1936, after a long illness. An ardent Zionist from his youth, a veteran Mizrachi activist in Tarnów, a scholar of Judaism and Hebrew, and co-founder and teacher at the Yav
 3 CONC neh school in Tarnów. He was 43.
 2 _PHOTO_RIN MH:P500167
+2 _TYPE Obituary
 0 @I500051@ INDI
 1 _UPD 2 NOV 2026 02:10:39 GMT -0600 
 1 NAME Chaya (Frymet) /Weisenberg/
@@ -844,6 +887,11 @@
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500051-3.jpg
+5 FORM jpg
+4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500018@
 1 RIN MH:I500051
@@ -857,6 +905,7 @@
 2 _PARENTRIN MH:P500188
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500191
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051-2.jpg
@@ -866,6 +915,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 397 232 574 409
 2 _PHOTO_RIN MH:P500188
+2 _TYPE Family photo
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051-3.jpg
@@ -873,6 +923,7 @@
 2 TITL 2e3d09fa7d18a4969ff59e21e4e2a08afe1838dabc51aa11f53ec18aa09b2071_max
 2 NOTE Who is Regina Kornblatt?
 2 _PHOTO_RIN MH:P500044
+2 _TYPE Birth record
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500051-4.pdf
@@ -888,6 +939,7 @@
 3 CONT "It was only after the war, I heard that most of the people deported from the Tarnow ghetto in September 1943 were driven to a nearby forest and shot – men, women and children. I did not have the co
 3 CONC urage or means to search and find out exactly what happened to my family there."
 2 _PHOTO_RIN MH:P500125
+2 _TYPE Book excerpt
 0 @I500052@ INDI
 1 _UPD 1 NOV 2026 07:58:56 GMT -0600 
 1 NAME Mosze /Siemiatycka/
@@ -932,6 +984,7 @@
 2 _FILESIZE 3766264
 2 TITL 48
 2 _PHOTO_RIN MH:P500066
+2 _TYPE Page of Testimony
 0 @I500053@ INDI
 1 _UPD 1 NOV 2026 07:54:44 GMT -0600 
 1 NAME Feiga /Levital/
@@ -979,6 +1032,7 @@
 2 _FILESIZE 914141
 2 TITL 178
 2 _PHOTO_RIN MH:P500098
+2 _TYPE Page of Testimony
 0 @I500054@ INDI
 1 _UPD 25 FEB 2013 21:40:03 GMT -0600 
 1 NAME Nute Menachem /Helfgott/
@@ -1012,9 +1066,20 @@
 1 DEAT Y
 2 DATE 16 FEB 1935
 2 PLAC ul. Sienkiewicza 5, Tarnow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500057-3.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE 3 DEC 1860
 2 PLAC tarnow, poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500057-2.jpg
+5 FORM jpg
+4 TITL Birth record
 1 OCCU Merchant
 2 NOTE According to his daughter's Chaya birth document
 1 FAMS @F500018@
@@ -1027,12 +1092,14 @@
 2 _FILESIZE 1780900
 2 TITL 33_276_0_-_29_9574859
 2 _PHOTO_RIN MH:P500060
+2 _TYPE Marriage record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500057-2.jpg
 2 _FILESIZE 2257786
 2 TITL 33_276_0_-_2_9570768
 2 _PHOTO_RIN MH:P500062
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500057-3.jpg
@@ -1053,6 +1120,7 @@
 3 CONT Remarks: none.
 2 _DATE 1935
 2 _PHOTO_RIN MH:P500171
+2 _TYPE Death record
 0 @I500058@ INDI
 1 _UPD 3 NOV 2026 20:07:59 GMT -0600 
 1 NAME Eiga /Schilley/
@@ -1062,6 +1130,12 @@
 1 DEAT Y
 2 DATE 12 OCT 1938
 2 PLAC Brodzinskiego 15, Tarnow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500058-2.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE 12 JUN 1861
 2 NOTE http://db.yadvashem.org/names/nameDetails.html?itemId=8771614&language=en#!prettyPhoto
@@ -1076,6 +1150,7 @@
 2 TITL download (1)
 2 _DATE 1 JAN 2012
 2 _PHOTO_RIN MH:P500050
+2 _TYPE Grave
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500058-2.jpg
@@ -1096,6 +1171,7 @@
 3 CONT Remarks: none.
 2 _DATE 1938
 2 _PHOTO_RIN MH:P500173
+2 _TYPE Death record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500058-3.jpg
@@ -1104,6 +1180,7 @@
 2 _DATE 1887
 2 _POSITION 57 57 778 778
 2 _PHOTO_RIN MH:P500192
+2 _TYPE Marriage record
 0 @I500062@ INDI
 1 _UPD 26 FEB 2013 18:01:43 GMT -0600 
 1 NAME Hinda Leah /Helfgott/
@@ -2155,6 +2232,12 @@
 1 DEAT Y
 2 DATE 27 MAR 1941
 2 PLAC Jewish hospital, Tanow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500103.jpg
+5 FORM jpg
+4 TITL Death record
 1 FAMS @F500040@
 1 FAMC @F500062@
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: הניירת הנלווית לפנקסי המועד המטריקל
@@ -2182,6 +2265,7 @@
 3 CONT Remarks: none.
 2 _DATE 1941
 2 _PHOTO_RIN MH:P500169
+2 _TYPE Death record
 0 @I500104@ INDI
 1 _UPD 30 AUG 2024 04:10:54 GMT -0600 
 1 NAME Hinda Lea /Helfgott/
@@ -2190,6 +2274,11 @@
 1 SEX F
 1 DEAT Y
 2 DATE 6 JUL 1922
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500104.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE ABT 1869
 1 FAMS @F500040@
@@ -2205,6 +2294,7 @@
 2 _FILESIZE 1937501
 2 TITL 47badca8c55f442408cd1be8d89e45968ee2759635ed12048697235842e454af_max
 2 _PHOTO_RIN MH:P500046
+2 _TYPE Death record
 0 @I500105@ INDI
 1 _UPD 27 AUG 2024 11:31:10 GMT -0600 
 1 NAME Chawa /Helfgott/
@@ -2226,6 +2316,12 @@
 1 BIRT
 2 DATE 18 SEP 1896
 2 PLAC ul. Grabówka 163, Tarnów, Poland
+2 SOUR Birth record
+3 NOTE The register supports the date and house 163, but reads the area as Strusina, not ul. Grabówka.
+3 OBJE
+4 FILE photos/I500106.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500106
@@ -2236,6 +2332,7 @@
 2 _FILESIZE 2260096
 2 TITL 1000099316
 2 _PHOTO_RIN MH:P500138
+2 _TYPE Birth record
 0 @I500107@ INDI
 1 _UPD 1 MAY 2026 17:00:42 GMT -0600 
 1 NAME Ksiel Wolf /Helfgott/
@@ -2245,6 +2342,11 @@
 1 BIRT
 2 DATE 13 SEP 1898
 2 PLAC ul. Zawale 38, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500107.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 7 OCT 1899
 1 FAMC @F500040@
@@ -2256,6 +2358,7 @@
 2 _FILESIZE 2351393
 2 TITL 1000099317
 2 _PHOTO_RIN MH:P500140
+2 _TYPE Birth record
 0 @I500108@ INDI
 1 _UPD 3 AUG 2026 08:45:41 GMT -0600 
 1 NAME Munisz /Fertig/
@@ -2265,6 +2368,11 @@
 1 BIRT
 2 DATE 9 JUN 1900
 2 PLAC ul. Zawale 186, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500108.jpg
+5 FORM jpg
+4 TITL Birth record
 1 FAMC @F500040@
 1 RIN MH:I500108
 1 _UID 66CE003756065088A192B1BBF63A251F
@@ -2274,6 +2382,7 @@
 2 _FILESIZE 2434065
 2 TITL 1000099318
 2 _PHOTO_RIN MH:P500142
+2 _TYPE Birth record
 0 @I500109@ INDI
 1 _UPD 1 MAY 2026 17:03:31 GMT -0600 
 1 NAME Aron /Fertig/
@@ -2283,6 +2392,11 @@
 1 BIRT
 2 DATE 12 MAY 1902
 2 PLAC ul. Grabówka 25, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500109.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500109
@@ -2293,6 +2407,7 @@
 2 _FILESIZE 2592924
 2 TITL 1000099319
 2 _PHOTO_RIN MH:P500144
+2 _TYPE Birth record
 0 @I500110@ INDI
 1 _UPD 1 MAY 2026 17:04:25 GMT -0600 
 1 NAME Dawid Leser /Fertig/
@@ -2302,6 +2417,11 @@
 1 BIRT
 2 DATE 28 APR 1904
 2 PLAC ul. Szeroka 7, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500110.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500110
@@ -2312,6 +2432,7 @@
 2 _FILESIZE 2611355
 2 TITL 1000099320
 2 _PHOTO_RIN MH:P500146
+2 _TYPE Birth record
 0 @I500111@ INDI
 1 _UPD 1 MAY 2026 17:06:05 GMT -0600 
 1 NAME Gitel /Helfgott/
@@ -2321,6 +2442,11 @@
 1 BIRT
 2 DATE 21 APR 1906
 2 PLAC ul. Nowa 12, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500111.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500111
@@ -2331,6 +2457,7 @@
 2 _FILESIZE 2284416
 2 TITL 1000099321
 2 _PHOTO_RIN MH:P500148
+2 _TYPE Birth record
 0 @I500112@ INDI
 1 _UPD 1 MAY 2026 17:06:47 GMT -0600 
 1 NAME Chana Fradel /Helfgott/
@@ -2340,6 +2467,12 @@
 1 BIRT
 2 DATE 9 DEC 1908
 2 PLAC ul. Żydowska 20, Tarnów, Poland
+2 SOUR Birth record
+3 NOTE The register supports the date, but gives the address as Pl. Rybny 7, not ul. Żydowska 20.
+3 OBJE
+4 FILE photos/I500112.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMC @F500040@
 1 RIN MH:I500112
@@ -2350,6 +2483,7 @@
 2 _FILESIZE 2270625
 2 TITL 1000099322
 2 _PHOTO_RIN MH:P500150
+2 _TYPE Birth record
 0 @I500113@ INDI
 1 _UPD 4 NOV 2026 04:58:32 GMT -0600 
 1 NAME Chaskel /Helfgott/
@@ -2359,6 +2493,12 @@
 1 BIRT
 2 DATE 17 JUL 1911
 2 PLAC Spytkowska 2, Tarnow
+2 SOUR Birth record
+3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
+3 OBJE
+4 FILE photos/I500113.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 OCCU tailor
 1 RESI
@@ -2374,6 +2514,7 @@
 2 _FILESIZE 2383436
 2 TITL 1000099092
 2 _PHOTO_RIN MH:P500126
+2 _TYPE Birth record
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500113-2.pdf
@@ -2382,6 +2523,7 @@
 2 NOTE https://search.archives.jdc.org/pdf_viewer.asp?lang=ENG&dlang=ENG&module=search&page=pdf_viewer&rsvr=NAMES@NAMES&param=%3Cpdf_path%3Emultimedia/Documents/W_4549/W_4549_272/W_4549_272_0970.pdf%3C/%3E%3
 3 CONC Cbook_id%3E1120309%3C/%3E&param2=&site=ideaalm
 2 _PHOTO_RIN MH:P500162
+2 _TYPE Emigration card
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500113-3.pdf
@@ -2391,6 +2533,7 @@
 3 CONC a, wife, and Feiga Inda, daughter. Paraguay is recorded as the country of destination, not proof of arrival.
 3 CONT Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f09864f0f122
 2 _PHOTO_RIN MH:P500196
+2 _TYPE Emigration card
 0 @I500114@ INDI
 1 _UPD 3 MAY 2026 11:08:03 GMT -0600 
 1 NAME Chaskel /Helfgott/
@@ -2413,6 +2556,7 @@
 2 _FILESIZE 2222746
 2 TITL af267de0bb670de78359055bc55cc35f89b30f2266312ada3e6d25cf0ffac55b_max
 2 _PHOTO_RIN MH:P500052
+2 _TYPE Death record
 0 @I500115@ INDI
 1 _UPD 3 MAY 2026 15:19:58 GMT -0600 
 1 NAME Gitel /Pinczowska/
@@ -2422,6 +2566,11 @@
 1 DEAT Y
 2 DATE 21 APR 1902
 2 PLAC Pogwizdów 43, Tarnów, Poland
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500115.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE ABT 1848
 2 PLAC Stobnica/Chmielnik, Poland
@@ -2435,6 +2584,7 @@
 2 _FILESIZE 2377912
 2 TITL a29e263611567b210bac05f2c61d08c4aec2c5508e2f5574299e61874dd07856_max
 2 _PHOTO_RIN MH:P500054
+2 _TYPE Death record
 0 @I500116@ INDI
 1 _UPD 3 MAY 2026 15:20:06 GMT -0600 
 1 NAME Mojzesz Wolf /Pinczowska/
@@ -2501,6 +2651,7 @@
 2 _PARENTRIN MH:P500058
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500059
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500121-2.jpg
@@ -2510,6 +2661,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 0 316 3024 3340
 2 _PHOTO_RIN MH:P500058
+2 _TYPE Portrait
 0 @I500122@ INDI
 1 _UPD 3 NOV 2026 20:00:43 GMT -0600 
 1 NAME Sara Feige /Landau/
@@ -2600,6 +2752,7 @@
 2 _FILESIZE 2905703
 2 TITL 49
 2 _PHOTO_RIN MH:P500102
+2 _TYPE Page of Testimony
 0 @I500130@ INDI
 1 _UPD 1 NOV 2026 20:00:27 GMT -0600 
 1 NAME Sara /Siemiatycka/
@@ -2622,12 +2775,14 @@
 2 _FILESIZE 844281
 2 TITL Hauben-Sara-1920-1
 2 _PHOTO_RIN MH:P500177
+2 _TYPE Page of Testimony
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500130-2.jpg
 2 _FILESIZE 1413153
 2 TITL Szimiatycki-Sara-1917-1
 2 _PHOTO_RIN MH:P500179
+2 _TYPE Page of Testimony
 0 @I500131@ INDI
 1 _UPD 1 SEP 2024 13:07:08 GMT -0600 
 1 NAME Baruch /Levital/
@@ -2647,6 +2802,7 @@
 2 _FILESIZE 3774892
 2 TITL 63
 2 _PHOTO_RIN MH:P500088
+2 _TYPE Page of Testimony
 0 @I500132@ INDI
 1 _UPD 1 SEP 2024 13:11:45 GMT -0600 
 1 NAME Faivel /Levital/
@@ -2666,6 +2822,7 @@
 2 _FILESIZE 3774613
 2 TITL 65
 2 _PHOTO_RIN MH:P500090
+2 _TYPE Page of Testimony
 0 @I500133@ INDI
 1 _UPD 1 SEP 2024 13:07:47 GMT -0600 
 1 NAME Rivka /Levital/
@@ -2684,6 +2841,7 @@
 2 _FILESIZE 3919620
 2 TITL 60
 2 _PHOTO_RIN MH:P500082
+2 _TYPE Page of Testimony
 0 @I500134@ INDI
 1 _UPD 1 SEP 2024 12:20:10 GMT -0600 
 1 NAME Feiga //
@@ -2710,6 +2868,7 @@
 2 _FILESIZE 3743733
 2 TITL 62
 2 _PHOTO_RIN MH:P500086
+2 _TYPE Page of Testimony
 0 @I500136@ INDI
 1 _UPD 1 SEP 2024 13:08:05 GMT -0600 
 1 NAME Moshe /Levital/
@@ -2728,6 +2887,7 @@
 2 _FILESIZE 3817253
 2 TITL 61
 2 _PHOTO_RIN MH:P500084
+2 _TYPE Page of Testimony
 0 @I500137@ INDI
 1 _UPD 1 SEP 2024 13:01:06 GMT -0600 
 1 NAME Shalom /Levital/
@@ -2747,6 +2907,7 @@
 2 _FILESIZE 3841331
 2 TITL 59
 2 _PHOTO_RIN MH:P500080
+2 _TYPE Page of Testimony
 0 @I500138@ INDI
 1 _UPD 1 SEP 2024 12:58:50 GMT -0600 
 1 NAME Miriam /Levital/
@@ -2776,6 +2937,7 @@
 2 _FILESIZE 3992832
 2 TITL 68
 2 _PHOTO_RIN MH:P500096
+2 _TYPE Page of Testimony
 0 @I500140@ INDI
 1 _UPD 2 SEP 2024 08:23:24 GMT -0600 
 1 NAME Yizhak /Kovalski/
@@ -2792,12 +2954,14 @@
 2 _FILESIZE 3712788
 2 TITL 66
 2 _PHOTO_RIN MH:P500092
+2 _TYPE Page of Testimony
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500140-2.jpg
 2 _FILESIZE 61354
 2 TITL dro573
 2 _PHOTO_RIN MH:P500110
+2 _TYPE Memorial book
 0 @I500141@ INDI
 1 _UPD 1 SEP 2024 13:14:21 GMT -0600 
 1 NAME Berl /Kovalski/
@@ -2816,6 +2980,7 @@
 2 _FILESIZE 3959448
 2 TITL 67
 2 _PHOTO_RIN MH:P500094
+2 _TYPE Page of Testimony
 0 @I500142@ INDI
 1 _UPD 1 SEP 2024 12:19:44 GMT -0600 
 1 NAME Esther //
@@ -2843,6 +3008,7 @@
 2 _FILESIZE 3946896
 2 TITL 50
 2 _PHOTO_RIN MH:P500068
+2 _TYPE Page of Testimony
 0 @I500144@ INDI
 1 _UPD 1 SEP 2024 12:48:31 GMT -0600 
 1 NAME Hillel /Kovalski/
@@ -2861,6 +3027,7 @@
 2 _FILESIZE 3800698
 2 TITL 51
 2 _PHOTO_RIN MH:P500070
+2 _TYPE Page of Testimony
 0 @I500145@ INDI
 1 _UPD 1 SEP 2024 12:50:12 GMT -0600 
 1 NAME Yaakov /Kovalski/
@@ -2879,6 +3046,7 @@
 2 _FILESIZE 3813536
 2 TITL 52
 2 _PHOTO_RIN MH:P500072
+2 _TYPE Page of Testimony
 0 @I500146@ INDI
 1 _UPD 1 SEP 2024 12:52:47 GMT -0600 
 1 NAME Feiga /Levital/
@@ -2897,6 +3065,7 @@
 2 _FILESIZE 3755820
 2 TITL 53
 2 _PHOTO_RIN MH:P500074
+2 _TYPE Page of Testimony
 0 @I500147@ INDI
 1 _UPD 1 SEP 2024 12:53:50 GMT -0600 
 1 NAME Michal //
@@ -2924,6 +3093,7 @@
 2 _FILESIZE 3941349
 2 TITL 54
 2 _PHOTO_RIN MH:P500076
+2 _TYPE Page of Testimony
 0 @I500149@ INDI
 1 _UPD 1 SEP 2024 12:57:24 GMT -0600 
 1 NAME Moshe /Levital/
@@ -2941,6 +3111,7 @@
 2 _FILESIZE 3754986
 2 TITL 55
 2 _PHOTO_RIN MH:P500078
+2 _TYPE Page of Testimony
 0 @I500150@ INDI
 1 _UPD 1 NOV 2026 09:36:53 GMT -0600 
 1 NAME Yosef /Siemiatycka/
@@ -2976,6 +3147,7 @@
 2 _FILESIZE 3801767
 2 TITL 58
 2 _PHOTO_RIN MH:P500100
+2 _TYPE Page of Testimony
 0 @I500153@ INDI
 1 _UPD 1 SEP 2024 13:35:11 GMT -0600 
 1 NAME Avigdor /Goldfarb/
@@ -2991,6 +3163,7 @@
 2 _FILESIZE 3814454
 2 TITL 64
 2 _PHOTO_RIN MH:P500108
+2 _TYPE Page of Testimony
 0 @I500154@ INDI
 1 _UPD 1 SEP 2024 13:33:12 GMT -0600 
 1 NAME Baruch /Goldfarb/
@@ -3009,6 +3182,7 @@
 2 _FILESIZE 3720305
 2 TITL 56
 2 _PHOTO_RIN MH:P500104
+2 _TYPE Page of Testimony
 0 @I500155@ INDI
 1 _UPD 1 SEP 2024 13:34:15 GMT -0600 
 1 NAME Rosa /Goldfarb/
@@ -3027,6 +3201,7 @@
 2 _FILESIZE 3949425
 2 TITL 57
 2 _PHOTO_RIN MH:P500106
+2 _TYPE Page of Testimony
 0 @I500156@ INDI
 1 _UPD 25 SEP 2024 13:19:35 GMT -0600 
 1 NAME Shlomo Chaim /Daichowski/
@@ -3138,6 +3313,7 @@
 2 _PARENTRIN MH:P500128
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500129
+2 _TYPE Family photo
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500163-2.jpg
@@ -3146,6 +3322,7 @@
 2 _PRIM_CUTOUT Y
 2 _PARENTPHOTO Y
 2 _PHOTO_RIN MH:P500128
+2 _TYPE Family photo
 0 @I500164@ INDI
 1 _UPD 5 SEP 2025 17:16:10 GMT -0600 
 1 NAME Arbel //
@@ -3178,6 +3355,11 @@
 1 BIRT
 2 DATE 5 MAY 1878
 2 PLAC Zawale 289, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500167.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMS @F500059@
 1 FAMC @F500041@
@@ -3189,6 +3371,7 @@
 2 _FILESIZE 2214270
 2 TITL 1000099324
 2 _PHOTO_RIN MH:P500152
+2 _TYPE Birth record
 0 @I500168@ INDI
 1 _UPD 1 NOV 2026 08:04:04 GMT -0600 
 1 NAME Cypora /Pincowska/
@@ -3196,11 +3379,23 @@
 2 SURN Pincowska
 1 SEX F
 1 BIRT
-2 DATE 23 JUL 1880
+2 DATE 28 JUL 1880
 2 PLAC ul. Zawale 18, Tarnów, Poland
+2 NOTE Birth act 402/1880 of the Tarnów Jewish birth register (photos/I500168.jpg) gives 28 July 1880. The MyHeritage tree had 23 July.
+2 SOUR Birth record
+3 NOTE The register (act 402, 1880) gives the birth as 28 July 1880, at Zawale 18. The naming day is written as 24 July, crossed out and corrected to 31.
+3 OBJE
+4 FILE photos/I500168.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 28 DEC 1880
 2 PLAC Pogwizdow
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500168-2.jpg
+5 FORM jpg
+4 TITL Death record
 1 FAMC @F500041@
 1 RIN MH:I500168
 1 _UID 69F529E51B0987D05015BFB3A29E1146
@@ -3210,6 +3405,7 @@
 2 _FILESIZE 2206045
 2 TITL 1000099325
 2 _PHOTO_RIN MH:P500154
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500168-2.jpg
@@ -3229,6 +3425,7 @@
 3 CONT Remarks: none.
 2 _DATE 1880
 2 _PHOTO_RIN MH:P500175
+2 _TYPE Death record
 0 @I500169@ INDI
 1 _UPD 1 MAY 2026 17:43:39 GMT -0600 
 1 NAME Alter Ksyel /Pincowska/
@@ -3238,6 +3435,11 @@
 1 BIRT
 2 DATE 7 OCT 1881
 2 PLAC Pogwizdów 58, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500169.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 24 DEC 1885
 1 FAMC @F500041@
@@ -3249,6 +3451,7 @@
 2 _FILESIZE 2266683
 2 TITL 1000099326
 2 _PHOTO_RIN MH:P500156
+2 _TYPE Birth record
 0 @I500170@ INDI
 1 _UPD 1 MAY 2026 17:53:33 GMT -0600 
 1 NAME Unnamed //
@@ -3268,6 +3471,7 @@
 2 _FILESIZE 2308444
 2 TITL 1000099327
 2 _PHOTO_RIN MH:P500158
+2 _TYPE Birth record
 0 @I500171@ INDI
 1 _UPD 1 MAY 2026 18:03:28 GMT -0600 
 1 NAME Mojzesz Dawid /Pincowsk/
@@ -3277,6 +3481,11 @@
 1 BIRT
 2 DATE 27 OCT 1886
 2 PLAC Pogwizdów 91, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500171.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 2 DATE 9 MAY 1887
 1 FAMC @F500041@
@@ -3288,6 +3497,7 @@
 2 _FILESIZE 2324925
 2 TITL 1000099328
 2 _PHOTO_RIN MH:P500160
+2 _TYPE Birth record
 0 @I500172@ INDI
 1 _UPD 30 JUL 2026 14:35:44 GMT -0600 
 1 NAME Chaskel /Pintchovski/
@@ -3386,12 +3596,14 @@
 2 _FILESIZE 898292
 2 TITL 6-henia-epshtein-308312-fullres
 2 _PHOTO_RIN MH:P500183
+2 _TYPE Page of Testimony
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500182-2.jpg
 2 _FILESIZE 1409727
 2 TITL 7-henia-epshtein-11672777-fullres
 2 _PHOTO_RIN MH:P500185
+2 _TYPE Page of Testimony
 0 @I500183@ INDI
 1 _UPD 1 NOV 2026 14:21:02 GMT -0600 
 1 NAME Menashe /Epshtein/
@@ -3419,6 +3631,7 @@
 2 _FILESIZE 1187856
 2 TITL 5-moshe-epshtein-14879441-fullres
 2 _PHOTO_RIN MH:P500181
+2 _TYPE Page of Testimony
 0 @I500185@ INDI
 1 _UPD 1 NOV 2026 19:58:36 GMT -0600 
 1 NAME Gershon //
@@ -3466,6 +3679,12 @@
 1 BIRT
 2 DATE 10 MAY 1890
 2 PLAC Tarnow, Poland
+2 SOUR Birth record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500188.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMS @F500067@
 1 FAMC @F500018@
@@ -3479,6 +3698,7 @@
 2 _DATE 1890
 2 _POSITION 57 57 770 770
 2 _PHOTO_RIN MH:P500197
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500188-2.jpg
@@ -3487,6 +3707,7 @@
 2 _DATE 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
+2 _TYPE Marriage record
 0 @I500189@ INDI
 1 _UPD 27 NOV 2026 16:14:10 GMT -0600 
 1 NAME Freude /Hönigwachs/
@@ -3506,6 +3727,7 @@
 2 _DATE 1925
 2 _POSITION 56 56 763 763
 2 _PHOTO_RIN MH:P500198
+2 _TYPE Marriage record
 0 @I500190@ INDI
 1 _UPD 29 NOV 2026 08:53:18 GMT -0600 
 1 NAME Pinkas Szmelke /Weisenberg/
@@ -3536,6 +3758,7 @@
 2 _DATE 1923
 2 _POSITION 55 55 752 752
 2 _PHOTO_RIN MH:P500201
+2 _TYPE Marriage record
 0 @I500191@ INDI
 1 _UPD 29 NOV 2026 08:53:57 GMT -0600 
 1 NAME Lea /Wachsstock/
@@ -3565,6 +3788,7 @@
 2 _DATE 1923
 2 _POSITION 55 55 752 752
 2 _PHOTO_RIN MH:P500201
+2 _TYPE Marriage record
 0 @I500192@ INDI
 1 _UPD 29 NOV 2026 08:54:26 GMT -0600 
 1 NAME Elias Izak /Weisenberg/
@@ -3574,6 +3798,12 @@
 1 BIRT
 2 DATE 23 NOV 1887
 2 PLAC Tarnów
+2 SOUR Birth record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500192-2.jpg
+5 FORM jpg
+4 TITL Birth record
 1 DEAT Y
 1 FAMS @F500069@
 1 FAMC @F500018@
@@ -3595,6 +3825,7 @@
 2 _DATE 1910
 2 _POSITION 59 59 801 801
 2 _PHOTO_RIN MH:P500202
+2 _TYPE Marriage record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500192-2.jpg
@@ -3609,6 +3840,7 @@
 2 _DATE 1887
 2 _POSITION 57 57 770 770
 2 _PHOTO_RIN MH:P500203
+2 _TYPE Birth record
 0 @I500193@ INDI
 1 _UPD 29 NOV 2026 08:55:15 GMT -0600 
 1 NAME Chaje /Blaugrund/
@@ -3639,6 +3871,7 @@
 2 _DATE 1910
 2 _POSITION 59 59 801 801
 2 _PHOTO_RIN MH:P500202
+2 _TYPE Marriage record
 0 @I600001@ INDI
 1 NAME אסתר מלכה /פרלמן/
 2 GIVN אסתר מלכה
@@ -3834,6 +4067,11 @@
 1 MARR
 2 DATE 27 NOV 1946
 2 PLAC Petah Tiqwa
+2 SOUR Marriage certificate
+3 OBJE
+4 FILE photos/I500011-4.jpg
+5 FORM jpg
+4 TITL Marriage certificate
 0 @F500005@ FAM
 1 _UPD 25 FEB 2013 13:53:32 GMT -0600
 1 HUSB @I500013@
@@ -3933,6 +4171,11 @@
 1 MARR
 2 DATE 18 MAY 1923
 2 PLAC Bieniakonie, Poland (Currently Belarus)
+2 SOUR Marriage record
+3 OBJE
+4 FILE photos/I500048.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F500016@ FAM
 1 _UPD 25 FEB 2013 14:19:00 GMT -0600
 1 HUSB @I500050@
@@ -3946,6 +4189,11 @@
 1 MARR
 2 DATE 10 JUL 1923
 2 PLAC Rybna 2, Tarnów, Poland
+2 SOUR Marriage record
+3 OBJE
+4 FILE photos/I500050.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F500017@ FAM
 1 _UPD 25 FEB 2013 14:19:32 GMT -0600
 1 HUSB @I500052@
@@ -3969,6 +4217,11 @@
 1 _UID 512C2E1F3BCEBF46475DAEF2888C6A02
 1 MARR
 2 DATE 16 JUN 1887
+2 SOUR Marriage record
+3 OBJE
+4 FILE photos/I500057.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F500020@ FAM
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600
 1 HUSB @I500063@
@@ -4354,6 +4607,12 @@
 1 MARR
 2 DATE 19 APR 1925
 2 PLAC Tarnow, Poland
+2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500188-2.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F500068@ FAM
 1 _UPD 29 NOV 2026 08:19:58 GMT -0600
 1 HUSB @I500190@
@@ -4363,6 +4622,12 @@
 1 MARR
 2 DATE 21 OCT 1923
 2 PLAC Tarnów
+2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500190.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F500069@ FAM
 1 _UPD 29 NOV 2026 08:21:21 GMT -0600
 1 HUSB @I500192@
@@ -4372,6 +4637,12 @@
 1 MARR
 2 DATE 16 OCT 1910
 2 PLAC Tarnów
+2 SOUR Marriage record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500192.jpg
+5 FORM jpg
+4 TITL Marriage record
 0 @F600001@ FAM
 1 HUSB @I600002@
 1 WIFE @I600003@

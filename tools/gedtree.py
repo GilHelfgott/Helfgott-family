@@ -17,9 +17,14 @@ Commands:
   python3 tools/gedtree.py check [--base REF]
                                             check the files and whether tree/helfgott.ged is up to date.
                                             Fails on: duplicate ids, broken or one-sided links between
-                                            people and families, person files not named name-birthyear.
-                                            Warns on: impossible dates, likely duplicate people, and with
-                                            --base, facts added since REF without a source
+                                            people and families, person files not named name-birthyear,
+                                            files that are not valid GEDCOM 5.5.1 (encoding, line grammar,
+                                            levels, tags, HEAD and TRLR, pointers), linked files
+                                            missing from the repository, and with --base, external
+                                            sources cited since REF without a copy in the repository.
+                                            Warns on: impossible dates, likely duplicate people, dates not
+                                            in GEDCOM date format, and with --base, facts added since REF
+                                            without a source
   python3 tools/gedtree.py rename           rename person files to name-birthyear.ged after a name or
                                             birth date changed
   python3 tools/gedtree.py compare A B      compare two GEDCOM files record by record
@@ -490,6 +495,200 @@ def source_warnings(base):
     return out
 
 
+URL_RE = re.compile(r'https?://', re.I)
+NOT_STORED = 'Not stored in this repository'
+
+
+def stored_copy(n):
+    """True if n (a source record or a citation) links a file kept in this repository, or says
+    in a NOTE why it can't be kept here ("Not stored in this repository: ...")."""
+    return any(k.tag == 'OBJE' and any(f.tag == 'FILE' for f in k.kids) for k in n.kids) or \
+        any(k.tag == 'NOTE' and k.val.startswith(NOT_STORED) for k in n.kids)
+
+
+def has_url(n):
+    return bool(URL_RE.search(n.val)) or any(has_url(k) for k in n.kids)
+
+
+def missing_files(recs):
+    """Check 7: every OBJE FILE must be a file in this repository (a path like photos/I500004.jpg,
+    not a web address), so a link that breaks or a page that is taken down loses nothing."""
+    out = []
+
+    def walk(n, owner):
+        if n.tag == 'OBJE':
+            for f in n.kids:
+                if f.tag != 'FILE':
+                    continue
+                path = f.val.strip()
+                if URL_RE.match(path) or path.startswith('/') or '..' in path.split('/'):
+                    out.append((owner.xref, f'FILE {path} should be a file in this repository, not a web address; '
+                                            'save the document in photos/ and link that'))
+                elif not os.path.isfile(os.path.join(ROOT, path)):
+                    out.append((owner.xref, f'FILE {path} is not in the repository'))
+        for k in n.kids:
+            walk(k, owner)
+
+    for r in recs:
+        if r.tag != 'HEAD':
+            for k in r.kids:
+                walk(k, r)
+    return out
+
+
+def source_copy_problems(base):
+    """Check 8: an external source cited by a fact added or changed since `base` must have a copy
+    in this repository. A source with a web address in it (a new or changed SOUR record, or a
+    citation written out in full) needs an OBJE with a FILE in the repository, next to the
+    address it came from, or a NOTE starting "Not stored in this repository:" saying why not
+    (for example, the site's terms don't allow copies)."""
+    old = {}
+    names = git_lines('ls-tree', '-r', '-z', '--name-only', base, '--', 'tree/people', 'tree/families',
+                      'tree/sources').decode('utf-8').split('\0')
+    for path in names:
+        if path.endswith('.ged'):
+            try:
+                for n in parse(git_lines('show', f'{base}:{path}'), path):
+                    old[n.xref] = n
+            except (ValueError, subprocess.CalledProcessError):
+                pass
+    recs, _ = load_records()
+    by = {r.xref: r for r in recs if r.xref}
+    out, flagged = [], set()
+
+    def need_copy(src):
+        return src is not None and has_url(src) and not stored_copy(src)
+
+    for r in recs:
+        if r.tag == 'SOUR' and (r.xref not in old or old[r.xref].key() != r.key()) and need_copy(r):
+            flagged.add(r.xref)
+            out.append((r.xref, f'source {r.xref.strip("@")} has a web address but no copy in the repository: '
+                                'add the document to photos/ and link it with 1 OBJE / 2 FILE, or add '
+                                f'1 NOTE {NOT_STORED}: <why>'))
+
+    def citations(n):
+        if n.tag == 'SOUR':
+            yield n
+        for k in n.kids:
+            yield from citations(k)
+
+    for r in recs:
+        if r.tag not in ('INDI', 'FAM'):
+            continue
+        before = {k.key() for k in old[r.xref].kids} if r.xref in old else set()
+        who = label(r) if r.tag == 'INDI' else r.xref.strip('@')
+        for k in r.kids:
+            if k.key() in before:
+                continue
+            for c in citations(k):
+                v = c.val.strip()
+                if re.fullmatch(r'@[^@ ]+@', v):
+                    if v not in flagged and need_copy(by.get(v)):
+                        flagged.add(v)
+                        out.append((r.xref, f'{who}: new or changed {k.tag} cites {v.strip("@")}, which has a web '
+                                            'address but no copy in the repository; add the document to photos/ '
+                                            f'and link it from {v.strip("@")} with 1 OBJE / 2 FILE'))
+                elif need_copy(c):
+                    out.append((r.xref, f'{who}: new or changed {k.tag} cites a web address with no copy in the '
+                                        'repository; add the document to photos/ and link it under the citation '
+                                        'with OBJE / FILE'))
+    return out
+
+
+# ---------------------------------------------------------------- GEDCOM validity (check 6)
+
+# GEDCOM 5.5.1 standard tags. Anything else must be a custom tag starting with "_".
+STANDARD_TAGS = set("""
+ABBR ADDR ADR1 ADR2 ADR3 ADOP AFN AGE AGNC ALIA ANCE ANCI ANUL ASSO AUTH BAPL BAPM BARM BASM BIRT BLES
+BURI CALN CAST CAUS CENS CHAN CHAR CHIL CHR CHRA CITY CONC CONF CONL CONT COPR CORP CREM CTRY DATA DATE
+DEAT DESC DESI DEST DIV DIVF DSCR EDUC EMAIL EMIG ENDL ENGA EVEN FACT FAM FAMC FAMF FAMS FAX FCOM FILE
+FONE FORM GEDC GIVN GRAD HEAD HUSB IDNO IMMI INDI LANG LATI LONG MAP MARB MARC MARL MARR MARS MEDI NAME
+NATI NATU NCHI NICK NMR NOTE NPFX NSFX OBJE OCCU ORDI ORDN PAGE PEDI PHON PLAC POST PROB PROP PUBL QUAY
+REFN RELA RELI REPO RESI RESN RETI RFN RIN ROLE ROMN SEX SLGC SLGS SOUR SPFX SSN STAE STAT SUBM SUBN SURN
+TEMP TEXT TIME TITL TRLR TYPE VERS WIFE WILL WWW
+""".split())
+STRICT_LINE = re.compile(r'(0|[1-9][0-9]?) (?:(@[A-Za-z0-9_][^@]*@) )?([A-Za-z0-9_]+)(?: (.*))?')
+POINTER = re.compile(r'@[A-Za-z0-9_][^@#]*@')
+MAX_LINE = 255  # GEDCOM 5.5.1: characters, counting the line terminator
+
+_MONTHS = 'JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC'
+_HEB = 'TSH|CSH|KSL|TVT|SHV|ADR|ADS|NSN|IYR|SVN|TMZ|AAV|ELL'
+_FR = 'VEND|BRUM|FRIM|NIVO|PLUV|VENT|GERM|FLOR|PRAI|MESS|THER|FRUC|COMP'
+_DATE = (rf'(?:@#DGREGORIAN@ |@#DJULIAN@ )?(?:(?:\d{{1,2}} )?(?:{_MONTHS}) )?\d{{3,4}}(?:/\d{{2}})?(?: B\.C\.)?'
+         rf'|@#DHEBREW@ (?:(?:\d{{1,2}} )?(?:{_HEB}) )?\d{{1,4}}'
+         rf'|@#DFRENCH R@ (?:(?:\d{{1,2}} )?(?:{_FR}) )?\d{{1,4}}')
+DATE_VALUE = re.compile(rf'(?:(?:ABT|CAL|EST|BEF|AFT|TO) )?(?:{_DATE})'
+                        rf'|BET (?:{_DATE}) AND (?:{_DATE})|FROM (?:{_DATE})(?: TO (?:{_DATE}))?'
+                        rf'|INT (?:{_DATE}) \([^()]*\)|\([^()]*\)')
+
+
+def gedcom_problems(data, name, full=False):
+    """Check 6: is this valid GEDCOM 5.5.1, line by line? Returns (errors, warnings).
+    Errors: not UTF-8, a line that breaks the line grammar (level, optional @id@, tag, value),
+    a level that jumps by more than one, an @id@ below level 0, a tag that is neither standard
+    nor custom (_TAG), CONC or CONT at level 0. With full=True (the whole tree) also: HEAD first
+    and TRLR last, each once, lines over 255 characters with their terminator, and pointers to
+    records that don't exist.
+    Warnings: dates that are not in GEDCOM date format, SEX other than M, F or U, and (whole tree)
+    lines over 255 bytes with their terminator, which programs that count bytes may cut."""
+    errors, warnings = [], []
+    if data.startswith(BOM):
+        data = data[3:]
+    try:
+        text = data.decode('utf-8')
+    except UnicodeDecodeError as e:
+        return [f'{name}: not valid UTF-8 ({e})'], []
+    lines = text.split('\n')
+    if lines and lines[-1] == '':
+        lines.pop()
+    prev, defined, used, top = -1, set(), [], []
+    for n, line in enumerate(lines, 1):
+        end = 2 if line.endswith('\r') else 1  # CR LF or LF
+        line = line[:-1] if end == 2 else line
+        where = f'{name}:{n}'
+        if full and len(line) + end > MAX_LINE:
+            errors.append(f'{where}: line is longer than {MAX_LINE} characters with its line ending')
+        elif full and len(line.encode('utf-8')) + end > MAX_LINE:
+            warnings.append(f'{where}: line is longer than {MAX_LINE} bytes with its line ending; '
+                            'valid GEDCOM, but programs that count bytes may cut it')
+        m = STRICT_LINE.fullmatch(line)
+        if m is None:
+            errors.append(f'{where}: not a GEDCOM line (level, optional @id@, tag, value): {line[:60]!r}')
+            continue
+        lv, xref, tag, val = int(m.group(1)), m.group(2), m.group(3), m.group(4) or ''
+        if lv > prev + 1:
+            errors.append(f'{where}: level {lv} follows level {prev}; a level can only go up by one')
+        prev = lv
+        if lv == 0:
+            top.append(tag)
+        if xref:
+            if lv != 0:
+                errors.append(f'{where}: an @id@ is only allowed on a level 0 record')
+            defined.add(xref)
+        if not (tag in STANDARD_TAGS or tag.startswith('_')):
+            errors.append(f'{where}: {tag} is not a GEDCOM 5.5.1 tag (custom tags start with _)')
+        if tag in ('CONC', 'CONT') and lv == 0:
+            errors.append(f'{where}: {tag} cannot be a record')
+        if POINTER.fullmatch(val):
+            used.append((val, where))
+        if tag == 'DATE' and val and not DATE_VALUE.fullmatch(val.strip()):
+            warnings.append(f'{where}: DATE {val!r} is not in GEDCOM date format')
+        if tag == 'SEX' and val not in ('M', 'F', 'U'):
+            warnings.append(f'{where}: SEX should be M, F or U, not {val!r}')
+    if full:
+        if not top or top[0] != 'HEAD':
+            errors.append(f'{name}: the file must start with a HEAD record')
+        if not top or top[-1] != 'TRLR':
+            errors.append(f'{name}: the file must end with a TRLR record')
+        for t in ('HEAD', 'TRLR'):
+            if top.count(t) > 1:
+                errors.append(f'{name}: {top.count(t)} {t} records, there should be one')
+        for val, where in used:
+            if val not in defined:
+                errors.append(f'{where}: points to {val}, which is not a record in this file')
+    return errors, warnings
+
+
 def say(kind, xref, msg):
     """Print a finding; inside GitHub Actions also as an annotation on the file."""
     path = PATHS.get(xref, '')
@@ -501,15 +700,32 @@ def say(kind, xref, msg):
 
 def cmd_check(base=None):
     """Errors (fail): unreadable files, duplicate ids, broken or one-sided links (check 2),
-    person files not named name-birthyear.ged (check 4).
-    Warnings (don't fail): impossible dates (1), likely duplicates (3), and with --base,
-    new facts without a source (5)."""
+    person files not named name-birthyear.ged (check 4), files that are not valid GEDCOM 5.5.1 (6),
+    an OBJE FILE that is not a file in the repository (7), and with --base, an external source
+    cited since REF with no copy in the repository (8).
+    Warnings (don't fail): impossible dates (1), likely duplicates (3), with --base,
+    new facts without a source (5), and dates not in GEDCOM date format (6)."""
     recs, problems = load_records()
+    # check 6 on each record file, and on the whole tree for what only shows there
+    # (HEAD and TRLR, line length, pointers); the rest would only repeat the record files' findings
+    format_errors, format_warnings = 0, []
+    for path in record_files() + [FULL]:
+        if not os.path.exists(path):
+            continue
+        whole = path == FULL
+        errs, warns = gedcom_problems(open(path, 'rb').read(), os.path.relpath(path, ROOT), full=whole)
+        if whole:
+            errs = [e for e in errs if any(w in e for w in ('longer than', 'must start', 'must end', 'should be one', 'points to'))]
+            warns = [w for w in warns if 'longer than' in w]
+        for e in errs:
+            say('ERROR', None, e)
+            format_errors += 1
+        format_warnings += [(None, w) for w in warns]
     for p in problems:
         say('ERROR', None, p)
     if problems:
         return 1
-    errors = 0
+    errors = format_errors
     for w in link_problems(recs):
         say('ERROR', None, w)
         errors += 1
@@ -517,9 +733,15 @@ def cmd_check(base=None):
         say('ERROR', None, f'{os.path.relpath(old, ROOT)} should be named {os.path.basename(new)} '
                            '(its name and birth year); run: python3 tools/gedtree.py rename')
         errors += 1
-    warnings = date_warnings(recs) + duplicate_warnings(recs)
+    warnings = format_warnings + date_warnings(recs) + duplicate_warnings(recs)
+    for xref, msg in missing_files(recs):
+        say('ERROR', xref, msg)
+        errors += 1
     if base:
         warnings += source_warnings(base)
+        for xref, msg in source_copy_problems(base):
+            say('ERROR', xref, msg)
+            errors += 1
     for xref, msg in warnings:
         say('WARNING', xref, msg)
     current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
