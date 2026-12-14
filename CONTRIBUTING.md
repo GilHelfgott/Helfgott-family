@@ -81,6 +81,6 @@ The automatic check enforces this: a linked `FILE` must be a file in this reposi
 
 ## Editing the tree
 
-How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, then run `python3 tools/gedtree.py build` and commit the rebuilt `tree/helfgott.ged` in the same pull request.
+How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, and commit only those files. Don't commit `tree/helfgott.ged`: the whole tree is built automatically after a merge, so pull requests never conflict over it, and the check fails if a pull request includes it.
 
 Every fact added or changed needs a source. When the tree and a document disagree, say so in a note on the fact, and change the fact only in a `[Correction]` pull request.
