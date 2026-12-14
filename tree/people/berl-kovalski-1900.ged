@@ -3,9 +3,15 @@
 1 NAME Berl /Kovalski/
 2 GIVN Berl
 2 SURN Kovalski
+2 SOUR @S600137@
+3 PAGE The victim, in his own page
+2 SOUR @S600140@
+3 PAGE Named as a brother, "Rabbi Dov"
 1 SEX M
 1 BIRT
 2 DATE 1900
+2 SOUR @S600137@
+3 PAGE Date and place of birth
 1 DEAT Y
 1 FAMC @F500049@
 1 RIN MH:I500141

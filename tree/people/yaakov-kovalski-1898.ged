@@ -3,9 +3,15 @@
 1 NAME Yaakov /Kovalski/
 2 GIVN Yaakov
 2 SURN Kovalski
+2 SOUR @S600136@
+3 PAGE The victim, in his own page
+2 SOUR @S600140@
+3 PAGE Named as a brother
 1 SEX M
 1 BIRT
 2 DATE 1898
+2 SOUR @S600136@
+3 PAGE Date and place of birth
 1 DEAT Y
 1 FAMC @F500049@
 1 RIN MH:I500145
