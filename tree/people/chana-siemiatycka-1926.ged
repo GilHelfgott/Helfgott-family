@@ -7,9 +7,24 @@
 1 BIRT
 2 DATE 1926
 2 PLAC Warsaw, Poland
+2 SOUR @S600112@
+3 PAGE Page of Testimony
 1 DEAT Y
 2 PLAC Lviv
 2 CAUS Murdered in the Holocaust
+2 SOUR @S600112@
+3 PAGE Page of Testimony
+2 NOTE Her Page of Testimony, from her sister Yocheved, gives the place of death as Warsaw, Poland, and her age as 14. The tree's Lviv is kept until another source settles it; her father and her sister Sara were in Lwów during the war.
+1 OCCU Pupil
+2 NOTE Written תלמידה
+2 SOUR @S600112@
+3 PAGE Page of Testimony
+1 RESI
+2 ADDR Stawki 77
+2 PLAC Warsaw, Poland
+2 NOTE Permanent residence
+2 SOUR @S600112@
+3 PAGE Page of Testimony
 1 FAMC @F500017@
 1 RIN MH:I500129
 1 _UID 66D39FF01EECB06A7D4DF67CF840E343
