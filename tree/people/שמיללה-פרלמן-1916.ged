@@ -12,14 +12,18 @@
 1 SEX M
 1 BIRT
 2 DATE 1916
-2 PLAC Minsk Mazowiecki, Poland
+2 PLAC Mińsk Mazowiecki, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600123@
 3 PAGE Item 1020012
 1 OCCU Baker
 2 SOUR @S600123@
 3 PAGE Item 1020012
 1 DEAT Y
-2 PLAC Minsk Mazowiecki, Poland
+2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
+3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 CAUS Murdered in the Shoah
 2 SOUR @S600123@
 3 PAGE Item 1020012

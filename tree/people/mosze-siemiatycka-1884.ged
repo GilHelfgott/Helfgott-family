@@ -8,10 +8,12 @@
 1 SEX M
 1 DEAT Y
 2 DATE ABT 1942
-2 PLAC Legionow, Lviv
+2 PLAC Legionów Street, Lwów, District of Galicia, General Government (German-occupied Poland)
+3 NOTE Today: Lviv, Ukraine.
 1 BIRT
 2 DATE 1884
-2 PLAC Drohiczyn, Poland
+2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
+3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600051@
 3 PAGE Item 9419773
 1 OCCU Workshop owner
@@ -27,12 +29,15 @@
 3 PAGE Item 9419773
 1 RESI
 2 ADDR סטבקי 77
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600051@
 3 PAGE Item 9419773
 1 RESI
 2 ADDR Legionow Street
-2 PLAC Lwów, Poland
+2 PLAC Lwów, occupied Poland
+3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
 2 NOTE Wartime address
 2 SOUR @S600051@
 3 PAGE Item 9419773

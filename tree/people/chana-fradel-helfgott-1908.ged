@@ -8,7 +8,8 @@
 1 SEX F
 1 BIRT
 2 DATE 9 DEC 1908
-2 PLAC ul. Żydowska 20, Tarnów, Poland
+2 PLAC ul. Żydowska 20, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600075@
 3 PAGE Act 541/1908
 3 NOTE The register supports the date, but gives the address as Pl. Rybny 7, not ul. Żydowska 20.
@@ -17,7 +18,8 @@
 1 EVEN
 2 TYPE Naming
 2 DATE 12 DEC 1908
-2 PLAC Tarnów, Poland
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600075@
 3 PAGE Act 541/1908
 1 NOTE Her birth act notes that the entry was completed by order of the District Office (c.k. Starostwo) in Tarnów of 13 December 1909, no. 20/R, the decree that the archive's 2026 letter mentions. Józef Fertig's name stands in the remarks in pencil.

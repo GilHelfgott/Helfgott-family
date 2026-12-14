@@ -12,7 +12,8 @@
 1 SEX M
 1 BIRT
 2 DATE 10 MAY 1890
-2 PLAC Tarnow, Poland
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S610174@
 3 PAGE Act 174/1890, scan 301
 3 OBJE
@@ -21,7 +22,8 @@
 4 TITL Birth record
 1 DEAT Y
 2 DATE 1943
-2 PLAC Tarnów, Poland
+2 PLAC Tarnów, Kraków District, General Government (German-occupied Poland)
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600118@
 3 PAGE p. 22
@@ -29,7 +31,9 @@
 2 SOUR @S600056@
 3 PAGE Item 10106808
 1 RESI
-2 PLAC Tarnów, Poland
+2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600056@
 3 PAGE Item 10106808
 1 EVEN

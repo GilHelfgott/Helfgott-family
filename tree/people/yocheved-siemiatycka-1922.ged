@@ -7,7 +7,8 @@
 1 SEX F
 1 BIRT
 2 DATE 15 APR 1922
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600088@
 3 PAGE Serial no. 81.062/3
 3 NOTE The IRO card gives born Warszawa, 15.4.1922.
@@ -16,19 +17,22 @@
 3 NOTE The survivor list gives only the year, 1922.
 1 IMMI
 2 DATE OCT 1947
-2 PLAC Austria
+2 PLAC Allied-occupied Austria
+3 NOTE Today: Austria.
 2 NOTE Entered Austria in October 1947 and was taken into the IRO's care and maintenance the same month; found eligible on 24 January 1948. The card counts 3 in her family unit.
 2 SOUR @S600088@
 3 PAGE Serial no. 81.062/3
 1 RESI
 2 DATE 1948
-2 PLAC Linz-Ebelsberg, Austria
+2 PLAC Linz-Ebelsberg, Upper Austria, Allied-occupied Austria (US zone)
+3 NOTE Today: Linz, Austria.
 2 NOTE IRO card location: Ebelsberg, Linz, Camp Bl. I/312.
 2 SOUR @S600088@
 3 PAGE Serial no. 81.062/3
 1 EMIG
 2 DATE 11 FEB 1949
-2 PLAC Linz-Ebelsberg, Austria
+2 PLAC Linz-Ebelsberg, Upper Austria, Allied-occupied Austria (US zone)
+3 NOTE Today: Linz, Austria.
 2 NOTE Handwritten on her IRO card: "Left for Palestine", dated 11.2.49. The card counts 3 in her family unit, so Avigdor and Ada probably left with her; their own IRO cards have not been seen.
 2 SOUR @S600088@
 3 PAGE Serial no. 81.062/3
@@ -52,12 +56,15 @@
 3 PAGE Page 46
 1 RESI
 2 DATE 1939
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland.
 2 NOTE Her address in 1939, from the post-war survivor list
 2 SOUR @S600116@
 3 PAGE Page 46
 1 RESI
-2 PLAC Warsaw, Poland
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Warsaw, Poland.
 2 NOTE Registered as a survivor in Warsaw after the war: "Siemiatycka Julia, 1922, Mojżesz, Fejga", present address Warsaw. The list gives no date for her registration, so the exact time is unknown. Her IRO card separately says she entered Austria in October 1947; that card does not say when she left Warsaw.
 2 SOUR @S600116@
 3 PAGE Page 46
@@ -67,7 +74,8 @@
 2 NOTE Gives her birthplace as Drohiczyn; the date, 15 April 1922, matches the tree.
 1 RESI
 2 DATE 1948
-2 PLAC Linz-Ebelsberg, Austria
+2 PLAC Linz-Ebelsberg, Upper Austria, Allied-occupied Austria (US zone)
+3 NOTE Today: Linz, Austria.
 2 NOTE Address on the JDC card, recorded when the file was opened on 17 November 1948: Linz Ebelsberg Bl.1/312; occupation dressmaker, as in the tree. The card does not say how long they lived there.
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01070
