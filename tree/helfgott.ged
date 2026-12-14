@@ -841,6 +841,8 @@
 2 DATE ABT SEP 1943
 2 PLAC Tarnow, Poland
 2 CAUS Murdered by the Nazis
+2 SOUR @S600082@
+3 PAGE Item 493571
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
@@ -848,6 +850,18 @@
 1 FAMC @F500018@
 1 RIN MH:I500051
 1 _UID 512BC7349B62CA6AFDD80BD34CF1A300
+1 NAME Chaja Frimet /Helfgott Fertig/
+2 GIVN Chaja Frimet
+2 SURN Helfgott Fertig
+2 TYPE married
+2 SOUR @S600082@
+3 PAGE Item 493571
+1 NOTE Yad Vashem page 493571, filed by her son Avigdor Helfgot, records Chaja Frimet Helfgott Fertig née Veisenberg, born 1889 in Poland to Khaim and Eige, married to Moshe, of Tarnów, murdered in the Sho
+2 CONC ah. The page gives no date or place of death. Its parents' names match her parents in the tree, Chaim Weisenberg and Eiga Schilley. Avigdor also filed pages for three of her children: Hinde Lea (87716
+2 CONC 14), Nute Menakhem (8771615) and Sosha (8771616).
+1 SOUR @S600082@
+2 PAGE Item 493571
+2 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051.jpg
@@ -937,11 +951,32 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600084@
+3 PAGE Item 8771615
 1 BIRT
 2 DATE ABT 1924
 1 FAMC @F500016@
 1 RIN MH:I500054
 1 _UID 512C2CCB98AC0764AAF5EB7131578A74
+1 NAME Nute Menakhem /Helfgott Fertig/
+2 GIVN Nute Menakhem
+2 SURN Helfgott Fertig
+2 TYPE aka
+2 SOUR @S600084@
+3 PAGE Item 8771615
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600084@
+3 PAGE Item 8771615
+1 NOTE Yad Vashem page 8771615, filed by his brother Avigdor Helfgot, records Nute Menakhem Helfgott Fertig, child of Moshe and Chaja Frimet née Veisenberg, of Tarnów, murdered in the Shoah, age 15. The pa
+2 CONC ge gives no date of death and no gender. Age 15 fits the tree's ABT 1924 if counted in 1939; at death in 1943 it would point to about 1928, so the tree's year is kept. Malka Glikstein's memoir Thread
+2 CONC s of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in Septemb
+2 CONC er 1943. Mendel is the usual Yiddish form of Menachem, so Mendel there is probably Nute Menachem, but the memoir does not give his full name.
+1 SOUR @S600084@
+2 PAGE Item 8771615
+2 QUAY 2
 0 @I500056@ INDI
 1 _UPD 25 FEB 2013 21:33:53 GMT -0600 
 1 NAME Sosha /Helfgott/
@@ -949,11 +984,26 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600085@
+3 PAGE Item 8771616
 1 BIRT
 2 DATE ABT 1926
 1 FAMC @F500016@
 1 RIN MH:I500056
 1 _UID 512C2D04C519888854E146D2262F3A8D
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600085@
+3 PAGE Item 8771616
+1 NOTE Yad Vashem page 8771616, filed by her brother Avigdor Helfgot, records Sosha Helfgott Fertig, daughter of Moshe and Chaja Frimet née Veisenberg, of Tarnów, murdered in the Shoah, age 13. The page gi
+2 CONC ves no date of death. The page records Sosha as female, and Malka Glikstein's memoir calls Chaya's daughter Sasia; the tree has SEX M, which is left unchanged here for Gil to decide. Age 13 fits the t
+2 CONC ree's ABT 1926 if counted in 1939; at death in 1943 it would point to about 1930, so the tree's year is kept. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya
+2 CONC 's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943.
+1 SOUR @S600085@
+2 PAGE Item 8771616
+2 QUAY 2
 0 @I500057@ INDI
 1 _UPD 1 NOV 2026 07:44:53 GMT -0600 
 1 NAME Chaim /Weisenberg/
@@ -1064,9 +1114,24 @@
 1 BIRT
 2 DATE ABT 1922
 1 DEAT Y
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600083@
+3 PAGE Item 8771614
 1 FAMC @F500016@
 1 RIN MH:I500062
 1 _UID 512D4CE76FC420541DB8EACF420CD915
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600083@
+3 PAGE Item 8771614
+1 NOTE Yad Vashem page 8771614, filed by her brother Avigdor Helfgot, records Hinde Lea Helfgott Fertig, daughter of Moshe and Chaja Frimet née Veisenberg, a child of Tarnów, murdered in the Shoah, age 17
+2 CONC . The page gives no date of death. Age 17 fits the tree's ABT 1922 if counted in 1939; if it is her age at death in 1943 it would point to about 1926, so the tree's year is kept. Malka Glikstein's mem
+2 CONC oir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deporte
+2 CONC d in September 1943.
+1 SOUR @S600083@
+2 PAGE Item 8771614
+2 QUAY 2
 0 @I500063@ INDI
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 NAME עזריאל /פרלמן/
@@ -4429,4 +4494,36 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600082@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Chaja Frimet Helfgott Fertig née Veisenberg, b. 1889, Tarnów
+1 AUTH Avigdor Helfgot (son)
+1 PUBL Central Database of Shoah Victims' Names, item 493571, https://collections.yadvashem.org/en/names/493571
+1 TEXT Chaja Frimet (Khaia Frimet) Helfgott Fertig née Veisenberg, female, born 1889 in Poland to Khaim and Eige; married to Moshe; lived and was during the war in Tarnów; murdered in the Shoah. No date o
+2 CONC r place of death given. Submitted by Avigdor Helfgot, son.
+0 @S600083@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Hinde Lea Helfgott Fertig, Tarnów
+1 AUTH Avigdor Helfgot (her or his brother; relationship not shown in the online record)
+1 PUBL Central Database of Shoah Victims' Names, item 8771614, https://collections.yadvashem.org/en/names/8771614
+1 TEXT Hinde Lea Helfgott (Helfgot) Fertig, female, age 17, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered in the Shoah. No d
+2 CONC ate or place of death given. Submitted by Avigdor Helfgot.
+0 @S600084@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Nute Menakhem Helfgott Fertig, Tarnów
+1 AUTH Avigdor Helfgot (her or his brother; relationship not shown in the online record)
+1 PUBL Central Database of Shoah Victims' Names, item 8771615, https://collections.yadvashem.org/en/names/8771615
+1 TEXT Nute Menakhem Helfgott (Helfgot) Fertig, gender not recorded, age 15, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered i
+2 CONC n the Shoah. No date or place of death given. Submitted by Avigdor Helfgot.
+0 @S600085@ SOUR
+1 DATA
+2 AGNC Yad Vashem
+1 TITL Yad Vashem, Page of Testimony: Sosha Helfgott Fertig, Tarnów
+1 AUTH Avigdor Helfgot (her or his brother; relationship not shown in the online record)
+1 PUBL Central Database of Shoah Victims' Names, item 8771616, https://collections.yadvashem.org/en/names/8771616
+1 TEXT Sosha Helfgott (Helfgot) Fertig, female, age 13, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered in the Shoah. No dat
+2 CONC e or place of death given. Submitted by Avigdor Helfgot.
 0 TRLR
