@@ -9,14 +9,18 @@ Layout (all under tree/):
                              order. Hebrew names stay in Hebrew. The tree ID is inside the file.
   families/F<id>.ged         one file per family (FAM record: husband, wife, children, marriage)
   sources/S<id>.ged          one file per source (SOUR record)
-  helfgott.ged               the full tree, generated from the files above; do not edit it by hand
+  helfgott.ged               the full tree, built from the files above. It is not kept in the
+                             repository: pull requests change only the files above, and the full
+                             file is built in the checks, for the website after a merge, and by
+                             `build` on your own computer (git ignores it)
 
 Commands:
   python3 tools/gedtree.py split [FILE]     split a full GEDCOM (default tree/helfgott.ged) into the files above
   python3 tools/gedtree.py build            write tree/helfgott.ged from the files above
   python3 tools/gedtree.py check [--base REF]
-                                            check the files and whether tree/helfgott.ged is up to date.
-                                            Fails on: duplicate ids, broken or one-sided links between
+                                            check the files, and the full tree built from them.
+                                            Fails on: tree/helfgott.ged committed to the repository,
+                                            duplicate ids, broken or one-sided links between
                                             people and families, person files not named name-birthyear,
                                             files that are not valid GEDCOM 5.5.1 (encoding, line grammar,
                                             levels, tags, HEAD and TRLR, pointers), linked files
@@ -706,14 +710,14 @@ def cmd_check(base=None):
     Warnings (don't fail): impossible dates (1), likely duplicates (3), with --base,
     new facts without a source (5), and dates not in GEDCOM date format (6)."""
     recs, problems = load_records()
-    # check 6 on each record file, and on the whole tree for what only shows there
-    # (HEAD and TRLR, line length, pointers); the rest would only repeat the record files' findings
+    # check 6 on each record file, and on the whole tree, built here in memory, for what only shows
+    # there (HEAD and TRLR, line length, pointers); the rest would only repeat the record files' findings
     format_errors, format_warnings = 0, []
-    for path in record_files() + [FULL]:
-        if not os.path.exists(path):
-            continue
-        whole = path == FULL
-        errs, warns = gedcom_problems(open(path, 'rb').read(), os.path.relpath(path, ROOT), full=whole)
+    checks = [(open(path, 'rb').read(), os.path.relpath(path, ROOT), False) for path in record_files()]
+    if not problems:
+        checks.append((assemble(recs), 'tree/helfgott.ged (built)', True))
+    for data, name, whole in checks:
+        errs, warns = gedcom_problems(data, name, full=whole)
         if whole:
             errs = [e for e in errs if any(w in e for w in ('longer than', 'must start', 'must end', 'should be one', 'points to'))]
             warns = [w for w in warns if 'longer than' in w]
@@ -744,16 +748,24 @@ def cmd_check(base=None):
             errors += 1
     for xref, msg in warnings:
         say('WARNING', xref, msg)
-    current = open(FULL, 'rb').read() if os.path.exists(FULL) else b''
-    if current != assemble(recs):
-        say('ERROR', None, 'tree/helfgott.ged is not up to date with the record files; '
-                           'run: python3 tools/gedtree.py build, and commit tree/helfgott.ged')
+    if committed_full():
+        say('ERROR', None, 'tree/helfgott.ged is in the repository, but it is built automatically after '
+                           'a merge and should not be part of a pull request; remove it with: '
+                           'git rm --cached tree/helfgott.ged')
         errors += 1
-    else:
-        print('tree/helfgott.ged is up to date')
     print(f'{sum(r.tag == "INDI" for r in recs)} people, {sum(r.tag == "FAM" for r in recs)} families, '
           f'{sum(r.tag == "SOUR" for r in recs)} sources: {errors} errors, {len(warnings)} warnings')
     return 1 if errors else 0
+
+
+def committed_full():
+    """Is tree/helfgott.ged tracked by git (committed, or staged to be)?"""
+    try:
+        r = subprocess.run(['git', 'ls-files', '--error-unmatch', 'tree/helfgott.ged'], cwd=ROOT,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except OSError:
+        return False
+    return r.returncode == 0
 
 
 def misnamed(recs):
