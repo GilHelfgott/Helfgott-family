@@ -1,0 +1,45 @@
+name: Website
+
+# After every merge to main: build the full tree (tree/helfgott.ged) from the per-person files and
+# publish the website (index.html, the tree, photos and documents) to GitHub Pages. The full tree is
+# not kept in the repository, so pull requests never change it and never conflict over it.
+# This needs Settings → Pages → Source set to "GitHub Actions". It never changes main.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # to publish again by hand: Actions → Website → Run workflow
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the full tree
+        run: python3 tools/gedtree.py build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
