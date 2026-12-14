@@ -79,12 +79,19 @@ These stop a pull request from passing:
 - a link that points to a person or family that doesn't exist, or a link written on one side only (a child listed in a family without the family listed in the child's file, and the other way round);
 - two records with the same ID;
 - a person file whose name doesn't match the name and birth year inside it;
-- `tree/helfgott.ged` not rebuilt from the per-person files.
+- a linked file (`FILE`) that isn't in the repository;
+- an external source, added or cited in the pull request, with no copy of the document in the repository (see [CONTRIBUTING.md](CONTRIBUTING.md#sources-keep-a-copy-of-every-document));
+- a pull request title that doesn't start with one of the labels in [CONTRIBUTING.md](CONTRIBUTING.md#pull-request-titles);
+- `tree/helfgott.ged` not rebuilt from the per-person files;
+- a file that isn't valid GEDCOM 5.5.1: not UTF-8, a line that isn't a level number, an optional `@ID@`, a tag and a value, a level that goes up by more than one, a tag that is neither a standard GEDCOM tag nor a custom one starting with `_`, `tree/helfgott.ged` without `HEAD` first and `TRLR` last, or a line in it longer than 255 characters including its line ending (the GEDCOM 5.5.1 limit, counted in characters);
+- `tree/helfgott.ged` not readable by a second, independent GEDCOM parser ([python-gedcom](https://pypi.org/project/python-gedcom/) in strict mode), or that parser finding a different number of people, families or sources.
 
 These only warn, because sometimes the tree is right anyway:
 - impossible dates: death before birth, a child born before a parent, after the mother's death (or more than a year after the father's), or when a parent was under 13 or over 70;
 - possible duplicates: two people with the same name and birth year, or someone listed as their own ancestor;
-- a fact added or changed in the pull request with no source.
+- a fact added or changed in the pull request with no source;
+- a date not written in GEDCOM date format (for example `12 MAR 1920`, `ABT 1890`, `BET 1917 AND 1920`), which other programs may not understand.
+- a line in `tree/helfgott.ged` longer than 255 bytes including its line ending, which is still valid GEDCOM but may be cut by programs that count bytes (a Hebrew letter takes 2 bytes).
 
 To work on a copy of the repository on a computer (Python 3 needed):
 
@@ -97,7 +104,11 @@ This repository is now the source of truth for the tree, not MyHeritage. Don't s
 
 ## How changes are made
 
+The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
+
 - Every change to the tree comes as a separate pull request, with a source for every fact added or changed.
+- Every pull request title starts with its kind: `[New fact]`, `[Correction]`, `[Sources]` or `[Technical]`.
+- Every external document a fact rests on is kept in this repository, with its original web address as the reference, because links break.
 - Only Gil merges pull requests. Nobody writes directly to `main`.
 - Commits written by Claude are clearly marked as such.
 - One pull request per family branch, so each is easy to review.
