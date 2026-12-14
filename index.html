@@ -204,12 +204,14 @@ const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continu
   if(Object.keys(e).length>2||['DEAT','MARR','DIV'].includes(k.tag))r.push(e)}return r};
 const P={},F={};
 for(const n of root.kids){
-  if(n.tag==='INDI'){const id=at(n.xref).replace(/^I/,'');const N=[];
+  if(n.tag==='INDI'){const id=at(n.xref).replace(/^I/,'');const N=[],nsrc=[];
     for(const k of n.kids){if(k.tag!=='NAME')continue;const raw=k.val,parts=raw.split('/');
       const nm={g:clean(kv(k,'GIVN')||parts[0].trim()),s:clean(kv(k,'SURN')||(parts.length>=3?parts[1].trim():''))};
-      for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));N.push(nm)}
+      for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));N.push(nm);
+      // a source for the name itself (2 SOUR under 1 NAME): listed under Sources as "Name"
+      nsrc.push(...cites(k,'Name'))}
     if(!N.length)N.push({g:'',s:''});
-    const srcs=[],ev=events(n,srcs),so=[...cites(n),...srcs];
+    const srcs=[],ev=events(n,srcs),so=[...cites(n),...nsrc,...srcs];
     const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
     const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'No name',N,s:kv(n,'SEX')||'U',
       fc:n.kids.filter(k=>k.tag==='FAMC').map(k=>at(k.val).replace(/^F/,'')),fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
