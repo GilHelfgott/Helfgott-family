@@ -15,6 +15,8 @@
 1 RESI
 2 DATE FROM 1925 TO 1946
 2 NOTE The start year is approximate: about 1925.
+2 SOUR @S600099@
+3 PAGE Certificate No. H 87021
 2 ADDR
 3 ADR1 Kfar Ganim
 3 ADR2 כפר גנים
