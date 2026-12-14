@@ -897,8 +897,6 @@
 1 DEAT Y
 2 DATE ABT 1942
 2 PLAC Legionow, Lviv
-2 SOUR @S600051@
-3 PAGE Item 9419773
 1 BIRT
 2 DATE 1884
 2 PLAC Drohiczyn, Poland
@@ -912,6 +910,13 @@
 2 PLAC Warsaw, Poland
 2 SOUR @S600051@
 3 PAGE Item 9419773
+1 RESI
+2 ADDR Legionow Street
+2 PLAC Lwów, Poland
+2 NOTE Wartime address
+2 SOUR @S600051@
+3 PAGE Item 9419773
+1 NOTE The death date (about 1942) and place (Legionow, Lviv) are from the earlier tree; Yad Vashem page 9419773 says he was murdered but leaves the date, place of death and deportation blank.
 1 NOTE Yad Vashem page 9419773 (filed by his daughter Yocheved) gives his age as 58, his pre-war home in Warsaw (street written in Hebrew as סטבקי 77, probably ul. Stawki) and his wartime address as Leg
 2 CONC ionow Street in Lwow, which matches the tree's "Legionow, Lviv". It indexes his birthplace as Drohiczyn Poleski (Polesie), not Drohiczyn on the Bug; his wife's page says only "Drohiczyn". The surnam
 2 CONC e is also written Shamitetzki.
