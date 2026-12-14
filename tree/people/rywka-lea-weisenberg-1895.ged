@@ -23,10 +23,33 @@
 2 CAUS Murdered in the Holocaust (liquidation)
 2 SOUR @S600057@
 3 PAGE Item 10106818
+1 EVEN
+2 TYPE Deportation
+2 DATE SEP 1943
+2 PLAC Tarnów ghetto, Tarnów, Poland
+2 NOTE Her daughter's memoir places her with her youngest daughter Hannah in the non-working part of the ghetto, which was marched out first at the liquidation in September 1943. This is the last trace of her; the memoir does not say what happened to each person afterwards (p. 59), so it gives no personal date of death.
+2 SOUR @S600118@
+3 PAGE p. 26-27
+3 QUAY 2
 1 RESI
 2 PLAC Tarnów, Poland
 2 SOUR @S600057@
 3 PAGE Item 10106818
+1 OCCU Shopkeeper
+2 PLAC Tarnów, Poland
+2 NOTE She and her husband Baruch ran a small retail clothing store; after his death in 1938 she ran it with her daughters' help.
+2 SOUR @S600118@
+3 PAGE p. 5
+1 RESI
+2 ADDR Brodzińskiego Street
+2 PLAC Tarnów, Poland
+2 NOTE The family's home until spring 1942, when it fell outside the ghetto and they moved in with a cousin, Hersh Strom. Her mother Eiga died at Brodzińskiego 15 in 1938.
+2 SOUR @S600118@
+3 PAGE p. 20
+1 NCHI 4
+2 SOUR @S600118@
+3 PAGE p. 3-5
+2 NOTE Four daughters: Sala (Sara Feiga), about two years older than Malka; Malka (the author); Basia; and Hannah, born in February 1929.
 1 FAMS @F500066@
 1 FAMC @F500018@
 1 SOUR @S500005@
