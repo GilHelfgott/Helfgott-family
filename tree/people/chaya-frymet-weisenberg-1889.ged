@@ -11,6 +11,11 @@
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500051-3.jpg
+5 FORM jpg
+4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500018@
 1 EVEN
@@ -34,6 +39,7 @@
 2 _PARENTRIN MH:P500188
 2 _PERSONALPHOTO Y
 2 _PHOTO_RIN MH:P500191
+2 _TYPE Portrait
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051-2.jpg
@@ -43,6 +49,7 @@
 2 _PARENTPHOTO Y
 2 _POSITION 397 232 574 409
 2 _PHOTO_RIN MH:P500188
+2 _TYPE Family photo
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051-3.jpg
@@ -50,6 +57,7 @@
 2 TITL 2e3d09fa7d18a4969ff59e21e4e2a08afe1838dabc51aa11f53ec18aa09b2071_max
 2 NOTE Who is Regina Kornblatt?
 2 _PHOTO_RIN MH:P500044
+2 _TYPE Birth record
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500051-4.pdf
@@ -62,3 +70,4 @@
 3 CONT
 3 CONT "It was only after the war, I heard that most of the people deported from the Tarnow ghetto in September 1943 were driven to a nearby forest and shot – men, women and children. I did not have the courage or means to search and find out exactly what happened to my family there."
 2 _PHOTO_RIN MH:P500125
+2 _TYPE Book excerpt
