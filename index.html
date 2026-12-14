@@ -345,8 +345,12 @@ function events(list){
     e.n?el('small',{},linkify(e.n)):null,
     e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft):null,
     e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))))}
+// one entry per document: when several facts cite the same source (same record, page and copy), list it once with all of them
+function grouped(list){const m=new Map();for(const s of list){const k=[s.t,s.p,s.f,s.u,s.x,s.n].join('\u0001'),g=m.get(k);
+  if(!g)m.set(k,{...s,es:s.e?[s.e]:[]});else if(s.e&&!g.es.includes(s.e))g.es.push(s.e)}
+  return[...m.values()].map(({es,...g})=>es.length?{...g,e:es.join(', ')}:g)}
 function sources(list){
-  if(!list?.length)return null;
+  if(!list?.length)return null;list=grouped(list);
   return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
     s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.u?el('p',{dir:'auto'},linkify(s.u)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
     s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)))}
