@@ -1,0 +1,43 @@
+0 @I500088@ INDI
+1 _UPD 27 SEP 2022 06:32:29 GMT -0600 
+1 NAME שמיללה /פרלמן/
+2 GIVN שמיללה
+2 SURN פרלמן
+1 NAME שמואל אליהו /פרלמן/
+2 GIVN שמואל אליהו
+2 SURN פרלמן
+2 NOTE Full name on his Page of Testimony; "Shmilla" in the old tree is a Yiddish pet form of Shmuel.
+2 SOUR @S600123@
+3 PAGE Item 1020012
+1 SEX M
+1 BIRT
+2 DATE 1916
+2 PLAC Minsk Mazowiecki, Poland
+2 SOUR @S600123@
+3 PAGE Item 1020012
+1 OCCU Baker
+2 SOUR @S600123@
+3 PAGE Item 1020012
+1 DEAT Y
+2 PLAC Minsk Mazowiecki, Poland
+2 CAUS Murdered in the Shoah
+2 SOUR @S600123@
+3 PAGE Item 1020012
+2 SOUR @S600124@
+3 PAGE p. 599, under Perlman
+3 NOTE The list names "Shmuel Eli" Perlman beside Esther Malka, Yisrael and Mordecai; probably Shmuel Eliyahu. The list gives no date or relationship.
+1 FAMS @F500031@
+1 FAMC @F600050@
+1 SOUR @S500001@
+2 PAGE שמיללה פרלמן
+2 QUAY 3
+2 DATA
+3 DATE 27 SEP 2022
+3 TEXT נוסף באמצעות Person Discovery
+2 EVEN Discovery
+1 RIN MH:I500088
+1 _UID 6332DED83A34E529F3918B784EB5F5B8
+1 NOTE Identified with Shmuel Eliyahu Perelman (b. 1916), son of Yechiel Meir Perlman and Sheindl and so a (half-)brother of Chaim Perlman: his father's Page of Testimony (item 1020012) names his wife as Itka nee Aufgang, and the old tree has "Shmilla" Perlman married to an unnamed Aufgang daughter of Dov and Yosefa. The page names one child, Azriel, aged 5; the old tree names a son Shlomo. Both are kept.
+1 SOUR @S600123@
+2 PAGE Item 1020012
+2 QUAY 2

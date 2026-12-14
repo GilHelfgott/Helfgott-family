@@ -1,0 +1,38 @@
+0 @I500191@ INDI
+1 _UPD 29 NOV 2026 08:53:57 GMT -0600 
+1 NAME Lea /Wachsstock/
+2 GIVN Lea
+2 SURN Wachsstock
+2 _MARNM Weisenberg
+1 SEX F
+1 BIRT
+2 DATE ABT AUG 1899
+2 PLAC Kraków
+2 NOTE Her marriage act of 21 October 1923 gives her age as 24 years 2 months, which points to about August 1899, and cites her birth record in Kraków as entry 746 of 189? (the last digit is overwritten, most likely 9).
+2 SOUR @S600103@
+3 PAGE Act 106/1923
+1 DEAT Y
+1 RESI
+2 DATE 1923
+2 PLAC Tarnów, Poland
+2 SOUR @S600103@
+3 PAGE Act 106/1923
+1 NOTE Her marriage act names her parents as Akiwa Wachsstock and Sara née Poss, of Kraków.
+2 SOUR @S600103@
+3 PAGE Act 106/1923
+1 FAMS @F500068@
+1 RIN MH:I500191
+1 _UID 6B0C348E3A8DAB0D884379E31D88C2A5
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500191.jpg
+2 _FILESIZE 2050486
+2 TITL Pinkas Szmelke Weisenberg & Lea Wachsstock - marriage record, Tarnow 1923, akt 106
+2 NOTE Source: Marriage record (akt malzenstwa) no. 106, Tarnow 1923. Archiwum Panstwowe w Krakowie, Oddzial w Tarnowie, ref. 33/276/0/-/114, via szukajwarchiwach.gov.pl unit 5832141, scan 41. Scan: https://photos.szukajwarchiwach.gov.pl/1b4dd4fa32ff9300dd394eb0a97c9ce298ec312f6443cb96f87f32100a845184_max 
+3 CONT  JRI-Poland: https://jri-poland.org/record?id=d1c725bd-6558-4448-83eb-9633048db7d0
+3 CONT
+3 CONT Transcription (English, certain details only): Groom: Pinkas Szmelke Weissenberg, born and residing in Tarnow, legitimate son of Chaim Weissenberg and Eiga nee Schilaj of Tarnow; 28, single. Bride: Lea Wachsstock, born in Krakow, residing in Tarnow, legitimate daughter of Akiwa Wachsstock and Sara nee Poss of Krakow; 24 years 2 months, single. Marriage: 21 October 1923, Tarnow. Officiating rabbi: Jozef Chaim Kirschenbaum. Witnesses: Elias Knobloch, Baruch Berglas. Register note: groom's birth entry Tarnow no. 430/1895; bride's birth entry Krakow no. 746/189? (last digit overwritten, most likely 9); banns register Tarnow no. 144/23.
+2 _DATE 1923
+2 _POSITION 55 55 752 752
+2 _PHOTO_RIN MH:P500201
+2 _TYPE Marriage record

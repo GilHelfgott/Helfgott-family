@@ -1,8 +1,11 @@
 0 @I500143@ INDI
 1 _UPD 1 SEP 2024 12:46:03 GMT -0600 
-1 NAME Lea /Levital/
+1 NAME Lea /Leventan/
 2 GIVN Lea
-2 SURN Levital
+2 SURN Leventan
+2 SOUR @S600129@
+3 PAGE Personal communication, 14 Dec 2026
+2 NOTE The tree used to spell the surname Levital.
 1 SEX F
 1 BIRT
 2 DATE 1904

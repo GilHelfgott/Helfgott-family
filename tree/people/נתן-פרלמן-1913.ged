@@ -1,0 +1,35 @@
+0 @I600064@ INDI
+1 NAME נתן /פרלמן/
+2 GIVN נתן
+2 SURN פרלמן
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 NAME Nathan /Perelman/
+2 GIVN Nathan
+2 SURN Perelman
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 SEX M
+1 BIRT
+2 DATE 1913
+2 PLAC Minsk Mazowiecki, Poland
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 OCCU House painter
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 RESI
+2 PLAC Minsk Mazowiecki, Poland
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 DEAT Y
+2 PLAC Germany
+2 CAUS Murdered in the Shoah
+2 SOUR @S600121@
+3 PAGE Item 1018366
+1 FAMC @F600050@
+1 FAMS @F600051@
+1 NOTE Son of Yechiel Meir Perlman and Sheindl, so a (half-)brother of Chaim Perlman. The page gives his place of death only as Germany; the town is not legible.
+1 SOUR @S600121@
+2 PAGE Item 1018366
+2 QUAY 2
