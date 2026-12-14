@@ -843,6 +843,7 @@
 2 CAUS Murdered by the Nazis
 2 SOUR @S600082@
 3 PAGE Item 493571
+3 NOTE Supports only the murder; the page gives no date or place of death. The date and place above are earlier tree data.
 1 BIRT
 2 DATE 18 JAN 1889
 2 PLAC Tarnow, Poland
@@ -951,10 +952,10 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
-2 PLAC Tarnów, Poland
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600084@
 3 PAGE Item 8771615
+3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 BIRT
 2 DATE ABT 1924
 1 FAMC @F500016@
@@ -984,10 +985,10 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
-2 PLAC Tarnów, Poland
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600085@
 3 PAGE Item 8771616
+3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 BIRT
 2 DATE ABT 1926
 1 FAMC @F500016@
@@ -1114,10 +1115,10 @@
 1 BIRT
 2 DATE ABT 1922
 1 DEAT Y
-2 PLAC Tarnów, Poland
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600083@
 3 PAGE Item 8771614
+3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 FAMC @F500016@
 1 RIN MH:I500062
 1 _UID 512D4CE76FC420541DB8EACF420CD915
