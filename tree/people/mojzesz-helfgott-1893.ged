@@ -11,11 +11,21 @@
 3 NOTE Died at 21:00; registered 10 June 1936.
 2 DATE 9 JUN 1936
 2 PLAC ul. Rybna 2, Tarnów, Poland
+2 SOUR Death record
+3 OBJE
+4 FILE photos/I500050-4.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 SOUR @S600070@
 3 PAGE Act 9/1893
 2 DATE 7 JAN 1893
 2 PLAC ul. Zawale 181, Tarnów, Poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500050-3.jpg
+5 FORM jpg
+4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500040@
 1 EVEN
@@ -45,6 +55,7 @@
 2 _FILESIZE 2117715
 2 TITL 33_276_0_-_114_62786817
 2 _PHOTO_RIN MH:P500036
+2 _TYPE Marriage record
 1 OBJE
 2 FORM docx
 2 FILE photos/I500050-2.docx
@@ -52,24 +63,28 @@
 2 TITL 33_276_0_-_114_62786817
 2 NOTE Translation to English
 2 _PHOTO_RIN MH:P500038
+2 _TYPE Translation
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-3.jpg
 2 _FILESIZE 2698550
 2 TITL 5d8bd3d8c0a574334c41ed7222876bf0eeafaf2fb45eed54a33e2f5777f8ca6c_max
 2 _PHOTO_RIN MH:P500042
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-4.jpg
 2 _FILESIZE 1646990
 2 TITL 33_276_0_-_134_62787866
 2 _PHOTO_RIN MH:P500048
+2 _TYPE Death record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-5.jpg
 2 _FILESIZE 94374
 2 TITL IMG-20240831-WA0002
 2 _PHOTO_RIN MH:P500064
+2 _TYPE Memorial note
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500050-6.jpg
@@ -78,3 +93,4 @@
 2 NOTE https://jbc.bj.uj.edu.pl/dlibra/publication/1002054/edition/959511
 3 CONT Died on Wednesday, June 10, 1936, after a long illness. An ardent Zionist from his youth, a veteran Mizrachi activist in Tarnów, a scholar of Judaism and Hebrew, and co-founder and teacher at the Yavneh school in Tarnów. He was 43.
 2 _PHOTO_RIN MH:P500167
+2 _TYPE Obituary
