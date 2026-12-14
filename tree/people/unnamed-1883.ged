@@ -4,17 +4,32 @@
 2 GIVN Unnamed
 1 SEX F
 1 BIRT
-2 DATE 21 SEP 1883
+2 DATE 21 OCT 1883
 2 PLAC Pogwizdów 72, Tarnów, Poland
+2 SOUR @S600080@
+3 PAGE Act 436/1883
+3 QUAY 3
 1 DEAT Y
-2 DATE 24 SEP 1883
+2 DATE 21 OCT 1883
+2 PLAC Pogwizdów 72, Tarnów, Poland
+2 CAUS Convulsions (Drgawki)
+2 NOTE Died at 7 a.m., aged 17 hours.
+2 SOUR @S600096@
+3 PAGE Entry 214/1883
+3 QUAY 3
+2 SOUR @S600080@
+3 PAGE Act 436/1883, remark
+3 QUAY 3
+1 BURI
+2 DATE 23 OCT 1883
+2 PLAC Jewish cemetery, Pogwizdów, Tarnów, Poland
+2 SOUR @S600096@
+3 PAGE Entry 214/1883
+3 QUAY 3
 1 FAMC @F500041@
 1 RIN MH:I500170
 1 _UID 69F52ED3D2FF9ECA751371826F7B4D9D
-1 NOTE Birth act 436/1883 gives her birth as 21 October 1883, at Pogwizdów 72; the register's month column reads Październik (October), and the neighbouring entries are October births. Its remark says she died without a name on 24 October 1883 ("umarło bez imienia dnia 24/10 1883"), citing death register entry 214, which has not been read. The tree has September for both dates; they are left unchanged for review.
-1 SOUR @S600080@
-2 PAGE Act 436/1883
-2 QUAY 3
+1 NOTE Birth act 436/1883 and death entry 214/1883 both give 21 October 1883: she was born at Pogwizdów 72 and died there 17 hours later, of convulsions, before she was named; she was buried on 23 October. The tree earlier had 21 September 1883 for her birth and 24 September 1883 for her death; both were corrected to the dates in the two records.
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500170.jpg
@@ -22,3 +37,8 @@
 2 TITL 1000099327
 2 _PHOTO_RIN MH:P500158
 2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500170-2.jpg
+2 TITL Tarnów death register, entry 214/1883
+2 _TYPE Death record
