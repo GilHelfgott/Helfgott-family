@@ -18,9 +18,20 @@
 3 QUAY 3
 2 DATE 16 FEB 1935
 2 PLAC ul. Sienkiewicza 5, Tarnow
+2 SOUR Death record
+3 NOTE Linked from the file's caption only; the date in the scan has not been read yet.
+3 OBJE
+4 FILE photos/I500057-3.jpg
+5 FORM jpg
+4 TITL Death record
 1 BIRT
 2 DATE 3 DEC 1860
 2 PLAC tarnow, poland
+2 SOUR Birth record
+3 OBJE
+4 FILE photos/I500057-2.jpg
+5 FORM jpg
+4 TITL Birth record
 1 OCCU Merchant
 2 NOTE According to his daughter's Chaya birth document
 1 FAMS @F500018@
@@ -33,12 +44,14 @@
 2 _FILESIZE 1780900
 2 TITL 33_276_0_-_29_9574859
 2 _PHOTO_RIN MH:P500060
+2 _TYPE Marriage record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500057-2.jpg
 2 _FILESIZE 2257786
 2 TITL 33_276_0_-_2_9570768
 2 _PHOTO_RIN MH:P500062
+2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500057-3.jpg
@@ -59,3 +72,4 @@
 3 CONT Remarks: none.
 2 _DATE 1935
 2 _PHOTO_RIN MH:P500171
+2 _TYPE Death record
