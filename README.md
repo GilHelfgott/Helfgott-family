@@ -1,6 +1,6 @@
 # Helfgott Family Tree
 
-This repository holds Gil Helfgott's family tree. It started as an export from MyHeritage on 13 December 2026 and is kept up to date here.
+This repository holds Gil Helfgott's family tree, and is where the tree is kept up to date.
 
 ## View the tree
 
@@ -8,49 +8,13 @@ This repository holds Gil Helfgott's family tree. It started as an export from M
 
 After every merge, the website is rebuilt from the per-person files (the "Website" action), so it shows the current tree a minute or two after a change is merged.
 
-**Photos:** all 97 photos and documents from the MyHeritage tree are in `photos/`, and each person's file links to theirs (`2 FILE photos/I500004.jpg`), with the caption, date and notes MyHeritage had for it. The viewer shows them in each person's details, under "Photos and documents", and the profile photo at the top. To add one, put the file in `photos/` and add a `1 OBJE` block to the person's file:
+**Photos:** photos and documents are in `photos/`, and each person's file links to theirs (`2 FILE photos/I500004.jpg`), with a caption, date and notes. The viewer shows them in each person's details, under "Photos and documents", and the profile photo at the top. To add one, put the file in `photos/` and add a `1 OBJE` block to the person's file:
 
 ```
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500004-4.jpg
 2 TITL What the photo shows
-```
-
-### Direct line
-
-```mermaid
-flowchart BT
-  I500003["Gil Helfgott"]
-  I500001["Moshe Helfgott"]
-  I500004["Avigdor Helfgott<br/>1920–1991"]
-  I500050["Mojżesz Helfgott<br/>1893–1936"]
-  I500051["Chaya (Frymet) Weisenberg<br/>1889–1943"]
-  I500005["Yocheved Siemiatycka<br/>1922–2015"]
-  I500052["Mosze Siemiatycka<br/>1884–1942"]
-  I500053["Feiga Levital<br/>b. 1890"]
-  I500002["Anat Perlman"]
-  I500010["Chaim Perlman<br/>1922–1990"]
-  I500046["Yechiel Perlman"]
-  I500047["Zipora"]
-  I500011["Leah Daichowski<br/>1924–2016"]
-  I500048["Zvi (Hirsch) Daichowski<br/>1892–1965"]
-  I500049["Hinda Winer<br/>1898–1984"]
-  I500004 --> I500050
-  I500004 --> I500051
-  I500001 --> I500004
-  I500005 --> I500052
-  I500005 --> I500053
-  I500001 --> I500005
-  I500003 --> I500001
-  I500010 --> I500046
-  I500010 --> I500047
-  I500002 --> I500010
-  I500011 --> I500048
-  I500011 --> I500049
-  I500002 --> I500011
-  I500003 --> I500002
-  style I500003 stroke-width:3px
 ```
 
 ## What's here
@@ -102,8 +66,6 @@ python3 tools/gedtree.py build    # write the whole tree to tree/helfgott.ged (n
 
 To open the viewer on your own computer, run `build` first, then serve the folder (for example `python3 -m http.server`) and open `index.html` from it.
 
-This repository is now the source of truth for the tree, not MyHeritage. Don't split a new MyHeritage export into these files: it would overwrite every change made here.
-
 ## How changes are made
 
 The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
@@ -123,6 +85,8 @@ For a browser version of Gramps there is Gramps Web, which can be self-hosted or
 
 ## Technical note
 
-The tree was split from the MyHeritage export of 13 December 2026, and nothing was lost: rebuilding gives back the same people, families, sources, notes and photo links. Two problems in the export were fixed on the way. Hebrew letters that MyHeritage had cut in half across lines are whole again, and line breaks inside some source notes, which MyHeritage wrote in a way most programs can't read, are now standard GEDCOM.
-
 The whole tree is written as standard GEDCOM 5.5.1: UTF-8 with a byte order mark, CRLF line endings, and long values continued on `CONC` lines. `.gitattributes` stops git from changing line endings in `.ged` files.
+
+## Where the tree came from
+
+The tree started as an export from MyHeritage on 13 December 2026, together with its 97 photos and documents and the caption, date and notes MyHeritage had for each. It was split into these files without losing anything: rebuilding gave back the same people, families, sources, notes and photo links. Two problems in the export were fixed on the way: Hebrew letters that MyHeritage had cut in half across lines are whole again, and line breaks inside some source notes, which MyHeritage wrote in a way most programs can't read, are now standard GEDCOM. Since then this repository, not MyHeritage, is the source of truth for the tree, so don't split a new MyHeritage export into these files: it would overwrite every change made here.
