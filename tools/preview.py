@@ -56,7 +56,8 @@ def cmd_ids(base):
         members.sort(key=lambda m: ('HUSB', 'WIFE', 'CHIL').index(m[0]))
         if members and not any(m[1] in ids for m in members):
             ids.append(members[0][1])
-    print('\n'.join(ids[:MAX_PEOPLE]))
+    for x in ids[:MAX_PEOPLE]:
+        print(x)
     if len(ids) > MAX_PEOPLE:
         print(f'{len(ids) - MAX_PEOPLE} more not shown', file=sys.stderr)
 
@@ -70,7 +71,8 @@ def cmd_documents(base):
             path = m.group(1).strip()
             if path not in docs and os.path.isfile(os.path.join(ROOT, path)):
                 docs.append(path)
-    print('\n'.join(docs))
+    for d in docs:
+        print(d)
 
 
 def serve(directory):
