@@ -955,6 +955,11 @@
 3 CONC urage or means to search and find out exactly what happened to my family there."
 2 _PHOTO_RIN MH:P500125
 2 _TYPE Book excerpt
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 493571
+2 _TYPE Testimony record
 0 @I500052@ INDI
 1 _UPD 1 NOV 2026 07:58:56 GMT -0600 
 1 NAME Mosze /Siemiatycka/
@@ -1032,6 +1037,11 @@
 1 SOUR @S600084@
 2 PAGE Item 8771615
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771615
+2 _TYPE Testimony record
 0 @I500056@ INDI
 1 _UPD 25 FEB 2013 21:33:53 GMT -0600 
 1 NAME Sosha /Helfgott/
@@ -1059,6 +1069,11 @@
 1 SOUR @S600085@
 2 PAGE Item 8771616
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771616
+2 _TYPE Testimony record
 0 @I500057@ INDI
 1 _UPD 1 NOV 2026 07:44:53 GMT -0600 
 1 NAME Chaim /Weisenberg/
@@ -1210,6 +1225,11 @@
 1 SOUR @S600083@
 2 PAGE Item 8771614
 2 QUAY 2
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771614
+2 _TYPE Testimony record
 0 @I500063@ INDI
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 NAME עזריאל /פרלמן/
@@ -4774,6 +4794,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 493571, https://collections.yadvashem.org/en/names/493571
 1 TEXT Chaja Frimet (Khaia Frimet) Helfgott Fertig née Veisenberg, female, born 1889 in Poland to Khaim and Eige; married to Moshe; lived and was during the war in Tarnów; murdered in the Shoah. No date o
 2 CONC r place of death given. Submitted by Avigdor Helfgot, son.
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 493571
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600083@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4782,6 +4807,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 8771614, https://collections.yadvashem.org/en/names/8771614
 1 TEXT Hinde Lea Helfgott (Helfgot) Fertig, female, age 17, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered in the Shoah. No d
 2 CONC ate or place of death given. Submitted by Avigdor Helfgot.
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771614
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600084@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4790,6 +4820,11 @@
 1 PUBL Central Database of Shoah Victims' Names, item 8771615, https://collections.yadvashem.org/en/names/8771615
 1 TEXT Nute Menakhem Helfgott (Helfgot) Fertig, gender not recorded, age 15, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered i
 2 CONC n the Shoah. No date or place of death given. Submitted by Avigdor Helfgot.
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771615
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 @S600085@ SOUR
 1 DATA
 2 AGNC Yad Vashem
@@ -4798,4 +4833,9 @@
 1 PUBL Central Database of Shoah Victims' Names, item 8771616, https://collections.yadvashem.org/en/names/8771616
 1 TEXT Sosha Helfgott (Helfgot) Fertig, female, age 13, child of Moshe and Chaja (Khaia) Frimet née Veisenberg; marital status child; lived and was during the war in Tarnów; murdered in the Shoah. No dat
 2 CONC e or place of death given. Submitted by Avigdor Helfgot.
+1 OBJE
+2 FORM png
+2 FILE photos/I500051-5.png
+2 TITL Yad Vashem Page of Testimony, item 8771616
+1 NOTE Copy kept in this repository with Yad Vashem's permission, as reported by Gil on 2026-12-14 (by his word; no written copy in the repository yet).
 0 TRLR
