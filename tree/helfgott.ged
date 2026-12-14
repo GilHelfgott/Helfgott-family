@@ -102,9 +102,39 @@
 2 GIVN Avigdor
 2 SURN Helfgott
 1 SEX M
+1 NAME Wiktor Leib //
+2 GIVN Wiktor Leib
+2 TYPE birth
+2 NOTE His given names in the 1920 birth act. The act gives no surname for him; his mother's surname was Weissenberg and his father acknowledged him in the same act.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
 1 BIRT
 2 DATE 6 APR 1920
 2 PLAC ul. Brudzińskiego, Tarnów, Poland
+2 NOTE The act gives the address as ul. Brodzińskiego 19. The tree's spelling Brudzińskiego is left as it was.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 13 APR 1920
+2 PLAC Tarnów, Poland
+2 NOTE Sandek and witnesses L. Halberstam and Mendel Bogen; mohel Simon Weinstock; midwife Sara Kleinzahler.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
+1 EVEN
+2 TYPE Acknowledged by his father
+2 DATE 1920
+2 PLAC Tarnów, Poland
+2 NOTE He was born out of civil marriage. In the remarks of his birth act, Mojżesz Helfgott, a merchant in Tarnów, acknowledged before two witnesses that he was the father. The remark is undated.
+2 SOUR @S600086@
+3 PAGE Act 117/1920, remarks
+1 EVEN
+2 TYPE Legitimation
+2 DATE 10 JUL 1923
+2 PLAC Tarnów, Poland
+2 NOTE Legitimated by his parents' marriage in Tarnów on 10 July 1923 (marriage register 1923, folio 27, entry 81).
+2 SOUR @S600086@
+3 PAGE Act 117/1920, remarks
 1 DEAT Y
 2 DATE 26 AUG 1991
 2 PLAC Kibbutz Zikim, Israel
@@ -784,6 +814,11 @@
 1 BIRT
 2 DATE 7 JAN 1893
 2 PLAC ul. Zawale 181, Tarnów, Poland
+1 OCCU Merchant (kupiec)
+2 DATE 1920
+2 PLAC Tarnów, Poland
+2 SOUR @S600086@
+3 PAGE Act 117/1920, remarks
 1 FAMS @F500016@
 1 FAMC @F500040@
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: לפי הארכיון, באקט הנישואין שלו מ-1923 (
@@ -4429,4 +4464,15 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600086@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish civil register, birth act 117/1920 (Wiktor Leib, later Avigdor Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1920, entry 117; scan kept in this repo as photos/I500004.jpg, English translation as photos/I500004-2.docx
+1 TEXT Entry 117: Wiktor Leib, male, born on 6 April 1920 at Tarnów, ul. Brodzińskiego 19, circumcised and named in Tarnów on 13 April 1920; not born in wedlock ("nie ślubne"). Father's column empty. Mot
+2 CONC her: "Chaja Frymet Weissenberg w Tarnowie, córka Chaima Weissenberga i Eigi Schillajów(?) w Tarnowie". Sandek and witnesses: L. Halberstam and Mendel Bogen. Mohel: Simon Weinstock. Midwife: Sara Kle
+2 CONC inzahler. Remarks: "Mojżesz Helfgott, kupiec w Tarnowie przyznaje się do ojcostwa tego dziecka w obec świadków" (Mojżesz Helfgott, merchant in Tarnów, acknowledges that he is this child's father
+2 CONC , before the witnesses) Moses Terty(?) and Dawid Kaller [signatures]; "Legitymowano wskutek następnie zawartego ślubu rodziców w Tarnowie d. 10/VII 1923, akt ślubu zapisany w ks. ślubów z r. 192
+2 CONC 3 fol. 27 poz. 81" (legitimated by the parents' later marriage in Tarnów on 10 July 1923, marriage register 1923, folio 27, entry 81). The translation reads the date as 10/01/1923; the scan and the m
+2 CONC arriage act (entry 81) give July.
 0 TRLR

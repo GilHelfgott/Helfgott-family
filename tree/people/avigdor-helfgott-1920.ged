@@ -4,9 +4,39 @@
 2 GIVN Avigdor
 2 SURN Helfgott
 1 SEX M
+1 NAME Wiktor Leib //
+2 GIVN Wiktor Leib
+2 TYPE birth
+2 NOTE His given names in the 1920 birth act. The act gives no surname for him; his mother's surname was Weissenberg and his father acknowledged him in the same act.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
 1 BIRT
 2 DATE 6 APR 1920
 2 PLAC ul. Brudzińskiego, Tarnów, Poland
+2 NOTE The act gives the address as ul. Brodzińskiego 19. The tree's spelling Brudzińskiego is left as it was.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 13 APR 1920
+2 PLAC Tarnów, Poland
+2 NOTE Sandek and witnesses L. Halberstam and Mendel Bogen; mohel Simon Weinstock; midwife Sara Kleinzahler.
+2 SOUR @S600086@
+3 PAGE Act 117/1920
+1 EVEN
+2 TYPE Acknowledged by his father
+2 DATE 1920
+2 PLAC Tarnów, Poland
+2 NOTE He was born out of civil marriage. In the remarks of his birth act, Mojżesz Helfgott, a merchant in Tarnów, acknowledged before two witnesses that he was the father. The remark is undated.
+2 SOUR @S600086@
+3 PAGE Act 117/1920, remarks
+1 EVEN
+2 TYPE Legitimation
+2 DATE 10 JUL 1923
+2 PLAC Tarnów, Poland
+2 NOTE Legitimated by his parents' marriage in Tarnów on 10 July 1923 (marriage register 1923, folio 27, entry 81).
+2 SOUR @S600086@
+3 PAGE Act 117/1920, remarks
 1 DEAT Y
 2 DATE 26 AUG 1991
 2 PLAC Kibbutz Zikim, Israel
