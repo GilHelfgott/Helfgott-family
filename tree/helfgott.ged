@@ -964,6 +964,11 @@
 2 DATE 16 FEB 1935
 2 PLAC ul. Sienkiewicza 5, Tarnow
 1 BIRT
+2 NOTE His birth register entry (435/1860) gives the day only as a ditto mark under entry 434, dated 3 December, which was later crossed out; the next entry is dated 8 December, and his 1935 death act give
+3 CONC s 8 December 1860. The register's 3 December is kept; 8 December is possible.
+2 SOUR @S600092@
+3 PAGE Entry 435/1860
+3 QUAY 2
 2 DATE 3 DEC 1860
 2 PLAC tarnow, poland
 1 OCCU Merchant
@@ -4429,4 +4434,13 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600092@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
+1 TITL Tarnów Jewish birth register 1860, entry 435 (Chajem Weissenberg)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Tarnów Jewish register of births 1860, pp. 228-229 (also numbered 112), entry 435; scan kept in this repo as photos/I500057-2.jpg
+1 TEXT Entry 435, December 1860. Child: "Chajem Weissenberg", male, born in wedlock, house no. 105. Father: "Nathan Mendel Weissenberg". Mother: "Basche Weissenberg". Witness: "Abbe Salke" (reading of the fi
+2 CONC rst name uncertain). Midwife: "dieselbe", the same as in the entry above, Güttel Weizman. The day and the place columns hold ditto marks, which refer to entry 434, dated 3 December; entry 434 is cros
+2 CONC sed out and moved to no. 484, p. 117. The next entry, 436, is dated 8 December. Stamped margin note: "zmarł Tarnów 16/II 935, poz. 35/35" (died in Tarnów 16 February 1935, death act 35/1935). Penci
+2 CONC l note under the witness: "m 28/X 917" (meaning not established).
 0 TRLR
