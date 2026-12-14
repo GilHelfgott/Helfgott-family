@@ -152,6 +152,27 @@
 1 BIRT
 2 DATE 15 APR 1922
 2 PLAC Warsaw, Poland
+2 SOUR @S600088@
+3 PAGE Serial no. 81.062/3
+3 NOTE The IRO card gives born Warszawa, 15.4.1922.
+1 IMMI
+2 DATE OCT 1947
+2 PLAC Austria
+2 NOTE Entered Austria in October 1947 and was taken into the IRO's care and maintenance the same month; found eligible on 24 January 1948. The card counts 3 in her family unit.
+2 SOUR @S600088@
+3 PAGE Serial no. 81.062/3
+1 RESI
+2 DATE 1948
+2 PLAC Linz-Ebelsberg, Austria
+2 NOTE IRO card location: Ebelsberg, Linz, Camp Bl. I/312.
+2 SOUR @S600088@
+3 PAGE Serial no. 81.062/3
+1 EMIG
+2 DATE 11 FEB 1949
+2 PLAC Linz-Ebelsberg, Austria
+2 NOTE Handwritten on her IRO card: "Left for Palestine", dated 11.2.49. The card counts 3 in her family unit, so Avigdor and Ada probably left with her; their own IRO cards have not been seen.
+2 SOUR @S600088@
+3 PAGE Serial no. 81.062/3
 1 DEAT Y
 2 DATE 9 APR 2015
 1 OCCU dressmaker
@@ -4429,4 +4450,12 @@
 1 PUBL Central Database of Shoah Victims' Names, item 1496085, https://collections.yadvashem.org/en/names/1496085
 1 TEXT Jsrel Mordecy (Yisrael Mordekhai) Daichovsky, born 1904 in Wasiliszki to Shlomo Khaim and Pesia; shoemaker; married to Rivka; lived in Wasiliszki; murdered there in 1942. Submitted by Tzvi Dikhovski
 2 CONC , brother.
+0 @S600088@ SOUR
+1 DATA
+2 AGNC Arolsen Archives
+1 TITL Preparatory Commission, International Refugee Organization, Austria: D.P. statistical card, serial no. 81.062/3 (Julia Helfgot née Szimiatycka)
+1 PUBL Arolsen Archives, reference 3.1.1.1 / 03010101-09-121 (as noted on the photo in the tree); scan kept in this repo as photos/I500005.jpg
+1 TEXT "HELFGOT nee Szimiatycka Julia", F, married ("M."); born Warszawa, Poland, 15.4.1922; Jewish; 3 in family unit; location Ebelsberg Linz/Austria, Camp Bl.I./312; citizenship Poland; languages Jewish, P
+2 CONC olish; trade tailor, profession housewife; date determined eligible 24.1.1948; date of entry into Austria October 1947; admitted to care and maintenance October 1947. Handwritten: "11.2.49 Left for Pa
+2 CONC lestine". Stamp: "Care & Maintenance".
 0 TRLR
