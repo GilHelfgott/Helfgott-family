@@ -5,6 +5,10 @@
 2 SURN Helfgott
 1 SEX M
 1 DEAT Y
+2 CAUS Diabetes and pulmonary tuberculosis (cukrzyca, gruźlica płuc)
+2 SOUR @S600071@
+3 PAGE Act 103/1936
+3 NOTE Died at 21:00; registered 10 June 1936.
 2 DATE 9 JUN 1936
 2 PLAC ul. Rybna 2, Tarnów, Poland
 2 SOUR Death record
@@ -13,6 +17,8 @@
 5 FORM jpg
 4 TITL Death record
 1 BIRT
+2 SOUR @S600070@
+3 PAGE Act 9/1893
 2 DATE 7 JAN 1893
 2 PLAC ul. Zawale 181, Tarnów, Poland
 2 SOUR Birth record
@@ -22,6 +28,24 @@
 4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500040@
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 14 JAN 1893
+2 PLAC Zawale 181, Tarnów, Poland
+2 SOUR @S600070@
+3 PAGE Act 9/1893
+1 BURI
+2 DATE 11 JUN 1936
+2 PLAC Tarnów, Poland
+2 SOUR @S600071@
+3 PAGE Act 103/1936
+1 NOTE His 1893 birth act registers him as the illegitimate son of Hinda Lea Helfgott, daughter of Chaskel Helfgott, synagogue servant, and Gitla. In the remarks Józef Fertig, an eating-house keeper ("traktyernik") in Tarnów, acknowledges before witnesses that he is the father, and signs. His 1936 death act gives the death as 9 June 1936 at 9 in the evening, at pl. Rybna 2, the same address his father Józef still gave in 1941, and names only his mother. The newspaper notice among his photos dates the death to Wednesday, 10 June 1936; the act's date is kept.
+1 SOUR @S600070@
+2 PAGE Act 9/1893
+2 QUAY 3
+1 SOUR @S600071@
+2 PAGE Act 103/1936
+2 QUAY 3
 1 NOTE <p>מכתב הארכיון הממלכתי בטרנוב (Oddział w Tarnowie), סימוכין OT.6342.290.2026, 3 בנובמבר 2026: לפי הארכיון, באקט הנישואין שלו מ-1923 (מס' 81) הוא רשום כילד שנולד מחוץ לנישואין אזרחיים. כמו כן נמסר שהניירת הנלווית לפנקסי המועד המטריקלי היהודי בטרנוב לא שרדה (הושמדה במלחמה).</p>
 1 RIN MH:I500050
 1 _UID 512BC714A23EB746658C954A9E93F27C
