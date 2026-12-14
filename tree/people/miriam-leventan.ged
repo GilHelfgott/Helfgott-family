@@ -1,8 +1,11 @@
 0 @I500138@ INDI
 1 _UPD 1 SEP 2024 12:58:50 GMT -0600 
-1 NAME Miriam /Levital/
+1 NAME Miriam /Leventan/
 2 GIVN Miriam
-2 SURN Levital
+2 SURN Leventan
+2 SOUR @S600129@
+3 PAGE Personal communication, 14 Dec 2026
+2 NOTE The tree used to spell the surname Levital.
 1 SEX F
 1 DEAT Y
 1 FAMS @F500049@

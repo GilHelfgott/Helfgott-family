@@ -1,8 +1,11 @@
 0 @I500133@ INDI
 1 _UPD 1 SEP 2024 13:07:47 GMT -0600 
-1 NAME Rivka /Levital/
+1 NAME Rivka /Leventan/
 2 GIVN Rivka
-2 SURN Levital
+2 SURN Leventan
+2 SOUR @S600129@
+3 PAGE Personal communication, 14 Dec 2026
+2 NOTE The tree used to spell the surname Levital.
 1 SEX F
 1 BIRT
 2 DATE 1915
