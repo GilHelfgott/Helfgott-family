@@ -21,6 +21,13 @@
 4 TITL Birth record
 1 FAMS @F500016@
 1 FAMC @F500018@
+1 EVEN
+2 TYPE Naming
+2 DATE 19 JAN 1889
+2 PLAC Zawale 122, Tarnów, Poland
+2 SOUR @S600089@
+3 PAGE Act 42/1889
+1 NOTE Her birth act (42/1889) gives her birth on 18 January 1889, as in the tree, at the Zawale suburb of Tarnów, house 122, born in wedlock. Regina Kornblatt, the name written on the scan's caption question, is the midwife who delivered her.
 1 RIN MH:I500051
 1 _UID 512BC7349B62CA6AFDD80BD34CF1A300
 1 NAME Chaja Frimet /Helfgott Fertig/
@@ -30,9 +37,6 @@
 2 SOUR @S600082@
 3 PAGE Item 493571
 1 NOTE Yad Vashem page 493571, filed by her son Avigdor Helfgot, records Chaja Frimet Helfgott Fertig née Veisenberg, born 1889 in Poland to Khaim and Eige, married to Moshe, of Tarnów, murdered in the Shoah. The page gives no date or place of death. Its parents' names match her parents in the tree, Chaim Weisenberg and Eiga Schilley. Avigdor also filed pages for three of her children: Hinde Lea (8771614), Nute Menakhem (8771615) and Sosha (8771616).
-1 SOUR @S600082@
-2 PAGE Item 493571
-2 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500051.jpg
