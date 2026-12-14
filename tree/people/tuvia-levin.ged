@@ -1,0 +1,14 @@
+0 @I600057@ INDI
+1 NAME Tuvia /Levin/
+2 GIVN Tuvia
+2 SURN Levin
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 SEX M
+1 NOTE The book this comes from, "Tuvia Levin" by Yochanan Levin, is about him. Only its chapter on his wife's family is scanned in this repo, so his own dates are not filled in.
+1 FAMS @F600047@
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt

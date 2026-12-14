@@ -1,0 +1,24 @@
+0 @I600059@ INDI
+1 NAME Shulamit /Daichowski/
+2 GIVN Shulamit
+2 SURN Daichowski
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 NAME Shulamit /Apelboim/
+2 GIVN Shulamit
+2 SURN Apelboim
+2 TYPE married
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 SEX F
+1 BIRT
+2 DATE 18 OCT 1927
+2 PLAC Kfar Ganim, Petah Tikva, Israel
+2 SOUR @S600101@
+3 PAGE Chapter 8, pp. 131-137
+1 FAMC @F500015@
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500011-6.pdf
+2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
+2 _TYPE Book excerpt
