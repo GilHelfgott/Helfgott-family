@@ -4,10 +4,18 @@
 1 WIFE @I500167@
 1 CHIL @I500172@
 1 MARR
+2 DATE BEF 6 MAR 1905
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE Their religious marriage. The date is unknown: the civil entry of 6 March 1905 (entry 17/1905) cites the rabbi's report of an earlier wedding and does not give its date.
+2 SOUR @S600142@
+3 PAGE Entry 17/1905
+1 MARR
+2 TYPE Civil registration
 2 DATE 6 MAR 1905
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
-2 NOTE Civil registration of the marriage. The entry notes the rabbi's report of an earlier religious wedding, whose date it does not give.
+2 NOTE The civil registration of their earlier religious marriage, before Abraham Schnür, rabbi in Tarnów, with Moses Feldbaum and Bernhard Schnür as witnesses.
 2 SOUR @S600142@
 3 PAGE Entry 17/1905
 1 RIN MH:F500059
