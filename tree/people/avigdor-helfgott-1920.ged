@@ -120,7 +120,7 @@
 1 IMMI
 2 DATE 26 FEB 1949
 2 PLAC Israel
-2 NOTE On the list of immigrants dated 26 February 1949, most likely the date of arrival, with his father's name Moshe, his wife Yocheved and daughter Ada; sent to Netanya. The date fits Yocheved's IRO card, "Left for Palestine" 11.2.49, and his job from 21.3.1949.
+2 NOTE Arrived on the ship "Abbazia" from Italy on 26 February 1949, with his father's name Moshe, his wife Yocheved and daughter Ada; sent to Netanya. The date fits Yocheved's IRO card, "Left for Palestine" 11.2.49, and his job from 21.3.1949.
 2 SOUR @S600147@
 3 PAGE Entry 111
 1 FAMS @F500002@
@@ -166,7 +166,12 @@
 1 OBJE
 2 FORM png
 2 FILE photos/I500004-4.png
-2 TITL List of immigrants, 26 February 1949 (entries 111-113)
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 2 (entries 111-113)
+2 _TYPE Immigration list
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500004-5.jpg
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 1 (heading with ship and date)
 2 _TYPE Immigration list
 1 NOTE His son Moshe says in the family film that all of his family was murdered; Ada calls him "a Polish aristocrat" who brought home salted herring from south Tel Aviv.
 2 SOUR @S600145@
