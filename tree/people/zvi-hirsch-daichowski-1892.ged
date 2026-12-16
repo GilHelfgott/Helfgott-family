@@ -3,6 +3,13 @@
 1 NAME Zvi (Hirsch) /Daichowski/
 2 GIVN Zvi (Hirsch)
 2 SURN Daichowski
+1 NAME Girsz /Dajchowski/
+2 GIVN Girsz
+2 SURN Dajchowski
+2 TYPE aka
+2 NOTE The spelling in his 1925 immigration papers and his 1944 naturalization file. In Hebrew he signed הירש דיכובסקי.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 2, 9 and 11
 1 SEX M
 1 DEAT Y
 2 DATE 15 JAN 1965
@@ -16,17 +23,44 @@
 2 NOTE His 1923 marriage record gives his age as 32 in May 1923, which points to 1890 or 1891, and his town as Wasiliszki. His 1925 immigration record gives about 1891. The tree's "about 1892" is left as it was.
 2 SOUR @S600098@
 3 PAGE 1923, entry 3
+2 NOTE His 1944 naturalization file gives 1891 and Wasiliszki three times: in his 1925 immigration particulars, in his 1944 application and on his certificate.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 8-11
 1 BURI
 2 PLAC Sgula, Petah Tiqwa, Israel
 1 IMMI
 2 DATE 27 OCT 1925
+2 PLAC Haifa, Mandatory Palestine
+3 NOTE Today: Israel.
+2 NOTE He came with his wife Ginda (Hinda), born 1898, and his daughter Leja, to stay permanently. His last home was Werenowo (Woronowo), Wilno, Poland, and he gave his occupation as agriculture.
+3 CONT He travelled on Polish passport No. 186P, issued at Lida on 10 August 1925, with a visa granted at Warsaw on 3 September 1925.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, page 9
 1 RESI
 2 PLAC Kfar Ganim, Petah Tikva, Israel
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+2 NOTE His address in his 1944 naturalization file, and on the archive's letter to him of 18 April 1944.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 6 and 10
 1 OCCU Citrus grower and poultry farmer
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+2 NOTE His 1925 immigration particulars give "agriculture", and his 1944 naturalization papers "farmer" (Hebrew אכר).
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 9-11
+1 NATU
+2 DATE 10 APR 1944
+2 PLAC Jerusalem, Mandatory Palestine
+3 NOTE Today: Israel.
+2 NOTE Certificate of naturalization No. 45976, which also covered his wife and his children Shulamit and Eliezer, who were minors. He applied on 2 March 1944 at Petah Tikva, swore the oath of allegiance on 14 May 1944
+3 CONT and received the certificate on 23 May 1944, handing in his Polish passport. The clerk noted that he could converse in Hebrew.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 2-8 and 10-11
+1 DSCR Medium height, brown eyes, blond hair
+2 DATE 27 OCT 1925
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, page 9
 1 FAMS @F500015@
 1 FAMC @F500054@
 1 SOUR @S500003@
@@ -67,3 +101,15 @@
 2 TITL IMG-20240925-WA0026
 2 _PHOTO_RIN MH:P500121
 2 _TYPE Grave
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500048-4.jpg
+2 TITL Zvi (Girsz) Daichowski, passport photograph from his 1944 naturalization file
+2 DATE 1944
+2 _PRIM Y
+2 _TYPE Portrait
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500048-3.pdf
+2 TITL Naturalization file of Girsz Dajchowski, 1944 (Israel State Archives)
+2 _TYPE Naturalization record

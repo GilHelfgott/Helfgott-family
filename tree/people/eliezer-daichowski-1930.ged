@@ -12,9 +12,17 @@
 3 NOTE Today: Israel.
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+2 NOTE His father's 1944 naturalization file gives the same date, and the place as Petah Tikva ("Petah-Tiqva" in English and "פתח-תקוה" in Hebrew), taken from his birth certificate. Kfar Ganim is part of Petah Tikva, so the two agree.
+2 SOUR @S600148@
+3 PAGE File מ-7028/19, pages 3, 8, 10 and 11
 1 FAMC @F500015@
 1 OBJE
 2 FORM pdf
 2 FILE photos/I500011-6.pdf
 2 TITL Book "Tuvia Levin" by Yochanan Levin, chapter 8 (Daichowski and Borinski families)
 2 _TYPE Book excerpt
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500048-3.pdf
+2 TITL Naturalization file of Girsz Dajchowski, 1944 (Israel State Archives)
+2 _TYPE Naturalization record
