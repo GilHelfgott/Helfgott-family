@@ -1,0 +1,33 @@
+0 @I500173@ INDI
+1 _UPD 30 JUL 2026 14:35:07 GMT -0600 
+1 NAME Moszek Wulf /Pinczowski/
+2 GIVN Moszek Wulf
+2 SURN Pinczowski
+2 SOUR @S600143@
+3 PAGE Act 66/1879
+2 SOUR @S600142@
+3 PAGE Entry 17/1905
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1879
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Today: Stopnica, Świętokrzyskie Voivodeship, Poland.
+2 NOTE 24 October 1879 in the Julian calendar used in the act.
+2 SOUR @S600143@
+3 PAGE Act 66/1879
+1 FAMC @F600054@
+1 FAMS @F500059@
+1 NOTE Son of Lejzor Icek Pinczowski, a trader in Stopnica, and Udel née Strosberg (Strozberg in the 1905 marriage entry), according to his 1879 birth act and his 1905 marriage entry. His younger brother Monasza died in Stopnica in 1900, aged 14.
+2 CONT He lived in Tarnów by 1905. His wife's mother Gitel was also a Pinczowska whose parents are named in Tarnów records as "of Stobnica", so the two families may be related, but no document found so far says how.
+1 OBJE
+2 FORM png
+2 FILE photos/I500173.png
+2 TITL Tarnów marriage 17/1905
+2 _TYPE Marriage record
+1 OBJE
+2 FORM png
+2 FILE photos/I500173-2.png
+2 TITL Stopnica birth act 66/1879
+2 _TYPE Birth record
+1 RIN MH:I500173
+1 _UID 6A6BA76B166648EEAE4C4B1742D4ED56

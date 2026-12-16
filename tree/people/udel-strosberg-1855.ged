@@ -1,0 +1,22 @@
+0 @I600073@ INDI
+1 NAME Udel /Strosberg/
+2 GIVN Udel
+2 SURN Strosberg
+2 SOUR @S600143@
+3 PAGE Act 66/1879
+1 NAME Udel /Strozberg/
+2 GIVN Udel
+2 SURN Strozberg
+2 TYPE aka
+2 SOUR @S600142@
+3 PAGE Entry 17/1905
+2 SOUR @S600144@
+3 PAGE Act 25/1900
+1 SEX F
+1 BIRT
+2 DATE ABT 1855
+2 NOTE Worked out from her age, 24, in October 1879.
+2 SOUR @S600143@
+3 PAGE Act 66/1879
+1 FAMS @F600054@
+1 NOTE Spelled Strosberg in the 1879 birth act and Strozberg in the 1900 death act and the 1905 marriage entry. Called Udla in the 1900 death act.
