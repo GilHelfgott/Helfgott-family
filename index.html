@@ -251,7 +251,8 @@ function gdate(raw){
   const one=m=>{const mo=m[2]?MI[m[2]]||0:0;return{y:+m[3],m:mo,d:mo&&m[1]?+m[1]:0}};
   const g=one(m);g.q=/^(ABT|EST|CAL|BEF|AFT|BET|FROM|TO|INT)\b|^\(/.test(raw);
   // an unknown month or day sorts at the end of its year or month: "1920" comes after "6 April 1920"
-  g.k=g.y*10000+(g.m||13)*100+(g.d||32)+(/^BEF\b/.test(raw)?-0.5:/^AFT\b/.test(raw)?0.5:0);
+  // "before 1991" sorts before anything in 1991 (it may be any time up to its start)
+  g.k=/^BEF\b/.test(raw)?g.y*10000+g.m*100+g.d-0.5:g.y*10000+(g.m||13)*100+(g.d||32)+(/^AFT\b/.test(raw)?0.5:0);
   const r=/ (?:TO|AND) (.+)$/.exec(raw),e=r&&DRE.exec(r[1]);if(e)g.e=one(e);
   return g}
 // whole years between a birth date and a later date: [years, exact?]
@@ -432,7 +433,9 @@ function timeline(id){
   // nothing comes before the birth: a year-only birth ("1924") would otherwise sort after "27 October 1924"
   const key=e=>{const g=gdate(e.r);if(g)return birth&&RANK[e.k]!==0?Math.max(g.k,birth.k):g.k;const r=RANK[e.k];
     return r===0?-1e9:r>=3?1e9+r:death?death.k-0.01:1e9};
-  return out.map((e,i)=>({e,i,k:key(e),r:RANK[e.k]??1})).sort((a,b)=>a.k-b.k||a.r-b.r||a.i-b.i).map(x=>x.e)}
+  // on the same date, a single date comes before a span that starts then ("1939" before "between 1939 and 1940")
+  const span=e=>gdate(e.r)?.e?1:0;
+  return out.map((e,i)=>({e,i,k:key(e),r:RANK[e.k]??1,s:span(e)})).sort((a,b)=>a.k-b.k||a.r-b.r||a.s-b.s||a.i-b.i).map(x=>x.e)}
 function sources(list){
   if(!list?.length)return null;
   const det=i=>[i.p?el('p',{dir:'auto'},linkify(i.p)):null,i.x?el('p',{dir:'auto'},linkify(i.x)):null,i.n?el('p',{dir:'auto'},i.n):null];
