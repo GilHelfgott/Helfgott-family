@@ -28,6 +28,7 @@ h1{font:700 26px/1.1 "Frank Ruhl Libre",Georgia,serif;margin:0;letter-spacing:.2
 #q:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
 #res{position:absolute;inset-inline:0;top:calc(100% + 6px);background:var(--panel);color:var(--ink);border-radius:12px;box-shadow:0 12px 32px #0003;max-height:60vh;overflow:auto;display:none;margin:0;padding:4px;list-style:none}
 #res.on{display:block}
+header:has(#res.on){z-index:12}
 #res button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:12px;width:100%;padding:10px 12px;border-radius:8px;cursor:pointer;min-height:44px;align-items:center}
 #res button:hover,#res button:focus-visible{background:var(--chip)}
 #res small{color:var(--muted)}
