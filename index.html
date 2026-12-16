@@ -454,9 +454,16 @@ function show(id){
     if(i&&full)alt.push('Also known as: '+full);else if(n.x)alt.push('Title: '+n.x);
     if(n.m)alt.push('Married name: '+n.m);if(n.k)alt.push('Nickname: '+n.k);if(n.f)alt.push('Former name: '+n.f)});
   const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
-  const famBlocks=(p.fs||[]).map(fid=>{const f=fam(fid);if(!f)return null;const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
+  // with more than one spouse, the earliest family comes first (by marriage, else by the eldest child's birth),
+  // so the families read in the same order as the births in Events
+  const fy=fid=>{const f=fam(fid),m=gdate((f?.ev||[]).find(e=>e.k==='MARR')?.r);
+    return m?m.y:Math.min(9999,...(f?.c||[]).filter(c=>P[c]?.by).map(c=>P[c].by))};
+  const fams=(p.fs||[]).filter(fid=>fam(fid)).map((fid,i)=>({fid,i,y:fy(fid)})).sort((a,b)=>a.y-b.y||a.i-b.i).map(x=>x.fid);
+  const nKids=new Set(fams.flatMap(fid=>(fam(fid).c||[]).filter(c=>P[c]))).size;
+  const famBlocks=fams.map(fid=>{const f=fam(fid);const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
     return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'Spouse unknown'),
-      events(f.ev,born),ch.length?el('p',{},'Children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))}).filter(Boolean);
+      events(f.ev,born),ch.length?el('p',{},ch.length===1?'1 child:':ch.length+' children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))});
+  const famHead=fams.length>1?`Spouses and children: ${fams.length} spouses, ${nKids} children`:'Spouses and children';
   // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
   const gal=gallery(p);
   det.replaceChildren(...[
@@ -468,7 +475,7 @@ function show(id){
     tl.length?el('h3',{},'Events'):null,events(tl,born),
     par.length?el('h3',{},'Parents'):null,par.length?el('div',{class:'chips'},par.map(chip)):null,
     sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(chip)):null,
-    famBlocks.length?el('h3',{},'Spouses and children'):null,famBlocks,
+    famBlocks.length?el('h3',{},famHead):null,famBlocks,
     p.no?.length?el('h3',{},'Notes'):null,notes(p.no),
     gal.length?el('h3',{},'Photos and documents'):null,gal,
     p.so?.length?el('h3',{},'Sources'):null,sources(p.so),
