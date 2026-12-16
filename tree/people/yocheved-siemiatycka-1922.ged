@@ -70,11 +70,14 @@
 2 SOUR @S600145@
 3 PAGE 06:50-07:06
 1 IMMI
-2 DATE 1949
+2 DATE 26 FEB 1949
 2 PLAC Israel
 2 NOTE The film's caption: the immigration to Israel, 1949.
+3 CONT The list of immigrants dated 26 February 1949, most likely the date of arrival, has her with Avigdor and Ada, sent to Netanya. Her IRO card says she left Linz for Palestine on 11 February 1949.
 2 SOUR @S600145@
 3 PAGE 07:50
+2 SOUR @S600147@
+3 PAGE Entry 112
 1 OCCU Glove sewer
 2 DATE AFT 1949
 2 PLAC Tel Aviv, Israel
@@ -188,3 +191,8 @@
 2 NOTE https://www.ushmm.org/online/hsv/person_view.php?PersonId=13670185
 2 _PHOTO_RIN MH:P500165
 2 _TYPE Name list
+1 OBJE
+2 FORM png
+2 FILE photos/I500004-4.png
+2 TITL List of immigrants, 26 February 1949 (entries 111-113)
+2 _TYPE Immigration list
