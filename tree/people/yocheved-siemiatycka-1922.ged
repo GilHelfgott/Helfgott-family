@@ -73,7 +73,7 @@
 2 DATE 26 FEB 1949
 2 PLAC Israel
 2 NOTE The film's caption: the immigration to Israel, 1949.
-3 CONT The list of immigrants dated 26 February 1949, most likely the date of arrival, has her with Avigdor and Ada, sent to Netanya. Her IRO card says she left Linz for Palestine on 11 February 1949.
+3 CONT The immigrants list of the ship "Abbazia", which arrived from Italy on 26 February 1949, has her with Avigdor and Ada, sent to Netanya. Her IRO card says she left Linz for Palestine on 11 February 1949.
 2 SOUR @S600145@
 3 PAGE 07:50
 2 SOUR @S600147@
@@ -194,5 +194,10 @@
 1 OBJE
 2 FORM png
 2 FILE photos/I500004-4.png
-2 TITL List of immigrants, 26 February 1949 (entries 111-113)
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 2 (entries 111-113)
+2 _TYPE Immigration list
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500004-5.jpg
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 1 (heading with ship and date)
 2 _TYPE Immigration list
