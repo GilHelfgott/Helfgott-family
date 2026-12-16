@@ -78,6 +78,13 @@ The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 - Commits written by Claude are clearly marked as such.
 - One pull request per family branch, so each is easy to review.
 
+## Contact
+
+Know something about the family, have a photo or document, or found a mistake? Get in touch with Gil:
+
+- **Email:** [gilhelfgott@gmail.com](mailto:gilhelfgott@gmail.com)
+- **GitHub:** [open an issue](https://github.com/GilHelfgott/Helfgott-family/issues/new) in this repository.
+
 ## Other ways to view the tree
 
 Download [helfgott.ged](https://gilhelfgott.github.io/Helfgott-family/tree/helfgott.ged) and open it in the free Gramps program (gramps-project.org): Family Trees → Import.
