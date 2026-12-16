@@ -105,6 +105,10 @@ img.av{background:var(--chip)}
 .src li{font-size:14px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;overflow-wrap:anywhere}
 .src b{font-weight:600}
 .src p{margin:3px 0;white-space:pre-line;color:var(--muted)}
+.src .cit{margin:6px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
+.src .cit li{border:0;border-left:2px solid var(--line);border-radius:0;padding:0 0 0 10px}
+.src .cit span{font-weight:500}
+.src .cit p{margin:1px 0}
 a{color:var(--acc)}
 .priv{color:var(--muted);font-size:14px}
 .ph{display:block;flex:none;width:112px;height:136px;border-radius:16px;object-fit:cover;box-shadow:0 4px 16px var(--shadow)}
@@ -186,10 +190,12 @@ const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d
   return one(d)};
 const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
 const at=x=>(x||'').replace(/@/g,'');
-// one Sources entry per document: when several facts cite the same source (same record, page and copy), it is listed once with all of them
-const grouped=list=>{const m=new Map();for(const s of list){const k=[s.t,s.p,s.f,s.u,s.x,s.n].join('\u0001'),g=m.get(k);
-  if(!g)m.set(k,{...s,es:s.e?[s.e]:[]});else if(s.e&&!g.es.includes(s.e))g.es.push(s.e)}
-  return[...m.values()].map(({es,...g})=>es.length?{...g,e:es.join(', ')}:g)};
+// one Sources entry per document: every fact that cites the same source (same record and copy) is listed under it,
+// each with its own page and notes; facts with the same page and notes share one line
+const grouped=list=>{const m=new Map();for(const s of list){const k=[s.t,s.f,s.u].join('\u0001');let g=m.get(k);
+  if(!g)m.set(k,g={t:s.t,f:s.f,u:s.u,its:[]});const ik=[s.p,s.x,s.n].join('\u0001'),it=g.its.find(i=>i.k===ik);
+  if(!it)g.its.push({k:ik,es:s.e?[s.e]:[],p:s.p,x:s.x,n:s.n});else if(s.e&&!it.es.includes(s.e))it.es.push(s.e)}
+  return[...m.values()].map(g=>({...g,its:g.its.map(({k,es,...i})=>es.length?{...i,e:es.join(', ')}:i)}))};
 // a file kept in the repo (relative path, a photo or document type), made safe for a link; '' otherwise
 const safe=f=>/\.(jpe?g|png|gif|webp|pdf|docx?)$/i.test(f||'')&&/^[\w\-. /]+$/.test(f)&&!f.includes('..')&&!f.startsWith('/')?f.split('/').map(encodeURIComponent).join('/'):'';
 // source records: title, the copy kept in this repository (1 OBJE / 2 FILE) and where it was published (PUBL, often the original web address)
@@ -429,9 +435,12 @@ function timeline(id){
   return out.map((e,i)=>({e,i,k:key(e),r:RANK[e.k]??1})).sort((a,b)=>a.k-b.k||a.r-b.r||a.i-b.i).map(x=>x.e)}
 function sources(list){
   if(!list?.length)return null;
-  return el('ul',{class:'src'},list.map(s=>el('li',{},el('b',{dir:'auto'},s.t),s.e?` · ${s.e}`:'',
-    s.p?el('p',{dir:'auto'},linkify(s.p)):null,s.u?el('p',{dir:'auto'},linkify(s.u)):null,s.x?el('p',{dir:'auto'},linkify(s.x)):null,s.n?el('p',{dir:'auto'},s.n):null,
-    s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)))}
+  const det=i=>[i.p?el('p',{dir:'auto'},linkify(i.p)):null,i.x?el('p',{dir:'auto'},linkify(i.x)):null,i.n?el('p',{dir:'auto'},i.n):null];
+  return el('ul',{class:'src'},list.map(s=>{const one=s.its.length===1?s.its[0]:null;
+    return el('li',{},el('b',{dir:'auto'},s.t),one?.e?` · ${one.e}`:'',
+      one?det(one):null,s.u?el('p',{dir:'auto'},linkify(s.u)):null,
+      one?null:el('ul',{class:'cit'},s.its.map(i=>el('li',{},i.e?el('span',{},i.e):null,...det(i)))),
+      s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)}))}
 const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
 function show(id){
   const p=P[id];if(!p)return;sel=id;
