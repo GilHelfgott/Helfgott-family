@@ -1,10 +1,20 @@
 0 @S600147@ SOUR
-1 TITL List of immigrants (olim) to Israel, page dated 26 February 1949, entries 111-113 (Helfgott)
-1 AUTH Unknown issuing office
-1 PUBL Typewritten list in Hebrew. Scan given by Gil Helfgott, 16 December 2026; kept in this repo as photos/I500004-4.png. The archive and the ship or flight are not shown on the page.
-1 TEXT Columns: serial no., family name, given name, year of birth, father's/mother's name, sent to. Entry 111: Helfgott (הלפגוט) Avigdor (אביגדור), 1920, father Moshe (משה), sent to Netanya. Entry 112: Yocheved (יוכבד), 1922, Netanya. Entry 113: Idla (אידלה), 1944, Netanya.
-1 NOTE The page header reads "26 פבר 1949" and "-2-". The MyHeritage index "Israel, immigration lists" (S500003) gives the same three names, years and Netanya, page 333, 1949; that collection is ordered by date of arrival.
+1 TITL List of immigrants (olim) who arrived on the ship "Abbazia" (אבציה) on 26 February 1949 from Italy
+1 AUTH Israel State Archives
+1 PUBL Israel State Archives. Typewritten list in Hebrew; pages 1 and 2 given by Gil Helfgott, 16 December 2026, and kept in this repo as photos/I500004-5.jpg (page 1) and photos/I500004-4.png (page 2), with credit to the Israel State Archives.
+2 CONT The archive's file number is not known yet.
+1 TEXT Page 1 heading: "רשימת עולים שהגיעו באניה 'אבציה' ביום 26.2.49 מאיטליה" (List of immigrants who arrived on the ship "Abbazia" on 26.2.49 from Italy).
+2 CONT Columns: serial no., family name, given name, year of birth, father's/mother's name, sent to.
+2 CONT Entry 111: Helfgott (הלפגוט) Avigdor (אביגדור), 1920, father Moshe (משה), sent to Netanya. Entry 112: Yocheved (יוכבד), 1922, Netanya. Entry 113: Idla (אידלה), 1944, Netanya.
+1 NOTE The Israel State Archives' license lets documents it owns be copied and republished with the archive's name as credit (https://catalog.archives.gov.il/en/?p=5572).
+1 NOTE The ship's name is typed "אבציה". The Jewish Telegraphic Agency reported the S.S. "Abbazzia" sailing from Naples for Israel with 210 Jewish displaced persons on 16 March 1949, probably a later trip of the same ship.
+2 CONT (https://www.jta.org/archive/210-jewish-dps-from-czechoslovakia-austria-and-italy-sail-from-naples-for-israel).
+1 NOTE Page 2's header reads "26 פבר 1949" and "-2-". The MyHeritage index "Israel, immigration lists" (S500003) gives the same three names, years and Netanya, page 333, 1949.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500004-5.jpg
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 1 (heading with ship and date)
 1 OBJE
 2 FORM png
 2 FILE photos/I500004-4.png
-2 TITL List of immigrants, 26 February 1949, page 2 (Helfgott, entries 111-113)
+2 TITL List of immigrants on the ship "Abbazia", 26 February 1949, page 2 (Helfgott, entries 111-113)
