@@ -457,13 +457,16 @@ function show(id){
   // with more than one spouse, the earliest family comes first (by marriage, else by the eldest child's birth),
   // so the families read in the same order as the births in Events
   const fy=fid=>{const f=fam(fid),m=gdate((f?.ev||[]).find(e=>e.k==='MARR')?.r);
-    return m?m.y:Math.min(9999,...(f?.c||[]).filter(c=>P[c]?.by).map(c=>P[c].by))};
+    return m?m.k:Math.min(9999,...(f?.c||[]).filter(c=>P[c]?.by).map(c=>P[c].by))*10000+1332};
   const fams=(p.fs||[]).filter(fid=>fam(fid)).map((fid,i)=>({fid,i,y:fy(fid)})).sort((a,b)=>a.y-b.y||a.i-b.i).map(x=>x.fid);
   const nKids=new Set(fams.flatMap(fid=>(fam(fid).c||[]).filter(c=>P[c]))).size;
+  // count people, not families: an unknown spouse, or a second marriage to the same spouse, adds no one
+  const nSp=new Set(fams.map(fid=>spouseOf(fam(fid),id)).filter(x=>x&&P[x])).size;
+  const nof=(n,one,many)=>n===1?'1 '+one:n+' '+many;
   const famBlocks=fams.map(fid=>{const f=fam(fid);const sp=spouseOf(f,id);const ch=(f.c||[]).filter(c=>P[c]).sort(byYear);
     return el('div',{class:'fam'},sp&&P[sp]?el('div',{class:'chips'},chip(sp)):el('p',{},'Spouse unknown'),
-      events(f.ev,born),ch.length?el('p',{},ch.length===1?'1 child:':ch.length+' children:'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))});
-  const famHead=fams.length>1?`Spouses and children: ${fams.length} spouses, ${nKids} children`:'Spouses and children';
+      events(f.ev,born),ch.length?el('p',{},nof(ch.length,'child','children')+':'):null,ch.length?el('div',{class:'chips'},ch.map(chip)):null,notes(f.no),sources(f.so))});
+  const famHead=fams.length>1?`Spouses and children: ${[nSp?nof(nSp,'spouse','spouses'):'',nKids?nof(nKids,'child','children'):''].filter(Boolean).join(', ')}`.replace(/: $/,''):'Spouses and children';
   // replaceChildren would turn null and arrays into text ("null", "[object HTMLDivElement]"), so drop empties and flatten first
   const gal=gallery(p);
   det.replaceChildren(...[
