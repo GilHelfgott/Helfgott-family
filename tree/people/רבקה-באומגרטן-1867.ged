@@ -11,6 +11,7 @@
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
 1 DEAT Y
 1 FAMS @F500032@
+1 FAMC @F600071@
 1 SOUR @S500001@
 2 PAGE רבקה ביסקוביץ (לבית באומגרטן)
 2 QUAY 3
@@ -21,3 +22,8 @@
 1 NOTE <p style="text-align: right;" dir="rtl">נולדה ב דוביינקה פולין</p>
 1 RIN MH:I500091
 1 _UID 6332DED87F3F0532F3918B784EB5F5B8
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500090.jpg
+2 TITL Dubienka marriage act 18/1886
+2 _TYPE Marriage record

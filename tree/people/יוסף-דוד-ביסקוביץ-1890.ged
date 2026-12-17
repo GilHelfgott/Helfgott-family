@@ -1,0 +1,19 @@
+0 @I600104@ INDI
+1 NAME יוסף דוד /ביסקוביץ/
+2 GIVN יוסף דוד
+2 SURN ביסקוביץ
+2 SOUR @S610460@
+3 PAGE Act 38/1891
+1 SEX M
+1 BIRT
+2 DATE 6 JUL 1890
+2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Date as written in the register, not converted. Registered on 9 July 1891.
+2 SOUR @S610460@
+3 PAGE Act 38/1891
+1 FAMC @F500032@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600104.jpg
+2 TITL Dubienka birth act 38/1891: Yosef-David Biskupicz
+2 _TYPE Birth record
