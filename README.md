@@ -17,6 +17,13 @@ After every merge, the website is rebuilt from the per-person files (the "Websit
 2 TITL What the photo shows
 ```
 
+To use part of an attached image as the profile photo, add `2 _PRIM Y` and
+`2 _CROP x y width height` to that image's existing `OBJE` block. Replace the
+four names with integers in original-image pixels, measured from the upper-left
+corner. The viewer uses only that region for the profile photo and still shows
+the complete original under "Photos and documents". No second image is needed.
+`_CROP` is a viewer extension, so other GEDCOM readers may ignore it.
+
 ## What's here
 
 - `tree/people/`: one file per person, named by name and birth year (for example `tree/people/avigdor-helfgott-1920.ged`). Without a known birth year the file is named by the name alone, Hebrew names stay in Hebrew, and two people with the same name and year get `-2`, `-3` and so on. The file holds the person's tree ID (its first line, for example `0 @I500004@ INDI`), names, dates, places, notes, sources, photo links, and the families they belong to.
