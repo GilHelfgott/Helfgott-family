@@ -44,6 +44,8 @@ header:has(#res.on){z-index:12}
 .av{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--ut);color:var(--muted);display:grid;place-items:center;font:600 15px/1 Rubik,sans-serif;letter-spacing:.3px;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line)}
 .n.M .av{background:var(--mt);color:var(--m)}.n.F .av{background:var(--ft);color:var(--f)}
 img.av{background:var(--chip)}
+img[data-crop]:not(.cropped){visibility:hidden}
+img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .tx{display:flex;flex-direction:column;gap:1px;flex:1}
 .n b{font-weight:600;font-size:14px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .n .y,.n i{font-size:12px;font-style:normal;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
@@ -228,7 +230,7 @@ for(const n of root.kids){
     // photos and documents kept in the repo: OBJE FILE with a relative path (files on other sites are skipped),
     // with their caption (TITL), date and notes; the profile photo (_PRIM) is shown at the top
     const ph=n.kids.filter(k=>k.tag==='OBJE').map(o=>({f:kv(o,'FILE'),pr:kv(o,'_PRIM')==='Y',t:clean(kv(o,'TITL')),
-        ty:clean(kv(o,'_TYPE')),d:fd(kv(o,'DATE')||kv(o,'_DATE')),n:notes(o).join('\n')}))
+        ty:clean(kv(o,'_TYPE')),d:fd(kv(o,'DATE')||kv(o,'_DATE')),n:notes(o).join('\n'),crop:kv(o,'_CROP')}))
       .filter(o=>safe(o.f))
       .map(o=>({...o,img:/\.(jpe?g|png|gif|webp)$/i.test(o.f),f:safe(o.f)}));
     if(ph.length)p.ph=ph;
@@ -324,13 +326,30 @@ function render(){
     const dn=dd===null?'':`<button class="t dn" type="button" data-k="d${esc(n.id)}" data-g="${n.g}" aria-label="${dd?'Hide children':'Show children'}">${dd?'−':'+'}</button>`;
     const sp=n.d?spouses(n.id).map(s=>P[s].n).join(', '):'';
     return `<div class="n ${esc(p.s)}${n.f?' fo':''}${n.id===sel?' sel':''}" data-id="${esc(n.id)}" role="button" tabindex="0" style="left:${n.x-W/2}px;top:${n.y-H/2}px">${avatar(p)}<span class="tx"><b dir="auto">${esc(p.n)}</b><span class="y">${esc(yrs(p))}</span>${sp?`<i dir="auto">+ ${esc(sp)}</i>`:''}</span>${up}${dn}</div>`}).join('');
+  w.querySelectorAll('img[data-crop]').forEach(cropPortrait);
   apply();
 }
 function apply(){w.style.transform=`translate(${tx}px,${ty}px) scale(${k})`}
 // the profile photo on a card, or the person's initials when there is none
 const prof=p=>(p.ph||[]).find(o=>o.pr&&o.img);
 const initials=p=>[p.N[0].g,p.N[0].s].filter(Boolean).map(x=>[...x.replace(/[^\p{L}]/gu,'')][0]||'').join('').toUpperCase()||'?';
-function avatar(p){const o=prof(p);return o?`<img class="av" src="${esc(o.f)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'av',textContent:this.dataset.i}))" data-i="${esc(initials(p))}">`:`<span class="av" aria-hidden="true">${esc(initials(p))}</span>`}
+function avatar(p){const o=prof(p);return o?`<img class="av" src="${esc(o.f)}" alt="" loading="lazy"${o.crop?` data-crop="${esc(o.crop)}"`:''} onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'av',textContent:this.dataset.i}))" data-i="${esc(initials(p))}">`:`<span class="av" aria-hidden="true">${esc(initials(p))}</span>`}
+// Make the crop in memory from the original image, never as a separate repo file.
+// Crop dimensions are in source image pixels; keep the original in the gallery.
+function cropPortrait(img){
+  img.addEventListener('load',()=>{
+    const raw=img.dataset.crop,[x,y,width,height]=raw.split(/\s+/).map(Number);
+    const fail=()=>img.dispatchEvent(new Event('error'));
+    if(!/^\d+(?:\s+\d+){3}$/.test(raw)||!width||!height||
+       x+width>img.naturalWidth||y+height>img.naturalHeight){fail();return}
+    const scale=Math.min(1,400/Math.max(width,height)),canvas=document.createElement('canvas');
+    canvas.width=Math.max(1,Math.round(width*scale));canvas.height=Math.max(1,Math.round(height*scale));
+    try{
+      canvas.getContext('2d').drawImage(img,x,y,width,height,0,0,canvas.width,canvas.height);
+      img.src=canvas.toDataURL();img.decode().then(()=>img.classList.add('cropped'),fail);
+    }catch(e){fail()}
+  },{once:true});
+}
 // glide for button zooms and jumps, not while dragging or pinching
 function glide(){w.classList.add('anim');clearTimeout(glide.t);glide.t=setTimeout(()=>w.classList.remove('anim'),320)}
 function center(){
@@ -487,11 +506,12 @@ function show(id){
 }
 // profile photo at the top of the details
 function photo(id,p){
-  const o=(p.ph||[]).find(o=>o.pr&&o.img);if(!o)return null;
-  const img=el('img',{class:'ph',alt:p.n,loading:'lazy',src:o.f});img.onerror=()=>img.remove();return img}
-// every other photo and document, each with its caption, date and notes
+  const o=prof(p);if(!o)return null;
+  const img=el('img',{class:'ph',alt:p.n,loading:'lazy',src:o.f});img.onerror=()=>img.remove();
+  if(o.crop){img.dataset.crop=o.crop;cropPortrait(img)}return img}
+// other photos and documents, plus the unaltered source of a cropped portrait
 function gallery(p){
-  return (p.ph||[]).filter(o=>!o.pr).map(o=>{
+  return (p.ph||[]).filter(o=>!o.pr||(o.img&&o.crop)).map(o=>{
     const kind=o.f.split('.').pop().toUpperCase();
     const media=o.img?el('a',{href:o.f,target:'_blank',rel:'noopener'},el('img',{class:'gp',alt:o.t||p.n,loading:'lazy',src:o.f}))
       :el('a',{class:'doc',href:o.f,target:'_blank',rel:'noopener'},`Open the document (${kind==='DOC'||kind==='DOCX'?'Word':kind})`);
