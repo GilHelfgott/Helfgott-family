@@ -47,7 +47,9 @@ jobs:
           # "Preview: 500046 500064" line of its description (up to six); with none named, the start person and
           # Avigdor Helfgott, whose record has many dated events, so the change can be seen
           if [ ! -s /tmp/ids.txt ] && git diff --name-only "$BASE" -- tools/preview.py tools/gedtree.py .github/workflows/preview.yml index.html | grep -q .; then
-            printf '%s\n' "$BODY" | grep -iE '^preview:' | grep -oE '\b[0-9]{6}\b' | sort -u | head -6 > /tmp/ids.txt || true
+            if ! git diff --name-only "$BASE" -- tree | grep -q .; then
+              printf '%s\n' "$BODY" | grep -iE '^preview:' | grep -oE '\b[0-9]{6}\b' | sort -u | head -6 > /tmp/ids.txt || true
+            fi
             [ -s /tmp/ids.txt ] || printf '500003\n500004\n' > /tmp/ids.txt
           fi
           echo "People: $(tr '\n' ' ' < /tmp/ids.txt)"; echo "Documents: $(tr '\n' ' ' < /tmp/docs.txt)"
