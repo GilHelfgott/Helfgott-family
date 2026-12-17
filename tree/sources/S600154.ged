@@ -1,5 +1,12 @@
 0 @S600154@ SOUR
-1 TITL Marriage act 18/1886, Dubienka: Icko Biskupicz and Rywka Baumgarten
-1 PUBL Jewish civil register of Dubienka, Lublin gubernia, State Archive in Lublin, fond 35/1724/0, indexed by JRI-Poland, https://legacy.jri-poland.org/databases/psa_image2.php?urldir=35/1724/0/2/57&jpgpage=31
-1 TEXT JRI-Poland index entry: BISKUPICZ Icko married BAUMGARTEN Rywka in Dubienka in 1886, Akta 18. The index does not show the exact date, ages or parents; those are on the act image. This is Yaakov Yitzhak (Yankel Itzko) Biskowitz and Rivka Baumgarten, whose marriage the tree dates 6 November 1886 in Poland. Their son Juda Lejb's birth act 63/1894 names the parents Jankel Ico Biskubicz and Rywka Baumgarten.
-1 NOTE Not stored in this repository yet: the act image is linked via JRI-Poland; copying it should follow the archive's terms.
+1 DATA
+2 AGNC Archiwum Państwowe w Lublinie
+1 TITL Dubienka marriage act 18/1886: Icko Biskupicz and Rywka Baumgarten
+1 PUBL Jewish civil register of Dubienka, State Archive in Lublin, 35/1724/0/2/57, scan 31; accessed 17 December 2026; https://photos.szukajwarchiwach.gov.pl/46cd4922010d8c8d2847693cea491a0b55bb9a2bc07392a8ff209129fed97df2_max
+1 TEXT The marriage took place in Dubienka on 6 November 1886 at 3 p.m., as written. Icko Biskupicz was 18, son of Ilya and Liba Biskupicz, and lived with his merchant parents in Luboml, Vladimir-Volynsk district.
+2 CONT Rywka Baumgarten was 19, daughter of Yos Baumgarten and Chaya née Shpaier (estimated transliteration of the Cyrillic surname). She lived with her merchant parents in Dubienka. The act gives residence, not birthplace.
+2 CONT The single date is likely Julian: the three banns, written 18 and 25 October and 1 November, fall on consecutive Saturdays after conversion by adding 12 days. If Julian, 6 November corresponds to 18 November Gregorian.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500090.jpg
+2 TITL Dubienka marriage act 18/1886: Icko Biskupicz and Rywka Baumgarten
