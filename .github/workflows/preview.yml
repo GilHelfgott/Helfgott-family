@@ -29,6 +29,7 @@ jobs:
       SHA: ${{ github.event.pull_request.head.sha }}
       BASE: origin/${{ github.base_ref }}
       GH_TOKEN: ${{ github.token }}
+      BODY: ${{ github.event.pull_request.body }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +48,9 @@ jobs:
           if [ ! -s /tmp/ids.txt ] && git diff --name-only "$BASE" -- tools/preview.py tools/gedtree.py .github/workflows/preview.yml index.html | grep -q .; then
             printf '500003\n500004\n' > /tmp/ids.txt
           fi
+          # a viewer change can name more people to picture in its description, on a line like "Preview: 500046 500064"
+          printf '%s\n' "$BODY" | grep -iE '^preview:' | grep -oE '\b[0-9]{6}\b' | head -6 >> /tmp/ids.txt || true
+          sort -u -o /tmp/ids.txt /tmp/ids.txt
           echo "People: $(tr '\n' ' ' < /tmp/ids.txt)"; echo "Documents: $(tr '\n' ' ' < /tmp/docs.txt)"
           if [ -s /tmp/ids.txt ] || [ -s /tmp/docs.txt ]; then echo "any=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Check out main for the "before" pictures
