@@ -5,6 +5,20 @@
 2 SURN Fertig
 2 SOUR @S600069@
 3 PAGE Child named in his own birth act
+1 NAME Max /Fertig/
+2 GIVN Max
+2 SURN Fertig
+2 TYPE aka
+2 SOUR @S600170@
+3 PAGE Signed groom's affidavit and certificate
+2 SOUR @S600171@
+3 PAGE Signed registration card
+1 NAME Max /Helfgoth/
+2 GIVN Max
+2 SURN Helfgoth
+2 TYPE aka
+2 SOUR @S600172@
+3 PAGE Arrival name on the petition
 1 SEX M
 1 BIRT
 2 DATE 9 JUN 1900
@@ -12,6 +26,18 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600069@
 3 PAGE Act 241/1900
+2 SOUR @S600171@
+3 PAGE Date of birth on signed registration card
+2 NOTE The signed 1926 marriage affidavit gives Tarnow and names Joseph Fertig and Hynda Helfgot; the signed 1942 draft card gives 9 June 1900. His naturalization petition instead gives 9 June 1893 and a locality written Brzozowky. That conflict is preserved here; the local birth act is the basis for the recorded date and place.
+2 SOUR @S600170@
+3 PAGE Groom's birthplace and parent fields
+2 SOUR @S600172@
+3 PAGE Conflicting date and place on the petition
+1 DEAT Y
+2 DATE 29 OCT 1979
+2 SOUR @S600174@
+3 PAGE Family's yahrzeit entry; civil death record not yet checked
+1 FAMS @F600072@
 1 FAMC @F500040@
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
@@ -30,3 +56,8 @@
 2 TITL 1000099318
 2 _PHOTO_RIN MH:P500142
 2 _TYPE Birth record
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500108-2.pdf
+2 TITL Bronx marriage license 471, affidavit and certificate excerpts
+2 _TYPE Marriage record
