@@ -86,6 +86,21 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 @media(max-width:600px){#det.big{inset:0;border-radius:0;border:0;padding:6px 16px 30px}}
 .hero{display:flex;gap:16px;align-items:center;margin:6px 0 4px}
 .hero>div{flex:1}
+.viewer-card{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:12px 0;background:var(--panel)}
+.viewer-card p{font-size:14px;margin:0 0 8px;overflow-wrap:anywhere}
+.viewer-card p+p{color:var(--muted)}
+.viewer-actions{display:flex;flex-wrap:wrap;gap:6px}
+.viewer-actions input,.viewer-actions select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:9px;min-height:40px;padding:6px 9px}
+.viewer-actions button:disabled{opacity:.55;cursor:default}
+.viewer-path{border-top:1px solid var(--line);margin-top:10px;padding-top:2px;font-size:14px}
+.viewer-path summary{cursor:pointer;min-height:44px;padding:11px 4px;font-weight:600;border-radius:6px}
+.viewer-path summary:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.viewer-path p{color:var(--muted)}
+.viewer-path ol{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 4px;padding:0;list-style:none;overflow-wrap:anywhere}
+.viewer-path li{max-width:100%;min-width:0}
+.viewer-path .path-arrow{color:var(--muted);margin-inline-end:6px}
+.viewer-path bdi{font-weight:500}
+
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
 .hero .alt:first-child{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
 .go{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:12px;background:var(--band);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer;margin:12px 0 4px;box-shadow:0 2px 8px var(--shadow)}
@@ -466,6 +481,137 @@ function sources(list){
       one?null:el('ul',{class:'cit'},s.its.map(i=>el('li',{},i.e?el('span',{},i.e):null,...det(i)))),
       s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)}))}
 const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
+// Follow only links present in the loaded tree. A parent link is a recorded tree
+// relationship, not necessarily a biological one.
+const recordedParents=id=>[...new Set((P[id]?.fc||[]).flatMap(fid=>[fam(fid)?.h,fam(fid)?.w]).filter(x=>x&&P[x]))];
+function ancestorDepths(id){
+  const seen=new Map([[id,0]]);
+  for(const [person,depth] of seen)for(const parent of recordedParents(person))if(!seen.has(parent))seen.set(parent,depth+1);
+  return seen;
+}
+const ordinal=n=>`${n}${n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th')}`;
+function viewerRelationship(from,to){
+  if(from===to)return {text:'You are viewing your own profile.'};
+  if(spouses(from).includes(to))return {text:'You are the recorded spouse of this person.',route:{from,to,spouse:true}};
+  const a=ancestorDepths(from),b=ancestorDepths(to);
+  const direct=(n,one,grand)=>n===1?one:'great-'.repeat(n-2)+grand;
+  const labels=new Set();let rank=Infinity,shared;
+  for(const [ancestor,up] of a){
+    if(!b.has(ancestor))continue;
+    const down=b.get(ancestor),distance=up+down;
+    if(distance>rank)continue;
+    if(distance<rank){labels.clear();rank=distance;shared=ancestor}
+    if(!up)labels.add(direct(down,'parent','grandparent'));
+    else if(!down)labels.add(direct(up,'child','grandchild'));
+    else if(up===1&&down===1)labels.add('sibling');
+    else if(up===1)labels.add('great-'.repeat(down-2)+'aunt or '+'great-'.repeat(down-2)+'uncle');
+    else if(down===1)labels.add('great-'.repeat(up-2)+'niece or '+'great-'.repeat(up-2)+'nephew');
+    else{const r=Math.abs(up-down);labels.add(`${ordinal(Math.min(up,down)-1)} cousin${r?` (${r===1?'once':r===2?'twice':r+' times'} removed)`:''}`)}
+  }
+  if(labels.size)return {text:`Your relationship to this person: ${[...labels].join(' / ')}.`,route:{from,to,shared}};
+  // There can be a recorded route without a shared ancestor. Don't assign a kinship label to it.
+  const reached=new Set([from]);
+  for(const id of reached){
+    for(const next of [...recordedParents(id),...kids(id),...spouses(id)]){
+      if(next===to)return {text:'You are connected through marriage or another family link in the tree.',route:{from,to}};
+      reached.add(next);
+    }
+  }
+  return {text:'No relationship is recorded between you and this person in this tree.'};
+}
+// Find one path through the same recorded links used for the relationship label.
+function findRelationshipRoute(graph,{from,to,shared,spouse}){
+  function find(start,end,kinds){
+    if(start===end)return [];
+    const reached=new Map([[start,null]]);
+    for(const [person] of reached){
+      for(const kind of kinds)for(const next of graph[person]?.[kind]||[]){
+        if(reached.has(next))continue;
+        reached.set(next,{from:person,to:next,kind});
+        if(next!==end)continue;
+        const steps=[];
+        for(let step=reached.get(end);step;step=reached.get(step.from))steps.push(step);
+        return steps.reverse();
+      }
+    }
+    return null;
+  }
+  if(spouse)return find(from,to,['spouse']);
+  if(!shared)return find(from,to,['up','down','spouse']);
+  const up=find(from,shared,['up']),down=find(shared,to,['down']);
+  return up&&down?[...up,...down]:null;
+}
+async function loadRelationshipRoute(route){
+  // Look up the named path only after expansion, in a new task so the panel can open first.
+  await new Promise(resolve=>setTimeout(resolve,0));
+  const ids=Object.keys(P);
+  const graph=Object.fromEntries(ids.map(id=>[id,{up:recordedParents(id),down:[],spouse:spouses(id)}]));
+  for(const id of ids)for(const parent of graph[id].up)graph[parent].down.push(id);
+  return findRelationshipRoute(graph,route);
+}
+function relationshipPath(route){
+  if(!route)return null;
+  const word=(kind,sex)=>kind==='spouse'?'recorded spouse':kind==='up'?(sex==='F'?'mother':sex==='M'?'father':'parent'):(sex==='F'?'daughter':sex==='M'?'son':'child');
+  const content=el('div',{'aria-busy':'false'});
+  const details=el('details',{class:'viewer-path'},el('summary',{},'Show relationship path'),content);
+  const lazy=async()=>{
+    if(!details.open)return;
+    details.removeEventListener('toggle',lazy);
+    content.setAttribute('aria-busy','true');
+    content.replaceChildren(el('p',{role:'status'},'Finding the relationship path…'));
+    const path=await loadRelationshipRoute(route);
+    content.setAttribute('aria-busy','false');
+    if(!path?.length){content.replaceChildren(el('p',{},'No path could be displayed for this relationship.'));return}
+    const possessive=sex=>sex==='M'?'his':sex==='F'?'her':'their';
+    const start=el('li',{},'You (',el('bdi',{},P[route.from].n),')');
+    const steps=path.map(({from,to,kind},i)=>el('li',{},el('span',{class:'path-arrow','aria-hidden':'true'},'→'),
+      (i?possessive(P[from].s):'your')+' '+word(kind,P[to].s)+' ',el('bdi',{},P[to].n)));
+    content.replaceChildren(el('p',{},'One path through the recorded tree. Some links may be tentative.'),el('ol',{role:'list','aria-label':'Relationship path from viewer to profile'},start,...steps));
+  };
+  details.addEventListener('toggle',lazy);return details;
+}
+const viewerKey='helfgott-tree-viewer';
+let viewer='';
+try{const stored=localStorage.getItem(viewerKey);if(Object.hasOwn(P,stored))viewer=stored}catch{}
+function viewerPanel(id){
+  const panel=el('section',{class:'viewer-card','aria-label':'Viewer relationship'});
+  const status=el('p',{'aria-live':'polite'}),controls=el('div',{class:'viewer-actions'}),pathArea=el('div',{});
+  function save(value){
+    viewer=value;
+    try{if(value)localStorage.setItem(viewerKey,value);else localStorage.removeItem(viewerKey)}catch{}
+    summary().focus();
+  }
+  function summary(){
+    const relation=viewer?viewerRelationship(viewer,id):{text:'Choose who is viewing to see your relationship to this person.'};
+    status.textContent=relation.text;
+    const path=relationshipPath(relation.route);pathArea.replaceChildren(...(path?[path]:[]));
+    const change=el('button',{class:'chip',type:'button',on:picker},viewer?'Switch viewer':'Choose viewer');
+    controls.replaceChildren(change);
+    if(viewer)controls.append(el('button',{class:'chip',type:'button',on:()=>save('')},'Remove viewer'));
+    who.replaceChildren(viewer?el('bdi',{},P[viewer].n):'Not selected');
+    return change;
+  }
+  function picker(){
+    const find=el('input',{type:'search','aria-label':'Search for a viewer',placeholder:'Search by name',autocomplete:'off'});
+    const choices=el('select',{'aria-label':'Select a person as viewer'});
+    const set=el('button',{class:'chip',type:'button',on:()=>{if(Object.hasOwn(P,choices.value))save(choices.value)}},'Set viewer');
+    const cancel=el('button',{class:'chip',type:'button',on:()=>summary().focus()},'Cancel');
+    function update(){
+      const tokens=norm(find.value).trim().split(/\s+/).filter(Boolean),prior=choices.value;
+      const hits=idx.filter(([,name])=>tokens.every(t=>name.includes(t))).map(([person])=>person)
+        .sort((a,b)=>P[a].n.localeCompare(P[b].n)||a.localeCompare(b));
+      choices.replaceChildren(el('option',{value:''},hits.length?'Select a person':'No matching people'),...hits.map(person=>{
+        const p=P[person];return el('option',{value:person},`${p.n}${yrs(p)?` (${yrs(p)})`:''} · I${person}`);
+      }));
+      choices.value=hits.includes(prior)?prior:hits.includes(viewer)?viewer:hits.length===1?hits[0]:'';set.disabled=!choices.value;
+    }
+    find.addEventListener('input',update);
+    choices.addEventListener('change',()=>{set.disabled=!choices.value});
+    controls.replaceChildren(find,choices,set,cancel);update();find.focus();
+  }
+  const who=el('span',{});
+  panel.append(el('p',{},el('strong',{},'Viewer: '),who),status,controls,pathArea);summary();return panel;
+}
 function show(id){
   const p=P[id];if(!p)return;sel=id;
   for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel');
@@ -494,6 +640,7 @@ function show(id){
     el('div',{class:'grab'}),
     el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt.map(a=>el('div',{class:'alt',dir:'auto'},a)))),
+    viewerPanel(id),
     id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide();else setBig(false)}},'Show the tree around '+p.n):null,
     p.priv?el('p',{class:'priv'},'Details of living people are hidden in this version.'):null,
     tl.length?el('h3',{},'Events'):null,events(tl,born),
