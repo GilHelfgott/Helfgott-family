@@ -41,6 +41,12 @@ jobs:
       - name: Find the people and documents this pull request changes
         id: what
         run: |
+          # A before screenshot could republish media this pull request removes.
+          removed_media=$(git diff --no-renames --diff-filter=D --name-only "$BASE" -- photos/)
+          if [ -n "$removed_media" ]; then
+            echo "Preview skipped because this pull request removes media."
+            exit 0
+          fi
           python3 tools/preview.py ids "$BASE" > /tmp/ids.txt
           python3 tools/preview.py documents "$BASE" > /tmp/docs.txt
           # a change to the viewer or the preview itself, with no tree change, pictures the people named on a
