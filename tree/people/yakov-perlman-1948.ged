@@ -3,6 +3,10 @@
 1 NAME Yakov /Perlman/
 2 GIVN Yakov
 2 SURN Perlman
+1 NAME יעקב /פרלמן/
+2 GIVN יעקב
+2 SURN פרלמן
+2 NOTE Hebrew alternate name for bilingual search (#124): transliteration of the main name, not a separate documented name. The surname spelling פרלמן is the form in his parents' marriage certificate, source S600099.
 1 SEX M
 1 BIRT
 2 DATE 17 SEP 1948
