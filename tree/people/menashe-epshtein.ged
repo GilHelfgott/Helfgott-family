@@ -8,6 +8,10 @@
 2 SOUR @S600109@
 3 PAGE Item 11672777
 2 NOTE Henia's 1999 page names her husband Menashe (מנשה). Her 1950s page writes the husband as משה עפשטין, which may be a compressed writing of מנשה.
+1 NAME מנשה /עפשטין/
+2 GIVN מנשה
+2 SURN עפשטין
+2 NOTE Hebrew alternate name is an AI translation of the attested name Menashe /Epshtein/; the Hebrew form itself is not attested. The surname spelling עפשטין is attested in Hebrew text in Menashe Epshtein's file; the full Hebrew form is still our rendering. מנשה and עפשטין are each attested in this file (the latter as משה עפשטין); the combined form is our rendering.
 1 SEX M
 1 DEAT Y
 1 FAMS @F500064@

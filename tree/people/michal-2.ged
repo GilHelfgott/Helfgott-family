@@ -4,6 +4,9 @@
 2 GIVN Michal
 2 SOUR @S600115@
 3 PAGE Page of Testimony
+1 NAME מיכל //
+2 GIVN מיכל
+2 NOTE Hebrew alternate name is an AI translation of the attested name Michal //; the Hebrew form itself is not attested.
 1 SEX F
 1 DEAT Y
 1 FAMS @F500051@
