@@ -7,7 +7,12 @@
 1 NAME שלמה חיים /דיכובסקי/
 2 GIVN שלמה חיים
 2 SURN דיכובסקי
-2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form שלמה חיים דיכובסקי attested on his son Zvi's gravestone (צבי ב"ר שלמה חיים דיכובסקי), source S600100 in the tree; given name שלמה also in his son's 1923 marriage record S600098, already cited.
+2 NOTE Hebrew alternate name is an AI translation of the attested name Shlomo Chaim /Daichowski/; the patronymic line on his son Zvi's gravestone gives שלמה חיים (S600100) and the surname דיכובסקי is on a separate line, so the full form שלמה חיים דיכובסקי is not independently established and remains our rendering. The attested given names are recorded separately below; שלמה also appears in his son's 1923 marriage record (S600098).
+1 NAME שלמה חיים
+2 GIVN שלמה חיים
+2 NOTE Attested given names only, from the patronymic line on his son Zvi's gravestone; the surname there is on a separate line, so no combined form is claimed for this entry.
+2 SOUR @S600100@
+3 PAGE Son Zvi's gravestone, patronymic line
 1 SEX M
 1 DEAT Y
 1 FAMS @F500054@
