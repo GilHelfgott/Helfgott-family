@@ -3,12 +3,15 @@
 1 HUSB @I500090@
 1 WIFE @I500091@
 1 CHIL @I500080@
+1 CHIL @I600104@
+1 CHIL @I600105@
+1 CHIL @I600106@
 1 RIN MH:F500032
 1 _UID 6332DED86B67F530F3918B784EB5F5B8
 1 MARR
 2 DATE 6 NOV 1886
-2 PLAC Poland
-3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
-1 MARC
-1 NOTE Their marriage is in the Dubienka Jewish register: Icko Biskupicz and Rywka Baumgarten, 1886, Akta 18 (JRI-Poland index). The exact date, ages and parents are on the act image and still need reading.
+2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Date as written in the register, likely Julian (18 November 1886 if converted to Gregorian). The tree date is retained as written.
 2 SOUR @S600154@
+3 PAGE Act 18/1886
+1 MARC

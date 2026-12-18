@@ -1,0 +1,19 @@
+0 @I600105@ INDI
+1 NAME מורדקו /ביסקוביץ/
+2 GIVN מורדקו
+2 SURN ביסקוביץ
+2 SOUR @S610461@
+3 PAGE Act 63/1892
+1 SEX M
+1 BIRT
+2 DATE 2 JUL 1892
+2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Date as written in the register, not converted. Registered on 18 December 1892.
+2 SOUR @S610461@
+3 PAGE Act 63/1892
+1 FAMC @F500032@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600105.jpg
+2 TITL Dubienka birth act 63/1892: Mordko Biskupicz
+2 _TYPE Birth record
