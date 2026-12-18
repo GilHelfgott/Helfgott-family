@@ -11,6 +11,11 @@
 2 GIVN ברוך
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Baruch /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+1 NAME ברוך
+2 GIVN ברוך
+2 NOTE Attested given name only, from his Page of Testimony subject given-name field; the combined form above keeps its AI label.
+2 SOUR @S600113@
+3 PAGE Subject given-name field
 1 NAME Baruch /Levitan/
 2 GIVN Baruch
 2 SURN Levitan

@@ -2,10 +2,18 @@
 1 NAME Yaakov /Daichowski/
 2 GIVN Yaakov
 2 SURN Daichowski
-1 NAME יעקב /דיכובסקי/
+1 NAME יעקב /דייכובסקי/
 2 GIVN יעקב
-2 SURN דיכובסקי
-2 NOTE Hebrew alternate name is an AI translation of the attested name Yaakov /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SURN דייכובסקי
+2 NOTE Exact Hebrew form attested in his Page of Testimony subject name fields.
+2 SOUR @S600031@
+3 PAGE Item 1496084, subject name fields
+1 NAME יעקב /דייכאווסקי/
+2 GIVN יעקב
+2 SURN דייכאווסקי
+2 NOTE Attested Yiddish form in the Vasilishki necrology, second Daichowski household; the surname there is the shared household surname.
+2 SOUR @S600119@
+3 PAGE Original printed p. 278, second Daichowski household
 1 SEX M
 1 BIRT
 2 DATE 1901

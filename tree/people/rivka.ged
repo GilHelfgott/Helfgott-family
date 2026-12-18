@@ -3,7 +3,11 @@
 2 GIVN Rivka
 1 NAME רבקה //
 2 GIVN רבקה
-2 NOTE Hebrew alternate name is an AI translation of the attested name Rivka //; the Hebrew form itself is not attested.
+2 NOTE Exact Hebrew given name attested in her husband's Page of Testimony spouse field and in the Vasilishki necrology; no surname is claimed for this form.
+2 SOUR @S600032@
+3 PAGE Item 1496085, spouse field
+2 SOUR @S600119@
+3 PAGE Original printed p. 278, first Daichowski household
 1 SEX F
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
