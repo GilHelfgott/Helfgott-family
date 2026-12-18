@@ -218,7 +218,9 @@ for(const n of root.kids){
   if(n.tag==='INDI'){const id=at(n.xref).replace(/^I/,'');const N=[],nsrc=[];
     for(const k of n.kids){if(k.tag!=='NAME')continue;const raw=k.val,parts=raw.split('/');
       const nm={g:clean(kv(k,'GIVN')||parts[0].trim()),s:clean(kv(k,'SURN')||(parts.length>=3?parts[1].trim():''))};
-      for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));N.push(nm);
+      for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));
+      // a generated name (its NOTE says AI translation/transliteration) is labelled in the panel, not shown as documented
+      if(notes(k).some(t=>/AI (translation|transliteration)/i.test(t)))nm.ai=1;N.push(nm);
       // a source for the name itself (2 SOUR under 1 NAME): listed under Sources as "Name"
       nsrc.push(...cites(k,'Name'))}
     if(!N.length)N.push({g:'',s:''});
@@ -470,7 +472,7 @@ function show(id){
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
-    if(i&&full)alt.push('Also known as: '+full);else if(n.x)alt.push('Title: '+n.x);
+    if(i&&full)alt.push('Also known as: '+full+(n.ai?' (AI transliteration, not attested)':''));else if(n.x)alt.push('Title: '+n.x);
     if(n.m)alt.push('Married name: '+n.m);if(n.k)alt.push('Nickname: '+n.k);if(n.f)alt.push('Former name: '+n.f)});
   const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
   // with more than one spouse, the earliest family comes first (by marriage, else by the eldest child's birth),
