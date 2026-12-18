@@ -96,8 +96,10 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .viewer-path summary{cursor:pointer;min-height:44px;padding:11px 4px;font-weight:600;border-radius:6px}
 .viewer-path summary:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .viewer-path p{color:var(--muted)}
-.viewer-path ol{display:grid;gap:5px;margin:0 0 4px;padding-inline-start:22px;overflow-wrap:anywhere}
-.viewer-path li::marker{color:var(--muted)}
+.viewer-path ol{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 4px;padding:0;list-style:none;overflow-wrap:anywhere}
+.viewer-path li{max-width:100%;min-width:0}
+.viewer-path .path-arrow{color:var(--muted);margin-inline-end:6px}
+.viewer-path bdi{font-weight:500}
 
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
 .hero .alt:first-child{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
@@ -558,8 +560,11 @@ function relationshipPath(route){
     const path=await loadRelationshipRoute(route);
     content.setAttribute('aria-busy','false');
     if(!path?.length){content.replaceChildren(el('p',{},'No path could be displayed for this relationship.'));return}
-    const steps=path.map(({from,to,kind})=>el('li',{},el('bdi',{},P[to].n),' is the '+word(kind,P[to].s)+' of ',el('bdi',{},P[from].n),'.'));
-    content.replaceChildren(el('p',{},'One path through the recorded tree. Some links may be tentative.'),el('ol',{},steps));
+    const possessive=sex=>sex==='M'?'his':sex==='F'?'her':'their';
+    const start=el('li',{},'You (',el('bdi',{},P[route.from].n),')');
+    const steps=path.map(({from,to,kind},i)=>el('li',{},el('span',{class:'path-arrow','aria-hidden':'true'},'→'),
+      (i?possessive(P[from].s):'your')+' '+word(kind,P[to].s)+' ',el('bdi',{},P[to].n)));
+    content.replaceChildren(el('p',{},'One path through the recorded tree. Some links may be tentative.'),el('ol',{role:'list','aria-label':'Relationship path from viewer to profile'},start,...steps));
   };
   details.addEventListener('toggle',lazy);return details;
 }
