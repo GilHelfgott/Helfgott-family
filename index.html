@@ -515,7 +515,7 @@ function viewerRelationship(from,to){
   }
   return {text:'No relationship is recorded between you and this person in this tree.'};
 }
-// Self-contained so the same finder can run in a worker or on demand when workers are blocked.
+// Find one path through the same recorded links used for the relationship label.
 function findRelationshipRoute(graph,{from,to,shared,spouse}){
   function find(start,end,kinds){
     if(start===end)return [];
@@ -537,22 +537,13 @@ function findRelationshipRoute(graph,{from,to,shared,spouse}){
   const up=find(from,shared,['up']),down=find(shared,to,['down']);
   return up&&down?[...up,...down]:null;
 }
-function loadRelationshipRoute(route){
+async function loadRelationshipRoute(route){
+  // Look up the named path only after expansion, in a new task so the panel can open first.
+  await new Promise(resolve=>setTimeout(resolve,0));
   const ids=Object.keys(P);
   const graph=Object.fromEntries(ids.map(id=>[id,{up:recordedParents(id),down:[],spouse:spouses(id)}]));
   for(const id of ids)for(const parent of graph[id].up)graph[parent].down.push(id);
-  return new Promise(resolve=>{
-    const fallback=()=>setTimeout(()=>resolve(findRelationshipRoute(graph,route)),0);
-    let worker,url;
-    const dispose=()=>{worker?.terminate();if(url)URL.revokeObjectURL(url)};
-    try{
-      url=URL.createObjectURL(new Blob([`onmessage=({data:[g,r]})=>postMessage((${findRelationshipRoute.toString()})(g,r))`],{type:'text/javascript'}));
-      worker=new Worker(url);
-      worker.onmessage=e=>{dispose();resolve(e.data)};
-      worker.onerror=e=>{e.preventDefault();dispose();fallback()};
-      worker.postMessage([graph,route]);
-    }catch{dispose();fallback()}
-  });
+  return findRelationshipRoute(graph,route);
 }
 function relationshipPath(route){
   if(!route)return null;
