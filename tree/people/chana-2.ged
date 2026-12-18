@@ -4,6 +4,9 @@
 2 GIVN Chana
 2 SOUR @S600131@
 3 PAGE Mother's name in her daughter Chaya's page
+1 NAME חנה //
+2 GIVN חנה
+2 NOTE Hebrew alternate name is an AI translation of the attested name Chana //; the Hebrew form itself is not attested.
 1 SEX F
 1 DEAT Y
 1 FAMS @F500052@
