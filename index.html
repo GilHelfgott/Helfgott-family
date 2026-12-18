@@ -406,7 +406,8 @@ vp.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.clientX,e.clientY,Ma
 const mid=f=>{const r=vp.getBoundingClientRect();glide();zoomAt(r.left+r.width/2,r.top+r.height/2,f)};
 document.getElementById('zi').onclick=()=>mid(1.25);
 document.getElementById('zo').onclick=()=>mid(.8);
-document.getElementById('ho').onclick=()=>setFocus(D.home);
+const homeButton=document.getElementById('ho');
+homeButton.onclick=()=>setFocus(viewer||D.home);
 w.addEventListener('click',e=>{
   if(moved>8)return;
   const t=e.target.closest('.t');
@@ -577,11 +578,14 @@ function relationshipPath(route){
 const viewerKey='helfgott-tree-viewer';
 let viewer='';
 try{const stored=localStorage.getItem(viewerKey);if(Object.hasOwn(P,stored))viewer=stored}catch{}
+const updateHomeLabel=()=>homeButton.setAttribute('aria-label',viewer?'Focus on the selected viewer':'Back to the start');
+updateHomeLabel();
 function viewerPanel(id){
   const panel=el('section',{class:'viewer-card','aria-label':'Viewer relationship'});
   const status=el('p',{'aria-live':'polite'}),controls=el('div',{class:'viewer-actions'}),pathArea=el('div',{});
   function save(value){
     viewer=value;
+    updateHomeLabel();
     try{if(value)localStorage.setItem(viewerKey,value);else localStorage.removeItem(viewerKey)}catch{}
     summary().focus();
   }
