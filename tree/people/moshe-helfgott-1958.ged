@@ -3,6 +3,10 @@
 1 NAME Moshe /Helfgott/
 2 GIVN Moshe
 2 SURN Helfgott
+1 NAME משה /הלפגוט/
+2 GIVN משה
+2 SURN הלפגוט
+2 NOTE Hebrew alternate name for bilingual search (#124): transliteration of the main name, not a separate documented name.
 1 SEX M
 1 BIRT
 2 DATE 20 APR 1958
