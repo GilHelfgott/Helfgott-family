@@ -492,32 +492,36 @@ function ancestorDepths(id){
 const ordinal=n=>`${n}${n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th')}`;
 function viewerRelationship(from,to){
   if(from===to)return {text:'You are viewing your own profile.'};
-  if(spouses(from).includes(to))return {text:'You are the recorded spouse of this person.',route:{from,to,spouse:true}};
+  if(spouses(from).includes(to))return {text:'This person is your recorded spouse.',route:{from,to,spouse:true}};
   const a=ancestorDepths(from),b=ancestorDepths(to);
+  // Describe the open profile relative to the viewer; the route still starts at the viewer.
+  const sex=P[to].s;
+  const title=(female,male,neutral)=>sex==='F'?female:sex==='M'?male:neutral;
   const direct=(n,one,grand)=>n===1?one:'great-'.repeat(n-2)+grand;
+  const collateral=(n,female,male)=>{const g='great-'.repeat(n-2);return title(g+female,g+male,g+female+' or '+g+male)};
   const labels=new Set();let rank=Infinity,shared;
   for(const [ancestor,up] of a){
     if(!b.has(ancestor))continue;
     const down=b.get(ancestor),distance=up+down;
     if(distance>rank)continue;
     if(distance<rank){labels.clear();rank=distance;shared=ancestor}
-    if(!up)labels.add(direct(down,'parent','grandparent'));
-    else if(!down)labels.add(direct(up,'child','grandchild'));
-    else if(up===1&&down===1)labels.add('sibling');
-    else if(up===1)labels.add('great-'.repeat(down-2)+'aunt or '+'great-'.repeat(down-2)+'uncle');
-    else if(down===1)labels.add('great-'.repeat(up-2)+'niece or '+'great-'.repeat(up-2)+'nephew');
+    if(!up)labels.add(direct(down,title('daughter','son','child'),title('granddaughter','grandson','grandchild')));
+    else if(!down)labels.add(direct(up,title('mother','father','parent'),title('grandmother','grandfather','grandparent')));
+    else if(up===1&&down===1)labels.add(title('sister','brother','sibling'));
+    else if(up===1)labels.add(collateral(down,'niece','nephew'));
+    else if(down===1)labels.add(collateral(up,'aunt','uncle'));
     else{const r=Math.abs(up-down);labels.add(`${ordinal(Math.min(up,down)-1)} cousin${r?` (${r===1?'once':r===2?'twice':r+' times'} removed)`:''}`)}
   }
-  if(labels.size)return {text:`Your relationship to this person: ${[...labels].join(' / ')}.`,route:{from,to,shared}};
+  if(labels.size)return {text:`This person is your ${[...labels].join(' / ')}.`,route:{from,to,shared}};
   // There can be a recorded route without a shared ancestor. Don't assign a kinship label to it.
   const reached=new Set([from]);
   for(const id of reached){
     for(const next of [...recordedParents(id),...kids(id),...spouses(id)]){
-      if(next===to)return {text:'You are connected through marriage or another family link in the tree.',route:{from,to}};
+      if(next===to)return {text:'This person is connected to you through marriage or another family link in the tree.',route:{from,to}};
       reached.add(next);
     }
   }
-  return {text:'No relationship is recorded between you and this person in this tree.'};
+  return {text:'No relationship to you is recorded for this person in the tree.'};
 }
 // Find one path through the same recorded links used for the relationship label.
 function findRelationshipRoute(graph,{from,to,shared,spouse}){
