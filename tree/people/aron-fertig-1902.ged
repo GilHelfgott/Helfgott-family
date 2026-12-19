@@ -5,6 +5,10 @@
 2 SURN Fertig
 2 SOUR @S600072@
 3 PAGE Child named in his own birth act
+1 NAME אהרן /פרטיג/
+2 GIVN אהרן
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Aron /Fertig/; this complete Hebrew form is not attested.
 1 SEX M
 1 BIRT
 2 DATE 12 MAY 1902
