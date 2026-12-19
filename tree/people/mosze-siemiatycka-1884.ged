@@ -5,6 +5,11 @@
 2 SURN Siemiatycka
 2 SOUR @S600051@
 3 PAGE The victim, in his own page
+1 NAME משה /שמיטצקי/
+2 GIVN משה
+2 SURN שמיטצקי
+2 SOUR @S600051@
+3 PAGE Victim first-name and family-name fields, Hebrew
 1 SEX M
 1 DEAT Y
 2 DATE ABT 1942
