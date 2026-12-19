@@ -60,7 +60,7 @@ window.WholeTree = (() => {
     }
     // Invalid cyclic data should still be navigable rather than recurse forever.
     const rank = new Map(ids.map(id => [id, groupRank?.get(member.get(id)) ?? 0]));
-    return { ids, list, components, groups, rank, order };
+    return { list, components, groups, rank, order };
   }
 
   function around(graph, root, up = 3, down = 2) {
@@ -76,11 +76,11 @@ window.WholeTree = (() => {
   }
 
   function arrange(graph, visible, people, width, height) {
-    const dx = width + 56, dy = height + 114, positions = new Map(), labels = [];
-    const sections = graph.components.map(part => ({part, ids: part.filter(id => visible.has(id))})).filter(s => s.ids.length);
+    const dx = width + 56, dy = height + 114, positions = new Map();
+    const sections = graph.components.map(part => part.filter(id => visible.has(id))).filter(ids => ids.length);
     const cmp = (a, b) => (people[a].by || 9999) - (people[b].by || 9999) || graph.order.get(a) - graph.order.get(b);
     let top = 0, maxWidth = width;
-    for (const {part, ids} of sections) {
+    for (const ids of sections) {
       const byRank = new Map();
       for (const id of ids) {
         const r = graph.rank.get(id);
@@ -107,9 +107,6 @@ window.WholeTree = (() => {
         row.splice(0, row.length, ...scored.map(([id]) => id)); update(row);
       }
       maxWidth = Math.max(maxWidth, (columns - 1) * dx + width);
-      if (sections.length > 1 && part.length < graph.components[0].length) {
-        labels.push({x: 0, y: top - 51, text: part.length === 1 ? 'Unlinked person' : 'Separate branch'});
-      }
       rows.forEach((row, r) => row.forEach(id => positions.set(id, {id, x: local.get(id) * dx, y: top + r * dy})));
       top += rows.length * dy + 105;
     }
@@ -131,7 +128,7 @@ window.WholeTree = (() => {
       }
     }
     const ys = [...positions.values()].map(p => p.y);
-    return {positions, wires, labels, bounds: {x0: -maxWidth / 2, x1: maxWidth / 2,
+    return {positions, wires, bounds: {x0: -maxWidth / 2, x1: maxWidth / 2,
       y0: Math.min(...ys) - height / 2, y1: Math.max(...ys) + height / 2}};
   }
 
