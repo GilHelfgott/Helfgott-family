@@ -35,9 +35,17 @@
 2 DATE BET 1891 AND 1894
 2 PLAC Vladimir-Volynsk, Volhynia Governorate, Russian Empire
 3 NOTE Today: Volodymyr, Volyn Oblast, Ukraine.
-2 NOTE A permanent resident of Vladimir-Volynsk, living temporarily in Dubienka, in his sons' birth acts of 1891, 1892 and 1894.
+2 NOTE Called a permanent resident of Vladimir-Volynsk in his sons' birth acts of 1891, 1892 and 1894.
 2 SOUR @S610460@
 3 PAGE Act 38/1891
+2 SOUR @S610461@
+3 PAGE Act 63/1892
+2 SOUR @S610462@
+3 PAGE Act 63/1894
+1 RESI
+2 DATE BET 1892 AND 1894
+2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Living there temporarily, as the 1892 and 1894 birth acts say. The 1891 act does not say so.
 2 SOUR @S610461@
 3 PAGE Act 63/1892
 2 SOUR @S610462@
