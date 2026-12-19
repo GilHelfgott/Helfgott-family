@@ -15,6 +15,11 @@
 2 GIVN הלל
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hillel /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+1 NAME הלל
+2 GIVN הלל
+2 NOTE Attested given name only, from the father given-name field in his son Baruch's Page of Testimony; the combined form above keeps its AI label.
+2 SOUR @S600113@
+3 PAGE Father given-name field
 1 SEX M
 1 DEAT Y
 1 FAMS @F500047@
