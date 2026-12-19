@@ -4,6 +4,10 @@
 2 SURN Bloch
 2 SOUR @S600184@
 3 PAGE Birth name and father's surname
+1 NAME לייזר יעקב /בלוך/
+2 GIVN לייזר יעקב
+2 SURN בלוך
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Lejzer Jacób /Bloch/; the Hebrew form itself is not attested.
 1 SEX M
 1 FAMC @F600076@
 1 BIRT

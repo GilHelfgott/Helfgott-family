@@ -4,6 +4,10 @@
 2 SURN Praw
 2 SOUR @S600181@
 3 PAGE Birth name and father's surname
+1 NAME לייזר שולים /פראב/
+2 GIVN לייזר שולים
+2 SURN פראב
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Leiser Schulim /Praw/; the Hebrew form itself is not attested.
 1 SEX M
 1 FAMC @F600075@
 1 BIRT
