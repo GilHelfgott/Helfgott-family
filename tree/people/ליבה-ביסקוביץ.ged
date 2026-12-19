@@ -8,3 +8,15 @@
 1 FAMS @F600070@
 1 SOUR @S600154@
 2 PAGE Act 18/1886
+1 OCCU Trader (торговец)
+2 DATE 1886
+2 PLAC Luboml, Vladimir-Volynsk district, Volhynia Governorate, Russian Empire
+3 NOTE Today: Liuboml, Volyn Oblast, Ukraine.
+2 SOUR @S600154@
+3 PAGE Act 18/1886: the parents are described as traders ("торговцы")
+1 RESI
+2 DATE 1886
+2 PLAC Luboml, Vladimir-Volynsk district, Volhynia Governorate, Russian Empire
+3 NOTE Today: Liuboml, Volyn Oblast, Ukraine.
+2 SOUR @S600154@
+3 PAGE Act 18/1886
