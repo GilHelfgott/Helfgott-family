@@ -7,7 +7,22 @@
 3 PAGE Father's name in his daughter Eiga's marriage act, 1887
 2 SOUR @S600093@
 3 PAGE Father's name in his daughter Eiga's death act, 1938
+1 NAME Awigdor /Szuley/
+2 GIVN Awigdor
+2 SURN Szuley
+2 TYPE aka
+2 NOTE Spelling in his birth entry. The 1808-1849 birth index spells it "Szilaÿ Avigdor".
+2 SOUR @S600192@
+3 PAGE Birth 2598, page 298, 27 January 1834
 1 SEX M
+1 BIRT
+2 DATE 27 JAN 1834
+2 PLAC House 85, Tarnów, Galicia, Austrian Empire
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE His birth entry names him Awigdor Szuley, a legitimate son of Jacob Szuley and Chaje.
+2 SOUR @S600192@
+3 PAGE Birth 2598, page 298, 27 January 1834
+3 QUAY 3
 1 DEAT Y
 1 OCCU Private teacher (nauczyciel prywatny)
 2 DATE 1889
@@ -33,6 +48,7 @@
 2 CONT This is very likely him: the same rare name, in Tarnów, three years before his daughter Eiga was born there. The entry does not say how he was related to the bride.
 2 SOUR @S600177@
 3 PAGE Entry 33/1858
+1 FAMC @F600082@
 1 FAMS @F500043@
 1 RIN MH:I500118
 1 _UID 66D1964419BD9D69F66C79BAD9B9540F
@@ -41,3 +57,8 @@
 2 FILE photos/I500118.png
 2 TITL Tarnów Jewish marriage register, entry 33/1858 (Jacob Alter Kolender and Nechame Schillaj)
 2 _TYPE Marriage record
+1 OBJE
+2 FORM png
+2 FILE photos/I500118-2.png
+2 TITL Tarnów Jewish birth register, birth 2598, 27 January 1834 (Awigdor Szuley)
+2 _TYPE Birth record
