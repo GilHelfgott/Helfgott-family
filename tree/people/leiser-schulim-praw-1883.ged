@@ -1,0 +1,18 @@
+0 @I600122@ INDI
+1 NAME Leiser Schulim /Praw/
+2 GIVN Leiser Schulim
+2 SURN Praw
+2 SOUR @S600181@
+3 PAGE Birth name and father's surname
+1 SEX M
+1 FAMC @F600075@
+1 BIRT
+2 DATE 1 AUG 1883
+2 PLAC Suchy Grunt 60, Galicia, Austria-Hungary
+2 SOUR @S600181@
+3 PAGE Birth act 1883/23
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600122.jpg
+2 TITL Szczucin Jewish birth act 1883/23
+2 _TYPE Birth record

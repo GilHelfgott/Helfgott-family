@@ -1,0 +1,18 @@
+0 @I600126@ INDI
+1 NAME Lejzer Jacób /Bloch/
+2 GIVN Lejzer Jacób
+2 SURN Bloch
+2 SOUR @S600184@
+3 PAGE Birth name and father's surname
+1 SEX M
+1 FAMC @F600076@
+1 BIRT
+2 DATE 22 JAN 1896
+2 PLAC Suchy Grunt 49, Galicia, Austria-Hungary
+2 SOUR @S600184@
+3 PAGE Birth act 1896/2
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600126.jpg
+2 TITL Szczucin Jewish birth act 1896/2
+2 _TYPE Birth record
