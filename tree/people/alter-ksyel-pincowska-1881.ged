@@ -5,6 +5,9 @@
 2 SURN Pincowska
 2 SOUR @S600079@
 3 PAGE Child named in his own birth act
+1 NAME אלטר //
+2 GIVN אלטר
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded given name Alter only; the spelling of Ksyel is left open. The Hebrew form itself is not attested.
 1 SEX M
 1 BIRT
 2 DATE 7 OCT 1881
