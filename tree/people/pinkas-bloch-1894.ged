@@ -1,0 +1,18 @@
+0 @I600125@ INDI
+1 NAME Pinkas /Bloch/
+2 GIVN Pinkas
+2 SURN Bloch
+2 SOUR @S600183@
+3 PAGE Birth name and father's surname
+1 SEX M
+1 FAMC @F600076@
+1 BIRT
+2 DATE 5 MAY 1894
+2 PLAC Radgoszcz, Galicia, Austria-Hungary
+2 SOUR @S600183@
+3 PAGE Birth act 1894/68–69
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600124.jpg
+2 TITL Dąbrowa Tarnowska Jewish birth act 1894/68–69
+2 _TYPE Birth record

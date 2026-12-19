@@ -1,0 +1,18 @@
+0 @I600123@ INDI
+1 NAME Izak Hirsz /Bloch/
+2 GIVN Izak Hirsz
+2 SURN Bloch
+2 SOUR @S600182@
+3 PAGE Birth name and father's surname
+1 SEX M
+1 FAMC @F600076@
+1 BIRT
+2 DATE 20 MAY 1887
+2 PLAC Radgoszcz, Galicia, Austria-Hungary
+2 SOUR @S600182@
+3 PAGE Birth act 1887/85
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600123.jpg
+2 TITL Dąbrowa Tarnowska Jewish birth act 1887/85
+2 _TYPE Birth record
