@@ -24,12 +24,6 @@ h1{font:700 26px/1.1 "Frank Ruhl Libre",Georgia,serif;margin:0;letter-spacing:.2
 .sub{font-size:13px;opacity:.8;margin-top:3px}
 .ttl{flex:1 1 220px}
 .sw{position:relative;flex:1 1 260px;max-width:440px}
-#whole{flex:none;min-height:44px;padding:6px 12px;color:#fff;background:#ffffff16;border:1px solid #ffffff66;border-radius:10px;font-family:inherit;font-size:14px;font-weight:600;line-height:1.25;cursor:pointer;white-space:nowrap}
-#whole:hover,#whole[aria-pressed="true"]{background:#ffffff33}
-#whole:focus-visible{outline:3px solid white;outline-offset:2px}
-#chart-note{position:absolute;top:12px;right:12px;left:auto;max-width:calc(100% - 24px);padding:5px 9px;background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:8px;z-index:2;font-size:12px;pointer-events:none}
-#chart-note:empty{display:none}
-@media(max-width:640px){header{gap:8px 12px;padding:8px 12px}.ttl{flex:1 1 0}header h1{font-size:21px}.sw{order:2;flex-basis:100%;max-width:none}#whole{padding:5px 8px}#chart-note{top:8px;right:8px}}
 #q{width:100%;font:inherit;font-size:16px;padding:10px 14px 10px 40px;border-radius:12px;border:1px solid #ffffff33;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%236b7670' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M12.5 12.5 17 17'/%3E%3C/svg%3E") no-repeat 13px 50%;color:#1c2622}
 #q:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
 #res{position:absolute;inset-inline:0;top:calc(100% + 6px);background:var(--panel);color:var(--ink);border-radius:12px;box-shadow:0 12px 32px #0003;max-height:60vh;overflow:auto;display:none;margin:0;padding:4px;list-style:none}
@@ -63,17 +57,6 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .t:hover{color:var(--acc);border-color:var(--acc)}
 .t::after{content:"";position:absolute;inset:-9px}
 .t.up{top:-14px}.t.dn{bottom:-14px}
-.t.side{top:calc(50% - 13px)}.t.sibling{left:-14px}.t.partner{left:auto;right:-14px}
-.t:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-#w .section-tag{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;color:var(--muted);font-weight:700;font-size:16px}
-#w .tree-path{vector-effect:non-scaling-stroke;stroke-width:1}
-#w.overview .tx,#w.overview .av{visibility:hidden}
-#w.overview .n{box-shadow:none;border-width:0;background:var(--u);border-radius:15px}
-#w.overview .n.M{background:var(--m)}#w.overview .n.F{background:var(--f)}
-#w.overview .n.fo,#w.overview .n.sel{background:var(--acc)}
-#w.overview .tree-path{stroke-width:.65;stroke:var(--muted);opacity:.38}
-#w.overview .section-tag{font-size:130px}
-.ctl button.fit-button{font-size:15px}
 .ctl{position:absolute;left:14px;bottom:16px;display:flex;flex-direction:column;gap:0;z-index:3;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel);box-shadow:0 4px 16px var(--shadow)}
 .ctl button{width:48px;height:48px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:400 24px/1 Rubik,sans-serif;cursor:pointer;display:grid;place-items:center}
 .ctl button:last-child{border-bottom:0}
@@ -164,7 +147,6 @@ a{color:var(--acc)}
 <body>
 <header>
   <div class="ttl"><h1>Helfgott Family Tree</h1><div class="sub" id="sub"></div></div>
-  <button id="whole" type="button" aria-label="Show whole tree" aria-pressed="false" lang="he" dir="rtl">הצג את כל העץ</button>
   <div class="sw" role="search">
     <input id="q" type="search" placeholder="Search by name, in English or Hebrew" aria-label="Search for a person in the tree" autocomplete="off">
     <ul id="res"></ul>
@@ -172,18 +154,15 @@ a{color:var(--acc)}
 </header>
 <main id="vp" aria-label="Family tree">
   <div id="w"></div>
-  <div id="chart-note" role="status"></div>
   <p id="hint">Drag to move around, pinch to zoom, and tap a person to see their details.</p>
   <div class="ctl">
     <button id="zi" type="button" aria-label="Zoom in">+</button>
     <button id="zo" type="button" aria-label="Zoom out">−</button>
-    <button id="fit" class="fit-button" type="button" aria-label="Fit chart to screen" title="Fit chart to screen">Fit</button>
-    <button id="ho" type="button" aria-label="Reset to the start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
+    <button id="ho" type="button" aria-label="Back to the start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></button>
   </div>
 </main>
 <div id="scrim"></div>
 <aside id="det" aria-label="Person details"></aside>
-<script src="whole-tree.js"></script>
 <script>
 // GEDCOM -> viewer data, the same rules as genealogy/tree-viewer/build_tree_page.py
 function parseGed(buf,homeName){
@@ -312,17 +291,12 @@ function ageText(b,raw){
 let D;
 try{const r=await fetch('tree/helfgott.ged',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);D=parseGed(await r.arrayBuffer(),'Gil Helfgott');const lm=r.headers.get('Last-Modified');if(lm)D.built=new Date(lm).toISOString().slice(0,10)}
 catch(e){document.getElementById('hint').textContent='Could not load the tree file (tree/helfgott.ged). On your own computer, run: python3 tools/gedtree.py build';return}
-if (!window.WholeTree) { document.getElementById('hint').textContent = 'Could not load the tree layout.'; return; }
 const P=D.P,F=D.F;
-const W=196,H=72, graph=WholeTree.build(P,F);
-const relationControls={parents:['up','↑','parents'],siblings:['side sibling','←','siblings'],
-  spouses:['side partner','→','partners'],children:['dn','↓','children']};
-const wholeButton=document.getElementById('whole'), note=document.getElementById('chart-note');
+const W=196,H=72,SX=W+18,SY=H+56,AD=3,DD=2,MAXG=14;
 const vp=document.getElementById('vp'),w=document.getElementById('w'),det=document.getElementById('det');
 const q=document.getElementById('q'),res=document.getElementById('res'),hint=document.getElementById('hint');
+const tog=new Map();
 let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
-let whole=false,fitted=false,partial=new Set(),positions=new Map();
-const everyone=new Set(graph.ids);
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam=id=>F[id];
@@ -334,36 +308,45 @@ const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
 const spouses=id=>(P[id]?.fs||[]).map(fid=>spouseOf(fam(fid),id)).filter(x=>x&&P[x]);
 const siblings=id=>{const out=[];for(const fid of P[id]?.fc||[])for(const c of fam(fid)?.c||[])if(c!==id&&P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
 const yrs=p=>p.priv?'':p.by?(p.dy?`${p.by}–${p.dy}`:p.dead?`${p.by}–?`:`born ${p.by}`):p.dy?`died ${p.dy}`:'';
+const expA=(id,g)=>tog.get('a'+id)??g<AD;
+const expD=(id,g)=>tog.get('d'+id)??g<DD;
+
+function wA(id,g){const ps=g<MAXG&&expA(id,g)?parents(id):[];return ps.length?ps.reduce((s,p)=>s+wA(p,g+1),0):1}
+function wD(id,g){const ks=g<MAXG&&expD(id,g)?kids(id):[];return ks.length?ks.reduce((s,c)=>s+wD(c,g+1),0):1}
+function placeA(id,g,left,N,E){
+  const ps=g<MAXG&&expA(id,g)?parents(id):[];let x;
+  if(!ps.length)x=left+SX/2;
+  else{let l=left;const xs=[];for(const p of ps){xs.push(placeA(p,g+1,l,N,E));l+=wA(p,g+1)*SX}
+    x=(xs[0]+xs[xs.length-1])/2;for(const px of xs)E.push([px,-(g+1)*SY+H/2,x,-g*SY-H/2])}
+  if(g)N.push({id,x,y:-g*SY,g,a:1});return x}
+function placeD(id,g,left,N,E){
+  // children oldest first, so the eldest is drawn on the left
+  const ks=g<MAXG&&expD(id,g)?kids(id):[];let x;
+  if(!ks.length)x=left+SX/2;
+  else{let l=left;const xs=[];for(const c of ks){xs.push(placeD(c,g+1,l,N,E));l+=wD(c,g+1)*SX}
+    x=(xs[0]+xs[xs.length-1])/2;for(const cx of xs)E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2])}
+  if(g)N.push({id,x,y:g*SY,g,d:1});return x}
+
 function render(){
-  const visible=whole?everyone:partial;
-  const {positions:next,wires,labels,bounds}=WholeTree.arrange(graph,visible,P,W,H);
-  positions=next;box=bounds;
-  const drawings=wires.map(d=>`<path class="tree-path" d="${d}"/>`).join('');
-  const sections=labels.map(({x,y,text})=>`<span class="section-tag" style="left:${x}px;top:${y}px">${esc(text)}</span>`).join('');
-  const cards=[...positions.values()].map(n=>{
+  const NA=[],EA=[],ND=[],ED=[];
+  const xa=placeA(focus,0,0,NA,EA),xd=placeD(focus,0,0,ND,ED);
+  const N=[...NA.map(n=>({...n,x:n.x-xa})),...ND.map(n=>({...n,x:n.x-xd})),{id:focus,x:0,y:0,g:0,a:1,d:1,f:1}];
+  const E=[...EA.map(e=>[e[0]-xa,e[1],e[2]-xa,e[3]]),...ED.map(e=>[e[0]-xd,e[1],e[2]-xd,e[3]])];
+  box={x0:Math.min(...N.map(n=>n.x))-W/2,x1:Math.max(...N.map(n=>n.x))+W/2,y0:Math.min(...N.map(n=>n.y))-H/2,y1:Math.max(...N.map(n=>n.y))+H/2};
+  // elbow lines with rounded corners
+  const paths=E.map(([x1,y1,x2,y2])=>{const ym=(y1+y2)/2,r=Math.min(10,Math.abs(x2-x1)/2,Math.abs(ym-y1)),sx=Math.sign(x2-x1),sy=Math.sign(y2-y1);
+    return r<1?`<path d="M${x1} ${y1}V${ym}H${x2}V${y2}"/>`:`<path d="M${x1} ${y1}V${ym-sy*r}Q${x1} ${ym} ${x1+sx*r} ${ym}H${x2-sx*r}Q${x2} ${ym} ${x2} ${ym+sy*r}V${y2}"/>`}).join('');
+  w.innerHTML=`<svg aria-hidden="true">${paths}</svg>`+N.map(n=>{
     const p=P[n.id];
-    const more=whole?'':WholeTree.directions.map(key=>{
-      if(!graph.list(n.id,key).some(id=>!visible.has(id)))return '';
-      const [cls,arrow,label]=relationControls[key];
-      return `<button class="t ${cls}" type="button" data-relative="${key}" aria-label="Show ${label} of ${esc(p.n)}" title="Show ${label} (${arrow})">+</button>`;
-    }).join('');
-    return `<div class="n ${esc(p.s)}${n.id===focus?' fo':''}${n.id===sel?' sel':''}" data-id="${esc(n.id)}" role="button" aria-label="${esc(p.n)}" tabindex="0" style="left:${n.x-W/2}px;top:${n.y-H/2}px">${whole?'':avatar(p)}<span class="tx"><b dir="auto">${esc(p.n)}</b>${whole?'':`<span class="y">${esc(yrs(p))}</span>`}</span>${more}</div>`;
-  }).join('');
-  w.innerHTML=`<svg aria-hidden="true">${drawings}</svg>${sections}${cards}`;
+    const ua=n.a&&parents(n.id).length?expA(n.id,n.g):null,dd=n.d&&kids(n.id).length?expD(n.id,n.g):null;
+    const up=ua===null?'':`<button class="t up" type="button" data-k="a${esc(n.id)}" data-g="${n.g}" aria-label="${ua?'Hide parents':'Show parents'}">${ua?'−':'+'}</button>`;
+    const dn=dd===null?'':`<button class="t dn" type="button" data-k="d${esc(n.id)}" data-g="${n.g}" aria-label="${dd?'Hide children':'Show children'}">${dd?'−':'+'}</button>`;
+    const sp=n.d?spouses(n.id).map(s=>P[s].n).join(', '):'';
+    return `<div class="n ${esc(p.s)}${n.f?' fo':''}${n.id===sel?' sel':''}" data-id="${esc(n.id)}" role="button" tabindex="0" style="left:${n.x-W/2}px;top:${n.y-H/2}px">${avatar(p)}<span class="tx"><b dir="auto">${esc(p.n)}</b><span class="y">${esc(yrs(p))}</span>${sp?`<i dir="auto">+ ${esc(sp)}</i>`:''}</span>${up}${dn}</div>`}).join('');
   w.querySelectorAll('img[data-crop]').forEach(cropPortrait);
-  wholeButton.setAttribute('aria-pressed',String(whole));
-  wholeButton.setAttribute('aria-label',whole?'Return to focused tree':'Show whole tree');
-  wholeButton.textContent=whole?'חזרה לעץ הממוקד':'הצג את כל העץ';
   apply();
 }
-function apply(){
-  w.style.transform=`translate(${tx}px,${ty}px) scale(${k})`;
-  w.classList.toggle('overview',whole&&k<.34);
-  const separate=graph.ids.length-(graph.components[0]?.length||0);
-  const summary=`${graph.ids.length} people${separate?` (${separate} separate)`:''}`;
-  const message=whole?`${summary} · ${k<.34?'Tap to zoom or search':'Select a name for details'}`:'';
-  if(note.textContent!==message)note.textContent=message;
-}
+function apply(){w.style.transform=`translate(${tx}px,${ty}px) scale(${k})`}
 // the profile photo on a card, or the person's initials when there is none
 const prof=p=>(p.ph||[]).find(o=>o.pr&&o.img);
 const initials=p=>[p.N[0].g,p.N[0].s].filter(Boolean).map(x=>[...x.replace(/[^\p{L}]/gu,'')][0]||'').join('').toUpperCase()||'?';
@@ -386,60 +369,35 @@ function cropPortrait(img){
 }
 // glide for button zooms and jumps, not while dragging or pinching
 function glide(){w.classList.add('anim');clearTimeout(glide.t);glide.t=setTimeout(()=>w.classList.remove('anim'),320)}
-const minZoom=()=>Math.min(.008, fitScale());
-function fitScale(){
+function center(){
   const vw=vp.clientWidth,vh=vp.clientHeight;
-  return Math.min(1.12,Math.max(.001,Math.min((vw-34)/(box.x1-box.x0),(vh-78)/(box.y1-box.y0))));
-}
-function fitChart(){
-  k=fitScale(); fitted=true;
-  tx=vp.clientWidth/2-k*(box.x0+box.x1)/2;
-  ty=vp.clientHeight/2-k*(box.y0+box.y1)/2+12;
-  apply();
-}
-function centerOn(id,details=false){
-  const p=positions.get(id); if(!p)return;
-  fitted=false;k=vp.clientWidth<600?.83:1.04;
-  const vw=vp.clientWidth,vh=vp.clientHeight;
-  tx=(details&&vw>=900?(vw-420)/2:vw/2)-k*p.x;
-  ty=vh*(details&&vw<900?.20:.49)-k*p.y;
+  k=Math.min(1.1,Math.max(.5,Math.min((vw-24)/(box.x1-box.x0),(vh-40)/(box.y1-box.y0))));
+  if(vw<600)k=Math.max(k,.72);  // on a phone, readable cards around the person rather than the whole chart
+  tx=vw/2;
+  ty=vh/2-k*(box.y0+box.y1)/2;
+  ty=Math.min(vh-k*H-70,Math.max(k*H+20,ty));
   apply();
 }
 function zoomAt(cx,cy,f,dx=0,dy=0){
   const r=vp.getBoundingClientRect(),sx=cx-r.left,sy=cy-r.top;
-  const nk=Math.min(2.5,Math.max(whole?minZoom():Math.min(.2,fitScale()),k*f));f=nk/k;
-  tx=sx-(sx-tx)*f+dx;ty=sy-(sy-ty)*f+dy;k=nk;fitted=false;apply();
+  const nk=Math.min(2.5,Math.max(.2,k*f));f=nk/k;
+  tx=sx-(sx-tx)*f+dx;ty=sy-(sy-ty)*f+dy;k=nk;apply();
 }
-function remember(id){try{history.replaceState(null,'','#p'+id)}catch(e){}}
 function setFocus(id){
-  if(!P[id])return;focus=id;whole=false;partial=WholeTree.around(graph,id);remember(id);
-  render();glide();
-  const scale=fitScale();if(vp.clientWidth>=600&&scale>=.66)fitChart();else centerOn(id);
-}
-function toggleWhole(){
-  hide();whole=!whole;
-  if(!whole&&!partial.has(focus))partial=WholeTree.around(graph,focus);
-  render();glide(); if(whole)fitChart();else centerOn(focus);
-}
-function expand(id,key){
-  if(whole||!WholeTree.directions.includes(key)||!positions.has(id))return;
-  const before=positions.get(id);
-  const relatives=graph.list(id,key);if(!relatives.some(p=>!partial.has(p)))return;
-  for(const related of relatives)partial.add(related);
-  fitted=false;render();
-  const after=positions.get(id);tx+=k*(before.x-after.x);ty+=k*(before.y-after.y);apply();
-  w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.focus({preventScroll:true});
+  if(!P[id])return;focus=id;tog.clear();
+  try{history.replaceState(null,'','#p'+id)}catch(e){}
+  render();glide();center();
 }
 
 // pan and pinch
 const pts=new Map();let moved=0;
 const snap=()=>{const a=[...pts.values()];if(a.length<2)return{x:a[0].x,y:a[0].y,d:1};const[p,o]=a;return{x:(p.x+o.x)/2,y:(p.y+o.y)/2,d:Math.hypot(p.x-o.x,p.y-o.y)||1}};
-vp.addEventListener('pointerdown',e=>{if(e.target.closest('.ctl,.t')){if(!pts.size)moved=0;return}if(!pts.size)moved=0;pts.set(e.pointerId,{x:e.clientX,y:e.clientY})});
+vp.addEventListener('pointerdown',e=>{if(e.target.closest('.ctl'))return;if(!pts.size)moved=0;pts.set(e.pointerId,{x:e.clientX,y:e.clientY})});
 addEventListener('pointermove',e=>{
   if(!pts.has(e.pointerId))return;
   const a=snap();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const b=snap();
   if(pts.size>1){moved+=99;zoomAt(b.x,b.y,b.d/a.d,b.x-a.x,b.y-a.y)}
-  else{tx+=b.x-a.x;ty+=b.y-a.y;moved+=Math.abs(b.x-a.x)+Math.abs(b.y-a.y);fitted=false;apply()}
+  else{tx+=b.x-a.x;ty+=b.y-a.y;moved+=Math.abs(b.x-a.x)+Math.abs(b.y-a.y);apply()}
   if(moved>20)hint.classList.add('off');
 });
 const lift=e=>pts.delete(e.pointerId);
@@ -449,25 +407,14 @@ const mid=f=>{const r=vp.getBoundingClientRect();glide();zoomAt(r.left+r.width/2
 document.getElementById('zi').onclick=()=>mid(1.25);
 document.getElementById('zo').onclick=()=>mid(.8);
 const homeButton=document.getElementById('ho');
-homeButton.onclick=()=>{hide();setFocus(viewer||D.home)};
-wholeButton.onclick=toggleWhole;
-document.getElementById('fit').onclick=()=>{glide();fitChart()};
+homeButton.onclick=()=>setFocus(viewer||D.home);
 w.addEventListener('click',e=>{
   if(moved>8)return;
-  const n=e.target.closest('.n');if(!n)return;
-  const t=e.target.closest('.t');if(t){expand(n.dataset.id,t.dataset.relative);return}
-  if(!(whole&&k<.34))show(n.dataset.id);
+  const t=e.target.closest('.t');
+  if(t){const key=t.dataset.k,g=+t.dataset.g,id=key.slice(1);tog.set(key,!(key[0]==='a'?expA(id,g):expD(id,g)));render();return}
+  const n=e.target.closest('.n');if(n)show(n.dataset.id);
 });
-vp.addEventListener('click',e=>{
-  if(!whole||k>=.34||moved>8||e.target.closest('.ctl')||!e.detail)return;
-  const n=e.target.closest('.n');
-  glide();
-  if(n){centerOn(n.dataset.id);return}
-  zoomAt(e.clientX,e.clientY,Math.min(4,.55/k));
-});
-w.addEventListener('keydown',e=>{const n=e.target.closest('.n');if(n&&e.target===n&&(e.key==='Enter'||e.key===' ')){
-  e.preventDefault();if(whole&&k<.34){glide();centerOn(n.dataset.id)}else show(n.dataset.id)
-}});
+w.addEventListener('keydown',e=>{const n=e.target.closest('.n');if(n&&e.target===n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(n.dataset.id)}});
 
 // details panel
 function el(tag,attrs,...kids){const x=document.createElement(tag);for(const[a,v]of Object.entries(attrs||{}))if(a==='on')x.onclick=v;else x.setAttribute(a,v);for(const c of kids.flat())if(c!=null&&c!=='')x.append(c);return x}
@@ -751,11 +698,7 @@ q.addEventListener('input',()=>{
   res.innerHTML=hits.length?hits.map(([id])=>`<li><button type="button" data-id="${esc(id)}"><span dir="auto">${esc(P[id].n)}</span><small>${esc(yrs(P[id]))}</small></button></li>`).join(''):'<li style="padding:10px 12px">No one found with that name</li>';
   res.classList.add('on');
 });
-res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  const id=b.dataset.id;q.value='';res.classList.remove('on');q.blur();
-  if(whole){focus=id;remember(id);render();glide();centerOn(id,true)}else setFocus(id);
-  show(id);
-});
+res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();setFocus(b.dataset.id);show(b.dataset.id)});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.classList.remove('on')});
 
 // start
@@ -765,7 +708,7 @@ setHt();
 const m=/^#p(\d+)$/.exec(location.hash);
 setFocus(m&&P[m[1]]?m[1]:D.home);
 let rw=vp.clientWidth;
-const ro=new ResizeObserver(()=>{setHt();if(Math.abs(vp.clientWidth-rw)>40){rw=vp.clientWidth;if(fitted)fitChart();else centerOn(focus)}});
+const ro=new ResizeObserver(()=>{setHt();if(Math.abs(vp.clientWidth-rw)>40){rw=vp.clientWidth;center()}});
 ro.observe(vp);
 setTimeout(()=>hint.classList.add('off'),9000);
 })();
