@@ -14,12 +14,36 @@
 3 PAGE Act 295/1911
 3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
 1 DEAT Y
-1 OCCU tailor
+1 OCCU Tailor
+2 DATE 28 DEC 1946
+2 PLAC Linz, Austria
+2 SOUR @S600190@
+3 PAGE File 946
 1 RESI
-2 ADDR
-3 ADR1 Camp Wegscheid 24
-3 CITY Linz
+2 PLAC Goldhammera 1, Tarnów, Poland
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE Care of the Jewish Committee (K.Z.) in Tarnów. The card is undated; it fits 1945-1946, before his Linz file.
+2 SOUR @S600191@
+3 PAGE Card M.3192
+1 RESI
+2 DATE 28 DEC 1946
+2 PLAC Camp Wegscheid 24, Linz, Austria
+2 SOUR @S600190@
+3 PAGE File 946, address when the file was opened
+1 EVEN
+2 TYPE Emigration file, AJDC Vienna (destination Paraguay)
+2 DATE FROM 28 DEC 1946 TO 12 JUL 1948
+2 PLAC Linz, Austria
+2 NOTE File 946, opened 28 December 1946 and closed 12 July 1948, with his wife Rachela and their child. Paraguay is the plan when the file was opened, not proof of arrival.
+2 SOUR @S600190@
+3 PAGE File 946
+1 EVEN
+2 TYPE Emigration registration, AJDC Paris (destination Brazil)
+2 NOTE Card M.3192, headed BRASIL, undated. Contact in Brazil: W. Pintchowsky, rua Bandeirantes 492, São Paulo.
+2 SOUR @S600191@
+3 PAGE Card M.3192
 1 FAMC @F500040@
+1 FAMS @F600081@
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 24 JUL 1911
@@ -50,7 +74,7 @@
 2 FILE photos/I500113-3.pdf
 2 _FILESIZE 320220
 2 TITL Chaskel Helfgott - AJDC Vienna emigration card, file 946
-2 NOTE A.J.D.C. Emigration Service, Vienna, file 946, opened 28 December 1946. Chaskel Helfgott: born 17 July 1911 in Tarnow, Poland; address Camp Wegscheid 24, Linz; occupation tailor. Accompanied by Rachela, wife, and Feiga Inda, daughter. Paraguay is recorded as the country of destination, not proof of arrival.
+2 NOTE A.J.D.C. Emigration Service, Vienna, file 946, opened 28 December 1946. Chaskel Helfgott: born 17 July 1911 in Tarnow, Poland; address Camp Wegscheid 24, Linz; occupation tailor. Accompanied by Rachela, wife, and their child. Paraguay is recorded as the country of destination, not proof of arrival.
 3 CONT Free original: https://names.archives.jdc.org/#/person/2affb37b-b61f-4feb-b0a5-f09864f0f122
 2 _PHOTO_RIN MH:P500196
 2 _TYPE Emigration card
