@@ -1,0 +1,14 @@
+0 @I600111@ INDI
+1 NAME Leiser /Braaf/
+2 GIVN Leiser
+2 SURN Braaf
+2 SOUR @S600178@
+3 PAGE List 26, line 9, destination contact on the second sheet
+1 NOTE The 1921 passenger manifest of Munisz Fertig (listed as Max Helfgoth) names Leiser Braaf, spelled Braaff there, as his cousin. The manifest does not say through which parent they were related. The exact kinship path is unknown.
+2 SOUR @S600178@
+3 PAGE List 26, line 9, both sheets
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600111.jpg
+2 TITL S.S. Imperator passenger manifest, list 26, both sheets
+2 _TYPE Passenger manifest
