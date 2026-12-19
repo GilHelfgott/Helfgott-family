@@ -20,12 +20,6 @@
 2 SOUR @S600190@
 3 PAGE File 946
 1 RESI
-2 PLAC Goldhammera 1, Tarnów, Poland
-3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
-2 NOTE Care of the Jewish Committee (K.Z.) in Tarnów. The card is undated; it fits 1945-1946, before his Linz file.
-2 SOUR @S600191@
-3 PAGE Card M.3192
-1 RESI
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
@@ -39,7 +33,8 @@
 3 PAGE File 946
 1 EVEN
 2 TYPE Emigration registration, AJDC Paris (destination Brazil)
-2 NOTE Card M.3192, headed BRASIL, undated. Contact in Brazil: W. Pintchowsky, rua Bandeirantes 492, São Paulo.
+2 NOTE Card M.3192, headed BRASIL, is undated. The Tarnów address, c/o the Jewish Committee (K.Z.), Goldhammera 1, is a contact address, not proof of residence or of when this card was made relative to the Vienna file.
+2 CONT Contact in Brazil: W. Pintchowsky, rua Bandeirantes 492, São Paulo.
 2 SOUR @S600191@
 3 PAGE Card M.3192
 1 FAMC @F500040@
