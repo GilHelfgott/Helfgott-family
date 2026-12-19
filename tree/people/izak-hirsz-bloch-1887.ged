@@ -4,6 +4,10 @@
 2 SURN Bloch
 2 SOUR @S600182@
 3 PAGE Birth name and father's surname
+1 NAME יצחק הירש /בלוך/
+2 GIVN יצחק הירש
+2 SURN בלוך
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Izak Hirsz /Bloch/; the Hebrew form itself is not attested.
 1 SEX M
 1 FAMC @F600076@
 1 BIRT
