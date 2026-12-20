@@ -1,0 +1,37 @@
+0 @I600154@ INDI
+1 NAME Rachela Leja /Fertig/
+2 GIVN Rachela Leja
+2 SURN Fertig
+2 SOUR @S610464@
+3 PAGE Given names as signed in the declaration
+2 SOUR @S610463@
+3 PAGE Maiden surname
+1 NAME Rachel /Weiss/
+2 GIVN Rachel
+2 SURN Weiss
+2 TYPE married
+2 SOUR @S610463@
+3 PAGE Name in the index entry
+1 NAME רחלה לאה /פרטיג/
+2 GIVN רחלה לאה
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Rachela Leja /Fertig/; the Hebrew form itself is not attested.
+2 SOUR @S610464@
+3 PAGE Attested Latin form Rachela Leja
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1884
+2 PLAC Radgoszcz, Galicia, Austria-Hungary
+3 NOTE Today: Radgoszcz, Dąbrowa County, Lesser Poland Voivodeship, Poland.
+2 SOUR @S610463@
+3 PAGE Birth date and place
+2 SOUR @S610464@
+3 PAGE Birth date and place
+1 FAMC @F500062@
+1 NOTE Her US Social Security entry names her parents as Leib Fertig and Sophie Topper. Józef Fertig's 1941 Tarnów death act names his parents as Chaim Leib Fertig and Sosche Tepper. Leib is the short form of Chaim Leib, Sophie is the
+2 CONC  usual form of Sosche (the Suchy Grunt acts write the same woman as Sosia and Zofia), and Topper and Tepper differ by one vowel. Radgoszcz borders Suchy Grunt, where Chaim Lejb and Sosia Fertig lived. She is placed as their
+2 CONC  daughter on these records. The parents' names come from an index entry posted in 1951; her birth record has not been found.
+2 SOUR @S610463@
+3 PAGE Parents
+2 SOUR @S600095@
+3 PAGE Act 139/1941, Józef's parents
