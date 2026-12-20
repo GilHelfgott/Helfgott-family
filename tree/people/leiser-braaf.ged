@@ -4,15 +4,12 @@
 2 SURN Braaf
 2 SOUR @S600178@
 3 PAGE List 26, line 9, destination contact on the second sheet
-1 RESI
-2 DATE 16 JAN 1921
-2 PLAC 11 Great Jones Street, New York, New York, United States
-2 NOTE His address as given on his cousin Munisz Fertig's 1921 passenger manifest.
-2 SOUR @S600178@
-3 PAGE List 26, line 9, second sheet
 1 NOTE The 1921 passenger manifest of Munisz Fertig (listed as Max Helfgoth) names Leiser Braaf, spelled Braaff there, as his cousin. The manifest does not say through which parent they were related. The exact kinship path is unknown.
 2 SOUR @S600178@
 3 PAGE List 26, line 9, both sheets
+1 NOTE Address given for him as Munisz's destination contact on the 1921 manifest: "11 Great Johnstr. N.Y.", probably Great Jones Street, New York.
+2 SOUR @S600178@
+3 PAGE List 26, line 9, second sheet
 1 OBJE
 2 FORM jpg
 2 FILE photos/I600111.jpg

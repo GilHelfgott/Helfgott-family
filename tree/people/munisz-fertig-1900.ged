@@ -39,7 +39,7 @@
 3 PAGE Groom's birthplace and parent fields
 2 SOUR @S600172@
 3 PAGE Conflicting date and place on the petition
-2 NOTE His 1921 passenger manifest, under the name Max Helfgoth, gives his birthplace as Bryejowky, Czechoslovakia, close to the petition's Brzozowky, and his age as 27.
+2 NOTE His 1921 passenger manifest, under the name Max Helfgoth, gives his birthplace as Bryejowky, Czechoslovakia, and his age as 27.
 2 SOUR @S600178@
 3 PAGE List 26, line 9: age and place of birth
 1 DEAT Y
@@ -55,10 +55,10 @@
 3 PAGE Groom's affidavit, 23 January 1926: occupation and age
 1 FAMC @F500040@
 1 RESI
-2 DATE BEF 1921
+2 DATE JAN 1921
 2 PLAC Bratislava, Czechoslovakia
 3 NOTE Today: Bratislava, Slovakia.
-2 NOTE His last permanent residence on his 1921 passenger manifest. The manifest gives his nearest relative there as "Uncle A. Helfgoth at Bratislawa"; who this uncle was is not known.
+2 NOTE His last permanent residence when he sailed for New York in January 1921, as his passenger manifest gives it. The manifest gives his nearest relative there as "Uncle A. Helfgoth at Bratislawa"; who this uncle was is not known.
 2 SOUR @S600178@
 3 PAGE List 26, line 9: last permanent residence and nearest relative
 1 OCCU Clerk
@@ -69,8 +69,8 @@
 1 IMMI
 2 DATE 16 JAN 1921
 2 PLAC New York, New York, United States
-2 NOTE Arrived on the S.S. Imperator, which sailed from Southampton on 8 January 1921, listed as Max Helfgoth, 27, male, single, a Czechoslovak citizen, of the Hebrew people. He was going to his cousin Leiser Braaff at 11 Great Jones Street, New York, and meant to stay for good and become a citizen. He paid his own passage, had $25, and had never been in the United States before.
-2 CONT Description on the manifest: 5 feet 9 inches tall, complexion white, hair "bl.", eyes brown, no marks.
+2 NOTE Arrived on the S.S. Imperator, which sailed from Southampton on 8 January 1921, listed as Max Helfgoth, 27, male, single, a Czechoslovak citizen, of the Hebrew people. He was going to his cousin Leiser Braaff at "11 Great Johnstr. N.Y." (probably Great Jones Street), and meant to stay for good and become a citizen. He paid his own passage, had $25, and had never been in the United States before.
+3 CONT Description on the manifest: 5 feet 9 inches tall, complexion white, hair "bl.", eyes brown, no marks.
 2 SOUR @S600178@
 3 PAGE List 26, line 9, both sheets
 1 EVEN
