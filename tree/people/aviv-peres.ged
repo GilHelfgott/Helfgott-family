@@ -3,15 +3,23 @@
 1 NAME Aviv /Peres/
 2 GIVN Aviv
 2 SURN Peres
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME אביב /פרס/
 2 GIVN אביב
 2 SURN פרס
 2 NOTE Hebrew alternate name is an AI translation of the attested name Aviv /Peres/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 RESI
 2 EMAIL avivperes@@hotmail.com
+2 SOUR @S690001@
+3 QUAY 0
 1 RESI
 2 EMAIL avivperes@@hotmail.com
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMS @F500011@
 1 FAMC @F500006@
 1 RIN MH:I500020

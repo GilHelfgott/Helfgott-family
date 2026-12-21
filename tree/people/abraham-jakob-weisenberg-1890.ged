@@ -3,16 +3,21 @@
 1 NAME Abraham Jakob /Weisenberg/
 2 GIVN Abraham Jakob
 2 SURN Weisenberg
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME אברהם יעקב /וייסנברג/
 2 GIVN אברהם יעקב
 2 SURN וייסנברג
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Abraham Jakob /Weisenberg/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME Yakov /Weisenberg/
 2 GIVN Yakov
 2 SURN Weisenberg
 2 TYPE aka
 2 SOUR @S600056@
 3 PAGE Item 10106808
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 10 MAY 1890
@@ -20,6 +25,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S610174@
 3 PAGE Act 174/1890, scan 301
+3 QUAY 3
 3 OBJE
 4 FILE photos/I500188.jpg
 5 FORM jpg
@@ -31,15 +37,18 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600118@
 3 PAGE p. 22
+3 QUAY 1
 3 NOTE His niece's memoir says he and his wife Frieda, elderly and childless, lived in the same building as her family, and that during the clearing of apartments for the ghetto (from spring 1942) they stayed in their beds and two SS men shot them there. That points to 1942 rather than the 1943 of the Yad Vashem page, which the same niece filed. The year is left as it was.
 2 SOUR @S600056@
 3 PAGE Item 10106808
+3 QUAY 2
 1 RESI
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600056@
 3 PAGE Item 10106808
+3 QUAY 2
 1 EVEN
 2 TYPE Military service
 2 DATE BET 1914 AND 1918
@@ -47,9 +56,11 @@
 2 NOTE Served as a soldier on the Italian front in the First World War and lost a leg; an invalid afterwards.
 2 SOUR @S600118@
 3 PAGE p. 22
+3 QUAY 1
 1 NCHI 0
 2 SOUR @S600118@
 3 PAGE p. 22
+3 QUAY 1
 1 FAMS @F500067@
 1 FAMC @F500018@
 1 RIN MH:I500188

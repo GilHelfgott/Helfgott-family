@@ -3,10 +3,14 @@
 1 NAME Avigdor /Helfgott/
 2 GIVN Avigdor
 2 SURN Helfgott
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME אביגדור /הלפגוט/
 2 GIVN אביגדור
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name for bilingual search (#124). This form, אביגדור הלפגוט, appears in the 1949 immigration-list text already cited in Yocheved Helfgott's file.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 NAME Wiktor Leib //
 2 GIVN Wiktor Leib
@@ -14,6 +18,7 @@
 2 NOTE His given names in the 1920 birth act. The act gives no surname for him; his mother's surname was Weissenberg and his father acknowledged him in the same act.
 2 SOUR @S600086@
 3 PAGE Act 117/1920
+3 QUAY 3
 1 BIRT
 2 DATE 6 APR 1920
 2 PLAC ul. Brudzińskiego, Tarnów, Kraków Voivodeship, Second Polish Republic
@@ -21,6 +26,7 @@
 2 NOTE The act gives the address as ul. Brodzińskiego 19. The tree's spelling Brudzińskiego is left as it was.
 2 SOUR @S600086@
 3 PAGE Act 117/1920
+3 QUAY 3
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 13 APR 1920
@@ -29,6 +35,7 @@
 2 NOTE Sandek and witnesses L. Halberstam and Mendel Bogen; mohel Simon Weinstock; midwife Sara Kleinzahler.
 2 SOUR @S600086@
 3 PAGE Act 117/1920
+3 QUAY 3
 1 EVEN
 2 TYPE Acknowledged by his father
 2 DATE 1920
@@ -37,6 +44,7 @@
 2 NOTE He was born out of civil marriage. In the remarks of his birth act, Mojżesz Helfgott, a merchant in Tarnów, acknowledged before two witnesses that he was the father. The remark is undated.
 2 SOUR @S600086@
 3 PAGE Act 117/1920, remarks
+3 QUAY 3
 1 EVEN
 2 TYPE Legitimation
 2 DATE 10 JUL 1923
@@ -45,6 +53,7 @@
 2 NOTE Legitimated by his parents' marriage in Tarnów on 10 July 1923 (marriage register 1923, folio 27, entry 81).
 2 SOUR @S600086@
 3 PAGE Act 117/1920, remarks
+3 QUAY 3
 1 DEAT Y
 2 DATE 26 AUG 1991
 2 PLAC Kibbutz Zikim, Israel
@@ -52,6 +61,7 @@
 3 CONT The film places this about a year after his stroke. Ada recalls running with his wheelchair during the Gulf War sirens (January to February 1991), so the stroke was about late 1990, which fits his death in August 1991.
 2 SOUR @S600145@
 3 PAGE 18:09-18:56
+3 QUAY 1
 1 OCCU Hebrew teacher
 2 DATE BEF 1939
 2 PLAC Second Polish Republic
@@ -59,11 +69,14 @@
 2 NOTE Before the war, as his daughter Ada tells it: he had studied a great deal, knew Hebrew thoroughly, including vowel points, and had fine handwriting.
 2 SOUR @S600145@
 3 PAGE 02:30-02:54
+3 QUAY 1
 2 SOUR @S600107@
 3 PAGE Writer's note
+3 QUAY 1
 3 NOTE The memorial page that he wrote about his father Mojżesz, in literary Hebrew, shows his command of the language (photos/I500050-5.jpg).
 2 SOUR @S600146@
 3 PAGE Personal communication, 16 Dec 2026
+3 QUAY 1
 1 OCCU Typesetter at a printing house
 2 DATE FROM 21 MAR 1949 TO 31 JUL 1973
 2 PLAC Israel
@@ -71,34 +84,42 @@
 3 CONT He checked spelling, and the family says he proofread the Hebrew Encyclopedia. Afterwards he worked at small print shops.
 2 SOUR @S600145@
 3 PAGE 02:54, 14:09-14:22, 16:42
+3 QUAY 1
 1 RESI
 2 DATE AFT 1949
 2 PLAC Tel Aviv, Israel
 2 NOTE The family home in Tel Aviv. The film gives no years; the date is only "after the 1949 immigration". He stayed on there alone for a time after Yocheved moved to Kibbutz Zikim, until his son Moshe brought him to the kibbutz.
 2 SOUR @S600145@
 3 PAGE 00:07, 17:04
+3 QUAY 1
 1 RESI
 2 DATE BEF 1991
 2 PLAC Kibbutz Zikim, Israel
 2 NOTE The film gives no years; he lived there until he died at the kibbutz in August 1991. At the kibbutz he swapped his suits and ties for kibbutz clothes; his first job was cleaning the salt shakers and napkins in the dining hall. After his stroke he used a wheelchair and Yocheved cared for him at home.
 2 SOUR @S600145@
 3 PAGE 17:33-18:09
+3 QUAY 1
 1 BURI
 2 PLAC Kibbutz Zikim cemetery
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME Victor /Helfgott/
 2 GIVN Victor
 2 TYPE aka
 2 NOTE The name on his 1948 JDC emigration card; his birth act gives Wiktor Leib.
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01069
+3 QUAY 3
 1 OCCU Joiner
 2 DATE 1948
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01069
+3 QUAY 3
 1 NATI Stateless
 2 DATE 1948
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01069
+3 QUAY 3
 1 RESI
 2 DATE BET 1939 AND 1945
 2 PLAC Gorky, Russian SFSR, Soviet Union
@@ -106,6 +127,7 @@
 2 NOTE His cousin Malka Glikstein's memoir says that he and Yocheved survived the war in Russia, that someone took care of him in Gorky, and that after the war they came back and then settled in Israel.
 2 SOUR @S600118@
 3 PAGE p. 13
+3 QUAY 1
 1 RESI
 2 DATE 1948
 2 PLAC Linz-Ebelsberg, Upper Austria, Allied-occupied Austria (US zone)
@@ -113,6 +135,7 @@
 2 NOTE Address on the JDC card, recorded when the file was opened on 17 November 1948: Linz Ebelsberg Bl.1/312, with his wife Julja and daughter Adela. The card does not say how long they lived there.
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01069
+3 QUAY 3
 1 EVEN
 2 TYPE Emigration file
 2 DATE FROM 17 NOV 1948 TO 4 MAY 1950
@@ -121,17 +144,19 @@
 2 NOTE A.J.D.C. Emigration Service, Vienna, file AUS 96, with his wife and daughter. Australia is written as the country of destination, which is the plan when the file was opened, not proof that they went. He later lived and died in Israel.
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01069
+3 QUAY 2
 1 IMMI
 2 DATE 26 FEB 1949
 2 PLAC Israel
 2 NOTE Arrived on the ship "Abbazia" from Italy on 26 February 1949, with his father's name Moshe, his wife Yocheved and daughter Ada; sent to Netanya. The date fits Yocheved's IRO card, "Left for Palestine" 11.2.49, and his job from 21.3.1949.
 2 SOUR @S600147@
 3 PAGE Entry 111
+3 QUAY 3
 1 FAMS @F500002@
 1 FAMC @F500016@
 1 SOUR @S500002@
 2 PAGE Avigdor Helfgott
-2 QUAY 3
+2 QUAY 1
 2 DATA
 3 DATE 27 SEP 2022
 3 TEXT התווסף על ידי אישור ™Smart Match
@@ -180,8 +205,11 @@
 1 NOTE His son Moshe says in the family film that all of his family was murdered; Ada calls him "a Polish aristocrat" who brought home salted herring from south Tel Aviv.
 2 SOUR @S600145@
 3 PAGE 14:54-15:13
+3 QUAY 1
 1 NOTE He wrote the memorial page among his father Mojżesz's photos (photos/I500050-5.jpg), which copies out the gravestone text and says "he died in 1936 when I was 16". The page is unsigned; his grandson Gil confirms he wrote it, and it fits: he was 16 in June 1936.
 2 SOUR @S600107@
 3 PAGE Writer's note
+3 QUAY 2
 2 SOUR @S600146@
 3 PAGE Personal communication, 16 Dec 2026
+3 QUAY 1

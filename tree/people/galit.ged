@@ -3,9 +3,13 @@
 1 NAME Galit //
 2 GIVN Galit
 2 _MARNM Amitai
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME גלית //
 2 GIVN גלית
 2 NOTE Hebrew alternate name is an AI translation of the attested name Galit //; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 FAMS @F500008@
 1 RIN MH:I500031

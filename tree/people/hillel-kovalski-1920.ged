@@ -5,20 +5,26 @@
 2 SURN Kovalski
 2 SOUR @S600139@
 3 PAGE The victim, in his own page
+3 QUAY 2
 2 SOUR @S600140@
 3 PAGE Named as a brother
+3 QUAY 2
 1 NAME הלל /קובלסקי/
 2 GIVN הלל
 2 SURN קובלסקי
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form הלל קובלסקי attested in his Page of Testimony, source S600139 already cited in the tree.
 2 SOUR @S600139@
 3 PAGE The victim, in his own page
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1920
 2 SOUR @S600139@
 3 PAGE Date and place of birth
+3 QUAY 2
 1 DEAT Y
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMC @F500049@
 1 RIN MH:I500144
 1 _UID 66D4A8ABF3D58E68093E2CE95D77C7FB

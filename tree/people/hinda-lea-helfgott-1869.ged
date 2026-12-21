@@ -3,10 +3,14 @@
 1 NAME Hinda Lea /Helfgott/
 2 GIVN Hinda Lea
 2 SURN Helfgott
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME הינדה לאה /הלפגוט/
 2 GIVN הינדה לאה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hinda Lea /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 DEAT Y
 2 PLAC General hospital (szpital powszechny), Tarnów, Kraków Voivodeship, Second Polish Republic
@@ -14,11 +18,13 @@
 2 CAUS Crushing injury (zmiażdżenie)
 2 SOUR @S600066@
 3 PAGE Act 117/1922
+3 QUAY 3
 2 DATE 6 JUL 1922
 1 BIRT
 2 DATE ABT 1869
 2 SOUR @S600066@
 3 PAGE Act 117/1922
+3 QUAY 2
 3 NOTE Age 53 at death in July 1922.
 1 BURI
 2 DATE 6 JUL 1922
@@ -26,6 +32,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600066@
 3 PAGE Act 117/1922
+3 QUAY 3
 1 NOTE Her 1922 death act registers her as Hinda Fertig, married, and names her parents as Chaskel Helfgott and Gitla Pinczowska, which confirms her place in the Helfgott family. The act gives the death and the burial on the same day, 6 July 1922, with the death at 9 in the evening; both dates are kept as written.
 1 FAMS @F500040@
 1 FAMC @F500041@

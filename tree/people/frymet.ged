@@ -4,10 +4,13 @@
 2 GIVN Frymet
 2 SOUR @S600160@
 3 PAGE Mother, "Frymeta", in her daughter Basche's death act, 1901
+3 QUAY 2
 2 NOTE Her daughter's death act (1901) names the parents as "Izaka i Frymety Kinzlinger" and gives no separate maiden name for her.
 1 NAME פרימט //
 2 GIVN פרימט
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Frymet //; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 FAMS @F500046@
 1 RESI
@@ -16,6 +19,7 @@
 2 NOTE Their daughter Basche's death act (1901) gives Wiśnicz as the parents' place. It doesn't say when they lived there or whether they were still alive in 1901.
 2 SOUR @S600160@
 3 PAGE Act 86/1901
+3 QUAY 2
 1 NOTE Basche's granddaughter Chaja Frymet (b. 1889) may be named after her, which would fit but proves nothing.
 1 RIN MH:I500126
 1 _UID 66D1D3DFD914B099E52FF3800CD79478

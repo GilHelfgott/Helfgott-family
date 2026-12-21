@@ -4,13 +4,17 @@
 2 GIVN Gershon
 2 SOUR @S600126@
 3 PAGE Husband's name in his wife Feiga's page
+3 QUAY 2
 1 NAME גרשון //
 2 GIVN גרשון
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form גרשון attested in his wife Feiga's Page of Testimony, source S600126 already cited in the tree.
 2 SOUR @S600126@
 3 PAGE Husband's name in his wife Feiga's page
+3 QUAY 2
 1 SEX M
 1 DEAT Y
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMS @F500065@
 1 RIN MH:I500185
 1 _UID 6AE7ED5E14E6B1D2A73EB1B19027AD6D

@@ -5,10 +5,13 @@
 2 SURN Helfgott
 2 SOUR @S610383@
 3 PAGE Child named in her own birth act
+3 QUAY 3
 1 NAME חוה /הלפגוט/
 2 GIVN חוה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Chawa /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 15 SEP 1894
@@ -16,7 +19,10 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S610383@
 3 PAGE Act 383/1894, scan 274; records birth date and names Hinda Lea Helfgott as mother. Father column blank.
+3 QUAY 3
 1 DEAT Y
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMC @F500040@
 1 EVEN
 2 TYPE Naming
@@ -25,9 +31,11 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S610383@
 3 PAGE Act 383/1894
+3 QUAY 3
 1 NOTE Her birth act (383/1894) records her as born out of wedlock, with the father's column left blank, to Hinda Lea Helfgott of Tarnów, daughter of Chaskel Helfgott, synagogue attendant, and Gitla. The house is written 119 over 120. Midwife: Sara Reinhold of Tarnów.
 2 SOUR @S610383@
 3 PAGE Act 383/1894
+3 QUAY 3
 1 RIN MH:I500105
 1 _UID 66CDFF4DF39302D04D4B883432B2A695
 1 OBJE

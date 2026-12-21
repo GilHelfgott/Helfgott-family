@@ -5,26 +5,35 @@
 2 SURN Perlman
 2 SOUR @S600099@
 3 PAGE The husband, in his own marriage certificate
+3 QUAY 3
 1 NAME חיים /פרלמן/
 2 GIVN חיים
 2 SURN פרלמן
 2 NOTE Hebrew alternate name for bilingual search (#124). This form, חיים פרלמן, appears in his 1946 marriage certificate, source S600099, already cited on the main name above.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 25 SEP 1922
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S690001@
+3 QUAY 0
 1 DEAT Y
 2 DATE 28 FEB 1990
 2 PLAC Givatayim, Israel
+2 SOUR @S690001@
+3 QUAY 0
 1 BURI
 2 PLAC Kiryat Shaul, Tel Aviv, Israel
 2 SOUR @S600128@
 3 PAGE Own visits to the grave, reported 14 Dec 2026
+3 QUAY 1
 1 OCCU Labourer (פועל)
 2 DATE 27 NOV 1946
 2 SOUR @S600099@
 3 PAGE Certificate No. H 87021
+3 QUAY 3
 1 RESI
 2 DATE 27 NOV 1946
 2 PLAC HaKishon 82, Tel Aviv, Mandatory Palestine
@@ -32,6 +41,7 @@
 2 NOTE His address on his marriage certificate. His father Yechiel's file already gives the same address.
 2 SOUR @S600099@
 3 PAGE Certificate No. H 87021
+3 QUAY 3
 1 FAMS @F500004@
 1 FAMC @F500014@
 1 RIN MH:I500010

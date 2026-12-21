@@ -5,10 +5,13 @@
 2 SURN Helfgott
 2 SOUR @S600075@
 3 PAGE Child named in her own birth act
+3 QUAY 3
 1 NAME חנה פראדל /הלפגוט/
 2 GIVN חנה פראדל
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Chana Fradel /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 9 DEC 1908
@@ -16,8 +19,11 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600075@
 3 PAGE Act 541/1908
+3 QUAY 2
 3 NOTE The register supports the date, but gives the address as Pl. Rybny 7, not ul. Żydowska 20.
 1 DEAT Y
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMC @F500040@
 1 EVEN
 2 TYPE Naming
@@ -26,6 +32,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600075@
 3 PAGE Act 541/1908
+3 QUAY 3
 1 NOTE Her birth act notes that the entry was completed by order of the District Office (c.k. Starostwo) in Tarnów of 13 December 1909, no. 20/R, the decree that the archive's 2026 letter mentions. Józef Fertig's name stands in the remarks in pencil.
 1 RIN MH:I500112
 1 _UID 66CE010B6A3CE4143DEEC2DE750F5906
