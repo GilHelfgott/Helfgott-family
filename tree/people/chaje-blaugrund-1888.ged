@@ -11,7 +11,7 @@
 2 GIVN חיה
 2 SURN בלאוגרונד
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Chaje /Blaugrund/; this Hebrew form is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 SEX F
 1 BIRT
@@ -23,18 +23,18 @@
 3 QUAY 2
 3 PAGE Act 74/1910
 1 DEAT Y
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 DATE 1910
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600105@
-3 QUAY 3
+3 QUAY 2
 3 PAGE Act 74/1910
 1 NOTE Her marriage act names her parents as Józef Samuel Blaugrund and Chana Feiga née Genger (the maiden name is hard to read), of Tuchów.
 2 SOUR @S600105@
-3 QUAY 3
+3 QUAY 2
 3 PAGE Act 74/1910
 1 FAMS @F500069@
 1 RIN MH:I500193

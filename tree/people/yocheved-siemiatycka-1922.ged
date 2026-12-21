@@ -4,15 +4,15 @@
 2 GIVN Yocheved
 2 SURN Siemiatycka
 2 _MARNM Helfgott
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME יוכבד /הלפגוט/
 2 TYPE married
 2 GIVN יוכבד
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name for bilingual search (#124). This married-name form, יוכבד הלפגוט, appears in the BillionGraves text already cited in this file.
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX F
 1 BIRT
 2 DATE 15 APR 1922
@@ -48,7 +48,7 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE Handwritten on her IRO card: "Left for Palestine", dated 11.2.49. The card counts 3 in her family unit, so Avigdor and Ada probably left with her; their own IRO cards have not been seen.
 2 SOUR @S600088@
-3 QUAY 3
+3 QUAY 2
 3 PAGE Serial no. 81.062/3
 1 DEAT Y
 2 DATE 9 APR 2015
@@ -60,7 +60,7 @@
 1 OCCU dressmaker
 2 DATE 1948
 2 SOUR @S600087@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File AUS 96, card 31157_176235-01070
 1 BURI
 2 DATE 12 APR 2015
@@ -126,7 +126,7 @@
 2 TYPE aka
 2 NOTE The name on her 1948 JDC emigration card.
 2 SOUR @S600087@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File AUS 96, card 31157_176235-01070
 1 NAME Julia /Siemiatycka/
 2 GIVN Julia
@@ -134,7 +134,7 @@
 2 TYPE aka
 2 NOTE Her name on the post-war list of survivors registered in Poland, the same first name as on her 1948 JDC card (Julja).
 2 SOUR @S600116@
-3 QUAY 2
+3 QUAY 3
 3 PAGE Page 46
 1 RESI
 2 DATE 1939
@@ -151,11 +151,11 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Registered as a survivor in Warsaw after the war: "Siemiatycka Julia, 1922, Mojżesz, Fejga", present address Warsaw. The list gives no date for her registration; the dates here only say after the war and before she entered Austria. Her IRO card separately says she entered Austria in October 1947; that card does not say when she left Warsaw.
 2 SOUR @S600116@
-3 QUAY 2
+3 QUAY 3
 3 PAGE Page 46
 1 NOTE Her JDC emigration card gives her birth as 15 April 1922 in Drohiczyn. The tree's Warsaw is kept: her 1948 IRO statistical card (photos/I500005.jpg) also says Warsaw, while her father's Yad Vashem page gives Drohiczyn as his own birthplace.
 1 SOUR @S600087@
-2 QUAY 3
+2 QUAY 2
 2 PAGE File AUS 96, card 31157_176235-01070
 2 NOTE Gives her birthplace as Drohiczyn; the date, 15 April 1922, matches the tree.
 1 RESI
@@ -164,7 +164,7 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE Address on the JDC card, recorded when the file was opened on 17 November 1948: Linz Ebelsberg Bl.1/312; occupation dressmaker, as in the tree. The card does not say how long they lived there.
 2 SOUR @S600087@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File AUS 96, card 31157_176235-01070
 1 FAMS @F500002@
 1 FAMC @F500017@

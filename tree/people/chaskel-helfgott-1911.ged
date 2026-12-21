@@ -9,8 +9,8 @@
 1 NAME יחזקאל //
 2 GIVN יחזקאל
 2 NOTE Hebrew given name from Gil Helfgott, family testimony, 19 December 2026. Given name only; the Latin archival spelling remains the primary name.
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 17 JUL 1911
@@ -21,19 +21,19 @@
 3 PAGE Act 295/1911
 3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
 1 DEAT Y
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 OCCU Tailor
 2 DATE 28 DEC 1946
 2 PLAC Linz, Austria
 2 SOUR @S600190@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File 946
 1 RESI
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File 946, address when the file was opened
 1 EVEN
 2 TYPE Emigration file, AJDC Vienna (destination Paraguay)

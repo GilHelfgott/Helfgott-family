@@ -3,20 +3,20 @@
 2 GIVN Feiga Hinda
 2 SURN Helfgott
 2 SOUR @S600191@
-3 QUAY 3
+3 QUAY 2
 3 PAGE Card M.3192, as Feiga-Hinda Helfgot
 1 NAME Feiga Inda /Helfgott/
 2 GIVN Feiga Inda
 2 SURN Helfgott
 2 TYPE aka
 2 SOUR @S600190@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File 946, her own card
 1 NAME פייגה הינדה /הלפגוט/
 2 GIVN פייגה הינדה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Feiga Hinda /Helfgott/; the Hebrew form itself is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 SEX F
 1 BIRT
@@ -35,7 +35,7 @@
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File 946, her own card
 1 EVEN
 2 TYPE Emigration file, AJDC Vienna (destination Paraguay)

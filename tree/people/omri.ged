@@ -2,12 +2,12 @@
 1 _UPD 25 FEB 2013 13:56:56 GMT -0600 
 1 NAME Omri //
 2 GIVN Omri
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME עמרי //
 2 GIVN עמרי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Omri //; the Hebrew form itself is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 SEX M
 1 FAMC @F500007@

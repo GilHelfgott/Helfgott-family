@@ -3,8 +3,8 @@
 1 NAME Zvi (Hirsch) /Daichowski/
 2 GIVN Zvi (Hirsch)
 2 SURN Daichowski
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME צבי /דיכובסקי/
 2 GIVN צבי
 2 SURN דיכובסקי
@@ -49,8 +49,8 @@
 3 PAGE File מ-7028/19, pages 8-11
 1 BURI
 2 PLAC Sgula, Petah Tiqwa, Israel
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 IMMI
 2 DATE 27 OCT 1925
 2 PLAC Haifa, Mandatory Palestine
@@ -59,7 +59,7 @@
 3 CONT He travelled on a Polish passport issued at Lida on 10 August 1925, with a visa granted at Warsaw on 3 September 1925.
 3 CONT The passport number is written "186" on the 1925 form and typed "186P" on the archive's letter of 18 April 1944.
 2 SOUR @S600148@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File מ-7028/19, pages 6 and 9
 1 RESI
 2 PLAC Kfar Ganim, Petah Tikva, Israel
@@ -68,7 +68,7 @@
 3 PAGE Chapter 8, pp. 131-137
 2 NOTE His address in his 1944 naturalization file, and on the archive's letter to him of 18 April 1944.
 2 SOUR @S600148@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File מ-7028/19, pages 6 and 10
 1 OCCU Citrus grower and poultry farmer
 2 SOUR @S600101@
@@ -76,7 +76,7 @@
 3 PAGE Chapter 8, pp. 131-137
 2 NOTE His 1925 immigration particulars give "agriculture", and his 1944 naturalization papers "farmer" (Hebrew אכר).
 2 SOUR @S600148@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File מ-7028/19, pages 9-11
 1 NATU
 2 DATE 10 APR 1944
@@ -90,7 +90,7 @@
 1 DSCR Medium height, brown eyes, blond hair
 2 DATE 27 OCT 1925
 2 SOUR @S600148@
-3 QUAY 3
+3 QUAY 2
 3 PAGE File מ-7028/19, page 9
 1 FAMS @F500015@
 1 FAMC @F500054@

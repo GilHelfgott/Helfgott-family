@@ -4,13 +4,13 @@
 2 GIVN Freude
 2 SURN Hönigwachs
 2 _MARNM Weisenberg
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME פרוידה /הוניגווקס/
 2 GIVN פרוידה
 2 SURN הוניגווקס
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Freude /Hönigwachs/; the Hebrew form itself is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 NAME Freda /Weisenberg/
 2 GIVN Freda

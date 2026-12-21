@@ -2,12 +2,12 @@
 1 _UPD 5 SEP 2025 17:16:27 GMT -0600 
 1 NAME Barak //
 2 GIVN Barak
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME ברק //
 2 GIVN ברק
 2 NOTE Hebrew alternate name is an AI translation of the attested name Barak //; the Hebrew form itself is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 SEX M
 1 FAMC @F500058@

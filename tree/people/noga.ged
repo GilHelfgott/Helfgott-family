@@ -2,12 +2,12 @@
 1 _UPD 25 FEB 2013 13:57:19 GMT -0600 
 1 NAME Noga //
 2 GIVN Noga
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME נגה //
 2 GIVN נגה
 2 NOTE Hebrew alternate name is an AI translation of the attested name Noga //; the Hebrew form itself is not attested.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 SEX F
 1 FAMS @F500010@

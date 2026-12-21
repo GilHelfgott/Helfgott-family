@@ -11,7 +11,7 @@
 2 GIVN משה
 2 SURN עפשטין
 2 NOTE Hebrew alternate name is an AI translation of the attested name Moshe /Epshtein/; the Hebrew form itself is not attested. The surname spelling עפשטין is attested in Hebrew text in Menashe Epshtein's file; the full Hebrew form is still our rendering.
-2 SOUR @S699001@
+2 SOUR @S690001@
 3 QUAY 0
 1 NAME משה
 2 GIVN משה
@@ -24,8 +24,8 @@
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
 3 NOTE Today: Warsaw, Poland.
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMC @F500064@
 1 RIN MH:I500184
 1 _UID 6AE79F44693D018CDCA6069C00FEBCA9

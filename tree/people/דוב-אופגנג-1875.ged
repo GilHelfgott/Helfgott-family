@@ -3,8 +3,8 @@
 1 NAME דוב /אופגנג/
 2 GIVN דוב
 2 SURN אופגנג
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME Berak Dov /Ofgang/
 2 GIVN Berak Dov
 2 SURN Ofgang
@@ -17,24 +17,24 @@
 2 DATE 1875
 2 PLAC Ujazdów, Włodawa district, Siedlce Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Ujazdów, Włodawa County, Lublin Voivodeship, Poland.
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
 3 NOTE Today: Warsaw, Poland.
 2 CAUS Murdered in the Holocaust
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 OCCU Merchant
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
-2 SOUR @S699002@
-3 QUAY 0
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500021@
 1 FAMC @F500026@
 1 SOUR @S500001@
