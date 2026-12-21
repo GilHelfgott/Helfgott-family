@@ -498,44 +498,47 @@ QUAY_STRICT = False
 
 
 def quay_problems(recs):
-    """Check 10: every fact cites a source, and every source citation of a person or a family
-    (on a fact, or on the record itself) carries a QUAY from 0 to 3. One finding per record."""
+    """Check 10: every fact cites a source, and every source citation in a person or a family
+    (on a fact, on a note, or on the record itself) carries exactly one QUAY from 0 to 3.
+    One finding per record."""
     out = []
+
+    def has_source(n):
+        return any(k.tag == 'SOUR' or has_source(k) for k in n.kids)
+
     for r in recs:
         if r.tag not in ('INDI', 'FAM'):
             continue
-        unsourced, no_quay, bad = 0, 0, set()
+        unsourced = sum(1 for k in r.kids if k.tag not in NOT_FACTS and not has_source(k))
+        no_quay, several, bad = 0, 0, set()
 
-        def cite(c):
-            nonlocal no_quay
-            q = [k.val.strip() for k in c.kids if k.tag == 'QUAY']
-            if not q:
-                no_quay += 1
-            for v in q:
-                if v not in ('0', '1', '2', '3'):
-                    bad.add(v)
+        def walk(n):
+            nonlocal no_quay, several
+            for k in n.kids:
+                if k.tag == 'SOUR':
+                    q = [c.val.strip() for c in k.kids if c.tag == 'QUAY']
+                    if not q:
+                        no_quay += 1
+                    elif len(q) > 1:
+                        several += 1
+                    bad.update(v for v in q if v not in ('0', '1', '2', '3'))
+                walk(k)
 
-        for k in r.kids:
-            if k.tag == 'SOUR':
-                cite(k)
-            elif k.tag not in NOT_FACTS:
-                cites = [c for c in k.kids if c.tag == 'SOUR']
-                if not cites:
-                    unsourced += 1
-                for c in cites:
-                    cite(c)
+        walk(r)
         parts = []
         if unsourced:
             parts.append(f'{unsourced} fact{"s" if unsourced > 1 else ""} with no source')
         if no_quay:
             parts.append(f'{no_quay} source citation{"s" if no_quay > 1 else ""} with no QUAY')
+        if several:
+            parts.append(f'{several} source citation{"s" if several > 1 else ""} with more than one QUAY')
         if bad:
             parts.append('QUAY ' + ', '.join(sorted(bad)) + ' (QUAY is 0, 1, 2 or 3)')
         if parts:
             who = label(r) if r.tag == 'INDI' else r.xref.strip('@')
-            out.append((r.xref, f'{who}: ' + '; '.join(parts) + '. Every fact needs a source with a QUAY (CONTRIBUTING.md)'))
+            out.append((r.xref, f'{who}: ' + '; '.join(parts)
+                        + '. Every fact needs a source, and every citation one QUAY (CONTRIBUTING.md)'))
     return out
-
 
 def git_lines(*args):
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout
