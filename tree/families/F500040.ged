@@ -44,9 +44,9 @@
 1 EVEN
 2 TYPE MYHERITAGE:REL_UNKNOWN
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 MARR
 2 DATE BET 1911 AND 1922
 2 NOTE We can't tell the exact date of the wedding, but based on all children born illegitimate and death record mentions her as Fertig we can assume they were married between last child was born and her death
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
