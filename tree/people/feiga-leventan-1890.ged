@@ -38,8 +38,9 @@
 1 DEAT Y
 2 PLAC Lwów, occupied Poland
 3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
-2 SOUR @S690002@
-3 QUAY 1
+2 SOUR @S600052@
+3 PAGE Item 1665150: during the war in Lwów, murdered in the Shoah
+3 QUAY 2
 1 BIRT
 2 DATE 1890
 2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
