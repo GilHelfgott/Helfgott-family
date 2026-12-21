@@ -4,17 +4,23 @@
 2 GIVN פנינה פרל
 2 SURN שער
 2 _MARNM ביסקוביץ
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
+2 SOUR @S690001@
+3 QUAY 0
 1 DEAT Y
 2 DATE 18 JUN 1942
 2 PLAC German-occupied Poland
 2 CAUS Holocaust
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMS @F500027@
 1 FAMC @F500033@
 1 SOUR @S500001@
 2 PAGE פנינה פרל ביסקוביץ (לבית שער)
-2 QUAY 3
+2 QUAY 1
 2 DATA
 3 DATE 27 SEP 2022
 3 TEXT נוסף באמצעות Person Discovery
@@ -24,4 +30,6 @@
 1 _UID 6332DED768D72510F3918B784EB5F5B8
 1 NOTE Named with her husband Leyb and daughter Hinde in the Hrubieszów Yizkor martyrs list. Per her son Yaakov's testimony she and Hinda were murdered on arrival at Sobibor; the Hrubieszów deportation waves were 2-4 and 7-10 June 1942 (per the Yad Vashem source cited here, which puts the eyewitness Yaakov on the first train, 2 June; whether she and Hinda were on that same train is not established here, so their exact date is left open), so the death date of 18 June 1942 in this record appears too late and needs review. See issue #115.
 2 SOUR @S600152@
+3 QUAY 2
 2 SOUR @S600153@
+3 QUAY 2
