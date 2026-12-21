@@ -26,8 +26,10 @@
 2 CONT The shared-parent link is an inference from these records, not a direct statement of siblinghood. They support identifying Mathel as Basche's probable older sister.
 2 SOUR @S600176@
 3 PAGE Tarnów marriage register, entry 8/1850: Mathel's parents
+3 QUAY 3
 2 SOUR @S600160@
 3 PAGE Tarnów death register, act 86/1901: Basche's parents
+3 QUAY 3
 1 OBJE
 2 FORM png
 2 FILE photos/I600109.png
