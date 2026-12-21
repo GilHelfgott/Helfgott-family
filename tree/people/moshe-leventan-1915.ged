@@ -5,17 +5,26 @@
 2 SURN Leventan
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME משה /לויטן/
 2 GIVN משה
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Moshe /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME משה
 2 GIVN משה
 2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 61, photos/I500136.jpg); the combined form above keeps its AI label.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 1915
+2 SOUR @S690001@
+3 QUAY 0
 1 DEAT Y
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMC @F500048@
 1 RIN MH:I500136
 1 _UID 66D3A4EDABD50C2B156D6DDFA52CC7BB

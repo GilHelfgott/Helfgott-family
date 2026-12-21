@@ -2,9 +2,13 @@
 1 _UPD 25 FEB 2013 13:57:49 GMT -0600 
 1 NAME Roi //
 2 GIVN Roi
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME רועי //
 2 GIVN רועי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Roi //; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 FAMS @F500009@
 1 FAMC @F500007@

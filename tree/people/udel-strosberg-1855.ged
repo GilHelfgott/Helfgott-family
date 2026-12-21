@@ -4,23 +4,29 @@
 2 SURN Strosberg
 2 SOUR @S600143@
 3 PAGE Act 66/1879
+3 QUAY 3
 1 NAME אודל /סטרוסברג/
 2 GIVN אודל
 2 SURN סטרוסברג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Udel /Strosberg/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME Udel /Strozberg/
 2 GIVN Udel
 2 SURN Strozberg
 2 TYPE aka
 2 SOUR @S600142@
 3 PAGE Entry 17/1905
+3 QUAY 3
 2 SOUR @S600144@
 3 PAGE Act 25/1900
+3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE ABT 1855
 2 NOTE Worked out from her age, 24, in October 1879.
 2 SOUR @S600143@
 3 PAGE Act 66/1879
+3 QUAY 2
 1 FAMS @F600054@
 1 NOTE Spelled Strosberg in the 1879 birth act and Strozberg in the 1900 death act and the 1905 marriage entry. Called Udla in the 1900 death act.

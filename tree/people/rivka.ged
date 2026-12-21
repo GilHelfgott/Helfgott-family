@@ -1,13 +1,17 @@
 0 @I600033@ INDI
 1 NAME Rivka //
 2 GIVN Rivka
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME רבקה //
 2 GIVN רבקה
 2 NOTE Exact Hebrew given name attested in her husband's Page of Testimony spouse field and in the Vasilishki necrology; no surname is claimed for this form.
 2 SOUR @S600032@
 3 PAGE Item 1496085, spouse field
+3 QUAY 2
 2 SOUR @S600119@
 3 PAGE Original printed p. 278, first Daichowski household
+3 QUAY 2
 1 SEX F
 1 DEAT Y
 2 CAUS Murdered in the Holocaust

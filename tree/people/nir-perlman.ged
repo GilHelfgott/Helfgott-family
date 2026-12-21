@@ -3,10 +3,14 @@
 1 NAME Nir /Perlman/
 2 GIVN Nir
 2 SURN Perlman
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME ניר /פרלמן/
 2 GIVN ניר
 2 SURN פרלמן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Nir /Perlman/; the Hebrew form itself is not attested. The surname spelling פרלמן is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 FAMC @F500005@
 1 RIN MH:I500015

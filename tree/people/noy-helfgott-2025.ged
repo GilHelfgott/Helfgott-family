@@ -3,13 +3,19 @@
 1 NAME Noy /Helfgott/
 2 GIVN Noy
 2 SURN Helfgott
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME נוי /הלפגוט/
 2 GIVN נוי
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Noy /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 26 JUL 2025
+2 SOUR @S690001@
+3 QUAY 0
 1 FAMC @F500057@
 1 RIN MH:I500161
 1 _UID 68BB4FCC2156B1E17A43D343D921875B
