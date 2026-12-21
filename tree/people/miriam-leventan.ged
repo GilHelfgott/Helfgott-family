@@ -5,15 +5,19 @@
 2 SURN Leventan
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME מרים /לויטן/
 2 GIVN מרים
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Miriam /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME מרים
 2 GIVN מרים
 2 NOTE Attested given name only, from the wife given-name field in her husband Yizhak's Page of Testimony; the combined form above keeps its AI label.
 2 SOUR @S600135@
 3 PAGE Wife given-name field
+3 QUAY 2
 1 NAME מרים /קאוואלסקי/
 2 GIVN מרים
 2 SURN קאוואלסקי
@@ -21,8 +25,11 @@
 2 NOTE Attested married form in the family notice; the surname there is the shared family surname.
 2 SOUR @S600140@
 3 PAGE Printed p. 573, family notice
+3 QUAY 2
 1 SEX F
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500049@
 1 FAMC @F500047@
 1 RIN MH:I500138

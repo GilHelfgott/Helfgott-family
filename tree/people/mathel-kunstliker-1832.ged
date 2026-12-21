@@ -4,10 +4,13 @@
 2 SURN Künstliker
 2 SOUR @S600176@
 3 PAGE Entry 8/1850, the bride, daughter of Isaac and Frommet Künstliker of Wiśnicz
+3 QUAY 3
 1 NAME מטל /קינסטליקר/
 2 GIVN מטל
 2 SURN קינסטליקר
 2 NOTE Hebrew alternate name is an AI translation of the attested name Mathel /Künstliker/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT 1832
@@ -16,6 +19,7 @@
 2 NOTE Worked out from her age, 18, in her marriage entry of February 1850, which gives Wiśnicz as her birthplace.
 2 SOUR @S600176@
 3 PAGE Entry 8/1850
+3 QUAY 2
 1 FAMC @F500046@
 1 FAMS @F600073@
 1 NOTE Her marriage entry (1850) names her parents as Isaac and Frommet Künstliker of Wiśnicz. Basche Kunstlinger's own death act (1901) names Basche's parents as Izak and Frymeta Kinzlinger of Wiśnicz: the same two first names, the same town and the same rare surname in another spelling.

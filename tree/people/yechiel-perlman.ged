@@ -3,18 +3,25 @@
 1 NAME Yechiel /Perlman/
 2 GIVN Yechiel
 2 SURN Perlman
+2 SOUR @S690002@
+3 QUAY 0
 1 NAME יחיאל מאיר /פרלמן/
 2 GIVN יחיאל מאיר
 2 SURN פרלמן
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form יחיאל מאיר פרלמן attested in the Hebrew marriage certificate S600099, already cited in the tree.
+2 SOUR @S600099@
+3 QUAY 3
 1 NAME Yechiel Meir /Perlman/
 2 GIVN Yechiel Meir
 2 SURN Perlman
 2 NOTE His full given name on his son Chaim's 1946 marriage certificate (יחיאל מאיר פרלמן), which gives his residence as Tel Aviv.
 2 SOUR @S600099@
 3 PAGE Certificate No. H 87021
+3 QUAY 3
 1 SEX M
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500014@
 1 FAMC @F500020@
 1 NOTE <p>Lived in HaQishon 82, Tel Aviv<br />הקישון 82, תל אביב</p>

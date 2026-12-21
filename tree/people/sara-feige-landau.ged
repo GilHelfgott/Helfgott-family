@@ -3,10 +3,14 @@
 1 NAME Sara Feige /Landau/
 2 GIVN Sara Feige
 2 SURN Landau
+2 SOUR @S690002@
+3 QUAY 0
 1 NAME שרה פייגה /לנדאו/
 2 GIVN שרה פייגה
 2 SURN לנדאו
 2 NOTE Hebrew alternate name is an AI translation of the attested name Sara Feige /Landau/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 NAME Sara Feiga /Schillaj/
 2 GIVN Sara Feiga
@@ -15,7 +19,10 @@
 2 NOTE Her daughter Eiga's marriage act names her as Sara Feiga née Landau, wife of Wigdor Schillaj, of Tarnów.
 2 SOUR @S600090@
 3 PAGE Act 57/1887
+3 QUAY 3
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 RESI
 2 DATE 1889
 2 PLAC Tarnów, Galicia, Austria-Hungary
@@ -23,6 +30,7 @@
 2 NOTE Her granddaughter Chaja Frymet's birth act of 1889 names her as Sara Feiga Schillaj, of Tarnów. Her maiden name Landau is not in the act.
 2 SOUR @S600089@
 3 PAGE Act 42/1889
+3 QUAY 3
 1 FAMS @F500043@
 1 RIN MH:I500122
 1 _UID 66D1B89A28DCD5434DCD0B3ADAE3A9E5

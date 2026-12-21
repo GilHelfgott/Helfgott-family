@@ -5,9 +5,12 @@
 2 SURN Pincowsk
 2 SOUR @S600081@
 3 PAGE Child named in his own birth act
+3 QUAY 3
 1 NAME משה דוד //
 2 GIVN משה דוד
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded given names Mojzesz Dawid only; the existing Latin surname stays as recorded. The Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 27 OCT 1886
@@ -15,8 +18,11 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600081@
 3 PAGE Act 401/1886
+3 QUAY 3
 1 DEAT Y
 2 DATE 9 MAY 1887
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMC @F500041@
 1 RIN MH:I500171
 1 _UID 69F531228326DD382C0D68F4037F5C4F
@@ -27,6 +33,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600081@
 3 PAGE Act 401/1886
+3 QUAY 3
 1 NOTE The act also records his death on 9 May 1887, as in the tree.
 1 OBJE
 2 FORM jpg

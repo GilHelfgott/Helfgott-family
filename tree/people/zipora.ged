@@ -4,13 +4,17 @@
 2 GIVN Zipora
 2 SOUR @S600099@
 3 PAGE Mother's name in her son Chaim's marriage certificate, 1946
+3 QUAY 3
 1 NAME צפרה //
 2 GIVN צפרה
 2 NOTE Exact Hebrew given name attested in the groom's mother field of the Hebrew marriage certificate; no surname is claimed for this form.
 2 SOUR @S600099@
 3 PAGE Groom's mother field
+3 QUAY 3
 1 SEX F
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500014@
 1 FAMC @F500021@
 1 RIN MH:I500047

@@ -5,16 +5,19 @@
 2 SURN Helfgott
 2 SOUR @S600085@
 3 PAGE The victim, in her own page
+3 QUAY 2
 1 NAME סושה //
 2 GIVN סושה
 2 SOUR @S600085@
 3 PAGE Item 8771616, given-name field; also listed in her mother's testimony under the children, age 13.
+3 QUAY 2
 1 SEX U
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600085@
 3 PAGE Item 8771616
 3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
+3 QUAY 2
 1 EVEN
 2 TYPE Deportation
 2 DATE SEP 1943
@@ -26,6 +29,8 @@
 3 QUAY 2
 1 BIRT
 2 DATE ABT 1926
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMC @F500016@
 1 RIN MH:I500056
 1 _UID 512C2D04C519888854E146D2262F3A8D
@@ -35,6 +40,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600085@
 3 PAGE Item 8771616
+3 QUAY 2
 1 NOTE Yad Vashem index record 8771616 lists Sosha Helfgott Fertig, child of Moshe and Chaja Frimet, as Female, age 13, and says Sosha was murdered in the Shoah without giving a date of death. The linked scan is the Page of Testimony for Chaja, submitted by Avigdor Helfgot; it lists Sosha among her children but does not state the child's sex. The memoir names Sasia among Chaya's children but does not state sex either. The tree records sex as unknown because no decisive evidence was found. The source does not tie age 13 to a particular year, so the tree's approximate birth year is unchanged. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943.
 1 OBJE
 2 FORM png

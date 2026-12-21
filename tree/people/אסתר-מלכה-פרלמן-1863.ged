@@ -2,16 +2,22 @@
 1 NAME אסתר מלכה /פרלמן/
 2 GIVN אסתר מלכה
 2 SURN פרלמן
+2 SOUR @S690002@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 1863
 2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S690002@
+3 QUAY 0
 1 RESI
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
@@ -19,6 +25,7 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600124@
 3 PAGE p. 599, under Perlman
+3 QUAY 2
 1 FAMS @F500020@
 1 FAMC @F600001@
 1 SOUR @S600001@

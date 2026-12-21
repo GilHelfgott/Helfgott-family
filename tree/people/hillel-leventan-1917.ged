@@ -5,17 +5,26 @@
 2 SURN Leventan
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME הלל /לויטן/
 2 GIVN הלל
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hillel /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME הלל
 2 GIVN הלל
 2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 54, photos/I500148.jpg); the combined form above keeps its AI label.
+2 SOUR @S600129@
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 1917
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMC @F500051@
 1 RIN MH:I500148
 1 _UID 66D4AA47CDC5DD6FD03F004603F3CF6D

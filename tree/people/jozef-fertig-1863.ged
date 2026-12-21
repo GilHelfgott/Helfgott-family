@@ -3,18 +3,22 @@
 1 NAME Józef /Fertig/
 2 GIVN Józef
 2 SURN Fertig
+2 SOUR @S690002@
+3 QUAY 0
 1 BURI
 2 DATE 28 MAR 1941
 2 PLAC Tarnów, Kraków District, General Government (German-occupied Poland)
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600095@
 3 PAGE Act 139/1941
+3 QUAY 3
 1 OCCU Commercial broker (pośrednik handlowy)
 2 DATE 1941
 2 PLAC Tarnów, Kraków District, General Government (German-occupied Poland)
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600095@
 3 PAGE Act 139/1941
+3 QUAY 3
 1 RESI
 2 DATE 1941
 2 ADDR Rybna 2
@@ -23,15 +27,19 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600095@
 3 PAGE Act 139/1941
+3 QUAY 3
 1 NOTE His 1941 death act names his parents as Chaim Leib Fertig and Sosche Tepper and gives his birth date as 15 October 1863, the date the tree already has. It calls him a widower, which fits the death of his wife Hinda Lea in 1922. The tree gives the place of death as "Jewish hospital, Tanow"; the act says the Jewish hospital in Tarnów.
 1 NAME יוזף /פרטיג/
 2 GIVN יוזף
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Józef /Fertig/; this complete Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME יוסף //
 2 GIVN יוסף
 2 SOUR @S600107@
 3 PAGE Father in the copied Hebrew gravestone inscription of his son Mojzesz Helfgott
+3 QUAY 2
 1 SEX M
 1 OCCU Broker (pośrednik), then merchant (kupiec)
 2 DATE FROM 1902 TO 1911
@@ -40,16 +48,23 @@
 2 NOTE Pencil notes next to his name in the remarks of his children's birth acts: "pośrednik" in 1902, "kupiec" in 1904, 1906, 1908 and 1911. With the 1893 to 1900 acts: eating-house keeper (1893), peddler (1896, 1898), merchant (1900 onward), and commercial broker at his death in 1941.
 2 SOUR @S600072@
 3 PAGE Act 175/1902, remarks
+3 QUAY 3
 2 SOUR @S600073@
 3 PAGE Act 162/1904, remarks
+3 QUAY 3
 2 SOUR @S600074@
 3 PAGE Act 151/1906, remarks
+3 QUAY 3
 2 SOUR @S600075@
 3 PAGE Act 541/1908, remarks
+3 QUAY 3
 2 SOUR @S600076@
 3 PAGE Act 295/1911, remarks
+3 QUAY 3
 1 BIRT
 2 DATE 15 OCT 1863
+2 SOUR @S690002@
+3 QUAY 0
 1 OCCU Peddler (domokrążnik), later merchant (kupiec)
 2 DATE FROM 1898 TO 1900
 2 PLAC Tarnów, Galicia, Austria-Hungary
@@ -57,13 +72,16 @@
 2 NOTE Pencil notes in the remarks of his sons' birth acts: "Józef Fertig domokrążnik" (act 403/1898) and "Józef Fertig kupiec" (act 241/1900).
 2 SOUR @S600068@
 3 PAGE Act 403/1898, remarks
+3 QUAY 3
 2 SOUR @S600069@
 3 PAGE Act 241/1900, remarks
+3 QUAY 3
 1 DEAT Y
 2 DATE 27 MAR 1941
 2 CAUS Diabetes mellitus
 2 SOUR @S600095@
 3 PAGE Act 139/1941
+3 QUAY 3
 2 PLAC Jewish hospital, Tarnów, Kraków District, General Government (German-occupied Poland)
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 1 FAMS @F500040@
@@ -71,6 +89,7 @@
 1 NOTE His identification with the Józef Fertig named as a sponsor in Dąbrowa birth act 1894/69 is not proved. The links to the Suchy Grunt Fertigs are a converging-evidence inference, explained in the birth family note.
 1 SOUR @S600183@
 2 PAGE A Józef Fertig of Suchy Grunt named as sponsor in act 69; identity not stated
+2 QUAY 3
 1 OCCU Peddler (domokrążca)
 2 DATE 1896
 2 PLAC Tarnów, Galicia, Austria-Hungary
@@ -78,6 +97,7 @@
 2 NOTE From his acknowledgement of paternity in his son Jakób Izak's birth act. The word is hand-written; "domokrążca" is my reading. By 1941 his death act calls him a commercial broker.
 2 SOUR @S600067@
 3 PAGE Act 391/1896, remarks
+3 QUAY 3
 1 SOUR @S600067@
 2 PAGE Act 391/1896, remarks (signed acknowledgement of paternity)
 2 QUAY 3
@@ -91,6 +111,7 @@
 2 NOTE From his acknowledgement of paternity, signed, in his son Mojżesz's 1893 birth act. Hand-written; "traktyernik" is my reading.
 2 SOUR @S600070@
 3 PAGE Act 9/1893, remarks
+3 QUAY 3
 1 OBJE
 2 FORM jpg
 2 FILE photos/I500103.jpg

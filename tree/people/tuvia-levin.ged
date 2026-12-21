@@ -4,12 +4,14 @@
 2 SURN Levin
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 2
 1 NAME טוביה /לוין/
 2 GIVN טוביה
 2 SURN לוין
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form טוביה לוין attested in the family book title, source S600101 already cited in the tree.
 2 SOUR @S600101@
 3 PAGE Family book title
+3 QUAY 2
 1 SEX M
 1 NOTE The book this comes from, "Tuvia Levin" by Yochanan Levin, is about him. Only its chapter on his wife's family is scanned in this repo, so his own dates are not filled in.
 1 FAMS @F600047@

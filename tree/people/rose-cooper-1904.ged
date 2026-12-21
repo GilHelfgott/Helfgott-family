@@ -5,19 +5,25 @@
 2 _MARNM Fertig
 2 SOUR @S600170@
 3 PAGE Signed bride's affidavit and marriage certificate
+3 QUAY 3
 1 NAME רוז /קופר/
 2 GIVN רוז
 2 SURN קופר
 2 NOTE Hebrew alternate name is an AI translation of the attested name Rose /Cooper/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT 1904
 2 SOUR @S600170@
 3 PAGE Bride's age, 22 in January 1926
+3 QUAY 2
 2 SOUR @S600172@
 3 PAGE Spouse's reported year of birth
+3 QUAY 2
 1 DEAT Y
 2 DATE 14 MAY 1995
 2 SOUR @S600174@
 3 PAGE Family's yahrzeit entry; civil death record not yet checked
+3 QUAY 2
 1 FAMS @F600072@

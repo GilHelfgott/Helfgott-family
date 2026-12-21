@@ -4,13 +4,19 @@
 2 GIVN Zipora
 2 SURN Helfgott
 2 _MARNM Amitai
+2 SOUR @S690002@
+3 QUAY 0
 1 NAME ציפורה /הלפגוט/
 2 GIVN ציפורה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Zipora /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE MAR 1950
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500007@
 1 FAMC @F500002@
 1 RIN MH:I500019

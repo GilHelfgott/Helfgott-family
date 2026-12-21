@@ -3,12 +3,18 @@
 1 NAME חנה  שרה //
 2 GIVN חנה  שרה
 2 _MARNM שער
+2 SOUR @S690002@
+3 QUAY 0
 1 SEX F
 1 BIRT
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 1942
 2 PLAC German-occupied Poland
 2 CAUS Holocaust
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500033@
 1 SOUR @S500001@
 2 PAGE חנה  שרה שער

@@ -4,12 +4,14 @@
 2 SURN Daichowski
 2 SOUR @S600044@
 3 PAGE Item 1542576
+3 QUAY 2
 1 NAME פייגל /דייכובסקי/
 2 GIVN פייגל
 2 SURN דייכובסקי
 2 NOTE Exact Hebrew form attested in her Page of Testimony given-name and maiden-surname fields.
 2 SOUR @S600044@
 3 PAGE Item 1542576, given name and maiden surname fields
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 26 OCT 1898
@@ -18,14 +20,17 @@
 2 NOTE The day is from her birth record. Her Page of Testimony gives only the year 1898.
 2 SOUR @S600141@
 3 PAGE Birth of Feiga, 26 Oct 1898, NHABGrodno/272/2/4, record F24
+3 QUAY 2
 2 SOUR @S600044@
 3 PAGE Item 1542576
+3 QUAY 2
 1 RESI
 2 PLAC Wasiliszki, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 SOUR @S600044@
 3 PAGE Item 1542576
+3 QUAY 2
 1 DEAT Y
 2 DATE 1942
 2 PLAC Wasiliszki, Reichskommissariat Ostland (German-occupied)
@@ -33,6 +38,7 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600044@
 3 PAGE Item 1542576
+3 QUAY 2
 1 NOTE Yad Vashem spells the surname Daichovsky / Deikhovski. The page gives no marital status.
 1 FAMC @F500054@
 1 OBJE

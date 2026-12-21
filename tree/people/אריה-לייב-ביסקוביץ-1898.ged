@@ -3,16 +3,22 @@
 1 NAME אריה לייב /ביסקוביץ/
 2 GIVN אריה לייב
 2 SURN ביסקוביץ
+2 SOUR @S690002@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 1898
 2 PLAC Poland
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 18 JUN 1942
 2 PLAC German-occupied Poland
 2 AGE 43-44
 2 CAUS Holocaust
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500027@
 1 FAMC @F500032@
 1 SOUR @S500001@

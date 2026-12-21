@@ -4,10 +4,13 @@
 2 SURN Daichowski
 2 SOUR @S600045@
 3 PAGE Item 1330999
+3 QUAY 2
 1 NAME חיה /דיכובסקי/
 2 GIVN חיה
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Chaya /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME חיה /מרשנסקי/
 2 GIVN חיה
 2 SURN מרשנסקי
@@ -15,12 +18,14 @@
 2 NOTE Attested married name, from her Page of Testimony given-name and married-surname fields.
 2 SOUR @S600045@
 3 PAGE Item 1330999, given name and married surname fields
+3 QUAY 2
 1 NAME Chaya /Marshansky/
 2 GIVN Chaya
 2 SURN Marshansky
 2 TYPE married
 2 SOUR @S600045@
 3 PAGE Item 1330999
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1903
@@ -28,12 +33,14 @@
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 SOUR @S600045@
 3 PAGE Item 1330999
+3 QUAY 2
 1 RESI
 2 PLAC Wasiliszki, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 SOUR @S600045@
 3 PAGE Item 1330999
+3 QUAY 2
 1 DEAT Y
 2 DATE 1942
 2 PLAC Wasiliszki, Reichskommissariat Ostland (German-occupied)
@@ -41,6 +48,7 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600045@
 3 PAGE Item 1330999
+3 QUAY 2
 1 NOTE Married (per Yad Vashem page 1330999, where she is listed under her married name Haia Marshansky / Khaia Mereshenski). Her husband's first name is not given.
 1 FAMC @F500054@
 1 OBJE

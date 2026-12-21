@@ -5,10 +5,13 @@
 2 SURN Pencowska
 2 SOUR @S600077@
 3 PAGE Child named in her own birth act
+3 QUAY 3
 1 NAME חוה מינדל /פנצובסקה/
 2 GIVN חוה מינדל
 2 SURN פנצובסקה
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Chawa Mindel /Pencowska/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 5 MAY 1878
@@ -16,7 +19,10 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600077@
 3 PAGE Act 192/1878
+3 QUAY 3
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500059@
 1 FAMC @F500041@
 1 RIN MH:I500167
@@ -28,6 +34,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600077@
 3 PAGE Act 192/1878
+3 QUAY 3
 1 NOTE Birth act 192/1878 names Chaskel Helfgott, unmarried, attendant (obsługacz) in Tarnów, as father; he acknowledged paternity before the witnesses. A pencil note "m. 23/8 904" stands beside the entry; its meaning is not stated.
 1 OBJE
 2 FORM jpg

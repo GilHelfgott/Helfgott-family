@@ -4,6 +4,7 @@
 2 SURN אופגנג
 2 SOUR @S600043@
 3 PAGE Item 579053
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1914
@@ -11,15 +12,18 @@
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600043@
 3 PAGE Item 579053
+3 QUAY 2
 1 OCCU Pupil
 2 SOUR @S600043@
 3 PAGE Item 579053
+3 QUAY 2
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600043@
 3 PAGE Item 579053
+3 QUAY 2
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
@@ -27,6 +31,7 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600043@
 3 PAGE Item 579053
+3 QUAY 2
 1 NOTE Single (per Yad Vashem page 579053).
 1 NOTE A second Yad Vashem page (1375803, by her sister Khana Rutenberg) gives her birth year as 1916; page 579053 (by Meir Yekhiel Perlman) gives 1914. Birth year kept as 1914; the two pages disagree.
 1 FAMC @F500021@

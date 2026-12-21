@@ -5,12 +5,15 @@
 2 SURN Weisenberg
 2 SOUR @S600092@
 3 PAGE Child named in his own birth entry
+3 QUAY 3
 2 SOUR @S600091@
 3 PAGE The deceased, in his own death act
+3 QUAY 3
 1 NAME חיים //
 2 GIVN חיים
 2 SOUR @S600082@
 3 PAGE Father's given-name field in his daughter Chaya Frimet's Page of Testimony.
+3 QUAY 2
 1 SEX M
 1 BURI
 2 DATE 17 FEB 1935
@@ -22,6 +25,7 @@
 2 NOTE His gravestone in the Tarnów Jewish cemetery (sector tar29, grave 34) is indexed under "Sofer", the word the gravestone uses for his occupation, סופר סת״ם, in the surname field. The index gives his father as Nata Menachem and 17 February 1935, the burial date, as the date of death. See issue #110.
 2 SOUR @S600149@
 3 PAGE Sector tar29, grave 34
+3 QUAY 2
 1 DEAT Y
 2 CAUS Cardiac asthma (Asthma cardiale)
 2 NOTE His death act (35/1935) confirms the date and the address, Sienkiewicza 5, and names his parents Natan and Basia née Kunstlinger. The act gives his birth as 8 December 1860; the tree's 3 December is kept (see his birth).
@@ -46,12 +50,16 @@
 2 NOTE His daughter Chaja Frymet's birth act of 1889 and his own marriage act of 1887 both call him "pisarz Tory", a Torah scribe.
 2 SOUR @S600089@
 3 PAGE Act 42/1889
+3 QUAY 3
 2 SOUR @S600090@
 3 PAGE Act 57/1887
+3 QUAY 3
 2 SOUR @S600104@
 3 PAGE Act 489/1887
+3 QUAY 3
 2 SOUR @S600105@
 3 PAGE Act 74/1910
+3 QUAY 3
 1 FAMS @F500018@
 1 FAMC @F500045@
 1 NOTE His marriage act (57/1887) says he was born in Tarnów and was a Torah scribe ("pisarz Tory") living in Tarnów, aged 26 years 6 months in June 1887, which fits his birth in December 1860.

@@ -3,15 +3,21 @@
 1 NAME הינדה הינדע /ביסקוביץ/
 2 GIVN הינדה הינדע
 2 SURN ביסקוביץ
+2 SOUR @S690002@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 1924
 2 PLAC Second Polish Republic
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 1942
 2 PLAC German-occupied Poland
 2 AGE 17-18
 2 CAUS Holocaust
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMC @F500027@
 1 SOUR @S500001@
 2 PAGE הינדה הינדע ביסקוביץ

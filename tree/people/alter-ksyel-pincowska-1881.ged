@@ -5,9 +5,12 @@
 2 SURN Pincowska
 2 SOUR @S600079@
 3 PAGE Child named in his own birth act
+3 QUAY 3
 1 NAME אלטר //
 2 GIVN אלטר
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded given name Alter only; the spelling of Ksyel is left open. The Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 7 OCT 1881
@@ -15,10 +18,12 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600079@
 3 PAGE Act 342/1881
+3 QUAY 3
 1 DEAT Y
 2 DATE 24 DEC 1885
 2 SOUR @S600079@
 3 PAGE Act 342/1881
+3 QUAY 2
 1 FAMC @F500041@
 1 RIN MH:I500169
 1 _UID 69F52C7E618EF5D448CAFFB5F5A7D602
@@ -29,6 +34,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600079@
 3 PAGE Act 342/1881
+3 QUAY 3
 1 NOTE Birth act 342/1881 gives the house as Pogwizdów 52/53. The act also records his death on 24 December 1885.
 1 OBJE
 2 FORM jpg

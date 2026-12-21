@@ -4,32 +4,39 @@
 2 SURN Helfgott
 2 SOUR @S600191@
 3 PAGE Card M.3192, as Feiga-Hinda Helfgot
+3 QUAY 3
 1 NAME Feiga Inda /Helfgott/
 2 GIVN Feiga Inda
 2 SURN Helfgott
 2 TYPE aka
 2 SOUR @S600190@
 3 PAGE File 946, her own card
+3 QUAY 3
 1 NAME פייגה הינדה /הלפגוט/
 2 GIVN פייגה הינדה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Feiga Hinda /Helfgott/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 1 AUG 1943
 2 PLAC Siberia, USSR
 2 SOUR @S600191@
 3 PAGE Card M.3192
+3 QUAY 2
 1 EVEN
 2 TYPE Contact address on undated AJDC Paris card
 2 NOTE Card M.3192 lists a family contact address c/o the Jewish Committee (K.Z.), Goldhammera 1, Tarnów. It does not establish residence or when this card was made relative to the Vienna file.
 2 SOUR @S600191@
 3 PAGE Card M.3192
+3 QUAY 3
 1 RESI
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
 3 PAGE File 946, her own card
+3 QUAY 3
 1 EVEN
 2 TYPE Emigration file, AJDC Vienna (destination Paraguay)
 2 DATE FROM 28 DEC 1946 TO 12 JUL 1948
@@ -37,6 +44,7 @@
 2 NOTE Her own card in file 946, with her parents Chaskel and Rachela; nationality Polish. Paraguay is the plan when the file was opened, not proof of arrival.
 2 SOUR @S600190@
 3 PAGE File 946, her own card
+3 QUAY 3
 1 FAMC @F600081@
 1 OBJE
 2 FORM pdf

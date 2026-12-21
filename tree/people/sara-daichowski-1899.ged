@@ -4,10 +4,13 @@
 2 SURN Daichowski
 2 SOUR @S600141@
 3 PAGE Birth of Sara, 28 Nov 1899, NHABGrodno/272/2/6, record F20
+3 QUAY 2
 1 NAME שרה /דיכובסקי/
 2 GIVN שרה
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Sara /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 28 NOV 1899
@@ -15,5 +18,6 @@
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 SOUR @S600141@
 3 PAGE Birth of Sara, 28 Nov 1899, NHABGrodno/272/2/6, record F20
+3 QUAY 2
 1 NOTE The book "Tuvia Levin" does not name her among the children. Her absence from the book does not show what became of her; no death record has been found.
 1 FAMC @F500054@

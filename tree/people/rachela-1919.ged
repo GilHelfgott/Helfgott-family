@@ -4,11 +4,15 @@
 2 _MARNM Helfgott
 2 SOUR @S600191@
 3 PAGE Card M.3192, as Rachela Helfgot
+3 QUAY 3
 2 SOUR @S600190@
 3 PAGE File 946, Chaskel's wife
+3 QUAY 3
 1 NAME רחלה //
 2 GIVN רחלה
 2 NOTE Hebrew alternate name is an AI translation of the attested name Rachela //; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 20 DEC 1919
@@ -16,10 +20,12 @@
 3 NOTE Today: Nowy Korczyn, Świętokrzyskie Voivodeship, Poland.
 2 SOUR @S600191@
 3 PAGE Card M.3192
+3 QUAY 2
 1 RESI
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
 3 PAGE File 946
+3 QUAY 3
 1 FAMS @F600081@
 1 NOTE Her maiden name is not given on the cards.

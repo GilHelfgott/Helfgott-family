@@ -4,12 +4,18 @@
 2 GIVN חנה
 2 SURN אופגנג
 2 _MARNM רוטנברג
+2 SOUR @S690002@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 1905
 2 PLAC Poland
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
+2 SOUR @S690002@
+3 QUAY 0
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 FAMS @F500030@
 1 FAMC @F500021@
 1 SOUR @S500001@

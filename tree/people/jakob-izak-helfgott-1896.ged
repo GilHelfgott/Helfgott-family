@@ -5,10 +5,13 @@
 2 SURN Helfgott
 2 SOUR @S600067@
 3 PAGE Child named in his own birth act
+3 QUAY 3
 1 NAME יעקב יצחק /הלפגוט/
 2 GIVN יעקב יצחק
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jakób Izak /Helfgott/; this complete Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 18 SEP 1896
@@ -17,7 +20,10 @@
 2 SOUR @S600067@
 3 PAGE Act 391/1896
 3 NOTE The register supports the date and house 163, but reads the area as Strusina, not ul. Grabówka.
+3 QUAY 3
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 0
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 25 SEP 1896
@@ -25,6 +31,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600067@
 3 PAGE Act 391/1896
+3 QUAY 3
 1 NOTE His 1896 birth act registers him as illegitimate under his mother's name, Hinda Lea Helfgott (the parents had only a religious marriage). In the remarks Józef Fertig, a peddler in Tarnów, acknowledges before witnesses that he is the father, and signs. The sandek was Moses Neugosser, a synagogue servant, and the mohel Pinkas Goldwasser, an oil merchant.
 1 FAMC @F500040@
 1 RIN MH:I500106

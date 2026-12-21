@@ -3,19 +3,24 @@
 1 NAME Zvi (Hirsch) /Daichowski/
 2 GIVN Zvi (Hirsch)
 2 SURN Daichowski
+2 SOUR @S690002@
+3 QUAY 0
 1 NAME צבי /דיכובסקי/
 2 GIVN צבי
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form צבי דיכובסקי attested in the immigration-list text in his own file (S500003) and in the Hebrew marriage certificate S600099 (father of the bride); he also signed הירש דיכובסקי (S600148).
 2 SOUR @S600099@
 3 PAGE Hebrew marriage certificate, father of the bride
+3 QUAY 3
 2 SOUR @S500003@
 3 PAGE Immigration-list text in his own file
+3 QUAY 3
 1 NAME הירש /דיכובסקי/
 2 GIVN הירש
 2 SURN דיכובסקי
 2 SOUR @S600148@
 3 PAGE PDF page 11, applicant name and signature on Hebrew naturalization application
+3 QUAY 3
 1 NAME Girsz /Dajchowski/
 2 GIVN Girsz
 2 SURN Dajchowski
@@ -23,6 +28,7 @@
 2 NOTE The spelling in his 1925 immigration papers and his 1944 naturalization file. In Hebrew he signed הירש דיכובסקי.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 2, 9 and 11
+3 QUAY 3
 1 SEX M
 1 DEAT Y
 2 DATE 15 JAN 1965
@@ -36,11 +42,15 @@
 2 NOTE His 1923 marriage record gives his age as 32 in May 1923, which points to 1890 or 1891, and his town as Wasiliszki. His 1925 immigration record gives about 1891. The tree's "about 1892" is left as it was.
 2 SOUR @S600098@
 3 PAGE 1923, entry 3
+3 QUAY 2
 2 NOTE His 1944 naturalization file gives 1891 and Wasiliszki three times: in his 1925 immigration particulars, in his 1944 application and on his certificate.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 8-11
+3 QUAY 2
 1 BURI
 2 PLAC Sgula, Petah Tiqwa, Israel
+2 SOUR @S690002@
+3 QUAY 0
 1 IMMI
 2 DATE 27 OCT 1925
 2 PLAC Haifa, Mandatory Palestine
@@ -50,19 +60,24 @@
 3 CONT The passport number is written "186" on the 1925 form and typed "186P" on the archive's letter of 18 April 1944.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 6 and 9
+3 QUAY 3
 1 RESI
 2 PLAC Kfar Ganim, Petah Tikva, Israel
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 2
 2 NOTE His address in his 1944 naturalization file, and on the archive's letter to him of 18 April 1944.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 6 and 10
+3 QUAY 3
 1 OCCU Citrus grower and poultry farmer
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 2
 2 NOTE His 1925 immigration particulars give "agriculture", and his 1944 naturalization papers "farmer" (Hebrew אכר).
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 9-11
+3 QUAY 3
 1 NATU
 2 DATE 10 APR 1944
 2 PLAC Jerusalem, Mandatory Palestine
@@ -71,14 +86,16 @@
 3 CONT and received the certificate on 23 May 1944, handing in his Polish passport. The clerk noted that he could converse in Hebrew.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 2-8 and 10-11
+3 QUAY 3
 1 DSCR Medium height, brown eyes, blond hair
 2 DATE 27 OCT 1925
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, page 9
+3 QUAY 3
 1 FAMS @F500015@
 1 FAMC @F500054@
 1 SOUR @S500003@
-2 QUAY 4
+2 QUAY 3
 2 DATA
 3 DATE BET 1921 AND 1925
 3 TEXT צבי דיכובסקי&amp;lt;br&amp;gt;שנת לידה: סביבות 1891&amp;lt;br&amp;gt;גיל: 34&amp;lt;br&amp;gt;הגעה: 27 באוק’ 1925
