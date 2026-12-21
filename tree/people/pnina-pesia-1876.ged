@@ -3,7 +3,7 @@
 1 NAME Pnina (Pesia) //
 2 GIVN Pnina (Pesia)
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 NAME פנינה (פסיה) //
 2 GIVN פנינה (פסיה)
 2 NOTE Hebrew alternate name is an AI translation of the attested name Pnina (Pesia) //; the Hebrew form itself is not attested. The Yiddish form פעסע in this file is a different spelling.
@@ -42,7 +42,7 @@
 1 BURI
 2 PLAC Sgula
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 FAMS @F500054@
 1 FAMC @F500056@
 1 RIN MH:I500158

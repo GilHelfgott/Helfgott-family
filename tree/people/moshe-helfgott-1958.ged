@@ -4,7 +4,7 @@
 2 GIVN Moshe
 2 SURN Helfgott
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 NAME משה /הלפגוט/
 2 GIVN משה
 2 SURN הלפגוט
@@ -16,11 +16,11 @@
 2 DATE 20 APR 1958
 2 PLAC Tel Aviv, Israel
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 RESI
 2 EMAIL helfgottm9@@gmail.com
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 FAMS @F500001@
 1 FAMC @F500002@
 1 RIN MH:I500001

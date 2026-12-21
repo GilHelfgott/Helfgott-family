@@ -4,19 +4,19 @@
 2 GIVN אברהם משה
 2 SURN פרלמן
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 14 JUL 1920
 2 PLAC Second Polish Republic
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 DEAT Y
 2 DATE 3 DEC 1996
 2 PLAC Israel
 2 AGE 76
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 BURI
 2 PLAC Block 9, area 6, row 11, place 4, Yarkon Cemetery, Israel
 2 SOUR @S600155@
@@ -27,7 +27,7 @@
 2 DATE 4 APR 1937
 2 AGE 16
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 FAMC @F500014@
 1 SOUR @S500001@
 2 PAGE אברהם משה פרלמן

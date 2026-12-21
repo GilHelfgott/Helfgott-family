@@ -5,7 +5,7 @@
 2 GIVN Shlomo Chaim
 2 SURN Daichowski
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 NAME שלמה חיים /דיכובסקי/
 2 GIVN שלמה חיים
 2 SURN דיכובסקי
@@ -21,7 +21,7 @@
 1 SEX M
 1 DEAT Y
 2 SOUR @S690002@
-3 QUAY 0
+3 QUAY 1
 1 FAMS @F500054@
 1 FAMC @F600048@
 1 RIN MH:I500156
