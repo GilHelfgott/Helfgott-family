@@ -4,12 +4,14 @@
 2 SURN פרלמן
 2 _MARNM קירשנבאום
 2 SOUR @S600122@
+3 QUAY 2
 3 PAGE Item 802082
 1 NAME Lea /Kirschenbaum/
 2 GIVN Lea
 2 SURN Kirschenbaum
 2 TYPE married
 2 SOUR @S600122@
+3 QUAY 2
 3 PAGE Item 802082
 1 SEX F
 1 BIRT
@@ -18,9 +20,11 @@
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600122@
+3 QUAY 2
 3 PAGE Item 802082
 1 OCCU Housewife
 2 SOUR @S600122@
+3 QUAY 2
 3 PAGE Item 802082
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
@@ -28,6 +32,7 @@
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 CAUS Murdered in the Shoah
 2 SOUR @S600122@
+3 QUAY 2
 3 PAGE Item 802082
 1 FAMC @F600050@
 1 FAMS @F600052@

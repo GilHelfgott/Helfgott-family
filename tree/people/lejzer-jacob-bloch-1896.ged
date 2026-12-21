@@ -3,17 +3,21 @@
 2 GIVN Lejzer Jacób
 2 SURN Bloch
 2 SOUR @S600184@
+3 QUAY 3
 3 PAGE Birth name and father's surname
 1 NAME לייזר יעקב /בלוך/
 2 GIVN לייזר יעקב
 2 SURN בלוך
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Lejzer Jacób /Bloch/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 FAMC @F600076@
 1 BIRT
 2 DATE 22 JAN 1896
 2 PLAC Suchy Grunt 49, Galicia, Austria-Hungary
 2 SOUR @S600184@
+3 QUAY 3
 3 PAGE Birth act 1896/2
 1 OBJE
 2 FORM jpg

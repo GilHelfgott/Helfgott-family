@@ -3,6 +3,7 @@
 2 GIVN נתנאל
 2 SURN פרלמן
 2 SOUR @S600046@
+3 QUAY 2
 3 PAGE Item 1017378
 1 SEX M
 1 BIRT
@@ -11,15 +12,18 @@
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600046@
+3 QUAY 2
 3 PAGE Item 1017378
 1 OCCU Merchant
 2 SOUR @S600046@
+3 QUAY 2
 3 PAGE Item 1017378
 1 RESI
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600046@
+3 QUAY 2
 3 PAGE Item 1017378
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
@@ -27,6 +31,7 @@
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600046@
+3 QUAY 2
 3 PAGE Item 1017378
 1 NOTE Married to Bluma (per Yad Vashem page 1017378).
 1 FAMC @F500020@

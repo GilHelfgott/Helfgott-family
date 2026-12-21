@@ -4,28 +4,36 @@
 2 GIVN Chaskel
 2 SURN Helfgott
 2 SOUR @S600076@
+3 QUAY 3
 3 PAGE Child named in his own birth act
 1 NAME יחזקאל //
 2 GIVN יחזקאל
 2 NOTE Hebrew given name from Gil Helfgott, family testimony, 19 December 2026. Given name only; the Latin archival spelling remains the primary name.
+2 SOUR @S699002@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 17 JUL 1911
 2 PLAC Spytkowska 2, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600076@
+3 QUAY 3
 3 PAGE Act 295/1911
 3 NOTE The register supports the date and house 2; the street reads as Gumnicka rather than Spytkowska (not certain).
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 OCCU Tailor
 2 DATE 28 DEC 1946
 2 PLAC Linz, Austria
 2 SOUR @S600190@
+3 QUAY 3
 3 PAGE File 946
 1 RESI
 2 DATE 28 DEC 1946
 2 PLAC Camp Wegscheid 24, Linz, Austria
 2 SOUR @S600190@
+3 QUAY 3
 3 PAGE File 946, address when the file was opened
 1 EVEN
 2 TYPE Emigration file, AJDC Vienna (destination Paraguay)
@@ -33,12 +41,14 @@
 2 PLAC Linz, Austria
 2 NOTE File 946, opened 28 December 1946 and closed 12 July 1948, with his wife Rachela and their daughter Feiga Inda. Paraguay is the plan when the file was opened, not proof of arrival.
 2 SOUR @S600190@
+3 QUAY 3
 3 PAGE File 946
 1 EVEN
 2 TYPE Emigration registration, AJDC Paris (destination Brazil)
 2 NOTE Card M.3192, headed BRASIL, is undated. The Tarnów address, c/o the Jewish Committee (K.Z.), Goldhammera 1, is a contact address, not proof of residence or of when this card was made relative to the Vienna file.
 2 CONT Contact in Brazil: W. Pintchowsky, rua Bandeirantes 492, São Paulo.
 2 SOUR @S600191@
+3 QUAY 3
 3 PAGE Card M.3192
 1 FAMC @F500040@
 1 FAMS @F600081@
@@ -48,6 +58,7 @@
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600076@
+3 QUAY 3
 3 PAGE Act 295/1911
 1 NOTE Named after his grandfather Chaskel Helfgott, who died in 1905.
 1 RIN MH:I500113

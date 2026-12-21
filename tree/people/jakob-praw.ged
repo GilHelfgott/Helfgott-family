@@ -3,11 +3,14 @@
 2 GIVN Jakób
 2 SURN Praw
 2 SOUR @S600181@
+3 QUAY 3
 3 PAGE Father of Leiser Schulim
 1 NAME יעקב /פראב/
 2 GIVN יעקב
 2 SURN פראב
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jakób /Praw/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 FAMS @F600075@
 1 NOTE The child's birth entry names both parents; no civil marriage is asserted here.

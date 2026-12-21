@@ -3,11 +3,13 @@
 2 GIVN נתן
 2 SURN פרלמן
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 NAME Nathan /Perelman/
 2 GIVN Nathan
 2 SURN Perelman
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 SEX M
 1 BIRT
@@ -16,20 +18,24 @@
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 OCCU House painter
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 RESI
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 DEAT Y
 2 PLAC Germany
 2 CAUS Murdered in the Shoah
 2 SOUR @S600121@
+3 QUAY 2
 3 PAGE Item 1018366
 1 FAMC @F600050@
 1 FAMS @F600051@

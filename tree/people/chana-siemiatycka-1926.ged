@@ -4,10 +4,12 @@
 2 GIVN Chana
 2 SURN Siemiatycka
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE The victim, in her own page
 1 NAME חנה //
 2 GIVN חנה
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE Victim first-name field only, Hebrew
 1 SEX F
 1 BIRT
@@ -15,28 +17,34 @@
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600052@
+3 QUAY 2
 3 PAGE Item 1665150
 2 NOTE Her own Page of Testimony gives 1926 and age 14. Her mother's 1955 page lists her among the children who perished, aged 11, which would point to a birth about 1929 to 1931 if counted at death. The tree's 1926 is kept.
 2 NOTE In the family film Yocheved says Chana was six years younger than her and 11 or 12 when they left Warsaw in 1939, which points to about 1927 or 1928.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 04:48
 1 DEAT Y
 2 PLAC Lwów, occupied Poland
 3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 NOTE In her grandson's film Yocheved says she took Chana, six years younger and "11 or 12", from Warsaw to their uncles and aunts in Lwów in 1939 and left her there.
 3 CONT The film says Chana and the uncles were sent to their deaths after the Germans took Lwów (June 1941).
 3 CONT This supports Lwów.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 04:48-06:27
 2 NOTE Her Page of Testimony, from her sister Yocheved, gives the place of death as Warsaw, Poland, and her age as 14. The tree's Lviv is kept until another source settles it; her father and her sister Sara were in Lwów during the war.
 1 OCCU Pupil
 2 NOTE Written תלמידה
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 RESI
 2 ADDR Stawki 77
@@ -45,6 +53,7 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Permanent residence
 2 SOUR @S600112@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FAMC @F500017@
 1 RIN MH:I500129

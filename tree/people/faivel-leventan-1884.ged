@@ -4,12 +4,15 @@
 2 GIVN Faivel
 2 SURN Leventan
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600129@
+3 QUAY 1
 3 PAGE Personal communication, 14 Dec 2026
 1 NAME פייבל //
 2 GIVN פייבל
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Victim's given-name field, using the uncrossed entry.
 1 NAME Faivel /Levitan/
 2 GIVN Faivel
@@ -17,24 +20,29 @@
 2 TYPE aka
 2 NOTE The spelling on his Page of Testimony, written לויטן.
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 SEX M
 1 BIRT
 2 DATE 1884
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 NOTE His Page of Testimony writes the place of birth as "Warsaw, Grzybowska", the same street as his home. That may be his later address written in the wrong field, since his brothers Baruch and Shalom and his sister Feiga were born in Drohiczyn. The birth place is left blank here until another source settles it.
 1 DEAT Y
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 NOTE His Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank.
 1 OCCU Carpenter
 2 NOTE Written נגר
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FACT Hasid (חסיד)
 2 TYPE Religious movement
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 RESI
 2 ADDR Grzybowska 12
@@ -43,9 +51,11 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Permanent residence, written גרזיבסקי 12
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 NCHI 3
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FAMS @F500048@
 1 FAMC @F500047@

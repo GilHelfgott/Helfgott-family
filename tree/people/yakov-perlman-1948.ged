@@ -3,14 +3,20 @@
 1 NAME Yakov /Perlman/
 2 GIVN Yakov
 2 SURN Perlman
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME יעקב /פרלמן/
 2 GIVN יעקב
 2 SURN פרלמן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Yakov /Perlman/; the Hebrew form itself is not attested. The surname spelling פרלמן is attested in his parents' Hebrew marriage certificate, source S600099.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 17 SEP 1948
 2 PLAC Tel Aviv, Israel
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMC @F500004@
 1 RIN MH:I500012
 1 _UID 512BC11921A3BE66CF54E2888CCB3444

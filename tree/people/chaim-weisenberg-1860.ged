@@ -4,12 +4,15 @@
 2 GIVN Chaim
 2 SURN Weisenberg
 2 SOUR @S600092@
+3 QUAY 3
 3 PAGE Child named in his own birth entry
 2 SOUR @S600091@
+3 QUAY 3
 3 PAGE The deceased, in his own death act
 1 NAME חיים //
 2 GIVN חיים
 2 SOUR @S600082@
+3 QUAY 2
 3 PAGE Father's given-name field in his daughter Chaya Frimet's Page of Testimony.
 1 SEX M
 1 BURI
@@ -21,6 +24,7 @@
 3 QUAY 3
 2 NOTE His gravestone in the Tarnów Jewish cemetery (sector tar29, grave 34) is indexed under "Sofer", the word the gravestone uses for his occupation, סופר סת״ם, in the surname field. The index gives his father as Nata Menachem and 17 February 1935, the burial date, as the date of death. See issue #110.
 2 SOUR @S600149@
+3 QUAY 2
 3 PAGE Sector tar29, grave 34
 1 DEAT Y
 2 CAUS Cardiac asthma (Asthma cardiale)
@@ -45,12 +49,16 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 NOTE His daughter Chaja Frymet's birth act of 1889 and his own marriage act of 1887 both call him "pisarz Tory", a Torah scribe.
 2 SOUR @S600089@
+3 QUAY 3
 3 PAGE Act 42/1889
 2 SOUR @S600090@
+3 QUAY 3
 3 PAGE Act 57/1887
 2 SOUR @S600104@
+3 QUAY 3
 3 PAGE Act 489/1887
 2 SOUR @S600105@
+3 QUAY 3
 3 PAGE Act 74/1910
 1 FAMS @F500018@
 1 FAMC @F500045@
@@ -94,4 +102,5 @@
 2 _TYPE Death record
 1 NOTE His granddaughter Malka Glikstein remembers sleeping in his room as a child: he was a sofer who wrote the Torah at night so as not to be disturbed, by the light of an oil lamp, with goose-feather pens; if a letter was not perfect he was ready to fast in repentance.
 2 SOUR @S600118@
+3 QUAY 1
 3 PAGE p. 3

@@ -3,17 +3,23 @@
 2 GIVN Izrael
 2 SURN Bloch
 2 SOUR @S600182@
+3 QUAY 3
 3 PAGE Father of Izak Hirsz
 2 SOUR @S600183@
+3 QUAY 3
 3 PAGE Father of Chinka and Pinkas
 2 SOUR @S600184@
+3 QUAY 3
 3 PAGE Father of Lejzer Jacób
 2 SOUR @S600185@
+3 QUAY 3
 3 PAGE Father of Chawa
 1 NAME ישראל /בלוך/
 2 GIVN ישראל
 2 SURN בלוך
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Izrael /Bloch/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 FAMS @F600076@
 1 NOTE The five birth entries name Izrael Bloch and Chana Estera Fertig (also Chane or Estera) as the parents. No civil marriage is asserted here.

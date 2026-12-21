@@ -3,16 +3,24 @@
 1 NAME יעקב יצחק /ביסקוביץ/
 2 GIVN יעקב יצחק
 2 SURN ביסקוביץ
+2 SOUR @S699002@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 17 MAR 1926
 2 PLAC Second Polish Republic
 2 NOTE Hrubieszów
+2 SOUR @S699002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 8 FEB 2002
 2 PLAC Israel
 2 AGE 75
+2 SOUR @S699002@
+3 QUAY 0
 1 BURI
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500022@
 1 FAMS @F500028@
 1 FAMC @F500027@
@@ -40,5 +48,8 @@
 1 _UID 6332DED63311E4E0F3918B784EB5F5B8
 1 NOTE Sobibor survivor and Eichmann-trial witness. His USHMM oral-history interview and 1962 testimony recount the family's deportation from Hrubieszów in June 1942, his escape in the 14 October 1943 revolt, Cyprus internment and immigration to Israel in 1949; wives Bella and Tova match this record.
 2 SOUR @S600150@
+3 QUAY 1
 2 SOUR @S600151@
+3 QUAY 1
 2 SOUR @S600153@
+3 QUAY 3

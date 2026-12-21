@@ -4,17 +4,24 @@
 2 GIVN הניה רוחלה
 2 SURN פרלמן
 2 _MARNM פליישמן
+2 SOUR @S699002@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 2 AUG 1925
 2 PLAC Second Polish Republic
+2 SOUR @S699002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 6 SEP 1997
 2 PLAC Israel
 2 AGE 72
+2 SOUR @S699002@
+3 QUAY 0
 1 BURI
 2 PLAC Block 14, area 1, row 7, place 17, Yarkon Cemetery, Israel
 2 SOUR @S600155@
+3 QUAY 2
 3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84
 1 FAMS @F500024@
 1 FAMC @F500014@
@@ -30,4 +37,5 @@
 1 _UID 6332DED574D254CBF3918B784EB5F5B8
 1 NOTE Immigrated 1937 (burial database). The burial database gives her death as 7 September 1997 (tree: 6 September) and her birth as 1 April 1925, which conflicts with the tree's 2 August 1925.
 2 SOUR @S600155@
+3 QUAY 2
 3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84

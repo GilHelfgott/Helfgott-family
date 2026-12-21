@@ -4,21 +4,28 @@
 2 GIVN Chana
 2 _MARNM Leventan
 3 SOUR @S600129@
+4 QUAY 1
 4 PAGE Personal communication, 14 Dec 2026
 2 SOUR @S600113@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600114@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 NOTE Her sons' Pages of Testimony name her Chana. On each page something was written in the field for her maiden name and then crossed out.
 1 NAME חנה //
 2 GIVN חנה
 2 NOTE Exact Hebrew given name attested in the mother given-name field of her son Baruch's Page of Testimony; no surname is claimed for this form.
 2 SOUR @S600113@
+3 QUAY 2
 3 PAGE Mother given-name field
 1 SEX F
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500047@
 1 RIN MH:I500128
 1 _UID 66D39F4CCBA589B8EEC3F341F81664EF

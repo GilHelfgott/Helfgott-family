@@ -4,21 +4,26 @@
 2 GIVN Shemaya Eliezer
 2 SURN Daichowski
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137
 1 NAME שמעיה אליעזר /דיכובסקי/
 2 GIVN שמעיה אליעזר
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Shemaya Eliezer /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 16 DEC 1909
 2 NOTE The book gives the Hebrew date, 4 Tevet 5670, which is 16 December 1909. It gives no place.
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137
 2 PLAC Wasiliszki, Lida district, Vilna Governorate, Russian Empire
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 NOTE His birth record from Vasilishki (as Shmaia, son of Shlëma Khaim and Pesia) gives 17 December 1909, one day after the book's date. The two sources disagree by one day, and the index does not say which calendar it uses (a Julian-to-Gregorian conversion in 1909 would be 13 days, not one). The tree keeps the book's date. The place is from the record.
 2 SOUR @S600141@
+3 QUAY 2
 3 PAGE Birth of Shmaia, 17 Dec 1909, NHABGrodno/472/2/43, record M19
 1 IMMI
 2 DATE 30 NOV 1932
@@ -26,9 +31,11 @@
 3 NOTE Today: Israel.
 2 NOTE The book gives 1 Kislev 5693 (30.11.1932).
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137
 1 EDUC Hebron yeshiva
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137
 1 NOTE The book says he married Sarah-Gitel and had five children. They are not added here.
 1 FAMC @F500054@

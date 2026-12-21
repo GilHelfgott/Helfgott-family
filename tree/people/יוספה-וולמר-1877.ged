@@ -4,13 +4,17 @@
 2 GIVN יוספה
 2 SURN וולמר
 2 _MARNM אופגנג
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME Yosefa (Josefa) /Volman/
 2 GIVN Yosefa (Josefa)
 2 SURN Volman
 2 TYPE aka
 2 SOUR @S600053@
+3 QUAY 2
 3 PAGE Item 579054
 2 SOUR @S600055@
+3 QUAY 2
 3 PAGE Item 1266492
 1 SEX F
 1 BIRT
@@ -18,6 +22,7 @@
 2 PLAC Warsaw, Warsaw Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600053@
+3 QUAY 2
 3 PAGE Item 579054
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
@@ -25,15 +30,18 @@
 3 NOTE Today: Warsaw, Poland.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600053@
+3 QUAY 2
 3 PAGE Item 579054
 1 OCCU Housewife
 2 SOUR @S600053@
+3 QUAY 2
 3 PAGE Item 579054
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600053@
+3 QUAY 2
 3 PAGE Item 579054
 1 FAMC @F600046@
 1 FAMS @F500021@

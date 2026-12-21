@@ -3,6 +3,7 @@
 1 HUSB @I500187@
 1 WIFE @I500186@
 1 SOUR @S600118@
+2 QUAY 1
 2 PAGE The author's parents: her father Baruch Berglas and her mother, Chaya Frymet's younger sister (pp. 3-5)
 1 RIN MH:F500066
 1 _UID 6AE8DEC34B6D28965D7601AB887EDC68
@@ -10,3 +11,5 @@
 2 DATE 28 JAN 1923
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S699002@
+3 QUAY 0

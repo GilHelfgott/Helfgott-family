@@ -3,14 +3,18 @@
 1 NAME Chana //
 2 GIVN Chana
 2 SOUR @S600131@
+3 QUAY 2
 3 PAGE Mother's name in her daughter Chaya's page
 1 NAME חנה //
 2 GIVN חנה
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form חנה attested in her daughter Chaya's Page of Testimony, source S600131 already cited in the tree.
 2 SOUR @S600131@
+3 QUAY 2
 3 PAGE Mother's name in her daughter Chaya's page
 1 SEX F
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500052@
 1 RIN MH:I500151
 1 _UID 66D4B144E4474EDB17D7527CFE1BBB03

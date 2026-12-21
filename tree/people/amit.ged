@@ -2,9 +2,13 @@
 1 _UPD 25 FEB 2013 13:56:02 GMT -0600 
 1 NAME Amit //
 2 GIVN Amit
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME עמית //
 2 GIVN עמית
 2 NOTE Hebrew alternate name is an AI translation of the attested name Amit //; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 FAMC @F500006@
 1 RIN MH:I500022

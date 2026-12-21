@@ -3,17 +3,21 @@
 2 GIVN Ettel
 2 SURN Neumark
 2 SOUR @S600176@
+3 QUAY 3
 3 PAGE Entry 8/1850, the groom's mother
 1 NAME אטל /נוימרק/
 2 GIVN אטל
 2 SURN נוימרק
 2 NOTE Hebrew alternate name is an AI translation of the attested name Ettel /Neumark/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 RESI
 2 DATE 1850
 2 PLAC Tarnów, Galicia, Austrian Empire
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600176@
+3 QUAY 3
 3 PAGE Entry 8/1850: "of Tarnów"
 1 FAMS @F600080@
 1 NOTE The 1850 marriage entry calls her Ettel Neumark, the name of her husband's family; her maiden name is not given.

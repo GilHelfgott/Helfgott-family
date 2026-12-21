@@ -4,17 +4,22 @@
 2 GIVN Lea
 2 SURN Leventan
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600129@
+3 QUAY 1
 3 PAGE Personal communication, 14 Dec 2026
 1 NAME לאה /לויטן/
 2 GIVN לאה
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Lea /Leventan/; the full Hebrew form is still our rendering. The given name לאה is attested in her Page of Testimony (S600125), but the last letter of the handwritten maiden surname there looks more like ל than ן, so that page does not establish לויטן.
+2 SOUR @S699001@
+3 QUAY 0
 1 NAME לאה
 2 GIVN לאה
 2 NOTE Attested given name only, as written in her Page of Testimony; the handwritten maiden surname's last letter there is unclear, so no Hebrew surname is claimed for this form.
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 NAME Lea /Levitan/
 2 GIVN Lea
@@ -22,6 +27,7 @@
 2 TYPE aka
 2 NOTE From her Page of Testimony; the handwritten maiden surname's last letter is unclear (looks more like ל than ן), so the Hebrew surname spelling is not established there.
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 SEX F
 1 BIRT
@@ -29,16 +35,20 @@
 2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 DEAT Y
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600127@
+3 QUAY 2
 3 PAGE Necrology index, under Lamed: "Levetan, Leah"
 2 NOTE Her Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. The Drohiczyn memorial book's necrology lists a Leah Levetan, probably her, together with Baruch, Esther-Peshe, Feiga and Yosef of the same surname.
 1 OCCU Hairdresser
 2 NOTE Written מספרנית
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 RESI
 2 PLAC Drohiczyn, Białystok Voivodeship, Second Polish Republic
@@ -46,6 +56,7 @@
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 NOTE Permanent residence
 2 SOUR @S600125@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FAMC @F500050@
 1 RIN MH:I500143

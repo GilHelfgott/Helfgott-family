@@ -4,17 +4,22 @@
 2 GIVN Shalom
 2 SURN Leventan
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 SOUR @S600129@
+3 QUAY 1
 3 PAGE Personal communication, 14 Dec 2026
 1 NAME שלום /לויטן/
 2 GIVN שלום
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Shalom /Leventan/; the full Hebrew form is still our rendering. The given name שלום is attested in his Page of Testimony (S600115), but the last letter of the handwritten surname there looks more like ל than ן, so that page does not establish לויטן.
+2 SOUR @S699001@
+3 QUAY 0
 1 NAME שלום
 2 GIVN שלום
 2 NOTE Attested given name only, as written in his Page of Testimony; the handwritten surname's last letter there is unclear, so no Hebrew surname is claimed for this form.
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 NAME Shalom /Levitan/
 2 GIVN Shalom
@@ -22,6 +27,7 @@
 2 TYPE aka
 2 NOTE The spelling on his Page of Testimony, written לויטן.
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 SEX M
 1 BIRT
@@ -29,18 +35,22 @@
 2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 DEAT Y
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 2 NOTE His Page of Testimony gives the circumstances as the Shoah, circles "ghetto" among the wartime events, and leaves the date and place of death blank.
 1 OCCU Craftsman
 2 NOTE Written בעל מלאכה. Place of work Stawki 69, Warsaw.
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FACT Hasid (חסיד)
 2 TYPE Religious movement
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 RESI
 2 ADDR Stawki 77
@@ -49,9 +59,11 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Permanent residence and residence before deportation. It is the same address as his sister Feiga and her husband Mosze Siemiatycki.
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 NCHI 2
 2 SOUR @S600115@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 FAMS @F500051@
 1 FAMC @F500047@

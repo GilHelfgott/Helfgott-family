@@ -4,19 +4,25 @@
 2 GIVN Dawid Leser
 2 SURN Fertig
 2 SOUR @S600073@
+3 QUAY 3
 3 PAGE Child named in his own birth act
 1 NAME דוד לייזר /פרטיג/
 2 GIVN דוד לייזר
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Dawid Leser /Fertig/; this complete Hebrew form is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 28 APR 1904
 2 PLAC ul. Szeroka 7, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600073@
+3 QUAY 3
 3 PAGE Act 162/1904
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMC @F500040@
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
@@ -24,6 +30,7 @@
 2 PLAC Szeroka 7, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600073@
+3 QUAY 3
 3 PAGE Act 162/1904
 1 NOTE His grandfather Chaskel Helfgott was one of the two men who signed as sandek or witness at his circumcision in May 1904, a year before Chaskel died.
 1 RIN MH:I500110

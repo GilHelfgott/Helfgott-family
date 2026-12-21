@@ -3,6 +3,7 @@
 2 GIVN ישראל
 2 SURN פרלמן
 2 SOUR @S600047@
+3 QUAY 2
 3 PAGE Item 1020805
 1 SEX M
 1 BIRT
@@ -11,15 +12,18 @@
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600047@
+3 QUAY 2
 3 PAGE Item 1020805
 1 OCCU Merchant
 2 SOUR @S600047@
+3 QUAY 2
 3 PAGE Item 1020805
 1 RESI
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600047@
+3 QUAY 2
 3 PAGE Item 1020805
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
@@ -27,8 +31,10 @@
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600047@
+3 QUAY 2
 3 PAGE Item 1020805
 2 SOUR @S600124@
+3 QUAY 2
 3 PAGE p. 599, under Perlman
 1 NOTE Married to Nekhama nee Aufgang (per Yad Vashem page 1020805). How she relates to the Aufgang family of Dov Aufgang is not known.
 1 FAMC @F500020@

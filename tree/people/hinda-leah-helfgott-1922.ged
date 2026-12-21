@@ -4,22 +4,29 @@
 2 GIVN Hinda Leah
 2 SURN Helfgott
 2 SOUR @S600083@
+3 QUAY 2
 3 PAGE The victim, in her own page
 1 NAME הינדה לאה /הלפגוט/
 2 GIVN הינדה לאה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hinda Leah /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S699001@
+3 QUAY 0
 1 NAME הינדע־לאה
 2 GIVN הינדע־לאה
 2 NOTE Attested given name only, from the first line of the children field in her Page of Testimony; no surname is claimed for this form.
 2 SOUR @S600083@
+3 QUAY 2
 3 PAGE Item 8771614, first line in children field
 1 SEX F
 1 BIRT
 2 DATE ABT 1922
+2 SOUR @S699002@
+3 QUAY 0
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600083@
+3 QUAY 2
 3 PAGE Item 8771614
 3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 EVEN
@@ -37,6 +44,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 NOTE With her cousins Sala, Malka and Zunia, aged 15 to 18, she was taught Esperanto by a refugee who stayed in the family's apartments.
 2 SOUR @S600118@
+3 QUAY 1
 3 PAGE p. 13
 1 FAMC @F500016@
 1 RIN MH:I500062
@@ -46,6 +54,7 @@
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600083@
+3 QUAY 2
 3 PAGE Item 8771614
 1 NOTE Yad Vashem page 8771614, filed by her brother Avigdor Helfgot, records Hinde Lea Helfgott Fertig, daughter of Moshe and Chaja Frimet née Veisenberg, a child of Tarnów, murdered in the Shoah, age 17. The page gives no date of death. Age 17 fits the tree's ABT 1922 if counted in 1939; if it is her age at death in 1943 it would point to about 1926, so the tree's year is kept. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943.
 1 OBJE

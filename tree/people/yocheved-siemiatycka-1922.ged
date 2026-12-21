@@ -4,20 +4,26 @@
 2 GIVN Yocheved
 2 SURN Siemiatycka
 2 _MARNM Helfgott
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME יוכבד /הלפגוט/
 2 TYPE married
 2 GIVN יוכבד
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name for bilingual search (#124). This married-name form, יוכבד הלפגוט, appears in the BillionGraves text already cited in this file.
+2 SOUR @S699002@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 15 APR 1922
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600088@
+3 QUAY 2
 3 PAGE Serial no. 81.062/3
 3 NOTE The IRO card gives born Warszawa, 15.4.1922.
 2 SOUR @S600116@
+3 QUAY 2
 3 PAGE Page 46
 3 NOTE The survivor list gives only the year, 1922.
 1 IMMI
@@ -26,6 +32,7 @@
 3 NOTE Today: Austria.
 2 NOTE Entered Austria in October 1947 and was taken into the IRO's care and maintenance the same month; found eligible on 24 January 1948. The card counts 3 in her family unit.
 2 SOUR @S600088@
+3 QUAY 3
 3 PAGE Serial no. 81.062/3
 1 RESI
 2 DATE 1948
@@ -33,6 +40,7 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE IRO card location: Ebelsberg, Linz, Camp Bl. I/312.
 2 SOUR @S600088@
+3 QUAY 3
 3 PAGE Serial no. 81.062/3
 1 EMIG
 2 DATE 11 FEB 1949
@@ -40,22 +48,26 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE Handwritten on her IRO card: "Left for Palestine", dated 11.2.49. The card counts 3 in her family unit, so Avigdor and Ada probably left with her; their own IRO cards have not been seen.
 2 SOUR @S600088@
+3 QUAY 3
 3 PAGE Serial no. 81.062/3
 1 DEAT Y
 2 DATE 9 APR 2015
 2 NOTE In 2015 she fell: the film's narrator says in the shower, while Ada thinks she went out to call her carer and fell on the uneven path.
 3 CONT She had an operation at 93 and died after an infection she caught in hospital, as her daughter Ada tells it in her grandson's film.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 20:14-20:20
 1 OCCU dressmaker
 2 DATE 1948
 2 SOUR @S600087@
+3 QUAY 3
 3 PAGE File AUS 96, card 31157_176235-01070
 1 BURI
 2 DATE 12 APR 2015
 2 PLAC Zikim Cemetery, Israel
 2 NOTE The film shows pictures from her funeral at Kibbutz Zikim, captioned 12 April 2015.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 20:51
 1 EVEN
 2 TYPE Flight from Warsaw
@@ -67,12 +79,14 @@
 3 CONT They reached their uncles and aunts in Lwów.
 3 CONT She did not feel safe there either. The uncles and aunts talked her into leaving Chana with them, and she went on alone to Russia. Her grandson's film says Chana and the uncles were later sent to their deaths after the Germans took Lwów.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 04:19-06:27
 1 RESI
 2 DATE BET 1940 AND 1945
 2 PLAC Soviet Union
 2 NOTE In Russia she met Avigdor Helfgott; their daughter Ada was born in Gorky in 1944. After the war the three went back to Poland and found no one of her family and no home.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 06:50-07:06
 1 IMMI
 2 DATE 26 FEB 1949
@@ -80,20 +94,24 @@
 2 NOTE The film's caption: the immigration to Israel, 1949.
 3 CONT The immigrants list of the ship "Abbazia", which arrived from Italy on 26 February 1949, has her with Avigdor and Ada, sent to Netanya. Her IRO card says she left Linz for Palestine on 11 February 1949.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 07:50
 2 SOUR @S600147@
+3 QUAY 3
 3 PAGE Entry 112
 1 OCCU Glove sewer
 2 DATE AFT 1949
 2 PLAC Tel Aviv, Israel
 2 NOTE In their early years in Israel she sewed gloves at home for a merchant named Ritter; the children took the gloves to him by bus, once in Ramat Gan and once near the main post office on Allenby Street, and helped turn them right side out.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 08:01-08:40
 1 RESI
 2 DATE AFT 1949
 2 PLAC Tel Aviv, Israel
 2 NOTE The family home where Ada, Tzipi and Moshe grew up. The film gives no years; the date is only "after the 1949 immigration", and the 1949 immigration list gives the family's address as Netanya.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 00:07, 00:27, 16:42
 1 RESI
 2 DATE BEF 1991
@@ -101,12 +119,14 @@
 2 NOTE The film gives no years; she was living there before Avigdor died at the kibbutz in August 1991. She loved visiting Ada at Kibbutz Zikim. On one visit she fell on a kibbutz path and broke her ankle; when the cast came off she decided not to go back to Tel Aviv.
 3 CONT She cared for Avigdor at home there after his stroke and spoke Yiddish with Ada.
 2 SOUR @S600145@
+3 QUAY 1
 3 PAGE 16:55-17:04, 18:09, 21:11
 1 NAME Julja /Helfgott/
 2 GIVN Julja
 2 TYPE aka
 2 NOTE The name on her 1948 JDC emigration card.
 2 SOUR @S600087@
+3 QUAY 3
 3 PAGE File AUS 96, card 31157_176235-01070
 1 NAME Julia /Siemiatycka/
 2 GIVN Julia
@@ -114,6 +134,7 @@
 2 TYPE aka
 2 NOTE Her name on the post-war list of survivors registered in Poland, the same first name as on her 1948 JDC card (Julja).
 2 SOUR @S600116@
+3 QUAY 2
 3 PAGE Page 46
 1 RESI
 2 DATE 1939
@@ -121,6 +142,7 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Her address in 1939, from the post-war survivor list
 2 SOUR @S600116@
+3 QUAY 2
 3 PAGE Page 46
 1 RESI
 2 DATE BET 1945 AND OCT 1947
@@ -129,9 +151,11 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Registered as a survivor in Warsaw after the war: "Siemiatycka Julia, 1922, Mojżesz, Fejga", present address Warsaw. The list gives no date for her registration; the dates here only say after the war and before she entered Austria. Her IRO card separately says she entered Austria in October 1947; that card does not say when she left Warsaw.
 2 SOUR @S600116@
+3 QUAY 2
 3 PAGE Page 46
 1 NOTE Her JDC emigration card gives her birth as 15 April 1922 in Drohiczyn. The tree's Warsaw is kept: her 1948 IRO statistical card (photos/I500005.jpg) also says Warsaw, while her father's Yad Vashem page gives Drohiczyn as his own birthplace.
 1 SOUR @S600087@
+2 QUAY 3
 2 PAGE File AUS 96, card 31157_176235-01070
 2 NOTE Gives her birthplace as Drohiczyn; the date, 15 April 1922, matches the tree.
 1 RESI
@@ -140,12 +164,13 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE Address on the JDC card, recorded when the file was opened on 17 November 1948: Linz Ebelsberg Bl.1/312; occupation dressmaker, as in the tree. The card does not say how long they lived there.
 2 SOUR @S600087@
+3 QUAY 3
 3 PAGE File AUS 96, card 31157_176235-01070
 1 FAMS @F500002@
 1 FAMC @F500017@
 1 SOUR @S500004@
 2 PAGE https://www.myheritage.co.il/research/collection-10147/billiongraves?itemId=87511932&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
-2 QUAY 4
+2 QUAY 3
 2 DATA
 3 TEXT יוכבד הלפגוט
 4 CONT לידה: 15 באפר’ 1922
@@ -157,7 +182,7 @@
 3 ROLE 10147:87511932:
 1 SOUR @S500003@
 2 PAGE https://www.myheritage.co.il/research/collection-11018/israel-immigration-lists?itemId=459667-R21&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
-2 QUAY 4
+2 QUAY 3
 2 DATA
 3 DATE 1 NOV 2026
 3 TEXT אביגדור הלפגוט

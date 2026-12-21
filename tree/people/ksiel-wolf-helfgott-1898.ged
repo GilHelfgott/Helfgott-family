@@ -4,20 +4,25 @@
 2 GIVN Ksiel Wolf
 2 SURN Helfgott
 2 SOUR @S600068@
+3 QUAY 3
 3 PAGE Child named in his own birth act
 1 NAME וולף //
 2 GIVN וולף
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded second given name Wolf only; the spelling of Ksiel is left open. The Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 13 SEP 1898
 2 PLAC ul. Zawale 38, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600068@
+3 QUAY 3
 3 PAGE Act 403/1898
 1 DEAT Y
 2 DATE 7 OCT 1899
 2 SOUR @S600068@
+3 QUAY 2
 3 PAGE Act 403/1898, remarks (death register 1899, p. 46, entry 277)
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
@@ -25,6 +30,7 @@
 2 PLAC Zawale 38/163, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600068@
+3 QUAY 3
 3 PAGE Act 403/1898
 1 FAMC @F500040@
 1 RIN MH:I500107

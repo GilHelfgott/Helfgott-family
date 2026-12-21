@@ -4,17 +4,22 @@
 2 GIVN Yizhak
 2 SURN Kovalski
 2 SOUR @S600135@
+3 QUAY 2
 3 PAGE The victim, in his own page
 2 SOUR @S600140@
+3 QUAY 2
 3 PAGE Named as the father, "Yitzhak"
 1 NAME יצחק /קובלסקי/
 2 GIVN יצחק
 2 SURN קובלסקי
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form יצחק קובלסקי attested in his Page of Testimony, source S600135 already cited in the tree.
 2 SOUR @S600135@
+3 QUAY 2
 3 PAGE The victim, in his own page
 1 SEX M
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500049@
 1 RIN MH:I500140
 1 _UID 66D49FBFC8ABBB7D4DBD2C82396B23EA

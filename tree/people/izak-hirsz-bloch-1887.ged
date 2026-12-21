@@ -3,17 +3,21 @@
 2 GIVN Izak Hirsz
 2 SURN Bloch
 2 SOUR @S600182@
+3 QUAY 3
 3 PAGE Birth name and father's surname
 1 NAME יצחק הירש /בלוך/
 2 GIVN יצחק הירש
 2 SURN בלוך
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Izak Hirsz /Bloch/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 FAMC @F600076@
 1 BIRT
 2 DATE 20 MAY 1887
 2 PLAC Radgoszcz, Galicia, Austria-Hungary
 2 SOUR @S600182@
+3 QUAY 3
 3 PAGE Birth act 1887/85
 1 OBJE
 2 FORM jpg

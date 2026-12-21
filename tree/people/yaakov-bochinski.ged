@@ -5,13 +5,16 @@
 2 GIVN Yaakov
 2 SURN Bochinski
 2 SOUR @S600098@
+3 QUAY 3
 3 PAGE Father's name of the groom's mother in her son Hirsz's marriage record, 1923: "Pese daughter of Jankiel"; surname hard to read
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Named on p. 131 as Pnina-Pesia's father, "R' Yaakov Borinski"
 1 NAME יעקב /בורינסקי/
 2 GIVN יעקב
 2 SURN בורינסקי
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Page 131, chapter opening and footnote; Yaakov Borinski is named as Rivka's father.
 1 SEX M
 1 FAMS @F500056@
@@ -19,4 +22,5 @@
 1 _UID 66F45290907FA504667455AFACD4C9F4
 1 NOTE The book "Tuvia Levin" spells his surname Borinski (בורינסקי) and says he had a brother, Shlomo Borinski. In his grandson's 1923 marriage record the surname is hard to read.
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137

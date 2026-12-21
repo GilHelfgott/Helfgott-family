@@ -4,20 +4,26 @@
 2 GIVN Isak
 2 SURN KÜNTSLINGER
 2 SOUR @S600160@
+3 QUAY 3
 3 PAGE Father, "Izak Kinzlinger", in his daughter Basche's death act, 1901
 2 NOTE His daughter's death act (1901) spells the surname Kinzlinger. Her son Chaim's acts (1887, 1935) give it as Kunstlinger.
 1 NAME יצחק /קינטסלינגר/
 2 GIVN יצחק
 2 SURN קינטסלינגר
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Isak /KÜNTSLINGER/; this Hebrew form is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500046@
 1 RESI
 2 PLAC Wiśnicz, Galicia, Austria-Hungary
 3 NOTE Today: probably Nowy Wiśnicz, Lesser Poland Voivodeship, Poland, the town with the Jewish community; Stary Wiśnicz is the village next to it.
 2 NOTE Their daughter Basche's death act (1901) gives Wiśnicz as the parents' place. It doesn't say when they lived there or whether they were still alive in 1901.
 2 SOUR @S600160@
+3 QUAY 3
 3 PAGE Act 86/1901
 1 RIN MH:I500125
 1 _UID 66D1D3CC3C30690288670AC4ADCB3A76

@@ -3,6 +3,7 @@
 2 GIVN לאה
 2 SURN אופגנג
 2 SOUR @S600042@
+3 QUAY 2
 3 PAGE Item 762316
 1 SEX F
 1 BIRT
@@ -10,15 +11,18 @@
 2 PLAC Warsaw, Warsaw Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600042@
+3 QUAY 2
 3 PAGE Item 762316
 1 OCCU Textile worker
 2 SOUR @S600042@
+3 QUAY 2
 3 PAGE Item 762316
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600042@
+3 QUAY 2
 3 PAGE Item 762316
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
@@ -26,10 +30,12 @@
 3 NOTE Today: Warsaw, Poland.
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600042@
+3 QUAY 2
 3 PAGE Item 762316
 1 NOTE Single (per Yad Vashem page 762316).
 1 OCCU Sales person
 2 SOUR @S600061@
+3 QUAY 2
 3 PAGE Item 1375806
 1 NOTE A second Yad Vashem page (1375806, by her sister Khana Rutenberg, spelled Leia) gives her birth year as 1913 and her occupation as sales person; page 762316 (by Meir Yekhiel Perlman) gives 1910 and textile worker. Birth year kept as 1910; the two pages disagree.
 1 FAMC @F500021@

@@ -3,12 +3,17 @@
 1 NAME Chawa //
 2 GIVN Chawa
 2 SOUR @S600064@
+3 QUAY 3
 3 PAGE Mother's name in her son Chaskel's death act, 1905: "son of Ksiel and Chawa Helfgott of Stobnica"
 1 NAME חוה //
 2 GIVN חוה
 2 NOTE Hebrew alternate name is an AI translation of the attested name Chawa //; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500044@
 1 RIN MH:I500120
 1 _UID 66D19CC4D12E93EFD20A5696A0D635DE

@@ -4,30 +4,41 @@
 2 NPFX Rabbi
 2 GIVN Shlomo Chaim
 2 SURN Daichowski
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME שלמה חיים /דיכובסקי/
 2 GIVN שלמה חיים
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Shlomo Chaim /Daichowski/; the patronymic line on his son Zvi's gravestone gives שלמה חיים (S600100) and the surname דיכובסקי is on a separate line, so the full form שלמה חיים דיכובסקי is not independently established and remains our rendering. The attested given names are recorded separately below; שלמה also appears in his son's 1923 marriage record (S600098).
+2 SOUR @S699001@
+3 QUAY 0
 1 NAME שלמה חיים
 2 GIVN שלמה חיים
 2 NOTE Attested given names only, from the patronymic line on his son Zvi's gravestone; the surname there is on a separate line, so no combined form is claimed for this entry.
 2 SOUR @S600100@
+3 QUAY 3
 3 PAGE Son Zvi's gravestone, patronymic line
 1 SEX M
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500054@
 1 FAMC @F600048@
 1 RIN MH:I500156
 1 _UID 66F4510F1F0FE60A7FB17C9375984F0A
 1 NOTE His son Hirsz's 1923 marriage record names the groom's father as Szlejma (Hebrew שלמה, Shlomo), of Wasiliszki.
 1 SOUR @S600098@
+2 QUAY 3
 2 PAGE 1923, entry 3
 1 NOTE The book "Tuvia Levin" names him "Shlomo-Chaim son of Avraham-Binyamin Daichowski", from Wasiliszki, born in the 1870s (the last digit of the year is lost in the scan's fold).
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137
 1 NOTE The birth records of his children in Vasilishki, 1896-1909, say he was registered in Derechin (Slonim district, Grodno Governorate), today Dzyarechyn, Belarus. Townspeople were registered in a home community even when they lived elsewhere, so Derechin may be where the family came from; this is a research lead, not proof of origin.
 2 SOUR @S600141@
+3 QUAY 2
 3 PAGE Vasilishki births 1896-1909, all six entries: "Father registered in Derechin"
 1 NOTE His son Itsko's 1896 birth record gives his father as Abram Beniamin, which agrees with the book.
 2 SOUR @S600141@
+3 QUAY 2
 3 PAGE Birth of Itsko, 20 Nov 1896, NHABGrodno/272/2/1, record M37

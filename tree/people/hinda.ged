@@ -1,9 +1,13 @@
 0 @I600022@ INDI
 1 NAME Hinda //
 2 GIVN Hinda
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME הינדה //
 2 GIVN הינדה
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hinda //; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 FAMS @F600021@
 1 SOUR @S600021@

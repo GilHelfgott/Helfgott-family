@@ -5,13 +5,16 @@
 2 SURN Siemiatycka
 2 _MARNM Epshtein
 2 SOUR @S600108@
+3 QUAY 2
 3 PAGE Item 308312
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 NAME הניה /שמיטצקה/
 2 GIVN הניה
 2 SURN שמיטצקה
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Victim first-name and maiden-name fields, Hebrew
 1 SEX F
 1 BIRT
@@ -19,25 +22,31 @@
 2 PLAC Warsaw, Warsaw Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600108@
+3 QUAY 2
 3 PAGE Item 308312
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 2 NOTE Her 1950s page gives 1915 and her 1999 page gives 1914, both from her sister Yocheved.
 1 DEAT Y
 2 PLAC Warsaw Ghetto, Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600108@
+3 QUAY 2
 3 PAGE Item 308312
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 2 NOTE Neither Page of Testimony gives a place of death: the 1950s page says "unknown" and the 1999 page leaves it blank. The 1999 page lists the Warsaw ghetto as her residence before deportation. The ages given (25 on the 1950s page, 42 on the 1999 page) do not fit each other; 42 does not fit a birth in 1914 or 1915.
 1 OCCU Clerk
 2 NOTE Written פקידה. Place of work written מיידה, אוקופובה (Okopowa Street, Warsaw).
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 FACT Hashomer Hatzair (השומר הצעיר)
 2 TYPE Youth movement
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 RESI
 2 ADDR Stawki
@@ -46,12 +55,14 @@
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Permanent residence, written סטבקי; her father's and her sister Chana's pages give Stawki 77.
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 RESI
 2 PLAC Warsaw Ghetto, Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Today: Warsaw, Poland.
 2 NOTE Residence before deportation
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 FAMS @F500064@
 1 FAMC @F500017@

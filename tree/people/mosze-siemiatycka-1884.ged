@@ -4,33 +4,41 @@
 2 GIVN Mosze
 2 SURN Siemiatycka
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE The victim, in his own page
 1 NAME משה /שמיטצקי/
 2 GIVN משה
 2 SURN שמיטצקי
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Victim first-name and family-name fields, Hebrew
 1 SEX M
 1 DEAT Y
 2 DATE ABT 1942
 2 PLAC Legionów Street, Lwów, District of Galicia, General Government (German-occupied Poland)
 3 NOTE Today: Lviv, Ukraine.
+2 SOUR @S699002@
+3 QUAY 0
 1 BIRT
 2 DATE 1884
 2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 OCCU Workshop owner
 2 NOTE Written בעל בית-מלאכה. Place of work written בוניפרטרסקה 11 (Bonifraterska 11, Warsaw).
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 FACT The Bund (הבונד)
 2 TYPE Political movement
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 NCHI 4
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 RESI
 2 ADDR סטבקי 77
@@ -38,6 +46,7 @@
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 RESI
 2 ADDR Legionow Street
@@ -45,6 +54,7 @@
 3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
 2 NOTE Wartime address
 2 SOUR @S600051@
+3 QUAY 2
 3 PAGE Item 9419773
 1 NOTE The death date (about 1942) and place (Legionow, Lviv) are from the earlier tree; Yad Vashem page 9419773 says he was murdered but leaves the date, place of death and deportation blank.
 1 NOTE Yad Vashem page 9419773 (filed by his daughter Yocheved) gives his age as 58, his pre-war home in Warsaw (street written in Hebrew as סטבקי 77, probably ul. Stawki) and his wartime address as Legionow Street in Lwow, which matches the tree's "Legionow, Lviv". It indexes his birthplace as Drohiczyn Poleski (Polesie), not Drohiczyn on the Bug; his wife's page says only "Drohiczyn". The surname is also written Shamitetzki.

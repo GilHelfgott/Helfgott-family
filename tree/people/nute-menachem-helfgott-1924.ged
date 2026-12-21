@@ -3,14 +3,18 @@
 1 NAME Nute Menachem /Helfgott/
 2 GIVN Nute Menachem
 2 SURN Helfgott
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME נטע מנחם //
 2 GIVN נטע מנחם
 2 SOUR @S600084@
+3 QUAY 2
 3 PAGE Item 8771615, given-name fields; also listed in the mother's testimony under the children, age 15.
 1 SEX M
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600084@
+3 QUAY 2
 3 PAGE Item 8771615
 3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
 1 EVEN
@@ -24,6 +28,8 @@
 3 QUAY 2
 1 BIRT
 2 DATE ABT 1924
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMC @F500016@
 1 RIN MH:I500054
 1 _UID 512C2CCB98AC0764AAF5EB7131578A74
@@ -32,12 +38,14 @@
 2 SURN Helfgott Fertig
 2 TYPE aka
 2 SOUR @S600084@
+3 QUAY 2
 3 PAGE Item 8771615
 1 RESI
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600084@
+3 QUAY 2
 3 PAGE Item 8771615
 1 NOTE Yad Vashem page 8771615, filed by his brother Avigdor Helfgot, records Nute Menakhem Helfgott Fertig, child of Moshe and Chaja Frimet née Veisenberg, of Tarnów, murdered in the Shoah, age 15. The page gives no date of death and no gender. Age 15 fits the tree's ABT 1924 if counted in 1939; at death in 1943 it would point to about 1928, so the tree's year is kept. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943. Mendel is the usual Yiddish form of Menachem, so Mendel there is probably Nute Menachem, but the memoir does not give his full name.
 1 OBJE

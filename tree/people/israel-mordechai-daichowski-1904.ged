@@ -2,17 +2,21 @@
 1 NAME Israel Mordechai /Daichowski/
 2 GIVN Israel Mordechai
 2 SURN Daichowski
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME ישראל מרדכי /דייכובסקי/
 2 GIVN ישראל מרדכי
 2 SURN דייכובסקי
 2 NOTE Exact Hebrew form attested in his Page of Testimony subject name fields.
 2 SOUR @S600032@
+3 QUAY 2
 3 PAGE Item 1496085, subject name fields
 1 NAME מרדכי /דייכאווסקי/
 2 GIVN מרדכי
 2 SURN דייכאווסקי
 2 NOTE Attested Yiddish form in the Vasilishki necrology, first Daichowski household; the surname there is the shared household surname.
 2 SOUR @S600119@
+3 QUAY 2
 3 PAGE Original printed p. 278, first Daichowski household
 1 SEX M
 1 BIRT
@@ -21,12 +25,17 @@
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 NOTE His birth record (as Izrail Mordukh, son of Shlëma Khaim and Pesia) gives 15 September 1906. The tree keeps 1904 from the testimony and adds the record's date here.
 2 SOUR @S600141@
+3 QUAY 2
 3 PAGE Birth of Izrail Mordukh, 15 Sep 1906, NHABGrodno/472/2/31, record M16
 1 OCCU Shoemaker
+2 SOUR @S699002@
+3 QUAY 0
 1 RESI
 2 PLAC Wasiliszki, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
+2 SOUR @S699002@
+3 QUAY 0
 1 DEAT Y
 2 DATE 1942
 2 PLAC Wasiliszki, Reichskommissariat Ostland (German-occupied)
@@ -47,4 +56,5 @@
 2 QUAY 2
 1 NOTE The book "Tuvia Levin" calls him Mordechai and says he and his family perished in the Holocaust.
 2 SOUR @S600101@
+3 QUAY 1
 3 PAGE Chapter 8, pp. 131-137

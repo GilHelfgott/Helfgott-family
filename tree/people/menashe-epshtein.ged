@@ -4,21 +4,28 @@
 2 GIVN Menashe
 2 SURN Epshtein
 2 SOUR @S600108@
+3 QUAY 2
 3 PAGE Item 308312
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 2 NOTE Henia's 1999 page names her husband Menashe (מנשה). Her 1950s page writes the husband as משה עפשטין, which may be a compressed writing of מנשה.
 1 NAME מנשה /עפשטין/
 2 GIVN מנשה
 2 SURN עפשטין
 2 NOTE Hebrew alternate name is an AI translation of the attested name Menashe /Epshtein/; the combined form מנשה עפשטין is our rendering. The given name מנשה is attested separately in Henia's 1999 Page of Testimony (S600109) and in the father field of his son's testimony (photos/I500184.jpg); the surname עפשטין comes from Henia's 1950s page (S600108), where the husband's given name may read משה, so that line does not attest the combined form.
+2 SOUR @S699001@
+3 QUAY 0
 1 NAME מנשה
 2 GIVN מנשה
 2 NOTE Attested given name only, as written in Henia's 1999 Page of Testimony and in the father field of his son's testimony (photos/I500184.jpg); no surname is claimed for this form.
 2 SOUR @S600109@
+3 QUAY 2
 3 PAGE Item 11672777
 1 SEX M
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500064@
 1 RIN MH:I500183
 1 _UID 6AE79F2E9670857CC77D59F049A6A232

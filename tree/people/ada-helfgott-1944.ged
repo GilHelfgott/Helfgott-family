@@ -4,22 +4,28 @@
 2 GIVN Ada
 2 SURN Helfgott
 2 _MARNM Peres
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME עדה /הלפגוט/
 2 GIVN עדה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Ada /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree; the 1949 immigration list form אידלה is a different form, noted below.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 NAME Adela /Helfgott/
 2 GIVN Adela
 2 TYPE aka
 2 NOTE The name on her 1948 JDC emigration card.
 2 SOUR @S600087@
+3 QUAY 3
 3 PAGE File AUS 96, card 31157_176235-01070
 1 BIRT
 2 DATE 21 JUL 1944
 2 PLAC Gorky, Russian SFSR, Soviet Union
 3 NOTE Today: Nizhny Novgorod, Russia.
 2 SOUR @S600087@
+3 QUAY 2
 3 PAGE File AUS 96, card 31157_176235-01070
 1 RESI
 2 DATE 1948
@@ -27,12 +33,14 @@
 3 NOTE Today: Linz, Austria.
 2 NOTE With her parents, at Linz Ebelsberg Bl.1/312: the address on the JDC card, recorded when the file was opened on 17 November 1948. The card does not say how long they lived there.
 2 SOUR @S600087@
+3 QUAY 3
 3 PAGE File AUS 96, card 31157_176235-01070
 1 IMMI
 2 DATE 26 FEB 1949
 2 PLAC Israel
 2 NOTE Arrived on the ship "Abbazia" from Italy on 26 February 1949 with her parents; written Idla (אידלה), born 1944, sent to Netanya.
 2 SOUR @S600147@
+3 QUAY 3
 3 PAGE Entry 113
 1 FAMS @F500006@
 1 FAMC @F500002@

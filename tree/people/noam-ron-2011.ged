@@ -3,14 +3,20 @@
 1 NAME Noam /Ron/
 2 GIVN Noam
 2 SURN Ron
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME נעם /רון/
 2 GIVN נעם
 2 SURN רון
 2 NOTE Hebrew alternate name is an AI translation of the attested name Noam /Ron/; the Hebrew form itself is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 6 AUG 2011
 2 PLAC New York, New York
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMC @F500003@
 1 RIN MH:I500008
 1 _UID 512BBD2B71ECCDEC63680E368BAC9BC3

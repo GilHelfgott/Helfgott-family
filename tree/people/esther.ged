@@ -3,15 +3,18 @@
 1 NAME Esther //
 2 GIVN Esther
 2 SOUR @S600113@
+3 QUAY 2
 3 PAGE Page of Testimony
 1 NAME אסתר //
 2 GIVN אסתר
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form אסתר attested in her husband Baruch's Page of Testimony, source S600113 already cited in the tree.
 2 SOUR @S600113@
+3 QUAY 2
 3 PAGE Husband Baruch's Page of Testimony
 1 SEX F
 1 DEAT Y
 2 SOUR @S600127@
+3 QUAY 2
 3 PAGE Necrology index, under Lamed: "Lavantan, Esther-Peshe"
 2 NOTE The Drohiczyn memorial book's necrology lists Esther-Peshe Lavantan beside Baruch Leventan, so her full name was probably Esther Peshe. The index gives no relation, so the second name is not added to her name yet.
 1 FAMS @F500050@

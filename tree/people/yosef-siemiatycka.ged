@@ -4,14 +4,18 @@
 2 GIVN Yosef
 2 SURN Siemiatycka
 2 SOUR @S600131@
+3 QUAY 2
 3 PAGE Father's name in his daughter Chaya's page
 1 NAME יוסף /שמיטצקי/
 2 GIVN יוסף
 2 SURN שמיטצקי
 2 SOUR @S600131@
+3 QUAY 2
 3 PAGE Victim father first-name and family-name fields, Hebrew
 1 SEX M
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMS @F500052@
 1 RIN MH:I500150
 1 _UID 66D4B0E321442BA1AAD492E59B8B957D

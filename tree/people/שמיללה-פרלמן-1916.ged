@@ -3,11 +3,14 @@
 1 NAME שמיללה /פרלמן/
 2 GIVN שמיללה
 2 SURN פרלמן
+2 SOUR @S699002@
+3 QUAY 0
 1 NAME שמואל אליהו /פרלמן/
 2 GIVN שמואל אליהו
 2 SURN פרלמן
 2 NOTE Full name on his Page of Testimony; "Shmilla" in the old tree is a Yiddish pet form of Shmuel.
 2 SOUR @S600123@
+3 QUAY 2
 3 PAGE Item 1020012
 1 SEX M
 1 BIRT
@@ -16,9 +19,11 @@
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600123@
+3 QUAY 2
 3 PAGE Item 1020012
 1 OCCU Baker
 2 SOUR @S600123@
+3 QUAY 2
 3 PAGE Item 1020012
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
@@ -26,8 +31,10 @@
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 CAUS Murdered in the Shoah
 2 SOUR @S600123@
+3 QUAY 2
 3 PAGE Item 1020012
 2 SOUR @S600124@
+3 QUAY 2
 3 PAGE p. 599, under Perlman
 3 NOTE The list names "Shmuel Eli" Perlman beside Esther Malka, Yisrael and Mordecai; probably Shmuel Eliyahu. The list gives no date or relationship.
 1 FAMS @F500031@

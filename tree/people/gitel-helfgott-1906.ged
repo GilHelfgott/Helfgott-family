@@ -4,19 +4,25 @@
 2 GIVN Gitel
 2 SURN Helfgott
 2 SOUR @S600074@
+3 QUAY 3
 3 PAGE Child named in her own birth act
 1 NAME גיטל /הלפגוט/
 2 GIVN גיטל
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Gitel /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 21 APR 1906
 2 PLAC ul. Nowa 12, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600074@
+3 QUAY 3
 3 PAGE Act 151/1906
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 FAMC @F500040@
 1 EVEN
 2 TYPE Naming in the synagogue
@@ -24,6 +30,7 @@
 2 PLAC Synagogue, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600074@
+3 QUAY 3
 3 PAGE Act 151/1906
 1 NOTE Named Gitel four years after the death of her grandmother Gitel (Gitla) Pinczowska in 1902.
 1 RIN MH:I500111

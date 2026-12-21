@@ -5,11 +5,14 @@
 2 SURN Blaugrund
 2 _MARNM Weisenberg
 2 SOUR @S600105@
+3 QUAY 3
 3 PAGE The bride, in her own marriage act, 1910
 1 NAME חיה /בלאוגרונד/
 2 GIVN חיה
 2 SURN בלאוגרונד
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Chaje /Blaugrund/; this Hebrew form is not attested.
+2 SOUR @S699001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT JUL 1888
@@ -17,16 +20,21 @@
 3 NOTE Today: Tuchów, Lesser Poland Voivodeship, Poland.
 2 NOTE Her marriage act (civil registration of 16 October 1910) gives her age as 22 years 3½ months, which points to about early July 1888, and cites her birth record in Tuchów, entry 24/1888.
 2 SOUR @S600105@
+3 QUAY 2
 3 PAGE Act 74/1910
 1 DEAT Y
+2 SOUR @S699002@
+3 QUAY 0
 1 RESI
 2 DATE 1910
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600105@
+3 QUAY 3
 3 PAGE Act 74/1910
 1 NOTE Her marriage act names her parents as Józef Samuel Blaugrund and Chana Feiga née Genger (the maiden name is hard to read), of Tuchów.
 2 SOUR @S600105@
+3 QUAY 3
 3 PAGE Act 74/1910
 1 FAMS @F500069@
 1 RIN MH:I500193
