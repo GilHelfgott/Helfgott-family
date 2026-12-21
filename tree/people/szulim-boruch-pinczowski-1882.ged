@@ -1,0 +1,24 @@
+0 @I600166@ INDI
+1 NAME Szulim Boruch /Pinczowski/
+2 GIVN Szulim Boruch
+2 SURN Pinczowski
+2 SOUR @S600205@
+3 PAGE Act 23/1882
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE 30 MAR 1882
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE The act gives 18 March Julian / 30 March Gregorian for the birth; it was drawn up on 25 March / 6 April.
+2 SOUR @S600205@
+3 PAGE Act 23/1882
+3 QUAY 3
+1 FAMC @F600054@
+1 SOUR @S600205@
+2 PAGE Act 23/1882, child and parents
+2 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600166.jpg
+2 TITL Stopnica birth act 23/1882
+2 _TYPE Birth record
