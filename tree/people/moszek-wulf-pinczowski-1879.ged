@@ -22,7 +22,12 @@
 1 FAMC @F600054@
 1 FAMS @F500059@
 1 NOTE Son of Lejzor Icek Pinczowski, a trader in Stopnica, and Udel née Strosberg (Strozberg in the 1905 marriage entry), according to his 1879 birth act and his 1905 marriage entry. His younger brother Monasza died in Stopnica in 1900, aged 14.
-2 CONT He lived in Tarnów by 1905. His wife's mother Gitel was also a Pinczowska whose parents are named in Tarnów records as "of Stobnica", so the two families may be related, but no document found so far says how.
+1 RESI
+2 DATE 1905
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S600142@
+3 PAGE Entry 17/1905, groom’s residence
+3 QUAY 3
 1 OBJE
 2 FORM png
 2 FILE photos/I500173.png
