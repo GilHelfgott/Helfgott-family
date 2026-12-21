@@ -7,6 +7,11 @@
 3 PAGE The victim, in his own page
 2 SOUR @S600140@
 3 PAGE Named as a brother, "Rabbi Dov"
+1 NAME ברל /קובלסקי/
+2 GIVN ברל
+2 SURN קובלסקי
+2 SOUR @S600137@
+3 PAGE Victim's given-name and family-name fields; the latter is spelled קובלסקי in this form.
 1 SEX M
 1 BIRT
 2 DATE 1900

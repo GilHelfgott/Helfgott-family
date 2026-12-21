@@ -7,6 +7,10 @@
 3 PAGE Child named in his own birth entry
 2 SOUR @S600091@
 3 PAGE The deceased, in his own death act
+1 NAME חיים //
+2 GIVN חיים
+2 SOUR @S600082@
+3 PAGE Father's given-name field in his daughter Chaya Frimet's Page of Testimony.
 1 SEX M
 1 BURI
 2 DATE 17 FEB 1935
