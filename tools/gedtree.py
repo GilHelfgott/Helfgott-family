@@ -27,8 +27,9 @@ Commands:
                                             missing from the repository, and with --base, external
                                             sources cited since REF without a copy in the repository.
                                             Warns on: impossible dates, likely duplicate people, dates not
-                                            in GEDCOM date format, and with --base, facts added since REF
-                                            without a source
+                                            in GEDCOM date format, with --base, facts added since REF
+                                            without a source, and facts with no source or source
+                                            citations with no QUAY 0-3 (an error once QUAY_STRICT is on)
   python3 tools/gedtree.py rename           rename person files to name-birthyear.ged after a name or
                                             birth date changed
   python3 tools/gedtree.py compare A B      compare two GEDCOM files record by record
@@ -492,6 +493,50 @@ def caption_warnings(recs):
     return out
 
 
+# Check 10. A warning for now; set to True once every existing fact has a QUAY, and these become errors.
+QUAY_STRICT = False
+
+
+def quay_problems(recs):
+    """Check 10: every fact cites a source, and every source citation of a person or a family
+    (on a fact, or on the record itself) carries a QUAY from 0 to 3. One finding per record."""
+    out = []
+    for r in recs:
+        if r.tag not in ('INDI', 'FAM'):
+            continue
+        unsourced, no_quay, bad = 0, 0, set()
+
+        def cite(c):
+            nonlocal no_quay
+            q = [k.val.strip() for k in c.kids if k.tag == 'QUAY']
+            if not q:
+                no_quay += 1
+            for v in q:
+                if v not in ('0', '1', '2', '3'):
+                    bad.add(v)
+
+        for k in r.kids:
+            if k.tag == 'SOUR':
+                cite(k)
+            elif k.tag not in NOT_FACTS:
+                cites = [c for c in k.kids if c.tag == 'SOUR']
+                if not cites:
+                    unsourced += 1
+                for c in cites:
+                    cite(c)
+        parts = []
+        if unsourced:
+            parts.append(f'{unsourced} fact{"s" if unsourced > 1 else ""} with no source')
+        if no_quay:
+            parts.append(f'{no_quay} source citation{"s" if no_quay > 1 else ""} with no QUAY')
+        if bad:
+            parts.append('QUAY ' + ', '.join(sorted(bad)) + ' (QUAY is 0, 1, 2 or 3)')
+        if parts:
+            who = label(r) if r.tag == 'INDI' else r.xref.strip('@')
+            out.append((r.xref, f'{who}: ' + '; '.join(parts) + '. Every fact needs a source with a QUAY (CONTRIBUTING.md)'))
+    return out
+
+
 def git_lines(*args):
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout
 
@@ -738,7 +783,8 @@ def cmd_check(base=None):
     cited since REF with no copy in the repository (8).
     Warnings (don't fail): impossible dates (1), likely duplicates (3), with --base,
     new facts without a source (5), dates not in GEDCOM date format (6), and photo
-    captions that are missing or just a number, or raw HTML in notes (9)."""
+    captions that are missing or just a number, or raw HTML in notes (9), and facts with no source or
+    source citations with no QUAY from 0 to 3 (10; an error once QUAY_STRICT is True)."""
     recs, problems = load_records()
     # check 6 on each record file, and on the whole tree, built here in memory, for what only shows
     # there (HEAD and TRLR, line length, pointers); the rest would only repeat the record files' findings
@@ -769,6 +815,12 @@ def cmd_check(base=None):
         errors += 1
     warnings = (format_warnings + date_warnings(recs) + duplicate_warnings(recs)
                 + caption_warnings(recs))
+    for xref, msg in quay_problems(recs):
+        if QUAY_STRICT:
+            say('ERROR', xref, msg)
+            errors += 1
+        else:
+            warnings.append((xref, msg))
     for xref, msg in missing_files(recs):
         say('ERROR', xref, msg)
         errors += 1
