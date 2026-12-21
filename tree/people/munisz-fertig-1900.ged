@@ -68,14 +68,6 @@
 3 PAGE Groom's affidavit, 23 January 1926: occupation and age
 3 QUAY 3
 1 FAMC @F500040@
-1 RESI
-2 DATE JAN 1921
-2 PLAC Bratislava, Czechoslovakia
-3 NOTE Today: Bratislava, Slovakia.
-2 NOTE His last permanent residence when he sailed for New York in January 1921, as his passenger manifest gives it. The manifest gives his nearest relative there as "Uncle A. Helfgoth at Bratislawa"; who this uncle was is not known.
-2 SOUR @S600178@
-3 PAGE List 26, line 9: last permanent residence and nearest relative
-3 QUAY 3
 1 OCCU Clerk
 2 DATE JAN 1921
 2 NOTE From his 1921 passenger manifest, which also says he could read and write, in Yiddish.
@@ -99,6 +91,10 @@
 3 PAGE Act 241/1900
 3 QUAY 3
 1 NOTE Registered at birth under his mother's name, as the illegitimate son of Hinda Lea Helfgott; a pencil note in the remarks names the father, Józef Fertig, merchant. A death note on his entry is struck through: it belongs to entry 243 on the same page.
+1 NOTE His 1921 passenger manifest claimed his last permanent residence was Bratislava, Czechoslovakia, and named his nearest relative there as "Uncle A. Helfgoth at Bratislawa". No independent record found so far places him in Bratislava or identifies this uncle, so the claim is preserved here and no Bratislava residence is recorded as a fact.
+2 SOUR @S600178@
+3 PAGE List 26, line 9: claimed last permanent residence and nearest relative
+3 QUAY 3
 1 RIN MH:I500108
 1 _UID 66CE003756065088A192B1BBF63A251F
 1 OBJE
