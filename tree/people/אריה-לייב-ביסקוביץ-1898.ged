@@ -3,6 +3,8 @@
 1 NAME אריה לייב /ביסקוביץ/
 2 GIVN אריה לייב
 2 SURN ביסקוביץ
+2 SOUR @S600152@
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 SEX M
@@ -17,6 +19,10 @@
 2 PLAC German-occupied Poland
 2 AGE 43-44
 2 CAUS Holocaust
+2 SOUR @S600152@
+3 QUAY 2
+2 SOUR @S600150@
+3 QUAY 1
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMS @F500027@
