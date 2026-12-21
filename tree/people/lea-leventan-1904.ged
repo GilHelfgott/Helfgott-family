@@ -10,12 +10,17 @@
 1 NAME לאה /לויטן/
 2 GIVN לאה
 2 SURN לויטן
-2 NOTE Hebrew alternate name is an AI translation of the attested name Lea /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 NOTE Hebrew alternate name is an AI translation of the attested name Lea /Leventan/; the full Hebrew form is still our rendering. The given name לאה is attested in her Page of Testimony (S600125), but the last letter of the handwritten maiden surname there looks more like ל than ן, so that page does not establish לויטן.
+1 NAME לאה
+2 GIVN לאה
+2 NOTE Attested given name only, as written in her Page of Testimony; the handwritten maiden surname's last letter there is unclear, so no Hebrew surname is claimed for this form.
+2 SOUR @S600125@
+3 PAGE Page of Testimony
 1 NAME Lea /Levitan/
 2 GIVN Lea
 2 SURN Levitan
 2 TYPE aka
-2 NOTE The spelling on her Page of Testimony, written לויטן.
+2 NOTE From her Page of Testimony; the handwritten maiden surname's last letter is unclear (looks more like ל than ן), so the Hebrew surname spelling is not established there.
 2 SOUR @S600125@
 3 PAGE Page of Testimony
 1 SEX F

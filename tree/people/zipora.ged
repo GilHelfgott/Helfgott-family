@@ -4,9 +4,11 @@
 2 GIVN Zipora
 2 SOUR @S600099@
 3 PAGE Mother's name in her son Chaim's marriage certificate, 1946
-1 NAME ציפורה //
-2 GIVN ציפורה
-2 NOTE Hebrew alternate name is an AI translation of the attested name Zipora //; the Hebrew form itself is not attested.
+1 NAME צפרה //
+2 GIVN צפרה
+2 NOTE Exact Hebrew given name attested in the groom's mother field of the Hebrew marriage certificate; no surname is claimed for this form.
+2 SOUR @S600099@
+3 PAGE Groom's mother field
 1 SEX F
 1 DEAT Y
 1 FAMS @F500014@

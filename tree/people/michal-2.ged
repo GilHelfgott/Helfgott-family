@@ -6,7 +6,9 @@
 3 PAGE Page of Testimony
 1 NAME מיכל //
 2 GIVN מיכל
-2 NOTE Hebrew alternate name is an AI translation of the attested name Michal //; the Hebrew form itself is not attested.
+2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form מיכל attested in her husband Shalom's Page of Testimony, source S600115 already cited in the tree.
+2 SOUR @S600115@
+3 PAGE Her husband Shalom's Page of Testimony
 1 SEX F
 1 DEAT Y
 1 FAMS @F500051@

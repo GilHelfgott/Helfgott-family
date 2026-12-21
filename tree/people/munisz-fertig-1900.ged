@@ -5,6 +5,26 @@
 2 SURN Fertig
 2 SOUR @S600069@
 3 PAGE Child named in his own birth act
+1 NAME Max /Fertig/
+2 GIVN Max
+2 SURN Fertig
+2 TYPE aka
+2 SOUR @S600170@
+3 PAGE Signed groom's affidavit and certificate
+2 SOUR @S600171@
+3 PAGE Signed registration card
+1 NAME Max /Helfgoth/
+2 GIVN Max
+2 SURN Helfgoth
+2 TYPE aka
+2 SOUR @S600172@
+3 PAGE Arrival name on the petition
+2 SOUR @S600178@
+3 PAGE List 26, line 9
+1 NAME מוניש /פרטיג/
+2 GIVN מוניש
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Munisz /Fertig/; this complete Hebrew form is not attested.
 1 SEX M
 1 BIRT
 2 DATE 9 JUN 1900
@@ -12,7 +32,47 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600069@
 3 PAGE Act 241/1900
+2 SOUR @S600171@
+3 PAGE Date of birth on signed registration card
+2 NOTE The signed 1926 marriage affidavit gives Tarnow and names Joseph Fertig and Hynda Helfgot; the signed 1942 draft card gives 9 June 1900. His naturalization petition instead gives 9 June 1893 and a locality written Brzozowky. That conflict is preserved here; the local birth act is the basis for the recorded date and place.
+2 SOUR @S600170@
+3 PAGE Groom's birthplace and parent fields
+2 SOUR @S600172@
+3 PAGE Conflicting date and place on the petition
+2 NOTE His 1921 passenger manifest, under the name Max Helfgoth, gives his birthplace as Bryejowky, Czechoslovakia, and his age as 27.
+2 SOUR @S600178@
+3 PAGE List 26, line 9: age and place of birth
+1 DEAT Y
+2 DATE 29 OCT 1979
+2 SOUR @S600174@
+3 PAGE Family's yahrzeit entry; civil death record not yet checked
+1 FAMS @F600072@
+1 OCCU Waiter
+2 DATE 23 JAN 1926
+2 PLAC Bronx, New York City, New York, United States
+2 NOTE From his marriage-license affidavit, where he gives his age as 26.
+2 SOUR @S600170@
+3 PAGE Groom's affidavit, 23 January 1926: occupation and age
 1 FAMC @F500040@
+1 RESI
+2 DATE JAN 1921
+2 PLAC Bratislava, Czechoslovakia
+3 NOTE Today: Bratislava, Slovakia.
+2 NOTE His last permanent residence when he sailed for New York in January 1921, as his passenger manifest gives it. The manifest gives his nearest relative there as "Uncle A. Helfgoth at Bratislawa"; who this uncle was is not known.
+2 SOUR @S600178@
+3 PAGE List 26, line 9: last permanent residence and nearest relative
+1 OCCU Clerk
+2 DATE JAN 1921
+2 NOTE From his 1921 passenger manifest, which also says he could read and write, in Yiddish.
+2 SOUR @S600178@
+3 PAGE List 26, line 9: occupation and literacy
+1 IMMI
+2 DATE 16 JAN 1921
+2 PLAC New York, New York, United States
+2 NOTE Arrived on the S.S. Imperator, which sailed from Southampton on 8 January 1921, listed as Max Helfgoth, 27, male, single, a Czechoslovak citizen, of the Hebrew people. He was going to his cousin Leiser Braaff at "11 Great Johnstr. N.Y." (probably Great Jones Street), and meant to stay for good and become a citizen. He paid his own passage, had $25, and had never been in the United States before.
+3 CONT Description on the manifest: 5 feet 9 inches tall, complexion white, hair "bl.", eyes brown, no marks.
+2 SOUR @S600178@
+3 PAGE List 26, line 9, both sheets
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 16 JUN 1900
@@ -30,3 +90,13 @@
 2 TITL 1000099318
 2 _PHOTO_RIN MH:P500142
 2 _TYPE Birth record
+1 OBJE
+2 FORM pdf
+2 FILE photos/I500108-2.pdf
+2 TITL Bronx marriage license 471, affidavit and certificate excerpts
+2 _TYPE Marriage record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600111.jpg
+2 TITL S.S. Imperator passenger manifest, list 26, line 9 (Max Helfgoth), New York, 16 January 1921
+2 _TYPE Passenger manifest

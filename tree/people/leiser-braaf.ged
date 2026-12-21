@@ -1,0 +1,21 @@
+0 @I600111@ INDI
+1 NAME Leiser /Braaf/
+2 GIVN Leiser
+2 SURN Braaf
+2 SOUR @S600178@
+3 PAGE List 26, line 9, destination contact on the second sheet
+1 NAME לייזר /בראף/
+2 GIVN לייזר
+2 SURN בראף
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Leiser /Braaf/; the Hebrew form itself is not attested.
+1 NOTE The 1921 passenger manifest of Munisz Fertig (listed as Max Helfgoth) names Leiser Braaf, spelled Braaff there, as his cousin. The manifest does not say through which parent they were related. The exact kinship path is unknown.
+2 SOUR @S600178@
+3 PAGE List 26, line 9, both sheets
+1 NOTE Address given for him as Munisz's destination contact on the 1921 manifest: "11 Great Johnstr. N.Y.", probably Great Jones Street, New York.
+2 SOUR @S600178@
+3 PAGE List 26, line 9, second sheet
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600111.jpg
+2 TITL S.S. Imperator passenger manifest, list 26, both sheets
+2 _TYPE Passenger manifest

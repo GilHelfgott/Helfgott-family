@@ -2,8 +2,20 @@
 1 _UPD 30 AUG 2024 09:14:56 GMT -0600 
 1 NAME Frymet //
 2 GIVN Frymet
+2 SOUR @S600160@
+3 PAGE Mother, "Frymeta", in her daughter Basche's death act, 1901
+2 NOTE Her daughter's death act (1901) names the parents as "Izaka i Frymety Kinzlinger" and gives no separate maiden name for her.
+1 NAME פרימט //
+2 GIVN פרימט
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Frymet //; this Hebrew form is not attested.
 1 SEX F
 1 FAMS @F500046@
-1 NOTE No source found yet (searched 14 Dec 2026). She came with the old MyHeritage tree (last changed there in August 2024). The name probably comes from a record of Basche's that names her parents, but no such record is in this repository. Basche's granddaughter Chaja Frymet (b. 1889) may be named after her, which would fit but proves nothing.
+1 RESI
+2 PLAC Wiśnicz, Galicia, Austria-Hungary
+3 NOTE Today: probably Nowy Wiśnicz, Lesser Poland Voivodeship, Poland, the town with the Jewish community; Stary Wiśnicz is the village next to it.
+2 NOTE Their daughter Basche's death act (1901) gives Wiśnicz as the parents' place. It doesn't say when they lived there or whether they were still alive in 1901.
+2 SOUR @S600160@
+3 PAGE Act 86/1901
+1 NOTE Basche's granddaughter Chaja Frymet (b. 1889) may be named after her, which would fit but proves nothing.
 1 RIN MH:I500126
 1 _UID 66D1D3DFD914B099E52FF3800CD79478

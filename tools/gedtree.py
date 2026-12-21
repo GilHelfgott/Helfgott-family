@@ -463,6 +463,35 @@ def duplicate_warnings(recs):
     return out
 
 
+def caption_warnings(recs):
+    """Check 9: photo captions the viewer shows as-is, and raw HTML in notes.
+
+    An OBJE with no TITL, or a numeric-only TITL (a scan or file number), shows
+    visitors a meaningless caption; raw HTML in a NOTE or TEXT shows as literal
+    tags. Warnings, not errors: the existing backlog (#122) is fixed group by
+    group, and the warning list is that backlog.
+    """
+    out = []
+
+    def walk(n, owner):
+        if n.tag == 'OBJE':
+            title = next((k.val.strip() for k in n.kids if k.tag == 'TITL'), '')
+            if not title:
+                out.append((owner, 'a photo (OBJE) has no TITL, so the viewer shows no caption'))
+            elif re.fullmatch(r'[\d][\d_\-. ]*', title):
+                out.append((owner, f'photo caption {title!r} is just a number; '
+                                   'give it a caption from its _TYPE and act/entry number'))
+        if n.tag in ('NOTE', 'TEXT') and re.search(r'</?[a-zA-Z][^>]*>', n.val):
+            out.append((owner, f'raw HTML in a {n.tag} shows as literal text in the viewer; '
+                               'strip or convert it'))
+        for k in n.kids:
+            walk(k, owner)
+
+    for r in recs:
+        walk(r, r.xref)
+    return out
+
+
 def git_lines(*args):
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout
 
@@ -708,7 +737,8 @@ def cmd_check(base=None):
     an OBJE FILE that is not a file in the repository (7), and with --base, an external source
     cited since REF with no copy in the repository (8).
     Warnings (don't fail): impossible dates (1), likely duplicates (3), with --base,
-    new facts without a source (5), and dates not in GEDCOM date format (6)."""
+    new facts without a source (5), dates not in GEDCOM date format (6), and photo
+    captions that are missing or just a number, or raw HTML in notes (9)."""
     recs, problems = load_records()
     # check 6 on each record file, and on the whole tree, built here in memory, for what only shows
     # there (HEAD and TRLR, line length, pointers); the rest would only repeat the record files' findings
@@ -737,7 +767,8 @@ def cmd_check(base=None):
         say('ERROR', None, f'{os.path.relpath(old, ROOT)} should be named {os.path.basename(new)} '
                            '(its name and birth year); run: python3 tools/gedtree.py rename')
         errors += 1
-    warnings = format_warnings + date_warnings(recs) + duplicate_warnings(recs)
+    warnings = (format_warnings + date_warnings(recs) + duplicate_warnings(recs)
+                + caption_warnings(recs))
     for xref, msg in missing_files(recs):
         say('ERROR', xref, msg)
         errors += 1

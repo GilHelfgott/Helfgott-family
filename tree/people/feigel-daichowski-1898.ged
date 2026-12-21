@@ -4,10 +4,12 @@
 2 SURN Daichowski
 2 SOUR @S600044@
 3 PAGE Item 1542576
-1 NAME פייגל /דיכובסקי/
+1 NAME פייגל /דייכובסקי/
 2 GIVN פייגל
-2 SURN דיכובסקי
-2 NOTE Hebrew alternate name is an AI translation of the attested name Feigel /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SURN דייכובסקי
+2 NOTE Exact Hebrew form attested in her Page of Testimony given-name and maiden-surname fields.
+2 SOUR @S600044@
+3 PAGE Item 1542576, given name and maiden surname fields
 1 SEX F
 1 BIRT
 2 DATE 26 OCT 1898

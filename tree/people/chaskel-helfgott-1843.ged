@@ -5,6 +5,10 @@
 2 SURN Helfgott
 2 SOUR @S600064@
 3 PAGE The deceased, in his own death act
+1 NAME חשקל /הלפגוט/
+2 GIVN חשקל
+2 SURN הלפגוט
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Chaskel /Helfgott/; the Hebrew form itself is not attested.
 1 SEX M
 1 OCCU Synagogue servant (sługa bóżniczny)
 2 DATE 1893
@@ -65,6 +69,6 @@
 2 FORM jpg
 2 FILE photos/I500114.jpg
 2 _FILESIZE 2222746
-2 TITL af267de0bb670de78359055bc55cc35f89b30f2266312ada3e6d25cf0ffac55b_max
+2 TITL Death act 140/1905, Tarnów
 2 _PHOTO_RIN MH:P500052
 2 _TYPE Death record

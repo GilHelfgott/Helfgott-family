@@ -7,10 +7,12 @@
 3 PAGE The victim, in his own page
 2 SOUR @S600131@
 3 PAGE Husband's name in his wife Chaya's page
-1 NAME אביגדור /גולדפרב/
+1 NAME אביגדור /גולדפארב/
 2 GIVN אביגדור
-2 SURN גולדפרב
-2 NOTE Hebrew alternate name is an AI translation of the attested name Avigdor /Goldfarb/; the Hebrew form itself is not attested. The surname spelling גולדפרב is attested in Hebrew text in the tree; the full Hebrew form is still our rendering.
+2 SURN גולדפארב
+2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form אביגדור גולדפארב attested in his Page of Testimony, source S600132 already cited in the tree (surname spelled גולדפארב there, not גולדפרב).
+2 SOUR @S600132@
+3 PAGE The victim, in his own page
 1 SEX M
 1 FAMS @F500053@
 1 RIN MH:I500153

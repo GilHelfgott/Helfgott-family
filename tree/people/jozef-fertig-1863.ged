@@ -24,6 +24,14 @@
 2 SOUR @S600095@
 3 PAGE Act 139/1941
 1 NOTE His 1941 death act names his parents as Chaim Leib Fertig and Sosche Tepper and gives his birth date as 15 October 1863, the date the tree already has. It calls him a widower, which fits the death of his wife Hinda Lea in 1922. The tree gives the place of death as "Jewish hospital, Tanow"; the act says the Jewish hospital in Tarnów.
+1 NAME יוזף /פרטיג/
+2 GIVN יוזף
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Józef /Fertig/; this complete Hebrew form is not attested.
+1 NAME יוסף //
+2 GIVN יוסף
+2 SOUR @S600107@
+3 PAGE Father in the copied Hebrew gravestone inscription of his son Mojzesz Helfgott
 1 SEX M
 1 OCCU Broker (pośrednik), then merchant (kupiec)
 2 DATE FROM 1902 TO 1911
@@ -60,6 +68,9 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 1 FAMS @F500040@
 1 FAMC @F500062@
+1 NOTE His identification with the Józef Fertig named as a sponsor in Dąbrowa birth act 1894/69 is not proved. The links to the Suchy Grunt Fertigs are a converging-evidence inference, explained in the birth family note.
+1 SOUR @S600183@
+2 PAGE A Józef Fertig of Suchy Grunt named as sponsor in act 69; identity not stated
 1 OCCU Peddler (domokrążca)
 2 DATE 1896
 2 PLAC Tarnów, Galicia, Austria-Hungary

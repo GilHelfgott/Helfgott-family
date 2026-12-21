@@ -1,0 +1,22 @@
+0 @I600127@ INDI
+1 NAME Chawa /Bloch/
+2 GIVN Chawa
+2 SURN Bloch
+2 SOUR @S600185@
+3 PAGE Birth name and father's surname
+1 NAME חוה /בלוך/
+2 GIVN חוה
+2 SURN בלוך
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Chawa /Bloch/; the Hebrew form itself is not attested.
+1 SEX F
+1 FAMC @F600076@
+1 BIRT
+2 DATE 13 DEC 1904
+2 PLAC Suchy Grunt 32, Galicia, Austria-Hungary
+2 SOUR @S600185@
+3 PAGE Birth act 1904/27
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600127.jpg
+2 TITL Szczucin Jewish birth act 1904/27
+2 _TYPE Birth record

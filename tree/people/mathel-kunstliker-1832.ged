@@ -1,0 +1,31 @@
+0 @I600109@ INDI
+1 NAME Mathel /Künstliker/
+2 GIVN Mathel
+2 SURN Künstliker
+2 SOUR @S600176@
+3 PAGE Entry 8/1850, the bride, daughter of Isaac and Frommet Künstliker of Wiśnicz
+1 NAME מטל /קינסטליקר/
+2 GIVN מטל
+2 SURN קינסטליקר
+2 NOTE Hebrew alternate name is an AI translation of the attested name Mathel /Künstliker/; the Hebrew form itself is not attested.
+1 SEX F
+1 BIRT
+2 DATE ABT 1832
+2 PLAC Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: probably Nowy Wiśnicz, Lesser Poland Voivodeship, Poland, the town with the Jewish community; Stary Wiśnicz is the village next to it.
+2 NOTE Worked out from her age, 18, in her marriage entry of February 1850, which gives Wiśnicz as her birthplace.
+2 SOUR @S600176@
+3 PAGE Entry 8/1850
+1 FAMC @F500046@
+1 FAMS @F600073@
+1 NOTE Her marriage entry (1850) names her parents as Isaac and Frommet Künstliker of Wiśnicz. Basche Kunstlinger's own death act (1901) names Basche's parents as Izak and Frymeta Kinzlinger of Wiśnicz: the same two first names, the same town and the same rare surname in another spelling.
+2 CONT The shared-parent link is an inference from these records, not a direct statement of siblinghood. They support identifying Mathel as Basche's probable older sister.
+2 SOUR @S600176@
+3 PAGE Tarnów marriage register, entry 8/1850: Mathel's parents
+2 SOUR @S600160@
+3 PAGE Tarnów death register, act 86/1901: Basche's parents
+1 OBJE
+2 FORM png
+2 FILE photos/I600109.png
+2 TITL Tarnów Jewish marriage register, entry 8/1850 (Naphtale Neumark and Mathel Künstliker)
+2 _TYPE Marriage record

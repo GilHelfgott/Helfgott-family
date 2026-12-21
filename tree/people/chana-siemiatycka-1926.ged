@@ -5,6 +5,10 @@
 2 SURN Siemiatycka
 2 SOUR @S600112@
 3 PAGE The victim, in her own page
+1 NAME חנה //
+2 GIVN חנה
+2 SOUR @S600112@
+3 PAGE Victim first-name field only, Hebrew
 1 SEX F
 1 BIRT
 2 DATE 1926
