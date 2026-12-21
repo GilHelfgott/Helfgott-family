@@ -14,7 +14,7 @@
 3 QUAY 3
 2 SOUR @S500003@
 3 PAGE Immigration-list text in his own file
-3 QUAY 3
+3 QUAY 2
 1 NAME הירש /דיכובסקי/
 2 GIVN הירש
 2 SURN דיכובסקי
@@ -34,7 +34,7 @@
 2 DATE 15 JAN 1965
 2 NOTE His gravestone gives 12 Shevat 5725, which is 15 January 1965, as in the tree, and his age as 73. It names his father Shlomo Chaim.
 2 SOUR @S600100@
-3 QUAY 2
+3 QUAY 3
 1 BIRT
 2 DATE ABT 1892
 2 PLAC Wasiliszki, Lida district, Vilna Governorate, Russian Empire
@@ -95,7 +95,7 @@
 1 FAMS @F500015@
 1 FAMC @F500054@
 1 SOUR @S500003@
-2 QUAY 3
+2 QUAY 2
 2 DATA
 3 DATE BET 1921 AND 1925
 3 TEXT צבי דיכובסקי&amp;lt;br&amp;gt;שנת לידה: סביבות 1891&amp;lt;br&amp;gt;גיל: 34&amp;lt;br&amp;gt;הגעה: 27 באוק’ 1925

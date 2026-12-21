@@ -170,7 +170,7 @@
 1 FAMC @F500017@
 1 SOUR @S500004@
 2 PAGE https://www.myheritage.co.il/research/collection-10147/billiongraves?itemId=87511932&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
-2 QUAY 3
+2 QUAY 1
 2 DATA
 3 TEXT יוכבד הלפגוט
 4 CONT לידה: 15 באפר’ 1922
@@ -182,7 +182,7 @@
 3 ROLE 10147:87511932:
 1 SOUR @S500003@
 2 PAGE https://www.myheritage.co.il/research/collection-11018/israel-immigration-lists?itemId=459667-R21&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
-2 QUAY 3
+2 QUAY 2
 2 DATA
 3 DATE 1 NOV 2026
 3 TEXT אביגדור הלפגוט
