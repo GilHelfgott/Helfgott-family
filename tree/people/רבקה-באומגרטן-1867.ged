@@ -4,13 +4,17 @@
 2 GIVN רבקה
 2 SURN באומגרטן
 2 _MARNM ביסקוביץ
-2 SOUR @S690002@
-3 QUAY 1
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
 1 SEX F
 1 BIRT
 2 DATE 1867
 2 PLAC Poland
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y

@@ -4,6 +4,8 @@
 2 GIVN פנינה פרל
 2 SURN שער
 2 _MARNM ביסקוביץ
+2 SOUR @S600152@
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 SEX F
@@ -14,6 +16,8 @@
 2 DATE 18 JUN 1942
 2 PLAC German-occupied Poland
 2 CAUS Holocaust
+2 SOUR @S600152@
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMS @F500027@
