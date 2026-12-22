@@ -1,0 +1,30 @@
+0 @I600155@ INDI
+1 NAME Chana //
+2 GIVN Chana
+2 NOTE The child is entered by given name only; the act does not state her surname.
+2 SOUR @S600195@
+3 PAGE Act 124/1891, child's given name
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE 19 MAR 1891
+2 PLAC Pogwizdów 77, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE Registered as born out of wedlock. The father's column is blank, but the remarks record Chaskel Helfgott acknowledging paternity before the witnesses.
+2 SOUR @S600195@
+3 PAGE Act 124/1891, scan 384
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 21 MAR 1891
+2 PLAC Pogwizdów 77, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600195@
+3 PAGE Act 124/1891, naming column
+3 QUAY 3
+1 FAMC @F500041@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600155.jpg
+2 TITL Tarnów Jewish birth act 124/1891 (archive scan 384)
+2 _TYPE Birth record
