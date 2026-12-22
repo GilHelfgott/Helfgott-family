@@ -5,6 +5,9 @@
 2 SURN Pincowsk
 2 SOUR @S600081@
 3 PAGE Child named in his own birth act
+1 NAME משה דוד //
+2 GIVN משה דוד
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded given names Mojzesz Dawid only; the existing Latin surname stays as recorded. The Hebrew form itself is not attested.
 1 SEX M
 1 BIRT
 2 DATE 27 OCT 1886
