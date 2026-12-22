@@ -9,14 +9,15 @@
 2 GIVN ליאו ישראל
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Leo Israel /Fertig/; this Hebrew form is not attested.
-2 SOUR @S600210@
-3 PAGE application rid 1997618; underlying recorded name, not Hebrew spelling
-3 QUAY 2
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
 1 SEX M
 1 FAMC @F600072@
 1 BIRT
 2 DATE 28 DEC 1927
 2 PLAC New York, United States
+2 NOTE The application city field reads NEW YORK BRO, likely Brooklyn. The field is abbreviated, so the recorded place is kept at New York.
 2 SOUR @S600210@
 3 PAGE application rid 1997618
 3 QUAY 2
