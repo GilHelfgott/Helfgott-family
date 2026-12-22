@@ -12,9 +12,9 @@
 2 GIVN שיינדלה רויזה
 2 SURN פרידנברג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Szajndla Rojza /Frydenberg/; this Hebrew form is not attested.
-2 SOUR @S600207@
-3 PAGE Act 13/1896, underlying recorded given names and parents’ surname; not a source for the Hebrew spelling
-3 QUAY 2
+2 SOUR @S600219@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT 1834
@@ -43,10 +43,10 @@
 3 QUAY 2
 2 SOUR @S600206@
 3 PAGE Act 63/1889, name of Mendel’s widow
-3 QUAY 2
+3 QUAY 3
 2 SOUR @S600204@
 3 PAGE Act 17/1912, name and maiden surname of Lejzor Icek’s mother
-3 QUAY 2
+3 QUAY 3
 1 OBJE
 2 FORM jpg
 2 FILE photos/I600165.jpg
