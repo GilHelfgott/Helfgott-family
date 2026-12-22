@@ -3,8 +3,8 @@
 2 GIVN Rajzla
 2 SURN Pinczowska
 2 SOUR @S600209@
-3 PAGE Act 8/1889
-3 QUAY 2
+3 PAGE Act 8/1889, Rajzla née Pinczowska named as the bride’s mother
+3 QUAY 3
 1 NAME רייזלה /פינצ׳ובסקה/
 2 GIVN רייזלה
 2 SURN פינצ׳ובסקה
@@ -37,14 +37,18 @@
 1 NOTE Her daughter Laja’s marriage names her as Rajzla née Pinczowska and names Josek as Laja’s father. Rajzla’s death act records her as Rajzla Najman and names Josek as her surviving husband.
 2 SOUR @S600209@
 3 PAGE Act 8/1889, bride’s parents
-3 QUAY 2
+3 QUAY 3
 2 SOUR @S600208@
 3 PAGE Act 8/1904, surviving husband
 3 QUAY 2
-1 NOTE Her death act names her parents as Moszek Wulf Pinczowski and Gitla née Szmuklerz. Compare Mendel Pinczowski’s Stopnica death act 63/1889, which names Mowsz Wolf and Entla née Szmuklerz.
+1 NOTE Her death act names her parents as Moszek Wulf Pinczowski and Gitla née Szmuklerz.
+2 SOUR @S600208@
+3 PAGE Act 8/1904, names Rajzla’s parents
+3 QUAY 3
+1 NOTE Compare Mendel Pinczowski’s Stopnica death act 63/1889, which names Mowsz Wolf and Entla née Szmuklerz.
 2 CONT The father’s name and mother’s maiden surname correspond, but her given name differs. It is unresolved whether Gitla and Entla were one woman or two, and whether the two acts name the same father. No identity with Gitel Pinczowska’s father is asserted.
 2 SOUR @S600208@
-3 PAGE Act 8/1904, reported names of Rajzla’s parents
+3 PAGE Act 8/1904, recorded names used in the comparison; no identity established
 3 QUAY 2
 1 OBJE
 2 FORM jpg
