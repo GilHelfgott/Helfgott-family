@@ -4,30 +4,37 @@
 2 SURN Fertig
 2 SOUR @S610464@
 3 PAGE Given names as signed in the declaration
-2 SOUR @S610463@
+3 QUAY 2
+2 SOUR @S610467@
 3 PAGE Maiden surname
+3 QUAY 2
 1 NAME Rachel /Weiss/
 2 GIVN Rachel
 2 SURN Weiss
 2 TYPE married
-2 SOUR @S610463@
+2 SOUR @S610467@
 3 PAGE Name in the index entry
+3 QUAY 2
 1 NAME רחלה לאה /פרטיג/
 2 GIVN רחלה לאה
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Rachela Leja /Fertig/; the Hebrew form itself is not attested.
 2 SOUR @S610464@
 3 PAGE Attested Latin form Rachela Leja
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 25 JAN 1884
 2 PLAC Radgoszcz, Galicia, Austria-Hungary
 3 NOTE Today: Radgoszcz, Dąbrowa County, Lesser Poland Voivodeship, Poland.
-2 SOUR @S610463@
+2 SOUR @S610467@
 3 PAGE Birth date and place
+3 QUAY 2
 2 SOUR @S610464@
 3 PAGE Birth date and place
+3 QUAY 2
 1 FAMC @F500062@
+2 STAT challenged
 1 NOTE Likely, not proven, that she is a daughter of Chaim Lejb Fertig and Sosha Tepper, and so Józef's sister. The evidence:
 2 CONT 1. Her US Social Security entry names her parents as Leib Fertig and Sophie Topper. Józef's 1941 Tarnów death act names his parents as Chaim Leib Fertig and Sosche Tepper. Leib is the short form of Chaim
 2 CONC  Leib, Sophie is the usual form of Sosche, and Topper and Tepper differ by one vowel. That entry is an index with no image.
@@ -37,12 +44,12 @@
 2 CONT Contradiction: Rose's 1917 death record names her mother as Eva, not Sosha. This may be an informant's error or another name, or Rose may be a half-sister from an earlier marriage.
 2 CONC  So the link to Sosha herself rests on the Sophie Topper and Sosche Tepper match, with the 1887 household in support.
 2 CONT Her birth record has not been found. A scan of the signed Social Security application, or Sosha's death act naming her maiden name, would settle it.
-2 SOUR @S610463@
+2 SOUR @S610467@
 3 PAGE Parents, Leib Fertig and Sophie Topper
 3 QUAY 2
 2 SOUR @S600095@
 3 PAGE Act 139/1941, Józef's parents
-3 QUAY 2
+3 QUAY 3
 2 SOUR @S610466@
 3 PAGE Line 15, nephew Julius Braaf
 3 QUAY 2
