@@ -5,6 +5,13 @@
 2 SOUR @S600206@
 3 PAGE Act 63/1889
 3 QUAY 3
+1 NAME מנדל /פינצ׳ובסקי/
+2 GIVN מנדל
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Mendel /Pinczowski/; this Hebrew form is not attested.
+2 SOUR @S600206@
+3 PAGE Act 63/1889, underlying recorded name; not a source for the Hebrew spelling
+3 QUAY 3
 1 SEX M
 1 BIRT
 2 DATE ABT 1826
@@ -28,7 +35,7 @@
 1 NOTE The act names his parents as Mowsz Wolf and Entla née Szmuklerz. Their identities outside this record are not established.
 2 SOUR @S600206@
 3 PAGE Act 63/1889, parent names
-3 QUAY 3
+3 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I600164.jpg
