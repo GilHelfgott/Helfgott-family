@@ -3,8 +3,8 @@
 2 GIVN Szajndla Rojza
 2 SURN Frydenberg
 2 SOUR @S600204@
-3 PAGE Act 17/1912, Lejzor Icek’s mother
-3 QUAY 2
+3 PAGE Act 17/1912, Szajndla née Frydenberg, named as Lejzor Icek’s mother
+3 QUAY 3
 2 SOUR @S600207@
 3 PAGE Act 13/1896, daughter of spouses Frydenberg
 3 QUAY 2
@@ -30,9 +30,16 @@
 3 PAGE Act 13/1896
 3 QUAY 3
 1 FAMS @F600090@
-1 NOTE Her death act calls her the widow Szajndla Rojza Pinczowska, daughter of Lejzor and Hinda Frydenberg. It does not name her husband. Identification as Mendel’s widow rests on the matching given names, married and maiden surnames, and locality across the three acts.
+1 NOTE Her death act calls her the widow Szajndla Rojza Pinczowska, daughter of Lejzor and Hinda Frydenberg. It does not name her husband.
 2 SOUR @S600207@
-3 PAGE Act 13/1896, widow’s name and parents
+3 PAGE Act 13/1896, her parents Lejzor and Hinda Frydenberg
+3 QUAY 3
+2 SOUR @S600207@
+3 PAGE Act 13/1896, widow’s name
+3 QUAY 2
+1 NOTE Identification as Mendel’s widow rests on the matching given names, married and maiden surnames, and locality across the three acts.
+2 SOUR @S600207@
+3 PAGE Act 13/1896, evidence used for the cross-record identification
 3 QUAY 2
 2 SOUR @S600206@
 3 PAGE Act 63/1889, name of Mendel’s widow
