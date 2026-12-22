@@ -168,18 +168,7 @@
 3 QUAY 2
 1 FAMS @F500002@
 1 FAMC @F500017@
-1 SOUR @S500004@
-2 PAGE https://www.myheritage.co.il/research/collection-10147/billiongraves?itemId=87511932&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
-2 QUAY 1
-2 DATA
-3 TEXT יוכבד הלפגוט
-4 CONT לידה: 15 באפר’ 1922
-4 CONT פטירה: 9 באפר’ 2015
-4 CONT קבורה: Zikim Cemetery, Israel
-4 CONT אב: משה
-4 CONT בעל (משוער): אביגדור הלפגוט
-2 EVEN Record
-3 ROLE 10147:87511932:
+1 NOTE Reference only, no fact rests on it: her grave record on BillionGraves, found through MyHeritage: https://www.myheritage.co.il/research/collection-10147/billiongraves?itemId=87511932&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
 1 SOUR @S500003@
 2 PAGE https://www.myheritage.co.il/research/collection-11018/israel-immigration-lists?itemId=459667-R21&action=showRecord&perm_id=T_5docr9aaa6fcre26_59hftuaa662crag1
 2 QUAY 2
