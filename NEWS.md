@@ -67,7 +67,7 @@ Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DD
 - 2026-12-17T20:12Z Remaining legacy-only people: Chevra Kadisha records and Amnon Magor's obituary.
 - 2026-12-17T20:11Z Perlman/Aufgang branch: Chevra Kadisha burial records, Tova Biskowitz identified.
 - 2026-12-16T20:08Z 1949 immigrants list: Israel State Archives, ship "Abbazia" from Italy, page 1.
-- 2026-12-16T18:41Z Avigdor, Yocheved and Ada on the 26 February 1949 immigrants list.
+- 2026-12-16T18:41Z Avigdor and Yocheved Helfgott and their daughter on the 26 February 1949 immigrants list.
 - 2026-12-16T18:37Z Yocheved and Avigdor Helfgott: approximate dates so their facts read in order.
 - 2026-12-16T18:36Z Side panel: each source once, and "before" dates in life order.
 - 2026-12-16T14:02Z Search results open above the details panel.
@@ -131,7 +131,7 @@ Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DD
 - 2026-12-14T14:56Z Helfgott line: Ksiel Wolf's and Munisz's birth acts (1898, 1900), with Chaskel and Gitel as synagogue attendants.
 - 2026-12-14T14:56Z Helfgott line: Avigdor's Yad Vashem pages for his mother Chaja Frimet and his siblings Hinde Lea, Nute Menakhem and Sosha.
 - 2026-12-14T14:56Z Siemiatycki branch: Yocheved's IRO card, arrival in Austria in 1947 and departure for Palestine on 11 February 1949.
-- 2026-12-14T14:55Z Helfgott line: Avigdor, Yocheved and Ada on JDC Vienna emigration cards, 1948-1950 (Linz, Ada born in Gorky).
+- 2026-12-14T14:55Z Helfgott line: Avigdor and Yocheved and their daughter on JDC Vienna emigration cards, 1948-1950.
 - 2026-12-14T14:54Z Helfgott line: birth acts of Hinda Lea's children 1902-1911, with the 1909 District Office order and Chaskel as sandek.
 - 2026-12-14T14:52Z Weisenberg branch: Chaim and Eiga's 1887 marriage act, with Natan Mendel Weisenberg a synagogue servant.
 - 2026-12-14T14:51Z Weisenberg branch: Chaim's 1935 death act, with cause of death and burial.
