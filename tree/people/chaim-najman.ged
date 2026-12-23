@@ -1,0 +1,24 @@
+0 @I619152@ INDI
+1 NAME Chaim /Najman/
+2 GIVN Chaim
+2 SURN Najman
+2 SOUR @S619152@
+3 PAGE Marriage act 38/1897
+3 QUAY 3
+1 SEX M
+2 SOUR @S619152@
+3 PAGE Marriage act 38/1897
+3 QUAY 3
+1 RESI
+2 DATE 1897
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 SOUR @S619152@
+3 PAGE Marriage act 38/1897, residence at marriage
+3 QUAY 3
+1 FAMC @F600091@
+1 FAMS @F619152@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619152.jpg
+2 TITL Stopnica marriage act 38/1897
+2 _TYPE Marriage record
