@@ -8,6 +8,9 @@
 2 SOUR @S610467@
 3 PAGE Maiden surname
 3 QUAY 2
+2 SOUR @S610468@
+3 PAGE Page 33, maiden surname in the family notice
+3 QUAY 2
 1 NAME Rachel /Weiss/
 2 GIVN Rachel
 2 SURN Weiss
@@ -15,6 +18,9 @@
 2 SOUR @S610467@
 3 PAGE Name in the index entry
 3 QUAY 2
+2 SOUR @S610469@
+3 PAGE Rachel Weiss, engraved English name
+3 QUAY 3
 1 NAME רחלה לאה /פרטיג/
 2 GIVN רחלה לאה
 2 SURN פרטיג
@@ -33,6 +39,21 @@
 2 SOUR @S610464@
 3 PAGE Birth date and place
 3 QUAY 2
+1 DEAT Y
+2 DATE 7 OCT 1953
+2 NOTE The family notice gives 7 October. The likely matching stone gives 29 Tishrei 5714, which began the evening of 7 October and continued through daylight on 8 October. The memorial displays 8 October; the stone itself does not specify a civil date or a time.
+2 SOUR @S610468@
+3 PAGE Page 33, notice signed by Irving Weiss and William Weiss
+3 QUAY 2
+2 SOUR @S610469@
+3 PAGE Hebrew death date on the stone; not an independent exact civil date
+3 QUAY 3
+1 BURI Y
+2 PLAC Beth-El Cemetery, Paramus, Bergen County, New Jersey, USA
+3 NOTE Likely identification from the photographed grave and its cemetery listing. The stone records the date of death, not the date of burial.
+2 SOUR @S610469@
+3 PAGE Photograph of the grave; cemetery location from the associated memorial
+3 QUAY 3
 1 FAMC @F500062@
 2 STAT challenged
 1 NOTE Likely, not proven, that she is a daughter of Chaim Lejb Fertig and Sosha Tepper, and so Józef's sister. The evidence:
@@ -59,3 +80,7 @@
 2 SOUR @S600182@
 3 PAGE Chaim Leib and Sosia Fertig of Suchy Grunt, 1887
 3 QUAY 2
+1 NOTE The likely matching headstone gives the Hebrew name Rachel Leah and calls her the daughter of Chaim Aryeh. It gives neither her mother's name nor her husband's name. This is direct evidence of what the stone says, not proof that her father was the Chaim Lejb Fertig in family F500062 or that she was Józef's sister.
+2 SOUR @S610469@
+3 PAGE Inscribed Hebrew given names and father's name
+3 QUAY 3
