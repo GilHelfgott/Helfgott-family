@@ -9,7 +9,7 @@
 2 GIVN נחמה
 2 SURN שילאי
 2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
-2 SOUR @S690001@
+2 SOUR @S600235@
 3 QUAY 0
 1 SEX F
 1 BIRT
@@ -19,9 +19,8 @@
 2 SOUR @S600177@
 3 PAGE Marriage entry 33/1858
 3 QUAY 2
-1 FAMC @F600082@
 1 FAMS @F600182@
-1 NOTE Sister of Wigdor Schilley (b.1834): her marriage entry names her parents as Jacob and Chaje Schillaj of Tarnow, the same couple as in his birth entry. Wigdor Schillaj of Tarnow was a witness at her marriage; the entry does not state the relationship.
+1 NOTE Her marriage entry 33/1858 names her parents as Jacob and Chaje Schillaj of Tarnow; that is what the act states. Identifying that couple with Wigdor Schilley's parents (Jacob Szuley and Chaje, his birth entry 1834) is a reasonable inference from the names, place, and Wigdor Schillaj of Tarnow witnessing her marriage, but the act does not call him her brother, so she is kept as a likely sister in this note only, with no family edge, until further evidence resolves the identification.
 2 SOUR @S600177@
 3 PAGE Marriage entry 33/1858
-3 QUAY 3
+3 QUAY 2
