@@ -14,26 +14,39 @@
 1 CHIL @I500113@
 1 SOUR @S600097@
 2 PAGE Mojżesz's parents in his marriage act, 1923
+2 QUAY 3
 1 SOUR @S600067@
 2 PAGE Parents in the child's birth act, 1896
+2 QUAY 3
 1 SOUR @S600068@
 2 PAGE Parents in the child's birth act, 1898
+2 QUAY 3
 1 SOUR @S600069@
 2 PAGE Parents in the child's birth act, 1900
+2 QUAY 3
 1 SOUR @S600072@
 2 PAGE Parents in the child's birth act, 1902
+2 QUAY 3
 1 SOUR @S600073@
 2 PAGE Parents in the child's birth act, 1904
+2 QUAY 3
 1 SOUR @S600074@
 2 PAGE Parents in the child's birth act, 1906
+2 QUAY 3
 1 SOUR @S600075@
 2 PAGE Parents in the child's birth act, 1908
+2 QUAY 3
 1 SOUR @S600076@
 2 PAGE Parents in the child's birth act, 1911
+2 QUAY 3
 1 RIN MH:F500040
 1 _UID 66CDFE793D06A65A16B77271F49C685C
 1 EVEN
 2 TYPE MYHERITAGE:REL_UNKNOWN
+2 SOUR @S690002@
+3 QUAY 1
 1 MARR
 2 DATE BET 1911 AND 1922
 2 NOTE We can't tell the exact date of the wedding, but based on all children born illegitimate and death record mentions her as Fertig we can assume they were married between last child was born and her death
+2 SOUR @S690002@
+3 QUAY 1

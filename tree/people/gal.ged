@@ -2,9 +2,13 @@
 1 _UPD 25 FEB 2013 13:59:15 GMT -0600 
 1 NAME Gal //
 2 GIVN Gal
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME גל //
 2 GIVN גל
 2 NOTE Hebrew alternate name is an AI translation of the attested name Gal //; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 FAMC @F500010@
 1 RIN MH:I500034

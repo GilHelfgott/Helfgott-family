@@ -4,14 +4,24 @@
 2 GIVN יוספה
 2 SURN וולמר
 2 _MARNM אופגנג
+2 SOUR @S600053@
+3 QUAY 2
+3 PAGE Item 579054
+2 SOUR @S600055@
+3 QUAY 2
+3 PAGE Item 1266492
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME Yosefa (Josefa) /Volman/
 2 GIVN Yosefa (Josefa)
 2 SURN Volman
 2 TYPE aka
 2 SOUR @S600053@
 3 PAGE Item 579054
+3 QUAY 2
 2 SOUR @S600055@
 3 PAGE Item 1266492
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1877
@@ -19,6 +29,7 @@
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600053@
 3 PAGE Item 579054
+3 QUAY 2
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
@@ -26,24 +37,20 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600053@
 3 PAGE Item 579054
+3 QUAY 2
 1 OCCU Housewife
 2 SOUR @S600053@
 3 PAGE Item 579054
+3 QUAY 2
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600053@
 3 PAGE Item 579054
+3 QUAY 2
 1 FAMC @F600046@
 1 FAMS @F500021@
-1 SOUR @S500001@
-2 PAGE יוספה אופגנג (לבית וולמר)
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p style="text-align: right;" dir="rtl"><br />בת 60 במותה</p>
 1 RIN MH:I500069
 1 _UID 6332DED5DD2934D8F3918B784EB5F5B8

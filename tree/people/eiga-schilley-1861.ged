@@ -3,6 +3,8 @@
 1 NAME Eiga /Schilley/
 2 GIVN Eiga
 2 SURN Schilley
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX F
 1 BURI
 2 DATE 13 OCT 1938
@@ -13,7 +15,7 @@
 3 PAGE Act 192/1938
 3 QUAY 3
 2 SOUR @S600094@
-3 QUAY 2
+3 QUAY 3
 1 DEAT Y
 2 DATE 12 OCT 1938
 2 PLAC Brodzinskiego 15, Tarnów, Kraków Voivodeship, Second Polish Republic
@@ -24,22 +26,25 @@
 3 PAGE Act 192/1938
 3 QUAY 3
 2 SOUR @S600094@
-3 QUAY 2
+3 QUAY 3
 1 NAME Eiga /Weissenberg/
 2 TYPE married
 2 GIVN Eiga
 2 SURN Weissenberg
 2 SOUR @S600093@
 3 PAGE Act 192/1938
+3 QUAY 3
 1 NAME אייגא /ווייסענבערג/
 2 TYPE married
 2 NOTE Hebrew name on her gravestone, "Eiga daughter of Avigdor".
 2 SOUR @S600094@
+3 QUAY 3
 1 BIRT
 2 DATE 12 JUN 1861
 2 NOTE The date is recorded in her 1938 death act, not a birth record.
 2 SOUR @S600093@
 3 PAGE Act 192/1938, birth date recorded in the age column
+3 QUAY 3
 1 FAMS @F500018@
 1 FAMC @F500043@
 1 NOTE Her marriage act (57/1887) says she was born in Tarnów and was 25 in June 1887, which fits her birth in June 1861.

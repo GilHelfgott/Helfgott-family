@@ -5,26 +5,33 @@
 2 SURN Fertig
 2 SOUR @S600069@
 3 PAGE Child named in his own birth act
+3 QUAY 3
 1 NAME Max /Fertig/
 2 GIVN Max
 2 SURN Fertig
 2 TYPE aka
 2 SOUR @S600170@
 3 PAGE Signed groom's affidavit and certificate
+3 QUAY 3
 2 SOUR @S600171@
 3 PAGE Signed registration card
+3 QUAY 2
 1 NAME Max /Helfgoth/
 2 GIVN Max
 2 SURN Helfgoth
 2 TYPE aka
 2 SOUR @S600172@
 3 PAGE Arrival name on the petition
+3 QUAY 2
 2 SOUR @S600178@
 3 PAGE List 26, line 9
+3 QUAY 2
 1 NAME מוניש /פרטיג/
 2 GIVN מוניש
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Munisz /Fertig/; this complete Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 9 JUN 1900
@@ -32,20 +39,26 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600069@
 3 PAGE Act 241/1900
+3 QUAY 3
 2 SOUR @S600171@
 3 PAGE Date of birth on signed registration card
+3 QUAY 2
 2 NOTE The signed 1926 marriage affidavit gives Tarnow and names Joseph Fertig and Hynda Helfgot; the signed 1942 draft card gives 9 June 1900. His naturalization petition instead gives 9 June 1893 and a locality written Brzozowky. That conflict is preserved here; the local birth act is the basis for the recorded date and place.
 2 SOUR @S600170@
 3 PAGE Groom's birthplace and parent fields
+3 QUAY 3
 2 SOUR @S600172@
 3 PAGE Conflicting date and place on the petition
+3 QUAY 2
 2 NOTE His 1921 passenger manifest, under the name Max Helfgoth, gives his birthplace as Bryejowky, Czechoslovakia, and his age as 27.
 2 SOUR @S600178@
 3 PAGE List 26, line 9: age and place of birth
+3 QUAY 2
 1 DEAT Y
 2 DATE 29 OCT 1979
 2 SOUR @S600174@
 3 PAGE Family's yahrzeit entry; civil death record not yet checked
+3 QUAY 2
 1 FAMS @F600072@
 1 OCCU Waiter
 2 DATE 23 JAN 1926
@@ -53,12 +66,14 @@
 2 NOTE From his marriage-license affidavit, where he gives his age as 26.
 2 SOUR @S600170@
 3 PAGE Groom's affidavit, 23 January 1926: occupation and age
+3 QUAY 3
 1 FAMC @F500040@
 1 OCCU Clerk
 2 DATE JAN 1921
 2 NOTE From his 1921 passenger manifest, which also says he could read and write, in Yiddish.
 2 SOUR @S600178@
 3 PAGE List 26, line 9: occupation and literacy
+3 QUAY 2
 1 IMMI
 2 DATE 16 JAN 1921
 2 PLAC New York, New York, United States
@@ -66,6 +81,7 @@
 3 CONT Description on the manifest: 5 feet 9 inches tall, complexion white, hair "bl.", eyes brown, no marks.
 2 SOUR @S600178@
 3 PAGE List 26, line 9, both sheets
+3 QUAY 3
 1 EVEN
 2 TYPE Circumcision and naming (brit milah)
 2 DATE 16 JUN 1900
@@ -73,10 +89,12 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600069@
 3 PAGE Act 241/1900
+3 QUAY 3
 1 NOTE Registered at birth under his mother's name, as the illegitimate son of Hinda Lea Helfgott; a pencil note in the remarks names the father, Józef Fertig, merchant. A death note on his entry is struck through: it belongs to entry 243 on the same page.
 1 NOTE His 1921 passenger manifest claimed his last permanent residence was Bratislava, Czechoslovakia, and named his nearest relative there as "Uncle A. Helfgoth at Bratislawa". No independent record found so far places him in Bratislava or identifies this uncle, so the claim is preserved here and no Bratislava residence is recorded as a fact.
 2 SOUR @S600178@
 3 PAGE List 26, line 9: claimed last permanent residence and nearest relative
+3 QUAY 2
 1 RIN MH:I500108
 1 _UID 66CE003756065088A192B1BBF63A251F
 1 OBJE
