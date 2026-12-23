@@ -8,17 +8,20 @@
 1 BIRT
 2 DATE 7 MAR 1924
 2 PLAC Austria
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (gravestone photo dates line 7.3.1924 - 24.8.2002; birth date only, Austria place not on stone or record)
+3 QUAY 3
 1 DEAT Y
 2 DATE 24 AUG 2002
 2 PLAC Austria
 2 AGE 78
 2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (16 Elul 5762 / 24 Aug 2002)
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (death date only: 16 Elul 5762 / 24 Aug 2002; Austria place legacy-only, not in this record)
 3 QUAY 3
 1 BURI
 2 PLAC Yarkon Cemetery, Tel Aviv, Israel
 2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (block 16, area 12, row 7, plot 2)
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (block 16, area 12, row 7; plot differs by language version, see note)
 3 QUAY 3
 1 FAMS @F500024@
 1 FAMC @F500029@
@@ -29,7 +32,7 @@
 3 DATE 27 SEP 2022
 3 TEXT נוסף באמצעות Person Discovery
 2 EVEN Discovery
-1 NOTE GRAVEZ record read live 23 Dec 2026: Yitzhak Fleischman, son of Emanuel, died 16 Elul 5762 / 24 August 2002, buried Yarkon Cemetery (Tel Aviv) block 16 area 12 row 7 plot 2. The record shows no age or birth fields; its gravestone photo shows the verse Tehillim 57:8, died 16 Elul 5762, and a dates line ending 1924 - 24.8.2002 (birth day/month cut off in this view; read as 7.3.1924 on 22 Dec 2026). Vienna as birth/death place and the guest-cantor detail remain legacy-only, from the old kadisha.biz transcription this note replaces, which also gave age 79 against the file's 78 (the dates give 78). See issue #115.
+1 NOTE GRAVEZ record read live 23 Dec 2026: Yitzhak Fleischman, son of Emanuel, died 16 Elul 5762 / 24 August 2002, buried Yarkon Cemetery (Tel Aviv) block 16 area 12 row 7; the same record gives plot 2 in English and plot 4 in Hebrew, so the specific plot is left out of the QUAY 3 burial citation until resolved. The record shows no age or birth fields; its gravestone photo shows the verse Tehillim 57:8, 'son of Emanuel and Helena', died 16 Elul 5762, and the full dates line 7.3.1924 - 24.8.2002, cited separately above for the birth date. Neither language version nor the stone establishes a place of birth or death: Austria/Vienna and the guest-cantor detail remain legacy-only, from the old kadisha.biz transcription this note replaces, whose age 79 is its own wording (the dates give 78 completed years). See issue #115.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE
 3 QUAY 3
