@@ -3,26 +3,33 @@
 1 NAME הינדה הינדע /ביסקוביץ/
 2 GIVN הינדה הינדע
 2 SURN ביסקוביץ
+2 SOUR @S600152@
+3 QUAY 2
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX F
 1 BIRT
 2 DATE 1924
 2 PLAC Second Polish Republic
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 1942
 2 PLAC German-occupied Poland
 2 AGE 17-18
 2 CAUS Holocaust
+2 SOUR @S600152@
+3 QUAY 2
+2 SOUR @S600150@
+3 QUAY 1
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMC @F500027@
-1 SOUR @S500001@
-2 PAGE הינדה הינדע ביסקוביץ
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p style="text-align: right;" dir="rtl"><br />סיימה בית ספר עממי, בית ספר ליידיש ובית יעקוב.</p>
 1 RIN MH:I500092
 1 _UID 6332DED8B7827537F3918B784EB5F5B8
 1 NOTE Named with her parents Leyb and Perl in the Hrubieszów Yizkor martyrs list; murdered on arrival at Sobibor in June 1942, per her brother Yaakov's testimony.
 2 SOUR @S600152@
+3 QUAY 2
 2 SOUR @S600150@
+3 QUAY 1

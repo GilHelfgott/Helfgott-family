@@ -3,33 +3,41 @@
 1 NAME אברהם משה /פרלמן/
 2 GIVN אברהם משה
 2 SURN פרלמן
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 14 JUL 1920
 2 PLAC Second Polish Republic
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 3 DEC 1996
 2 PLAC Israel
 2 AGE 76
+2 SOUR @S600155@
+3 QUAY 2
+3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69
 1 BURI
 2 PLAC Block 9, area 6, row 11, place 4, Yarkon Cemetery, Israel
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69
+3 QUAY 2
 1 EVEN
 2 TYPE עליה לישראל
 2 DATE 4 APR 1937
 2 AGE 16
+2 SOUR @S600155@
+3 QUAY 2
+3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69
+3 NOTE The burial database gives only the year of immigration, 1937; the exact date and age rest on family knowledge.
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMC @F500014@
-1 SOUR @S500001@
-2 PAGE אברהם משה פרלמן
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p style="text-align: right;" dir="rtl"><br />פרלמן אברהם ז"ל <br />בן יחיאל <br />&nbsp;<br />נולד בפולין ב - 01/04/1920 <br />&nbsp;<br />עלה לארץ ב - 1937 <br />&nbsp;<br />נפטר בכ"ב בכסלו תשנ"ז 03/12/1996 <br />&nbsp;<br />בן 77 בפטירתו&nbsp; <br />&nbsp;<br />&nbsp;<br />נקבר בבית העלמין ירקון <br />&nbsp;<br />גוש: 9 אזור: 6 שורה: 11 מקום: 4 </p>
 1 RIN MH:I500067
 1 _UID 6332DED5AD9094D1F3918B784EB5F5B8
 1 NOTE Died 3 December 1996; immigrated 1937 (burial database). The burial database gives his birth as 1 April 1920, which conflicts with the tree's 14 July 1920.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69
+3 QUAY 2

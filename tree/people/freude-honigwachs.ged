@@ -4,16 +4,21 @@
 2 GIVN Freude
 2 SURN Hönigwachs
 2 _MARNM Weisenberg
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME פרוידה /הוניגווקס/
 2 GIVN פרוידה
 2 SURN הוניגווקס
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Freude /Hönigwachs/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME Freda /Weisenberg/
 2 GIVN Freda
 2 SURN Weisenberg
 2 TYPE aka
 2 SOUR @S600059@
 3 PAGE Item 10106809
+3 QUAY 2
 1 SEX F
 1 DEAT Y
 2 DATE 1943
@@ -23,14 +28,17 @@
 2 SOUR @S600118@
 3 PAGE p. 22
 3 NOTE Her husband's niece's memoir says she and Yaakov were shot in their beds by two SS men during the clearing of apartments for the ghetto (from spring 1942). The year 1943 from the Yad Vashem page is left as it was.
+3 QUAY 1
 2 SOUR @S600059@
 3 PAGE Item 10106809
+3 QUAY 2
 1 RESI
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600059@
 3 PAGE Item 10106809
+3 QUAY 2
 1 FAMS @F500067@
 1 RIN MH:I500189
 1 _UID 6B09FF391717C2CD354BC6CF5D357263

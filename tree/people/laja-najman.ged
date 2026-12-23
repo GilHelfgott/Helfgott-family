@@ -1,0 +1,35 @@
+0 @I600169@ INDI
+1 NAME Laja /Najman/
+2 GIVN Laja
+2 SURN Najman
+2 SOUR @S600209@
+3 PAGE Act 8/1889
+3 QUAY 3
+1 NAME לאיה /ניימן/
+2 GIVN לאיה
+2 SURN ניימן
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Laja /Najman/; this Hebrew form is not attested.
+2 SOUR @S600220@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE The later marriage act gives the birthplace; it reports age 18 at marriage but does not give a birth date.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, reported birthplace and age
+3 QUAY 2
+1 RESI
+2 DATE 1889
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Living with her parents at the time of marriage.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, residence at marriage
+3 QUAY 3
+1 FAMC @F600091@
+1 FAMS @F600092@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600169.jpg
+2 TITL Stopnica marriage act 8/1889
+2 _TYPE Marriage record

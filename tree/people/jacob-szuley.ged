@@ -5,10 +5,13 @@
 2 NOTE Spelling in his son Awigdor's birth entry. The family's name is written Schilley elsewhere in this tree.
 2 SOUR @S600192@
 3 PAGE Father's name in his son Awigdor's birth entry, 1834
+3 QUAY 3
 1 NAME יעקב /שולי/
 2 GIVN יעקב
 2 SURN שולי
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jacob /Szuley/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 RESI
 2 DATE 1834
@@ -17,4 +20,5 @@
 2 NOTE The house where his son Awigdor was born.
 2 SOUR @S600192@
 3 PAGE Birth 2598, page 298, 27 January 1834
+3 QUAY 3
 1 FAMS @F600082@

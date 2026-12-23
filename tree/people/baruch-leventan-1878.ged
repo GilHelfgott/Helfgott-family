@@ -5,17 +5,22 @@
 2 SURN Leventan
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME ברוך /לויטן/
 2 GIVN ברוך
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Baruch /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME ברוך
 2 GIVN ברוך
 2 NOTE Attested given name only, from his Page of Testimony subject given-name field; the combined form above keeps its AI label.
 2 SOUR @S600113@
 3 PAGE Subject given-name field
+3 QUAY 2
 1 NAME Baruch /Levitan/
 2 GIVN Baruch
 2 SURN Levitan
@@ -23,6 +28,7 @@
 2 NOTE The spelling on his Page of Testimony, written לויטן.
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1878
@@ -30,12 +36,15 @@
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 DEAT Y
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 2 NOTE His Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. He lived in Drohiczyn until the deportation.
 2 SOUR @S600127@
 3 PAGE Necrology index, under Lamed: "Leventan, Baruch"
+3 QUAY 2
 1 OCCU Eulogist
 2 NOTE Written מספדן
 2 PLAC Drohiczyn, Białystok Voivodeship, Second Polish Republic
@@ -43,10 +52,12 @@
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 FACT Hasid (חסיד)
 2 TYPE Religious movement
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 RESI
 2 PLAC Drohiczyn, Białystok Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
@@ -54,9 +65,11 @@
 2 NOTE Permanent residence and residence before deportation
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 NCHI 3
 2 SOUR @S600113@
 3 PAGE Page of Testimony
+3 QUAY 2
 2 NOTE The tree has two of the three children, Lea and Feiga. The Drohiczyn memorial book's necrology also lists a Yosef Leventan beside Baruch, Esther-Peshe, Feiga and Leah; he may be the third child, but the index gives no relation, so he is not added.
 1 FAMS @F500050@
 1 FAMC @F500047@

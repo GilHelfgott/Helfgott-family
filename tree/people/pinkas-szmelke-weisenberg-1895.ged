@@ -3,16 +3,21 @@
 1 NAME Pinkas Szmelke /Weisenberg/
 2 GIVN Pinkas Szmelke
 2 SURN Weisenberg
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME פנחס שמלקה /וייסנברג/
 2 GIVN פנחס שמלקה
 2 SURN וייסנברג
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Pinkas Szmelke /Weisenberg/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME Pinchas /Weisenberg/
 2 GIVN Pinchas
 2 SURN Weisenberg
 2 TYPE aka
 2 SOUR @S600058@
 3 PAGE Item 10106819
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 15 OCT 1895
@@ -29,18 +34,22 @@
 2 SOUR @S600118@
 3 PAGE p. 27
 3 NOTE His niece's memoir says that at the liquidation of the ghetto he left with the leather-factory group, with Zunia and Vilek, and that they were told they were going to a train, with no destination given. This does not fit the Yad Vashem page's murder site in Tarnów; both are from the same niece.
+3 QUAY 1
 2 SOUR @S600058@
 3 PAGE Item 10106819
+3 QUAY 2
 1 RESI
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600058@
 3 PAGE Item 10106819
+3 QUAY 2
 1 OCCU Handbag maker
 2 NOTE An expert maker of women's handbags and travel bags; in the Tarnów ghetto he worked in a factory for leather goods.
 2 SOUR @S600118@
 3 PAGE p. 11, 26
+3 QUAY 1
 1 RESI
 2 PLAC Kraków, Kraków Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
@@ -48,9 +57,11 @@
 2 NOTE Lived in Kraków with his family until the German occupation; about 1940 to 1941 they moved to Tarnów, into his sisters' apartments.
 2 SOUR @S600118@
 3 PAGE p. 11
+3 QUAY 1
 1 NCHI 3
 2 SOUR @S600118@
 3 PAGE p. 11
+3 QUAY 1
 2 NOTE Zunia (Zisl), Vilek (Wolf) and Renia (Regina-Rivka).
 1 FAMS @F500068@
 1 FAMC @F500018@
