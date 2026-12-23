@@ -5,20 +5,19 @@
 2 NICK אילוש
 2 SURN שטעדלר
 2 _MARNM פליישמן
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX F
 1 BIRT
 2 DATE 1 APR 1896
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 8 DEC 1968
 2 AGE 72
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500029@
-1 SOUR @S500001@
-2 PAGE הלנה "אילוש" פליישמן (לבית שטעדלר)
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p style="text-align: right;" dir="rtl">פליישמן הלנה ז"ל <br />בת מנחם <br />&nbsp;<br />נולדה ב - 01/04/1896 <br />&nbsp;<br />&nbsp;<br />נפטרה בי"ז בכסלו תשכ"ט 08/12/1968 <br />&nbsp;<br />בת 73 בפטירתה&nbsp; <br />&nbsp;<br />&nbsp;<br />נקברה בבית העלמין הדרום (חולון בת ים) <br />&nbsp;<br />גוש: 12 אזור: 5 שורה: 28 מקום: 7</p>
 1 RIN MH:I500084
 1 _UID 6332DED7CC8E651DF3918B784EB5F5B8

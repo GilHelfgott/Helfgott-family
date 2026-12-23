@@ -4,12 +4,14 @@
 2 SURN אופגנג
 2 SOUR @S600050@
 3 PAGE Item 342898
+3 QUAY 2
 1 NAME סוניה /גוברג/
 2 GIVN סוניה
 2 SURN גוברג
 2 TYPE married
 2 SOUR @S600050@
 3 PAGE Item 342898
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1912
@@ -17,12 +19,14 @@
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600050@
 3 PAGE Item 342898
+3 QUAY 2
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600050@
 3 PAGE Item 342898
+3 QUAY 2
 1 DEAT Y
 2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
@@ -30,10 +34,12 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600050@
 3 PAGE Item 342898
+3 QUAY 2
 1 NOTE Married name spelled Gubereg in Yad Vashem's English transcription (page 342898); husband Meir Shalom.
 1 OCCU Teacher
 2 SOUR @S600063@
 3 PAGE Item 1266495
+3 QUAY 2
 1 NOTE A second Yad Vashem page (1266495, by her sister Khana Rutenberg) gives her birth year as 1914, her husband as Shalom, and her occupation as teacher; page 342898 (by Meir Yekhiel Perlman) gives 1912 and husband Meir Shalom. Birth year kept as 1912; the two pages disagree.
 1 FAMC @F500021@
 1 FAMS @F600045@

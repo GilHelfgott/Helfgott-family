@@ -4,11 +4,13 @@
 2 SURN Winer
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 NAME חיים אהרן /וינר/
 2 GIVN חיים אהרן
 2 SURN וינר
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1907
@@ -16,15 +18,18 @@
 3 NOTE Today: Voranava, Grodno Region, Belarus.
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 OCCU Merchant
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 RESI
 2 PLAC Woronowo, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Voranava, Grodno Region, Belarus.
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 DEAT Y
 2 DATE 1942
 2 PLAC Woronowo, Reichskommissariat Ostland (German-occupied)
@@ -32,6 +37,7 @@
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600130@
 3 PAGE Item 1455129
+3 QUAY 2
 1 FAMC @F500055@
 1 FAMS @F600053@
 1 NOTE Son of Eliezer Zeev and Rachel Winer of Woronowo, so a brother of Hinda Daichowski (née Winer). His Page of Testimony was filed by her husband Tzvi Daichowski as his brother-in-law, on the same day and as the next form after the page he filed for Rachel Winer as her son-in-law.

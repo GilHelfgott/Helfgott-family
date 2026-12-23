@@ -4,13 +4,17 @@
 2 SURN Daichowski
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 1
 1 NAME אברהם בנימין /דיכובסקי/
 2 GIVN אברהם בנימין
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Avraham Binyamin /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 NOTE Known only as the father of Shlomo-Chaim Daichowski ("Shlomo-Chaim son of Avraham-Binyamin Daichowski"), from the book.
 1 FAMS @F600048@
 1 NOTE Named "Abram Beniamin" as the grandfather in his grandson Itsko's 1896 birth record from Vasilishki.
 2 SOUR @S600141@
 3 PAGE Birth of Itsko, 20 Nov 1896, NHABGrodno/272/2/1, record M37
+3 QUAY 2

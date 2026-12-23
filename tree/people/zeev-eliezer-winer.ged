@@ -3,19 +3,27 @@
 1 NAME Zeev Eliezer /Winer/
 2 GIVN Zeev Eliezer
 2 SURN Winer
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME זאב אליעזר /וינר/
 2 GIVN זאב אליעזר
 2 SURN וינר
 2 NOTE Hebrew alternate name is an AI translation of the attested name Zeev Eliezer /Winer/; the Hebrew form itself is not attested. The surname spelling וינר is attested in the tree (חיים אהרן וינר); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME אליעזר זאב
 2 GIVN אליעזר זאב
 2 NOTE Attested given names only, from the father fields of his children's Pages of Testimony; no surname is claimed for this form.
 2 SOUR @S600022@
 3 PAGE Item 5248756, father field
+3 QUAY 2
 2 SOUR @S600130@
 3 PAGE Item 1455129, father field
+3 QUAY 2
 1 SEX M
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500055@
 1 NOTE Possibly him: the Woronowo memoir lists an "Eliazer Zav WIENER" among the members of the town's Talmud Society, which finished the Talmud every three years. Same name and the town where his wife Rachel and daughters Hinda and Chana lived, but the memoir gives no wife, children or dates, so it stays a lead, not a fact.
 2 SOUR @S600120@
@@ -33,3 +41,4 @@
 1 NOTE His daughter Hinda's 1923 marriage record names her father as Lejzer Wulf (Hebrew לייזער וואלף, Eliezer Zeev), of Woronowo.
 1 SOUR @S600098@
 2 PAGE 1923, entry 3
+2 QUAY 3
