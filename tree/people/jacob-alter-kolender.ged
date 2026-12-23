@@ -1,0 +1,26 @@
+0 @I600192@ INDI
+1 NAME Jacob Alter /Kolender/
+2 GIVN Jacob Alter
+2 SURN Kolender
+2 SOUR @S600177@
+3 PAGE Marriage entry 33/1858
+3 QUAY 3
+1 NAME יעקב אלטר /קולנדר/
+2 GIVN יעקב אלטר
+2 SURN קולנדר
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Wisnicz, Galicia, Austrian Empire
+2 NOTE From his age, 18, and birthplace Wisnicz in his marriage entry of October 1858.
+2 SOUR @S600177@
+3 PAGE Marriage entry 33/1858
+3 QUAY 2
+1 FAMS @F600182@
+1 NOTE Son of Salomon Kolender of Wisnicz, per his marriage entry.
+2 SOUR @S600177@
+3 PAGE Marriage entry 33/1858
+3 QUAY 3
