@@ -19,13 +19,23 @@
 3 PAGE Son Zvi's gravestone, patronymic line
 3 QUAY 3
 1 SEX M
-1 DEAT Y
-2 SOUR @S690002@
-3 QUAY 1
 1 FAMS @F500054@
 1 FAMC @F600048@
 1 RIN MH:I500156
 1 _UID 66F4510F1F0FE60A7FB17C9375984F0A
+1 NOTE The "Rabbi" prefix on his name rests only on legacy family knowledge (S690002, QUAY 1); no document in the tree calls him a rabbi. His son Zvi's gravestone writes "ben R' Shlomo Chaim" (the surname is on a separate line below) (S600100), where R' is the standard honorific for any adult man, not proof of a rabbinic post. The book "Tuvia Levin" (S600101) names him with no title, while explicitly calling his son Shemaya-Eliezer "Rabbi" and his father-in-law R' Yaakov Borinski. His son Hirsz's 1923 marriage record (S600098) and the Vasilishki birth index 1896-1909 (S600141) give no title or occupation. Whether he served as a rabbi, shochet or dayan is unproven; the title may come from reading the gravestone's ben R' as "son of the rabbi", or from family tradition.
+2 SOUR @S600100@
+3 PAGE Son Zvi's gravestone, ben R' Shlomo Chaim
+3 QUAY 3
+2 SOUR @S600101@
+3 PAGE Chapter 8: no title for Shlomo-Chaim; son Shemaya-Eliezer called Rabbi
+3 QUAY 1
+2 SOUR @S600098@
+3 PAGE 1923, entry 3: father Szlejma, no title
+3 QUAY 3
+2 SOUR @S600141@
+3 PAGE Vasilishki birth index 1896-1909: father Shlëma Khaim, no title or occupation
+3 QUAY 2
 1 NOTE His son Hirsz's 1923 marriage record names the groom's father as Szlejma (Hebrew שלמה, Shlomo), of Wasiliszki.
 1 SOUR @S600098@
 2 PAGE 1923, entry 3
