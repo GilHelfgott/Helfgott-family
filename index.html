@@ -102,6 +102,7 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .viewer-path bdi{font-weight:500}
 
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
+.ai{display:inline-block;margin-inline-start:.3em;color:var(--muted);cursor:help;font-size:.95em;line-height:1}
 .hero .alt:first-child{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
 .go{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:12px;background:var(--band);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer;margin:12px 0 4px;box-shadow:0 2px 8px var(--shadow)}
 .go:hover{background:var(--band2)}
@@ -234,10 +235,11 @@ for(const n of root.kids){
     for(const k of n.kids){if(k.tag!=='NAME')continue;const raw=k.val,parts=raw.split('/');
       const nm={g:clean(kv(k,'GIVN')||parts[0].trim()),s:clean(kv(k,'SURN')||(parts.length>=3?parts[1].trim():''))};
       for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));
-      // a generated name (its NOTE says AI translation/transliteration) is labelled in the panel, not shown as documented
-      if(notes(k).some(t=>/AI (translation|transliteration)/i.test(t)))nm.ai=1;N.push(nm);
+      // a generated name (its NOTE says it is an AI translation or transliteration) gets a star icon next to it,
+      // and its placeholder "no document" citation is not listed as a source card
+      if(notes(k).some(t=>/\bAI\b[^.]*\btrans(lation|literation)/i.test(t)))nm.ai=1;N.push(nm);
       // a source for the name itself (2 SOUR under 1 NAME): listed under Sources as "Name"
-      nsrc.push(...cites(k,'Name'))}
+      if(!nm.ai)nsrc.push(...cites(k,'Name'))}
     if(!N.length)N.push({g:'',s:''});
     const srcs=[],ev=events(n,srcs),so=[...cites(n),...nsrc,...srcs];
     const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
@@ -626,7 +628,7 @@ function show(id){
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
-    if(i&&full)alt.push('Also known as: '+full+(n.ai?' (AI transliteration, not attested)':''));else if(n.x)alt.push('Title: '+n.x);
+    if(i&&full)alt.push(['Also known as: '+full,n.ai?aiIcon():null]);else if(n.x)alt.push('Title: '+n.x);
     if(n.m)alt.push('Married name: '+n.m);if(n.k)alt.push('Nickname: '+n.k);if(n.f)alt.push('Former name: '+n.f)});
   const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
   // with more than one spouse, the earliest family comes first (by marriage, else by the eldest child's birth),
@@ -646,7 +648,7 @@ function show(id){
   const gal=gallery(p);
   det.replaceChildren(...[
     el('div',{class:'grab'}),
-    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n,p.N[0]?.ai?aiIcon():null),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt.map(a=>el('div',{class:'alt',dir:'auto'},a)))),
     viewerPanel(id),
     id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide();else setBig(false)}},'Show the tree around '+p.n):null,
@@ -661,6 +663,8 @@ function show(id){
     D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
   det.scrollTop=0;det.classList.add('on');
 }
+// star next to a name that is an AI translation; the word appears only on hover or to a screen reader
+function aiIcon(){return el('span',{class:'ai',title:'AI translation','aria-label':'AI translation',role:'img'},'\u2605')}
 // profile photo at the top of the details
 function photo(id,p){
   const o=prof(p);if(!o)return null;
