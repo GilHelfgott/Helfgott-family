@@ -731,7 +731,7 @@ function show(id){
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
-    if(i&&full)alt.push(el('div',{class:'alt',dir:'auto'},'Also known as: '+full+(n.ai?' (AI transliteration, not attested)':''),indicator(factMark[n.q],'fact-mark')));
+    if(i&&full)alt.push(el('div',{class:'alt',dir:'auto'},'Also known as: '+full,indicator(factMark[n.q],'fact-mark'),n.ai?' (AI transliteration, not attested)':null));
     else if(n.x)alt.push(el('div',{class:'alt'},'Title: '+n.x));
     for(const [label,value] of [['Married name',n.m],['Nickname',n.k],['Former name',n.f]])if(value)alt.push(el('div',{class:'alt',dir:'auto'},label+': '+value));});
   const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
