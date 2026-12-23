@@ -3,8 +3,9 @@
 1 NAME Gil /Helfgott/
 2 GIVN Gil
 2 SURN Helfgott
-2 SOUR @S690002@
-3 QUAY 1
+2 SOUR @S690003@
+3 PAGE Gil's own knowledge of himself
+3 QUAY 3
 1 NAME גיל /הלפגוט/
 2 GIVN גיל
 2 SURN הלפגוט
@@ -15,12 +16,14 @@
 1 SEX M
 1 BIRT
 2 DATE 6 SEP 1986
-2 SOUR @S690002@
-3 QUAY 1
+2 SOUR @S690003@
+3 PAGE Gil's own knowledge of himself
+3 QUAY 3
 1 RESI
 2 EMAIL gilhelfgott@@gmail.com
-2 SOUR @S690002@
-3 QUAY 1
+2 SOUR @S690003@
+3 PAGE Gil's own knowledge of himself
+3 QUAY 3
 1 FAMC @F500001@
 1 RIN MH:I500003
 1 _UID 51140583EBF4195F707313BFFB603CD6
