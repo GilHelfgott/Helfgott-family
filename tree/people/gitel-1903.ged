@@ -1,0 +1,22 @@
+0 @I619105@ INDI
+1 NAME Gitel
+2 GIVN Gitel
+2 SOUR @S619106@
+3 PAGE Birth act 423/1903, given name
+3 QUAY 3
+1 SEX F
+2 SOUR @S619106@
+3 PAGE Birth act 423/1903, given name
+3 QUAY 3
+1 BIRT
+2 DATE 14 OCT 1903
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619106@
+3 PAGE Birth act 423/1903
+3 QUAY 3
+1 FAMC @F619101@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619105.jpg
+2 TITL Tarnów birth act 423/1903
+2 _TYPE Birth record

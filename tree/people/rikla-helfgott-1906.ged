@@ -1,0 +1,37 @@
+0 @I619106@ INDI
+1 NAME Rikla /Helfgott/
+2 GIVN Rikla
+2 SURN Helfgott
+2 SOUR @S619108@
+3 PAGE Birth act 14/1906 and linked death act 190/1907
+3 QUAY 3
+1 SEX F
+2 SOUR @S619108@
+3 PAGE Birth act 14/1906 and linked death act 190/1907
+3 QUAY 3
+1 BIRT
+2 DATE 7 JAN 1906
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619107@
+3 PAGE Birth act 14/1906
+3 QUAY 3
+1 FAMC @F619101@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619106.jpg
+2 TITL Tarnów birth act 14/1906
+2 _TYPE Birth record
+1 DEAT Y
+2 DATE 8 OCT 1907
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619108@
+3 PAGE Death act 190/1907
+3 QUAY 3
+2 SOUR @S619107@
+3 PAGE Birth act 14/1906, death annotation
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619106-2.jpg
+2 TITL Tarnów death act 190/1907
+2 _TYPE Death record

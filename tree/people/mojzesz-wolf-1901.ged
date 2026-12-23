@@ -1,0 +1,22 @@
+0 @I619104@ INDI
+1 NAME Mojzesz Wolf
+2 GIVN Mojzesz Wolf
+2 SOUR @S619105@
+3 PAGE Birth act 258/1901, given name
+3 QUAY 3
+1 SEX M
+2 SOUR @S619105@
+3 PAGE Birth act 258/1901, given name
+3 QUAY 3
+1 BIRT
+2 DATE 26 JUN 1901
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619105@
+3 PAGE Birth act 258/1901
+3 QUAY 3
+1 FAMC @F619101@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619104.jpg
+2 TITL Tarnów birth act 258/1901
+2 _TYPE Birth record
