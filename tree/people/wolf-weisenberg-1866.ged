@@ -1,0 +1,32 @@
+0 @I600182@ INDI
+1 NAME Wolf /Weisenberg/
+2 GIVN Wolf
+2 SURN Weisenberg
+2 SOUR @S600224@
+3 PAGE Death act 90/1877
+3 QUAY 3
+1 NAME וולף /וייסנברג/
+2 GIVN וולף
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE ABT 1866
+2 NOTE From his age, 11, in his death act of March 1877.
+2 SOUR @S600224@
+3 PAGE Death act 90/1877
+3 QUAY 2
+1 DEAT
+2 DATE 10 MAR 1877
+2 PLAC Tarnow, Galicia, Austria-Hungary
+2 AGE 11
+2 SOUR @S600224@
+3 PAGE Death act 90/1877, father Mendel (synagogue servant), mother Basia
+3 QUAY 3
+1 FAMC @F500045@
+1 NOTE His death act writes his father as Mendel only (not Nathan Mendel), a synagogue servant, and his mother as Basia.
+2 SOUR @S600224@
+3 PAGE Death act 90/1877
+3 QUAY 3
