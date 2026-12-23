@@ -1,0 +1,25 @@
+0 @I600157@ INDI
+1 NAME Ester Marjem /Helfgott/
+2 GIVN Ester Marjem
+2 SURN Helfgott
+2 SOUR @S600197@
+3 PAGE Act 332/1897, mother column
+3 QUAY 3
+1 SEX F
+2 SOUR @S600197@
+3 PAGE Birth act 332/1897, identifies Ester Marjem as the mother and as a daughter
+3 QUAY 3
+1 FAMC @F500041@
+1 FAMS @F619101@
+1 NOTE The register names her as the mother of Chaja Cypra and daughter of Chaskel and Gitli Helfgott. It does not give her birth date, marriage or a married surname.
+2 SOUR @S600197@
+3 PAGE Act 332/1897, mother column and remarks
+3 QUAY 3
+1 SOUR @S600197@
+2 PAGE Act 332/1897, identifies the mother and both her parents
+2 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600157.jpg
+2 TITL Tarnów Jewish birth act 332/1897 (Chaja Cypra)
+2 _TYPE Birth record of child

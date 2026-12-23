@@ -1,0 +1,30 @@
+0 @I619108@ INDI
+1 NAME Abram Mendel /Pinczowski/
+2 GIVN Abram Mendel
+2 SURN Pinczowski
+2 SOUR @S619103@
+3 PAGE Marriage act 18/1918, groom
+3 QUAY 3
+1 NAME אברם מנדל /פינצ׳ובסקי/
+2 GIVN אברם מנדל
+2 SURN פינצ׳ובסקי
+2 NOTE AI Hebrew transliteration for search only; this spelling is not attested.
+2 SOUR @S619110@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX M
+2 SOUR @S619103@
+3 PAGE Marriage act 18/1918, groom
+3 QUAY 3
+1 BIRT
+2 PLAC Stopnica
+2 NOTE The marriage act identifies Stopnica birth act 3/1891; the original birth entry has not been checked here.
+2 SOUR @S619103@
+3 PAGE Marriage act 18/1918, later report of birthplace
+3 QUAY 2
+1 FAMS @F619102@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619102.jpg
+2 TITL Tarnów marriage act 18/1918
+2 _TYPE Marriage record
