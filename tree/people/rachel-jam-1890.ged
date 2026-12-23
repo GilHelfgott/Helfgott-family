@@ -1,0 +1,48 @@
+0 @I619101@ INDI
+1 NAME Rachel /Jam/
+2 GIVN Rachel
+2 SURN Jam
+2 SOUR @S619102@
+3 PAGE Death act 211/1890, name and parents
+3 QUAY 3
+1 NAME רחל /יאם/
+2 GIVN רחל
+2 SURN יאם
+2 NOTE AI Hebrew transliteration for search only; this spelling is not attested.
+2 SOUR @S619110@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX F
+2 SOUR @S619102@
+3 PAGE Death act 211/1890, name and parents
+3 QUAY 3
+1 BIRT
+2 DATE 9 JAN 1890
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619101@
+3 PAGE Birth act 12/1890
+3 QUAY 3
+1 DEAT Y
+2 DATE 15 OCT 1890
+2 PLAC Tarnów, Galicia, Austria-Hungary
+2 SOUR @S619102@
+3 PAGE Death act 211/1890
+3 QUAY 3
+1 FAMC @F619101@
+1 NOTE The father column is blank; Mojzesz Juda Jam acknowledged paternity in a signed birth-act remark. The death act names both parents.
+2 SOUR @S619101@
+3 PAGE Birth act 12/1890, signed acknowledgment
+3 QUAY 3
+2 SOUR @S619102@
+3 PAGE Death act 211/1890, parents
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619101.jpg
+2 TITL Tarnów birth act 12/1890
+2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I619101-2.jpg
+2 TITL Tarnów death act 211/1890
+2 _TYPE Death record
