@@ -4,6 +4,12 @@
 2 SOUR @S619105@
 3 PAGE Birth act 258/1901, given name
 3 QUAY 3
+1 NAME משה וולף
+2 GIVN משה וולף
+2 NOTE AI Hebrew transliteration for search only; this spelling is not attested.
+2 SOUR @S619110@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
 1 SEX M
 2 SOUR @S619105@
 3 PAGE Birth act 258/1901, given name
@@ -15,6 +21,10 @@
 3 PAGE Birth act 258/1901
 3 QUAY 3
 1 FAMC @F619101@
+1 NOTE The father column is blank. A faint remark reads Chaim Leib Tuchverderber. No signed acknowledgment is visible; the remark does not establish a paternal link.
+2 SOUR @S619105@
+3 PAGE Birth act 258/1901, father column and faint remarks
+3 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I619104.jpg

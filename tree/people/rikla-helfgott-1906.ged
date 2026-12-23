@@ -5,6 +5,13 @@
 2 SOUR @S619108@
 3 PAGE Birth act 14/1906 and linked death act 190/1907
 3 QUAY 3
+1 NAME ריקלה /הלפגוט/
+2 GIVN ריקלה
+2 SURN הלפגוט
+2 NOTE AI Hebrew transliteration for search only; this spelling is not attested.
+2 SOUR @S619110@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
 1 SEX F
 2 SOUR @S619108@
 3 PAGE Birth act 14/1906 and linked death act 190/1907
@@ -16,6 +23,10 @@
 3 PAGE Birth act 14/1906
 3 QUAY 3
 1 FAMC @F619101@
+1 NOTE The father column is blank. A faint remark reads Chaim Leib Tuchverderber. No signed acknowledgment is visible; the remark does not establish a paternal link.
+2 SOUR @S619107@
+3 PAGE Birth act 14/1906, father column and faint remarks
+3 QUAY 2
 1 OBJE
 2 FORM jpg
 2 FILE photos/I619106.jpg
