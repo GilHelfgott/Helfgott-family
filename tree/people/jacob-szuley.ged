@@ -17,4 +17,26 @@
 2 NOTE The house where his son Awigdor was born.
 2 SOUR @S600192@
 3 PAGE Birth 2598, page 298, 27 January 1834
+1 BIRT
+2 DATE ABT 1807
+2 PLAC Tarnów, Galicia, Austrian Empire
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE From the 1850 death entry (age 43, born in Tarnów), which is identified as his only by name, town and age.
+2 SOUR @S600194@
+3 PAGE Entry 196/1850, age and birthplace
+3 QUAY 1
+1 DEAT Y
+2 DATE 8 JUL 1850
+2 PLAC House 60, Tarnów, Galicia, Austrian Empire
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 CAUS Lung disease (Lungensucht)
+2 NOTE Tarnów death entry 196/1850 records Jacob Schulay, married, aged 43, born in Tarnów. The entry names no wife, parents or children; it is linked to him by the matching name, town and a fitting age, so the link is weak (QUAY 1).
+2 SOUR @S600194@
+3 PAGE Entry 196/1850
+3 QUAY 1
 1 FAMS @F600082@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600153.jpg
+2 TITL Tarnów Jewish death register, entry 196/1850 (Jacob Schulay)
+2 _TYPE Death record
