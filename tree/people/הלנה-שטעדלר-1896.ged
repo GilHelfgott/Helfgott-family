@@ -5,28 +5,27 @@
 2 NICK אילוש
 2 SURN שטעדלר
 2 _MARNM פליישמן
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX F
 1 BIRT
 2 DATE 1 APR 1896
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 8 DEC 1968
 2 NOTE The age 72 shown next to this date is calculated from the unverified legacy birth date (1 April 1896); the old kadisha.biz transcription says 73; the GRAVEZ record and the gravestone confirm neither.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/31F3CDCE-98BB-42A1-9C47-18AB76547437 (death date only: 17 Kislev 5729 / 8 Dec 1968; no age in record)
 3 QUAY 3
+2 SOUR @S690002@
+3 QUAY 1
 1 BURI
 2 PLAC HaDarom Cemetery, Holon, Israel
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/31F3CDCE-98BB-42A1-9C47-18AB76547437 (block 12, area 5, row 28; plot differs by language version, see note)
 3 QUAY 3
 1 FAMS @F500029@
-1 SOUR @S500001@
-2 PAGE הלנה "אילוש" פליישמן (לבית שטעדלר)
-2 QUAY 0
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE GRAVEZ record read live 23 Dec 2026: Helena Fleischman, daughter of Menachem, died 17 Kislev 5729 / 8 December 1968, buried HaDarom Cemetery (Holon, Tel Aviv South) block 12 area 5 row 28; the same record gives plot 7 in English and plot 18 in Hebrew, so the specific plot is left out of the QUAY 3 burial citation until resolved. The record and its gravestone photo ('our dear mother and grandmother Helena Fleischman, daughter of Menachem, died 17 Kislev 5729') show no age, birth date or maiden name: QUAY 3 here covers the death date and the common burial location only, birth 1 April 1896 and maiden name Stadler remain legacy-only, and the age readings (72 formerly structured in the tree vs 73 in the old kadisha.biz transcription this note replaces) are recorded here only, neither supported by the stone or the record. See issue #115.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/31F3CDCE-98BB-42A1-9C47-18AB76547437

@@ -6,10 +6,13 @@
 2 _MARNM Weisenberg
 2 SOUR @S600103@
 3 PAGE The bride, in her own marriage act, 1923
+3 QUAY 3
 1 NAME לאה /וקסשטוק/
 2 GIVN לאה
 2 SURN וקסשטוק
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Lea /Wachsstock/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT AUG 1899
@@ -18,16 +21,21 @@
 2 NOTE Her marriage act of 21 October 1923 gives her age as 24 years 2 months, which points to about August 1899, and cites her birth record in Kraków as entry 746 of 189? (the last digit is overwritten, most likely 9).
 2 SOUR @S600103@
 3 PAGE Act 106/1923
+3 QUAY 3
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 DATE 1923
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600103@
 3 PAGE Act 106/1923
+3 QUAY 3
 1 NOTE Her marriage act names her parents as Akiwa Wachsstock and Sara née Poss, of Kraków.
 2 SOUR @S600103@
 3 PAGE Act 106/1923
+3 QUAY 3
 1 FAMS @F500068@
 1 RIN MH:I500191
 1 _UID 6B0C348E3A8DAB0D884379E31D88C2A5

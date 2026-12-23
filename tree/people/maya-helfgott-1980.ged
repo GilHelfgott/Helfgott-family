@@ -4,16 +4,24 @@
 2 GIVN Maya
 2 SURN Helfgott
 2 _MARNM Ron
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME מאיה /הלפגוט/
 2 GIVN מאיה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Maya /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 24 FEB 1980
 2 PLAC Tel Aviv, Israel
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 EMAIL maya.helfgott@@gmail.com
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500003@
 1 FAMC @F500001@
 1 RIN MH:I500006

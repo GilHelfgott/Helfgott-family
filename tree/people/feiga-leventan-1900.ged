@@ -5,17 +5,22 @@
 2 SURN Leventan
 2 SOUR @S600126@
 3 PAGE Page of Testimony, maiden name
+3 QUAY 2
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME פייגה /לויטן/
 2 GIVN פייגה
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Feiga /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME פיגה
 2 GIVN פיגה
 2 NOTE Attested given name only, from her Page of Testimony subject given-name field; the combined form above keeps its AI label.
 2 SOUR @S600126@
 3 PAGE Subject given-name field
+3 QUAY 2
 1 NAME Feiga /Levitan/
 2 GIVN Feiga
 2 SURN Levitan
@@ -23,6 +28,7 @@
 2 NOTE The spelling on her Page of Testimony, written לויטן.
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1900
@@ -30,16 +36,20 @@
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 DEAT Y
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 2 SOUR @S600127@
 3 PAGE Necrology index, under Lamed: "Leventan, Feiga"
+3 QUAY 2
 2 NOTE Her Page of Testimony gives the circumstances as the Shoah and leaves the date and place of death blank. The Drohiczyn memorial book's necrology lists a Feiga Leventan beside Baruch and Esther-Peshe; it is probably her, though her uncle Faivel's wife was also called Feiga.
 1 OCCU Hairdresser (probably)
 2 NOTE Written with what looks like מספרות
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 RESI
 2 PLAC Drohiczyn, Białystok Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
@@ -47,9 +57,11 @@
 2 NOTE Permanent residence
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 1 NCHI 2
 2 SOUR @S600126@
 3 PAGE Page of Testimony
+3 QUAY 2
 2 NOTE The children's names are not given, and they are not in the tree.
 1 FAMS @F500065@
 1 FAMC @F500050@
