@@ -26,7 +26,7 @@ Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DD
 - 2026-12-21T11:40Z Add Hebrew search names for seven Weisenberg relatives.
 - 2026-12-19T21:22Z Add Hebrew search names for five Fertig family profiles.
 - 2026-12-19T21:08Z Use the original Tarnow birth register scan for entry 2598.
-- 2026-12-19T20:56Z Yechezkel (Chaskel) Helfgott's wife Rachela, daughter Feiga Hinda and their 1946-1948 emigration files (JDC cards).
+- 2026-12-19T20:56Z Yechezkel (Chaskel) Helfgott's wife Rachela, their daughter and their 1946-1948 emigration files (JDC cards).
 - 2026-12-19T20:46Z Wigdor Schilley born 1834, son of Jacob Szuley and Chaje (Tarnów birth 2598).
 - 2026-12-19T20:44Z Add Jacob Schilley (died 1858), son of Wigdor and Sara Feige.
 - 2026-12-19T20:40Z Add documented Hebrew names for the Siemiatycka branch.
