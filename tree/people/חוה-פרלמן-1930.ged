@@ -8,14 +8,15 @@
 1 BIRT
 2 DATE 1 APR 1930
 1 DEAT Y
-2 DATE 21 DEC 1968
+2 DATE DEC 1968
 2 PLAC Israel
 2 AGE 38
+2 NOTE Died 30 Kislev 5729; the civil day is not settled -- GRAVEZ gives 20 December 1968, the old kadisha.biz transcription 21 December 1968, and without a time of death neither is asserted.
 2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/905A1208-8D56-4F68-ACFF-1D5FE9347BE1 (30 Kislev 5729; GRAVEZ civil date 20 Dec 1968)
+3 PAGE https://gravez.me/en/deceased/905A1208-8D56-4F68-ACFF-1D5FE9347BE1 (30 Kislev 5729 -- QUAY 3 for the Hebrew date; civil day unsettled, GRAVEZ 20 Dec 1968 vs old transcription 21 Dec 1968)
 3 QUAY 3
 1 BURI
-2 PLAC Block 13, area 6, row 30, place 7, HaDarom Cemetery, Holon, Israel
+2 PLAC Block 13, area 6, row 30, HaDarom Cemetery, Holon, Israel
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/905A1208-8D56-4F68-ACFF-1D5FE9347BE1
 3 QUAY 3
@@ -31,7 +32,7 @@
 1 NOTE <p><p style="text-align: right;">הירש חוה ז"ל <br />בת יחיאל <br />&nbsp;<br />נולדה ב - 01/04/1930 <br />&nbsp;<br />&nbsp;<br />נפטרה בל' בכסלו תשכ"ט 21/12/1968 <br />&nbsp;<br />בת 39 בפטירתה&nbsp; <br />&nbsp;<br />&nbsp;<br />נקברה בבית העלמין הדרום (חולון בת ים) <br />&nbsp;<br />גוש: 13 אזור: 6 שורה: 30 מקום: 7</p></p><p><p style="text-align: right;" dir="rtl">&nbsp;</p></p>
 1 RIN MH:I500066
 1 _UID 6332DED594E0A4CEF3918B784EB5F5B8
-1 NOTE GRAVEZ record read live 23 Dec 2026: Chava Hirsch, daughter of Yechiel, died 30 Kislev 5729 (GRAVEZ civil date 20 December 1968; the tree has 21 December and the old kadisha.biz transcription above also gives 21/12/1968 -- the Hebrew day begins the previous evening, so without a time of death neither civil date is asserted), buried Holon (Tel Aviv South) block 13 area 6 row 30 plot 7. Search by first name and surname gave 25 fuzzy results; adding father Yechiel gave this record alone. The record shows no mother, birth or age fields, so birth 1 April 1930 remains old-transcription only. Its gravestone photo is a shared double grave: 'Chava, daughter of Yechiel Meir, died 30 Kislev 5729' beside her husband 'Yeshayahu, son of David Yehuda, died 9 Sivan 5772'. The flat slab carries a Holocaust memorial inscription, partly legible in the photo (best reading only): 'In memory of the family murdered in the Holocaust; David Yehuda son of Yeshayahu; Sarah daughter of Moshe Eliyahu' and names including Natan Tzvi, Chaim Yosef, Malka, Zalman Yaakov, Baruch and Yaakov Elimelech -- a lead for the Hirsch branch, not entered as facts. See issue #115.
+1 NOTE GRAVEZ record read live 23 Dec 2026: Chava Hirsch, daughter of Yechiel, died 30 Kislev 5729 (GRAVEZ civil date 20 December 1968; the old kadisha.biz transcription above gives 21/12/1968 -- the Hebrew day begins the previous evening, so without a time of death neither civil date is asserted), buried Holon (Tel Aviv South) block 13 area 6 row 30; the plot disagrees between the two GRAVEZ language versions of this record (7 in English, 18 in Hebrew), so no plot is recorded in BURI.PLAC. Search by first name and surname gave 25 fuzzy results; adding father Yechiel gave this record alone. The record shows no mother, birth or age fields, so birth 1 April 1930 remains old-transcription only. Its gravestone photo is a shared double grave: 'Chava, daughter of Yechiel Meir, died 30 Kislev 5729' beside her husband 'Yeshayahu, son of David Yehuda, died 9 Sivan 5772'. The flat slab carries a Holocaust memorial inscription, partly legible in the photo (best reading only): 'In memory of the family murdered in the Holocaust; David Yehuda son of Yeshayahu; Sarah daughter of Moshe Eliyahu' and names including Natan Tzvi, Chaim Yosef, Malka, Zalman Yaakov, Baruch and Yaakov Elimelech -- a lead for the Hirsch branch, not entered as facts. See issue #115.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/905A1208-8D56-4F68-ACFF-1D5FE9347BE1
 3 QUAY 3
