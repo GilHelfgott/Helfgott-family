@@ -4,21 +4,24 @@
 2 GIVN רבקה
 2 SURN באומגרטן
 2 _MARNM ביסקוביץ
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
 1 SEX F
 1 BIRT
 2 DATE 1867
 2 PLAC Poland
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500032@
 1 FAMC @F600071@
-1 SOUR @S500001@
-2 PAGE רבקה ביסקוביץ (לבית באומגרטן)
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p style="text-align: right;" dir="rtl">נולדה ב דוביינקה פולין</p>
 1 RIN MH:I500091
 1 _UID 6332DED87F3F0532F3918B784EB5F5B8

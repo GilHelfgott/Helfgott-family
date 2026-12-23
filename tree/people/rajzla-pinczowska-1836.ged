@@ -1,0 +1,62 @@
+0 @I600167@ INDI
+1 NAME Rajzla /Pinczowska/
+2 GIVN Rajzla
+2 SURN Pinczowska
+2 SOUR @S600209@
+3 PAGE Act 8/1889, Rajzla née Pinczowska named as the bride’s mother
+3 QUAY 3
+1 NAME רייזלה /פינצ׳ובסקה/
+2 GIVN רייזלה
+2 SURN פינצ׳ובסקה
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Rajzla /Pinczowska/; this Hebrew form is not attested.
+2 SOUR @S600220@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 NAME Rajzla /Najman/
+2 GIVN Rajzla
+2 SURN Najman
+2 NOTE Recorded under this surname in her death act.
+2 SOUR @S600208@
+3 PAGE Act 8/1904, recorded name at death
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE ABT 1836
+2 NOTE Estimated from age 68 at death, not a birth record.
+2 SOUR @S600208@
+3 PAGE Act 8/1904, age at death
+3 QUAY 2
+1 DEAT Y
+2 DATE 21 FEB 1904
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE The act is dated 9 February (Old Style) / 22 February (New Style). It says she died the day before, so 8 February (Old Style) / 21 February (New Style).
+2 SOUR @S600208@
+3 PAGE Act 8/1904, death on the preceding day
+3 QUAY 3
+1 FAMS @F600091@
+1 NOTE Her daughter Laja’s marriage names her as Rajzla née Pinczowska and names Josek as Laja’s father. Rajzla’s death act records her as Rajzla Najman and names Josek as her surviving husband.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, bride’s parents
+3 QUAY 3
+2 SOUR @S600208@
+3 PAGE Act 8/1904, surviving husband
+3 QUAY 3
+1 NOTE Her death act names her parents as Moszek Wulf Pinczowski and Gitla née Szmuklerz.
+2 SOUR @S600208@
+3 PAGE Act 8/1904, names Rajzla’s parents
+3 QUAY 3
+1 NOTE Compare Mendel Pinczowski’s Stopnica death act 63/1889, which names Mowsz Wolf and Entla née Szmuklerz.
+2 CONT The father’s name and mother’s maiden surname correspond, but her given name differs. It is unresolved whether Gitla and Entla were one woman or two, and whether the two acts name the same father. No identity with Gitel Pinczowska’s father is asserted.
+2 SOUR @S600208@
+3 PAGE Act 8/1904, recorded names used in the comparison; no identity established
+3 QUAY 2
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600167.jpg
+2 TITL Stopnica death act 8/1904
+2 _TYPE Death record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600169.jpg
+2 TITL Stopnica marriage act 8/1889
+2 _TYPE Marriage record

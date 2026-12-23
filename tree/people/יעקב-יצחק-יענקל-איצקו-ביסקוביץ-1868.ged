@@ -4,12 +4,24 @@
 2 GIVN יעקב יצחק (יענקל) איצקו
 2 NICK יענקל
 2 SURN ביסקוביץ
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 17 MAR 1868
 2 PLAC Ukraine, Russian Empire
 3 NOTE The record gives no town. Today: Ukraine.
+2 SOUR @S600154@
+3 QUAY 2
+3 PAGE Act 18/1886
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500032@
 1 FAMC @F600070@
 1 RESI
@@ -19,18 +31,21 @@
 2 NOTE At his marriage he lived with his parents, traders, in Luboml.
 2 SOUR @S600154@
 3 PAGE Act 18/1886
+3 QUAY 3
 1 OCCU Tradesman (промышленник)
 2 DATE 9 JUN 1891
 2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
 2 NOTE Aged 23 when he registered his son Yosef-David; he declared that he could not write.
 2 SOUR @S610460@
 3 PAGE Act 38/1891
+3 QUAY 3
 1 OCCU Dealer (спекулянт)
 2 DATE 18 DEC 1892
 2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
 2 NOTE Aged 23 when he registered his son Mordko; this time he signed the act himself.
 2 SOUR @S610461@
 3 PAGE Act 63/1892
+3 QUAY 3
 1 RESI
 2 DATE BET 1891 AND 1894
 2 PLAC Vladimir-Volynsk, Volhynia Governorate, Russian Empire
@@ -38,25 +53,23 @@
 2 NOTE Called a permanent resident of Vladimir-Volynsk in his sons' birth acts of 1891, 1892 and 1894.
 2 SOUR @S610460@
 3 PAGE Act 38/1891
+3 QUAY 3
 2 SOUR @S610461@
 3 PAGE Act 63/1892
+3 QUAY 3
 2 SOUR @S610462@
 3 PAGE Act 63/1894
+3 QUAY 3
 1 RESI
 2 DATE BET 1892 AND 1894
 2 PLAC Dubienka, Lublin Governorate, Kingdom of Poland, Russian Empire
 2 NOTE Living there temporarily, as the 1892 and 1894 birth acts say. The 1891 act does not say so.
 2 SOUR @S610461@
 3 PAGE Act 63/1892
+3 QUAY 3
 2 SOUR @S610462@
 3 PAGE Act 63/1894
-1 SOUR @S500001@
-2 PAGE יעקב יצחק (יענקל) איצקו "יענקל" ביסקוביץ
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
+3 QUAY 3
 1 RIN MH:I500090
 1 _UID 6332DED86A9E752FF3918B784EB5F5B8
 1 OBJE
