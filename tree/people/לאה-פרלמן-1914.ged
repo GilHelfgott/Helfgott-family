@@ -5,12 +5,14 @@
 2 _MARNM קירשנבאום
 2 SOUR @S600122@
 3 PAGE Item 802082
+3 QUAY 2
 1 NAME Lea /Kirschenbaum/
 2 GIVN Lea
 2 SURN Kirschenbaum
 2 TYPE married
 2 SOUR @S600122@
 3 PAGE Item 802082
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1914
@@ -19,9 +21,11 @@
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
 2 SOUR @S600122@
 3 PAGE Item 802082
+3 QUAY 2
 1 OCCU Housewife
 2 SOUR @S600122@
 3 PAGE Item 802082
+3 QUAY 2
 1 DEAT Y
 2 PLAC Mińsk Mazowiecki, Warsaw District, General Government (German-occupied Poland)
 3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
@@ -29,6 +33,7 @@
 2 CAUS Murdered in the Shoah
 2 SOUR @S600122@
 3 PAGE Item 802082
+3 QUAY 2
 1 FAMC @F600050@
 1 FAMS @F600052@
 1 NOTE Daughter of Yechiel Meir Perlman and Sheindl, so a (half-)sister of Chaim Perlman. A separate page by the same submitter (item 8895482) names her son Azriel Kirschenbaum, aged 6, murdered.

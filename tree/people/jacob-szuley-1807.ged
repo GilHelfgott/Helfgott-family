@@ -5,10 +5,13 @@
 2 NOTE Spelling in his son Awigdor's birth entry. The family's name is written Schilley elsewhere in this tree.
 2 SOUR @S600192@
 3 PAGE Father's name in his son Awigdor's birth entry, 1834
+3 QUAY 3
 1 NAME יעקב /שולי/
 2 GIVN יעקב
 2 SURN שולי
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jacob /Szuley/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 RESI
 2 DATE 1834
@@ -17,6 +20,7 @@
 2 NOTE The house where his son Awigdor was born.
 2 SOUR @S600192@
 3 PAGE Birth 2598, page 298, 27 January 1834
+3 QUAY 3
 1 BIRT
 2 DATE ABT 1807
 2 PLAC Tarnów, Galicia, Austrian Empire
@@ -30,7 +34,7 @@
 2 PLAC House 60, Tarnów, Galicia, Austrian Empire
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 CAUS Lung disease (Lungensucht)
-2 NOTE Tarnów death entry 196/1850 records Jacob Schulay, married, aged 43, born in Tarnów. The entry names no wife, parents or children; it is linked to him by the matching name, town and a fitting age, so the link is weak (QUAY 1).
+2 NOTE Tarnów death entry 196/1850 records Jacob Schulay, married, aged 43, born in Tarnów. The entry names no wife, parents or children; it is linked to him by the matching name, town and a fitting age, so the link is weak (QUAY 1). In 1834 his son was born in house 85; the 1850 entry gives house 60, so the addresses neither confirm nor rule out the match.
 2 SOUR @S600194@
 3 PAGE Entry 196/1850
 3 QUAY 1
@@ -38,5 +42,5 @@
 1 OBJE
 2 FORM jpg
 2 FILE photos/I600153.jpg
-2 TITL Tarnów Jewish death register, entry 196/1850 (Jacob Schulay)
+2 TITL Tarnów Jewish death register, entry 196/1850 (Jacob Schulay), likely his (QUAY 1)
 2 _TYPE Death record

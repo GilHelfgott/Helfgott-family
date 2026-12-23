@@ -5,17 +5,27 @@
 2 SURN Kunstlinger
 2 SOUR @S600090@
 3 PAGE Mother's name, "née Kunstlinger", in her son Chaim's marriage act, 1887
+3 QUAY 3
 2 SOUR @S600092@
 3 PAGE Mother, in her son Chaim's birth entry, 1860
+3 QUAY 3
 2 SOUR @S600160@
 3 PAGE Act 86/1901, her own death act, as "Basie Weisenberg", daughter of Izak and Frymeta Kinzlinger
+3 QUAY 3
 2 NOTE Her own death act (1901) calls her Basie Weisenberg and spells her parents' surname Kinzlinger.
+1 NAME באשה /קינסטלינגר/
+2 GIVN באשה
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Basche /Kunstlinger/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE ABT 1844
 2 NOTE Worked out from her age, 57, in her death act of May 1901.
 2 SOUR @S600160@
 3 PAGE Act 86/1901
+3 QUAY 3
 1 DEAT
 2 DATE 17 MAY 1901
 2 PLAC Tarnów, Galicia, Austria-Hungary
@@ -24,12 +34,14 @@
 2 NOTE She died at 10 in the morning at her home, house 11 in the Zawale suburb of Tarnów. The act marks her "wolna" (single): her marriage to Natan Mendel was probably a religious one that was never entered in the civil register, which was common among Jews in Galicia.
 2 SOUR @S600160@
 3 PAGE Act 86/1901
+3 QUAY 3
 1 BURI
 2 DATE 19 MAY 1901
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600160@
 3 PAGE Act 86/1901
+3 QUAY 3
 1 FAMS @F500045@
 1 FAMC @F500046@
 1 RESI
@@ -39,12 +51,14 @@
 2 NOTE Her son Chaim's marriage act names her as Basia née Kunstlinger, of Tarnów.
 2 SOUR @S600090@
 3 PAGE Act 57/1887
+3 QUAY 3
 1 RESI
 2 DATE 1901
 2 PLAC Zawale 11, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600160@
 3 PAGE Act 86/1901
+3 QUAY 3
 1 OBJE
 2 FORM png
 2 FILE photos/I500124.png

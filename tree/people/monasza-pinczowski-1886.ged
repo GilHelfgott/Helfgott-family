@@ -4,12 +4,19 @@
 2 SURN Pinczowski
 2 SOUR @S600144@
 3 PAGE Act 25/1900
+3 QUAY 3
+1 NAME מונאשה //
+2 GIVN מונאשה
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded given name Monasza only; it does not claim a Hebrew form such as Menashe. The Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE ABT 1886
 2 NOTE Worked out from his age, 14, at his death in July 1900.
 2 SOUR @S600144@
 3 PAGE Act 25/1900
+3 QUAY 3
 1 DEAT Y
 2 DATE 12 JUL 1900
 2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
@@ -17,6 +24,7 @@
 2 NOTE At 5 a.m., the day before the act was written on 30 June / 13 July 1900 (Julian / Gregorian), so 29 June 1900 in the Julian calendar used in the act.
 2 SOUR @S600144@
 3 PAGE Act 25/1900
+3 QUAY 3
 1 FAMC @F600054@
 1 NOTE Son of Lejzor and Udla Pinczowski (née Strozberg) of Stopnica, so a younger brother of Moszek Wulf Pinczowski, who married Chawa Mindel Pencowska in Tarnów in 1905.
 1 OBJE

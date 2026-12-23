@@ -4,23 +4,24 @@
 2 GIVN חנה
 2 SURN אופגנג
 2 _MARNM רוטנברג
+2 SOUR @S600054@
+3 QUAY 2
+3 PAGE Item 606978, submitted by his daughter
 1 SEX F
 1 BIRT
 2 DATE 1905
 2 PLAC Poland
 3 NOTE Before 1918; the record gives no town, so it is not known whether this was under Russian, Austrian or Prussian rule.
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500030@
 1 FAMC @F500021@
-1 SOUR @S500001@
-2 PAGE חנה רוטנברג (לבית אופגנג)
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 RIN MH:I500078
 1 _UID 6332DED726890508F3918B784EB5F5B8
 1 NOTE She is Khana Rutenberg, who submitted Page of Testimony 606978 for her father Dov Aufgang.
 2 SOUR @S600054@
 3 PAGE Item 606978, submitted by his daughter
+3 QUAY 2

@@ -84,3 +84,22 @@ The automatic check enforces this: a linked `FILE` must be a file in this reposi
 How the files are laid out, how to edit a person and how to run the checks is in the [README](README.md#editing-a-person). In short: edit the files in `tree/people/`, `tree/families/` and `tree/sources/`, and commit only those files. Don't commit `tree/helfgott.ged`: the whole tree is built automatically after a merge, so pull requests never conflict over it, and the check fails if a pull request includes it.
 
 Every fact added or changed needs a source. When the tree and a document disagree, say so in a note on the fact, and change the fact only in a `[Correction]` pull request.
+
+### Every fact has a QUAY
+
+Every source citation of a fact, and every source cited on a person or a family as a whole, carries a `QUAY` (quality of the evidence), from 0 to 3, under the `SOUR` line:
+
+```
+1 BIRT
+2 DATE 15 OCT 1895
+2 SOUR @S610430@
+3 PAGE Act 430/1895
+3 QUAY 3
+```
+
+- **3:** a primary record made at the time of the event, such as a civil register act, a certificate or a gravestone.
+- **2:** secondary evidence, such as a Page of Testimony, a yizkor book, an obituary, an index or database, or a fact a primary record gives only second-hand (for example a birth year from the age in a death act).
+- **1:** questionable evidence, such as a memoir, an interview, a personal communication or someone else's family tree.
+- **0:** no document. A fact with no document still gets a citation with `QUAY 0`, to a source record that says no document was found, until one is.
+
+This holds for every citation in a person or a family file, including a citation under a note, and each citation has exactly one QUAY. The automatic check lists facts with no source, citations with no QUAY or more than one, and QUAY values other than 0 to 3. It warns for now; once every existing fact has a QUAY it fails instead.

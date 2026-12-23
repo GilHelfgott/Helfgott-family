@@ -4,6 +4,13 @@
 2 SURN Daichowski
 2 SOUR @S600141@
 3 PAGE Birth of Itsko, 20 Nov 1896, NHABGrodno/272/2/1, record M37
+3 QUAY 2
+1 NAME איצקו /דיכובסקי/
+2 GIVN איצקו
+2 SURN דיכובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Itsko /Daichowski/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 20 NOV 1896
@@ -11,6 +18,7 @@
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 SOUR @S600141@
 3 PAGE Birth of Itsko, 20 Nov 1896, NHABGrodno/272/2/1, record M37
+3 QUAY 2
 1 DEAT Y
 2 DATE 7 JUN 1897
 2 PLAC Wasiliszki, Lida district, Vilna Governorate, Russian Empire
@@ -18,5 +26,6 @@
 2 NOTE Died aged half a year. The death index spells the surname Dailovski / [Daikhovski].
 2 SOUR @S600141@
 3 PAGE Death of Itsko, 7 Jun 1897, NHABGrodno/272/1/3, record M15
+3 QUAY 2
 1 NOTE Itsko (Yitzchak) is Hebrew Yitzchak. The book "Tuvia Levin" names seven children who grew up; Itsko died as a baby and is not among them.
 1 FAMC @F500054@
