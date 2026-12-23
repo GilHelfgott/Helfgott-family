@@ -5,22 +5,29 @@
 2 _MARNM Aefsky
 2 SOUR @S600175@
 3 PAGE Funeral home memorial, full married name
+3 QUAY 2
 1 NAME הילדה לאה /פרטיג/
 2 GIVN הילדה לאה
 2 SURN פרטיג
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hilda Leah /Fertig/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 17 DEC 1926
 2 SOUR @S600175@
 3 PAGE Funeral home memorial dates
+3 QUAY 2
 1 DEAT Y
 2 DATE 19 OCT 2021
 2 SOUR @S600175@
 3 PAGE Funeral home memorial dates
+3 QUAY 2
 1 FAMC @F600072@
 1 NOTE The 1950 census lists Hilda as daughter in Max and Rose Fertig's household. Her funeral-home memorial identifies her as Hilda Leah Aefsky and supplies her birth and death dates.
 2 SOUR @S600173@
 3 PAGE Fertig household, daughter line
+3 QUAY 2
 2 SOUR @S600175@
 3 PAGE Funeral home memorial
+3 QUAY 2

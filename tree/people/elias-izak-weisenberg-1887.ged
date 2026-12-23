@@ -5,10 +5,13 @@
 2 SURN Weisenberg
 2 SOUR @S600104@
 3 PAGE Child named in his own birth act
+3 QUAY 3
 1 NAME אליאס יצחק /וייסנברג/
 2 GIVN אליאס יצחק
 2 SURN וייסנברג
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Elias Izak /Weisenberg/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 23 NOV 1887
@@ -19,12 +22,15 @@
 3 PAGE Act 489/1887
 3 QUAY 3
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 DATE 1910
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600105@
 3 PAGE Act 74/1910
+3 QUAY 3
 1 FAMS @F500069@
 1 FAMC @F500018@
 1 RIN MH:I500192

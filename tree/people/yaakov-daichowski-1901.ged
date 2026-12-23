@@ -2,18 +2,22 @@
 1 NAME Yaakov /Daichowski/
 2 GIVN Yaakov
 2 SURN Daichowski
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME יעקב /דייכובסקי/
 2 GIVN יעקב
 2 SURN דייכובסקי
 2 NOTE Exact Hebrew form attested in his Page of Testimony subject name fields.
 2 SOUR @S600031@
 3 PAGE Item 1496084, subject name fields
+3 QUAY 2
 1 NAME יעקב /דייכאווסקי/
 2 GIVN יעקב
 2 SURN דייכאווסקי
 2 NOTE Attested Yiddish form in the Vasilishki necrology, second Daichowski household; the surname there is the shared household surname.
 2 SOUR @S600119@
 3 PAGE Original printed p. 278, second Daichowski household
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1901
@@ -22,11 +26,16 @@
 2 NOTE His birth record (as Iakov, son of Shlëma Khaim and Pesia) gives 15 February 1903. The tree keeps 1901 from the testimony and adds the record's date here.
 2 SOUR @S600141@
 3 PAGE Birth of Iakov, 15 Feb 1903, NHABGrodno/472/2/20, record M1
+3 QUAY 2
 1 OCCU Shochet (ritual slaughterer)
+2 SOUR @S690002@
+3 QUAY 1
 1 RESI
 2 PLAC Wasiliszki, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 1942
 2 PLAC Wasiliszki, Reichskommissariat Ostland (German-occupied)
@@ -49,3 +58,4 @@
 1 NOTE The book "Tuvia Levin" names his wife Freidel and three children: Aharon, Yehuda-Meir and a daughter.
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 1

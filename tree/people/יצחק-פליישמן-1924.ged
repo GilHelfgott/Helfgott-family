@@ -4,25 +4,26 @@
 2 GIVN יצחק
 2 NICK האנץ
 2 SURN פליישמן
+2 SOUR @S690002@
+3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 7 MAR 1924
 2 PLAC Austria
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 DATE 24 AUG 2002
 2 PLAC Austria
 2 AGE 78
+2 SOUR @S690002@
+3 QUAY 1
 1 BURI
 2 PLAC Israel
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500024@
 1 FAMC @F500029@
-1 SOUR @S500001@
-2 PAGE יצחק "האנץ" פליישמן
-2 QUAY 3
-2 DATA
-3 DATE 27 SEP 2022
-3 TEXT נוסף באמצעות Person Discovery
-2 EVEN Discovery
 1 NOTE <p><p style="text-align: right;" dir="rtl"><br />יליד וינה, אוסטריה.</p></p><p><p><p style="text-align: right;" dir="rtl">נפטר בוינה, אוסטריה, כשנסע להופיע כחזן</p></p></p><p><p><p style="text-align: right;" dir="rtl">++++</p></p></p><p><p style="text-align: right;" dir="rtl">פליישמן יצחק ז"ל <br />בן עמנואל <br />&nbsp;<br />נולד באוסטריה ב - 07/03/1924 <br />&nbsp;<br />&nbsp;<br />נפטר בט"ז באלול תשס"ב 24/08/2002 <br />&nbsp;<br />בן 79 בפטירתו&nbsp; <br />&nbsp;<br />&nbsp;<br />נקבר בבית העלמין ירקון <br />&nbsp;<br />גוש: 16 אזור: 12 שורה: 7 מקום: 2 </p>
 1 RIN MH:I500075
 1 _UID 6332DED6C1EE84FAF3918B784EB5F5B8
