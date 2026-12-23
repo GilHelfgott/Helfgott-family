@@ -1,164 +1,165 @@
 # What's new in the tree
 
-One line per update to the family tree, newest first. Times are UTC.
+One line per update to the family tree, newest first.
+Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DDTHH:MMZ`), so the tree viewer can show it in the reader's own time zone.
 
-- 23 December 2026, 20:33 UTC: Helena Fleischman GRAVEZ death/burial record.
-- 23 December 2026, 20:21 UTC: Show citation quality and explicit relationship status.
-- 23 December 2026, 17:12 UTC: Document Ester Marjem Helfgott’s seven children in Tarnów.
-- 23 December 2026, 17:10 UTC: Add Basia and Chaim Najman from Stopnica marriage acts.
-- 23 December 2026, 17:09 UTC: Document Rajzla Pinczowska and the Stopnica Najman family.
-- 23 December 2026, 17:07 UTC: Add Ester Marjem Helfgott from Tarnów birth act 332/1897.
-- 23 December 2026, 17:01 UTC: QUAY for every fact.
-- 23 December 2026, 16:57 UTC: Tarnów death entry 196/1850 (Jacob Schulay), kept as a source, not linked.
-- 21 December 2026, 22:20 UTC: Chana, born 19 March 1891 in Tarnów.
-- 21 December 2026, 20:31 UTC: Rule and check: every fact has a source with a QUAY.
-- 21 December 2026, 20:29 UTC: Munisz Fertig: Bratislava as manifest claim, not a residence fact.
-- 21 December 2026, 20:17 UTC: Chaskel Helfgott's grave in the Tarnów Jewish cemetery.
-- 21 December 2026, 11:44 UTC: Munisz (Max) Fertig's 1921 arrival in New York (S.S. Imperator manifest).
-- 21 December 2026, 11:42 UTC: Add Zvi Daichowski's attested Hebrew signature as a search alias.
-- 21 December 2026, 11:42 UTC: Add six conservative Hebrew search aliases for historical profiles.
-- 21 December 2026, 11:41 UTC: Add four Hebrew search names from the Weisenberg testimony group.
-- 21 December 2026, 11:41 UTC: Add six Hebrew search names for historical Tarnow relatives.
-- 21 December 2026, 11:41 UTC: Add four Hebrew name variants from archival evidence.
-- 21 December 2026, 11:40 UTC: Add Hebrew search names for six Pinczowski and Strosberg relatives.
-- 21 December 2026, 11:40 UTC: Add seven Hebrew name variants from historical documents.
-- 21 December 2026, 11:40 UTC: Add Hebrew search names for seven Weisenberg relatives.
-- 19 December 2026, 21:22 UTC: Add Hebrew search names for five Fertig family profiles.
-- 19 December 2026, 21:08 UTC: Use the original Tarnow birth register scan for entry 2598.
-- 19 December 2026, 20:56 UTC: Yechezkel (Chaskel) Helfgott's wife Rachela, daughter Feiga Hinda and their 1946-1948 emigration files (JDC cards).
-- 19 December 2026, 20:46 UTC: Wigdor Schilley born 1834, son of Jacob Szuley and Chaje (Tarnów birth 2598).
-- 19 December 2026, 20:44 UTC: Add Jacob Schilley (died 1858), son of Wigdor and Sara Feige.
-- 19 December 2026, 20:40 UTC: Add documented Hebrew names for the Siemiatycka branch.
-- 19 December 2026, 20:30 UTC: Add Hebrew search names for the Fertig, Bloch and Praw branch.
-- 19 December 2026, 19:55 UTC: Add the documented Suchy Grunt Fertig, Praw and Bloch family.
-- 19 December 2026, 19:55 UTC: Add Leiser Braaf as Munisz Fertig's documented cousin.
-- 19 December 2026, 19:39 UTC: Biskowitz and Baumgarten families: occupations and homes in the Dubienka acts, and one registration date fixed.
-- 19 December 2026, 19:38 UTC: Munisz (Max) Fertig was a waiter in 1926 (Bronx marriage affidavit).
-- 19 December 2026, 19:38 UTC: Naphtale Neumark's parents, Munisch and Ettel Neumark of Tarnów (marriage entry 8/1850).
-- 19 December 2026, 19:37 UTC: Chawa Helfgott was born and named at Zawale 119/120 (act 383/1894).
-- 19 December 2026, 19:37 UTC: Bilingual names: Hebrew names for the four people added since #139.
-- 19 December 2026, 19:25 UTC: Perlman siblings: cemetery and plot on each burial (Chevra Kadisha database).
-- 19 December 2026, 19:18 UTC: Bilingual names: attestation audit fixes.
-- 18 December 2026, 22:03 UTC: Cite Eiga Schilley’s death act for her birth date.
-- 18 December 2026, 21:34 UTC: Link Mathel Künstliker to Basche’s family as a probable sister.
-- 18 December 2026, 20:33 UTC: Wigdor Schillaj was a marriage witness in Tarnów in 1858.
-- 18 December 2026, 20:33 UTC: Mathel Künstliker, likely Basche's older sister, married in Tarnów in 1850.
-- 18 December 2026, 20:31 UTC: Add Rose Cooper and Hilda Leah Fertig to Munisz Fertig's family.
-- 18 December 2026, 20:30 UTC: Photo captions: check warnings + Helfgott group.
-- 18 December 2026, 20:27 UTC: Basche Kunstlinger's death in 1901 names her parents, Izak and Frymeta of Wiśnicz.
-- 18 December 2026, 16:22 UTC: Center the tree on the selected viewer from Home.
-- 18 December 2026, 16:01 UTC: Show the profile person's relationship to the viewer.
-- 18 December 2026, 15:46 UTC: Show the viewer's relationship in the person panel.
-- 18 December 2026, 15:28 UTC: Bilingual names: Hebrew alternate names, 112 people.
-- 18 December 2026, 15:28 UTC: Dubienka marriage, parents, and three Biskupicz births.
-- 17 December 2026, 21:54 UTC: Add Hinda Winer's married surname.
-- 17 December 2026, 21:41 UTC: Set Sosha Helfgott's sex to unknown.
-- 17 December 2026, 21:40 UTC: Support cropped profile photos without adding image files.
-- 17 December 2026, 21:11 UTC: Document Chawa Helfgott’s birth and mother.
-- 17 December 2026, 21:09 UTC: Remove superseded-error notes from Hinda Winer and other tree profiles.
-- 17 December 2026, 20:22 UTC: Chaskel Helfgott died on 4 July 1905.
-- 17 December 2026, 20:20 UTC: Side panel: spouses in date order, with how many spouses and children.
-- 17 December 2026, 20:19 UTC: README: contact details.
-- 17 December 2026, 20:18 UTC: Zvi and Hinda Daichowski: 1944 naturalization file and portraits.
-- 17 December 2026, 20:14 UTC: Alter Ksyel Pincowska was born at Pogwizdów 52/53, not 58.
-- 17 December 2026, 20:14 UTC: Link Chaim Weisenberg's burial to his Tarnów gravestone record.
-- 17 December 2026, 20:13 UTC: Biskowitz branch: Yaakov Biskowitz's Sobibor testimony and the Hrubieszów Yizkor necrology.
-- 17 December 2026, 20:12 UTC: Remaining legacy-only people: Chevra Kadisha records and Amnon Magor's obituary.
-- 17 December 2026, 20:11 UTC: Perlman/Aufgang branch: Chevra Kadisha burial records, Tova Biskowitz identified.
-- 16 December 2026, 20:08 UTC: 1949 immigrants list: Israel State Archives, ship "Abbazia" from Italy, page 1.
-- 16 December 2026, 18:41 UTC: Avigdor, Yocheved and Ada on the 26 February 1949 immigrants list.
-- 16 December 2026, 18:37 UTC: Yocheved and Avigdor Helfgott: approximate dates so their facts read in order.
-- 16 December 2026, 18:36 UTC: Side panel: each source once, and "before" dates in life order.
-- 16 December 2026, 14:02 UTC: Search results open above the details panel.
-- 16 December 2026, 12:12 UTC: Daichowski family: Vasilishki birth records; father registered in Derechin.
-- 16 December 2026, 12:12 UTC: Chawa Mindel Pencowska's husband Moszek Wulf Pinczowski and his Stopnica family: 1905 marriage, 1879 birth, 1900 death of his brother.
-- 15 December 2026, 19:32 UTC: Chaim Perlman: remove the note under his burial place.
-- 14 December 2026, 21:51 UTC: A map link next to each place in the person details.
-- 14 December 2026, 21:42 UTC: Yosef and Chana Siemiatycki as Mosze's probable parents.
-- 14 December 2026, 21:41 UTC: Give each place as it was at the time of the event.
-- 14 December 2026, 21:39 UTC: Show the sources cited for a person's name.
-- 14 December 2026, 21:39 UTC: README: drop the direct-line chart and move MyHeritage to a closing paragraph.
-- 14 December 2026, 21:37 UTC: Cite the documents that name each person and each parent-child link.
-- 14 December 2026, 21:32 UTC: Let the person details open in a large window.
-- 14 December 2026, 21:17 UTC: What the 1946 marriage certificate of Chaim Perlman and Leah Daichowski says.
-- 14 December 2026, 21:14 UTC: Parents and full names in the 1923 marriage record of Zvi Daichowski and Hinda Winer.
-- 14 December 2026, 21:13 UTC: Remove the Yad Vashem permission note from all sources.
-- 14 December 2026, 21:08 UTC: Feiga Leventan's brothers in their Pages of Testimony: Baruch a eulogist in Drohiczyn, Faivel a carpenter and Shalom a craftsman in Warsaw.
-- 14 December 2026, 21:05 UTC: Haim Aron Winer, Hinda Daichowski's brother (Yad Vashem).
-- 14 December 2026, 21:04 UTC: Yocheved registered as a survivor in Warsaw after the war, as "Julia Siemiatycka" (USHMM list).
-- 14 December 2026, 21:01 UTC: Marriage act 81/1923 of Mojżesz Helfgott and Chaja Frymet Weissenberg.
-- 14 December 2026, 21:01 UTC: Eiga Schilley's death date was filed under her Hebrew name.
-- 14 December 2026, 21:00 UTC: Cite the source records instead of bare "Birth record" / "Death record" citations.
-- 14 December 2026, 20:57 UTC: Leah Daichowski's naturalization in 1944 and her arrival in 1925, from her citizenship file.
-- 14 December 2026, 20:53 UTC: Hinda Daichowski died on 30 March 1984, not 29 February (her gravestone).
-- 14 December 2026, 20:49 UTC: The Daichowski family in the book "Tuvia Levin": Zvi's sister Chana and brother Shemaya-Eliezer, Leah's sister and brother.
-- 14 December 2026, 20:48 UTC: Lea Wachsstock's birth about 1899 and her parents, from marriage act 106/1923 with Pinkas Szmelke Weisenberg.
-- 14 December 2026, 20:47 UTC: Elias Izak Weisenberg's birth house and his 1910 marriage, a registration of an earlier religious marriage (acts 489/1887 and 74/1910).
-- 14 December 2026, 20:47 UTC: Cypora Helfgott died at home at Zawale 18 and was buried in Pogwizdów (death entry 460/1880).
-- 14 December 2026, 20:46 UTC: Mojżesz Helfgott's gravestone text and his Hebrew death date, 20 Sivan 5696, from the memorial page by his son.
-- 14 December 2026, 20:44 UTC: The surname Levital is Leventan.
-- 14 December 2026, 20:44 UTC: The Siemiatycki sisters' Pages of Testimony: Henia and Sara were clerks in Hashomer Hatzair, the family lived on Stawki, Mosze was in the Bund.
-- 14 December 2026, 20:43 UTC: Mojżesz's 1936 obituary: a Mizrachi activist and co-founder and teacher of the Jabne school in Tarnów.
-- 14 December 2026, 20:39 UTC: Malka Glikstein's memoir: Avigdor survived the war in Gorky, Chaya's last years in Tarnów, and her brothers Pinchas and Yaakov.
-- 14 December 2026, 20:36 UTC: Vasilishki memorial book: Yaakov and Israel Mordechai Daichowski's wives and children.
-- 14 December 2026, 20:36 UTC: Shmuel Eliyahu Perlman in the Mińsk Mazowiecki memorial book.
-- 14 December 2026, 20:35 UTC: Woronowo memoir: Zeev Eliezer and Rachel Winer (probable), with leads to a son Isaac and Rachel's maiden name.
-- 14 December 2026, 20:30 UTC: Yechiel Perlman's first family: Nathan, Lea and Shmuel Eliyahu, children of Sheindl, from his own Pages of Testimony.
-- 14 December 2026, 20:28 UTC: Minsk Mazowiecki memorial book lists Esther Malka, Yisrael and Mordechai Perlman among the murdered.
-- 14 December 2026, 20:27 UTC: Baruch Levital's daughters Lea and Feiga: their Pages of Testimony and the Drohiczyn memorial book.
-- 14 December 2026, 20:23 UTC: Chaim Perlman is buried in Kiryat Shaul, Tel Aviv, not "Givat Shaul".
-- 14 December 2026, 18:51 UTC: Helfgott line: birth acts of Chaskel and Gitel's first five children (1878-1886), Gitel's parents, and the unnamed 1883 daughter's dates (21 Oct 1883).
-- 14 December 2026, 18:51 UTC: Weisenberg branch: Chaim Weisenberg was a Torah scribe (Chaja Frymet's 1889 birth act); her grandfather Wigdor a private teacher.
-- 14 December 2026, 18:48 UTC: Show each source once per person in the viewer, and drop repeated citations (31 people).
-- 14 December 2026, 18:48 UTC: Pinkas Szmelke Weisenberg was born on 15 October 1895 (birth act 430/1895, found by Instinct).
-- 14 December 2026, 18:47 UTC: Show each person's events in date order, with their age and their children's births.
-- 14 December 2026, 15:07 UTC: Cite the 1925 marriage act for Abraham and Freude Weisenberg.
-- 14 December 2026, 15:01 UTC: Annotate Henia Epstein testimony 11672777.
-- 14 December 2026, 15:01 UTC: Annotate Sara Siemiatycka testimony 11672776.
-- 14 December 2026, 15:00 UTC: Helfgott line: Avigdor's 1920 birth act as Wiktor Leib, Mojżesz's acknowledgement of paternity and the 1923 legitimation.
-- 14 December 2026, 15:00 UTC: Aufgang branch: Zipora's siblings Abraham, Lea, Sonia and Bella, plus their sister Khana's pages (Yad Vashem).
-- 14 December 2026, 14:59 UTC: Daichowski branch: Zvi's sisters Feigel and Chaya (Yad Vashem).
-- 14 December 2026, 14:59 UTC: Perlman branch: Yechiel's siblings Nathaniel and Israel, details for Mordechai and Henia (Yad Vashem).
-- 14 December 2026, 14:59 UTC: Aufgang branch: Yosefa's parents Meir and Rachel Volman, and her birth in 1877 Warsaw (Yad Vashem).
-- 14 December 2026, 14:59 UTC: Siemiatycki branch: Moshe's and Feiga's occupations and Warsaw home (Yad Vashem).
-- 14 December 2026, 14:58 UTC: Helfgott line: Jakób Izak's 1896 birth act, with Józef Fertig's acknowledgement of paternity and a note that Hinda Lea came from Stobnica.
-- 14 December 2026, 14:58 UTC: Weisenberg branch: Abraham Jakob, Freude, Rywka Lea and Pinkas murdered in Tarnów, 1943 (Yad Vashem).
-- 14 December 2026, 14:57 UTC: Helfgott line: Mojżesz's 1893 birth act and 1936 death act, with Józef Fertig's acknowledgement of paternity.
-- 14 December 2026, 14:57 UTC: Helfgott line: Hinda Lea's 1922 death act, with her parents, cause of death and burial.
-- 14 December 2026, 14:57 UTC: Helfgott line: Gitel Pinczowska's 1902 death act, and her parents' home in Stobnica, Kingdom of Poland.
-- 14 December 2026, 14:56 UTC: Helfgott line: Chaskel's 1905 death act, his work as synagogue servant, and his parents' origin in Stobnica, Kingdom of Poland.
-- 14 December 2026, 14:56 UTC: Helfgott line: Ksiel Wolf's and Munisz's birth acts (1898, 1900), with Chaskel and Gitel as synagogue attendants.
-- 14 December 2026, 14:56 UTC: Helfgott line: Avigdor's Yad Vashem pages for his mother Chaja Frimet and his siblings Hinde Lea, Nute Menakhem and Sosha.
-- 14 December 2026, 14:56 UTC: Siemiatycki branch: Yocheved's IRO card, arrival in Austria in 1947 and departure for Palestine on 11 February 1949.
-- 14 December 2026, 14:55 UTC: Helfgott line: Avigdor, Yocheved and Ada on JDC Vienna emigration cards, 1948-1950 (Linz, Ada born in Gorky).
-- 14 December 2026, 14:54 UTC: Helfgott line: birth acts of Hinda Lea's children 1902-1911, with the 1909 District Office order and Chaskel as sandek.
-- 14 December 2026, 14:52 UTC: Weisenberg branch: Chaim and Eiga's 1887 marriage act, with Natan Mendel Weisenberg a synagogue servant.
-- 14 December 2026, 14:51 UTC: Weisenberg branch: Chaim's 1935 death act, with cause of death and burial.
-- 14 December 2026, 14:51 UTC: Weisenberg branch: Chaim's 1860 birth entry, and why his birth day may be 3 or 8 December.
-- 14 December 2026, 14:50 UTC: Weisenberg branch: Eiga's 1938 death act and gravestone, with cause of death, burial and her Hebrew name.
-- 14 December 2026, 14:49 UTC: Józef Fertig: cite his 1941 death act (cause, burial, occupation, address).
-- 14 December 2026, 14:49 UTC: Annotate Sara Hauben testimony 488141.
-- 14 December 2026, 14:48 UTC: Annotate Henia Epstein testimony 308312.
-- 14 December 2026, 14:48 UTC: Cite the 1890 birth act for Abraham Jakob Weisenberg.
-- 14 December 2026, 14:21 UTC: Build the whole tree after merge, so pull requests stop conflicting.
-- 14 December 2026, 14:05 UTC: Show how each pull request changes the tree, in an automatic comment.
-- 14 December 2026, 13:34 UTC: Keep a copy of every source document, and label pull request titles.
-- 14 December 2026, 13:34 UTC: Cypora Pincowska's birth is 28 July 1880, from her birth act.
-- 14 December 2026, 12:12 UTC: Check that the tree files are valid GEDCOM.
-- 14 December 2026, 12:08 UTC: Give the tree viewer a cleaner, softer look.
-- 14 December 2026, 12:06 UTC: Tag every photo with its type and link records to the facts they prove.
-- 14 December 2026, 12:05 UTC: Write three MyHeritage dates in GEDCOM date format.
-- 14 December 2026, 12:05 UTC: Wrap long photo titles in the details panel.
-- 13 December 2026, 22:32 UTC: Link every photo to its person, with captions, and show them in the viewer.
-- 13 December 2026, 22:31 UTC: README: the repository is the source of truth.
-- 13 December 2026, 22:21 UTC: Viewer: father on the left, eldest child on the left.
-- 13 December 2026, 22:14 UTC: Viewer: switch the interface to English.
-- 13 December 2026, 22:04 UTC: Build the full tree inside each pull request, never push to main.
-- 13 December 2026, 21:47 UTC: Viewer: fix 'null[object HTMLDivElement]' in a person's details.
-- 13 December 2026, 21:47 UTC: Split the tree into one file per person, family and source.
-- 13 December 2026, 21:26 UTC: Perlman branch: Yechiel's mother and grandparents (Yad Vashem).
-- 13 December 2026, 21:26 UTC: Aufgang branch: Dov's details, his parents and daughter Sarah (Yad Vashem).
-- 13 December 2026, 21:25 UTC: Winer branch: Rachel's details, her parents and daughter Chana (Yad Vashem).
-- 13 December 2026, 21:24 UTC: Daichowski branch: brothers Yaakov and Israel Mordechai (Yad Vashem).
-- 13 December 2026, 21:23 UTC: Rewrite README in English.
-- 13 December 2026, 20:57 UTC: Add an interactive tree viewer and link it from the README.
+- 2026-12-23T20:33Z Helena Fleischman GRAVEZ death/burial record.
+- 2026-12-23T20:21Z Show citation quality and explicit relationship status.
+- 2026-12-23T17:12Z Document Ester Marjem Helfgott’s seven children in Tarnów.
+- 2026-12-23T17:10Z Add Basia and Chaim Najman from Stopnica marriage acts.
+- 2026-12-23T17:09Z Document Rajzla Pinczowska and the Stopnica Najman family.
+- 2026-12-23T17:07Z Add Ester Marjem Helfgott from Tarnów birth act 332/1897.
+- 2026-12-23T17:01Z QUAY for every fact.
+- 2026-12-23T16:57Z Tarnów death entry 196/1850 (Jacob Schulay), kept as a source, not linked.
+- 2026-12-21T22:20Z Chana, born 19 March 1891 in Tarnów.
+- 2026-12-21T20:31Z Rule and check: every fact has a source with a QUAY.
+- 2026-12-21T20:29Z Munisz Fertig: Bratislava as manifest claim, not a residence fact.
+- 2026-12-21T20:17Z Chaskel Helfgott's grave in the Tarnów Jewish cemetery.
+- 2026-12-21T11:44Z Munisz (Max) Fertig's 1921 arrival in New York (S.S. Imperator manifest).
+- 2026-12-21T11:42Z Add Zvi Daichowski's attested Hebrew signature as a search alias.
+- 2026-12-21T11:42Z Add six conservative Hebrew search aliases for historical profiles.
+- 2026-12-21T11:41Z Add four Hebrew search names from the Weisenberg testimony group.
+- 2026-12-21T11:41Z Add six Hebrew search names for historical Tarnow relatives.
+- 2026-12-21T11:41Z Add four Hebrew name variants from archival evidence.
+- 2026-12-21T11:40Z Add Hebrew search names for six Pinczowski and Strosberg relatives.
+- 2026-12-21T11:40Z Add seven Hebrew name variants from historical documents.
+- 2026-12-21T11:40Z Add Hebrew search names for seven Weisenberg relatives.
+- 2026-12-19T21:22Z Add Hebrew search names for five Fertig family profiles.
+- 2026-12-19T21:08Z Use the original Tarnow birth register scan for entry 2598.
+- 2026-12-19T20:56Z Yechezkel (Chaskel) Helfgott's wife Rachela, daughter Feiga Hinda and their 1946-1948 emigration files (JDC cards).
+- 2026-12-19T20:46Z Wigdor Schilley born 1834, son of Jacob Szuley and Chaje (Tarnów birth 2598).
+- 2026-12-19T20:44Z Add Jacob Schilley (died 1858), son of Wigdor and Sara Feige.
+- 2026-12-19T20:40Z Add documented Hebrew names for the Siemiatycka branch.
+- 2026-12-19T20:30Z Add Hebrew search names for the Fertig, Bloch and Praw branch.
+- 2026-12-19T19:55Z Add the documented Suchy Grunt Fertig, Praw and Bloch family.
+- 2026-12-19T19:55Z Add Leiser Braaf as Munisz Fertig's documented cousin.
+- 2026-12-19T19:39Z Biskowitz and Baumgarten families: occupations and homes in the Dubienka acts, and one registration date fixed.
+- 2026-12-19T19:38Z Munisz (Max) Fertig was a waiter in 1926 (Bronx marriage affidavit).
+- 2026-12-19T19:38Z Naphtale Neumark's parents, Munisch and Ettel Neumark of Tarnów (marriage entry 8/1850).
+- 2026-12-19T19:37Z Chawa Helfgott was born and named at Zawale 119/120 (act 383/1894).
+- 2026-12-19T19:37Z Bilingual names: Hebrew names for the four people added since #139.
+- 2026-12-19T19:25Z Perlman siblings: cemetery and plot on each burial (Chevra Kadisha database).
+- 2026-12-19T19:18Z Bilingual names: attestation audit fixes.
+- 2026-12-18T22:03Z Cite Eiga Schilley’s death act for her birth date.
+- 2026-12-18T21:34Z Link Mathel Künstliker to Basche’s family as a probable sister.
+- 2026-12-18T20:33Z Wigdor Schillaj was a marriage witness in Tarnów in 1858.
+- 2026-12-18T20:33Z Mathel Künstliker, likely Basche's older sister, married in Tarnów in 1850.
+- 2026-12-18T20:31Z Add Rose Cooper and Hilda Leah Fertig to Munisz Fertig's family.
+- 2026-12-18T20:30Z Photo captions: check warnings + Helfgott group.
+- 2026-12-18T20:27Z Basche Kunstlinger's death in 1901 names her parents, Izak and Frymeta of Wiśnicz.
+- 2026-12-18T16:22Z Center the tree on the selected viewer from Home.
+- 2026-12-18T16:01Z Show the profile person's relationship to the viewer.
+- 2026-12-18T15:46Z Show the viewer's relationship in the person panel.
+- 2026-12-18T15:28Z Bilingual names: Hebrew alternate names, 112 people.
+- 2026-12-18T15:28Z Dubienka marriage, parents, and three Biskupicz births.
+- 2026-12-17T21:54Z Add Hinda Winer's married surname.
+- 2026-12-17T21:41Z Set Sosha Helfgott's sex to unknown.
+- 2026-12-17T21:40Z Support cropped profile photos without adding image files.
+- 2026-12-17T21:11Z Document Chawa Helfgott’s birth and mother.
+- 2026-12-17T21:09Z Remove superseded-error notes from Hinda Winer and other tree profiles.
+- 2026-12-17T20:22Z Chaskel Helfgott died on 4 July 1905.
+- 2026-12-17T20:20Z Side panel: spouses in date order, with how many spouses and children.
+- 2026-12-17T20:19Z README: contact details.
+- 2026-12-17T20:18Z Zvi and Hinda Daichowski: 1944 naturalization file and portraits.
+- 2026-12-17T20:14Z Alter Ksyel Pincowska was born at Pogwizdów 52/53, not 58.
+- 2026-12-17T20:14Z Link Chaim Weisenberg's burial to his Tarnów gravestone record.
+- 2026-12-17T20:13Z Biskowitz branch: Yaakov Biskowitz's Sobibor testimony and the Hrubieszów Yizkor necrology.
+- 2026-12-17T20:12Z Remaining legacy-only people: Chevra Kadisha records and Amnon Magor's obituary.
+- 2026-12-17T20:11Z Perlman/Aufgang branch: Chevra Kadisha burial records, Tova Biskowitz identified.
+- 2026-12-16T20:08Z 1949 immigrants list: Israel State Archives, ship "Abbazia" from Italy, page 1.
+- 2026-12-16T18:41Z Avigdor, Yocheved and Ada on the 26 February 1949 immigrants list.
+- 2026-12-16T18:37Z Yocheved and Avigdor Helfgott: approximate dates so their facts read in order.
+- 2026-12-16T18:36Z Side panel: each source once, and "before" dates in life order.
+- 2026-12-16T14:02Z Search results open above the details panel.
+- 2026-12-16T12:12Z Daichowski family: Vasilishki birth records; father registered in Derechin.
+- 2026-12-16T12:12Z Chawa Mindel Pencowska's husband Moszek Wulf Pinczowski and his Stopnica family: 1905 marriage, 1879 birth, 1900 death of his brother.
+- 2026-12-15T19:32Z Chaim Perlman: remove the note under his burial place.
+- 2026-12-14T21:51Z A map link next to each place in the person details.
+- 2026-12-14T21:42Z Yosef and Chana Siemiatycki as Mosze's probable parents.
+- 2026-12-14T21:41Z Give each place as it was at the time of the event.
+- 2026-12-14T21:39Z Show the sources cited for a person's name.
+- 2026-12-14T21:39Z README: drop the direct-line chart and move MyHeritage to a closing paragraph.
+- 2026-12-14T21:37Z Cite the documents that name each person and each parent-child link.
+- 2026-12-14T21:32Z Let the person details open in a large window.
+- 2026-12-14T21:17Z What the 1946 marriage certificate of Chaim Perlman and Leah Daichowski says.
+- 2026-12-14T21:14Z Parents and full names in the 1923 marriage record of Zvi Daichowski and Hinda Winer.
+- 2026-12-14T21:13Z Remove the Yad Vashem permission note from all sources.
+- 2026-12-14T21:08Z Feiga Leventan's brothers in their Pages of Testimony: Baruch a eulogist in Drohiczyn, Faivel a carpenter and Shalom a craftsman in Warsaw.
+- 2026-12-14T21:05Z Haim Aron Winer, Hinda Daichowski's brother (Yad Vashem).
+- 2026-12-14T21:04Z Yocheved registered as a survivor in Warsaw after the war, as "Julia Siemiatycka" (USHMM list).
+- 2026-12-14T21:01Z Marriage act 81/1923 of Mojżesz Helfgott and Chaja Frymet Weissenberg.
+- 2026-12-14T21:01Z Eiga Schilley's death date was filed under her Hebrew name.
+- 2026-12-14T21:00Z Cite the source records instead of bare "Birth record" / "Death record" citations.
+- 2026-12-14T20:57Z Leah Daichowski's naturalization in 1944 and her arrival in 1925, from her citizenship file.
+- 2026-12-14T20:53Z Hinda Daichowski died on 30 March 1984, not 29 February (her gravestone).
+- 2026-12-14T20:49Z The Daichowski family in the book "Tuvia Levin": Zvi's sister Chana and brother Shemaya-Eliezer, Leah's sister and brother.
+- 2026-12-14T20:48Z Lea Wachsstock's birth about 1899 and her parents, from marriage act 106/1923 with Pinkas Szmelke Weisenberg.
+- 2026-12-14T20:47Z Elias Izak Weisenberg's birth house and his 1910 marriage, a registration of an earlier religious marriage (acts 489/1887 and 74/1910).
+- 2026-12-14T20:47Z Cypora Helfgott died at home at Zawale 18 and was buried in Pogwizdów (death entry 460/1880).
+- 2026-12-14T20:46Z Mojżesz Helfgott's gravestone text and his Hebrew death date, 20 Sivan 5696, from the memorial page by his son.
+- 2026-12-14T20:44Z The surname Levital is Leventan.
+- 2026-12-14T20:44Z The Siemiatycki sisters' Pages of Testimony: Henia and Sara were clerks in Hashomer Hatzair, the family lived on Stawki, Mosze was in the Bund.
+- 2026-12-14T20:43Z Mojżesz's 1936 obituary: a Mizrachi activist and co-founder and teacher of the Jabne school in Tarnów.
+- 2026-12-14T20:39Z Malka Glikstein's memoir: Avigdor survived the war in Gorky, Chaya's last years in Tarnów, and her brothers Pinchas and Yaakov.
+- 2026-12-14T20:36Z Vasilishki memorial book: Yaakov and Israel Mordechai Daichowski's wives and children.
+- 2026-12-14T20:36Z Shmuel Eliyahu Perlman in the Mińsk Mazowiecki memorial book.
+- 2026-12-14T20:35Z Woronowo memoir: Zeev Eliezer and Rachel Winer (probable), with leads to a son Isaac and Rachel's maiden name.
+- 2026-12-14T20:30Z Yechiel Perlman's first family: Nathan, Lea and Shmuel Eliyahu, children of Sheindl, from his own Pages of Testimony.
+- 2026-12-14T20:28Z Minsk Mazowiecki memorial book lists Esther Malka, Yisrael and Mordechai Perlman among the murdered.
+- 2026-12-14T20:27Z Baruch Levital's daughters Lea and Feiga: their Pages of Testimony and the Drohiczyn memorial book.
+- 2026-12-14T20:23Z Chaim Perlman is buried in Kiryat Shaul, Tel Aviv, not "Givat Shaul".
+- 2026-12-14T18:51Z Helfgott line: birth acts of Chaskel and Gitel's first five children (1878-1886), Gitel's parents, and the unnamed 1883 daughter's dates (21 Oct 1883).
+- 2026-12-14T18:51Z Weisenberg branch: Chaim Weisenberg was a Torah scribe (Chaja Frymet's 1889 birth act); her grandfather Wigdor a private teacher.
+- 2026-12-14T18:48Z Show each source once per person in the viewer, and drop repeated citations (31 people).
+- 2026-12-14T18:48Z Pinkas Szmelke Weisenberg was born on 15 October 1895 (birth act 430/1895, found by Instinct).
+- 2026-12-14T18:47Z Show each person's events in date order, with their age and their children's births.
+- 2026-12-14T15:07Z Cite the 1925 marriage act for Abraham and Freude Weisenberg.
+- 2026-12-14T15:01Z Annotate Henia Epstein testimony 11672777.
+- 2026-12-14T15:01Z Annotate Sara Siemiatycka testimony 11672776.
+- 2026-12-14T15:00Z Helfgott line: Avigdor's 1920 birth act as Wiktor Leib, Mojżesz's acknowledgement of paternity and the 1923 legitimation.
+- 2026-12-14T15:00Z Aufgang branch: Zipora's siblings Abraham, Lea, Sonia and Bella, plus their sister Khana's pages (Yad Vashem).
+- 2026-12-14T14:59Z Daichowski branch: Zvi's sisters Feigel and Chaya (Yad Vashem).
+- 2026-12-14T14:59Z Perlman branch: Yechiel's siblings Nathaniel and Israel, details for Mordechai and Henia (Yad Vashem).
+- 2026-12-14T14:59Z Aufgang branch: Yosefa's parents Meir and Rachel Volman, and her birth in 1877 Warsaw (Yad Vashem).
+- 2026-12-14T14:59Z Siemiatycki branch: Moshe's and Feiga's occupations and Warsaw home (Yad Vashem).
+- 2026-12-14T14:58Z Helfgott line: Jakób Izak's 1896 birth act, with Józef Fertig's acknowledgement of paternity and a note that Hinda Lea came from Stobnica.
+- 2026-12-14T14:58Z Weisenberg branch: Abraham Jakob, Freude, Rywka Lea and Pinkas murdered in Tarnów, 1943 (Yad Vashem).
+- 2026-12-14T14:57Z Helfgott line: Mojżesz's 1893 birth act and 1936 death act, with Józef Fertig's acknowledgement of paternity.
+- 2026-12-14T14:57Z Helfgott line: Hinda Lea's 1922 death act, with her parents, cause of death and burial.
+- 2026-12-14T14:57Z Helfgott line: Gitel Pinczowska's 1902 death act, and her parents' home in Stobnica, Kingdom of Poland.
+- 2026-12-14T14:56Z Helfgott line: Chaskel's 1905 death act, his work as synagogue servant, and his parents' origin in Stobnica, Kingdom of Poland.
+- 2026-12-14T14:56Z Helfgott line: Ksiel Wolf's and Munisz's birth acts (1898, 1900), with Chaskel and Gitel as synagogue attendants.
+- 2026-12-14T14:56Z Helfgott line: Avigdor's Yad Vashem pages for his mother Chaja Frimet and his siblings Hinde Lea, Nute Menakhem and Sosha.
+- 2026-12-14T14:56Z Siemiatycki branch: Yocheved's IRO card, arrival in Austria in 1947 and departure for Palestine on 11 February 1949.
+- 2026-12-14T14:55Z Helfgott line: Avigdor, Yocheved and Ada on JDC Vienna emigration cards, 1948-1950 (Linz, Ada born in Gorky).
+- 2026-12-14T14:54Z Helfgott line: birth acts of Hinda Lea's children 1902-1911, with the 1909 District Office order and Chaskel as sandek.
+- 2026-12-14T14:52Z Weisenberg branch: Chaim and Eiga's 1887 marriage act, with Natan Mendel Weisenberg a synagogue servant.
+- 2026-12-14T14:51Z Weisenberg branch: Chaim's 1935 death act, with cause of death and burial.
+- 2026-12-14T14:51Z Weisenberg branch: Chaim's 1860 birth entry, and why his birth day may be 3 or 8 December.
+- 2026-12-14T14:50Z Weisenberg branch: Eiga's 1938 death act and gravestone, with cause of death, burial and her Hebrew name.
+- 2026-12-14T14:49Z Józef Fertig: cite his 1941 death act (cause, burial, occupation, address).
+- 2026-12-14T14:49Z Annotate Sara Hauben testimony 488141.
+- 2026-12-14T14:48Z Annotate Henia Epstein testimony 308312.
+- 2026-12-14T14:48Z Cite the 1890 birth act for Abraham Jakob Weisenberg.
+- 2026-12-14T14:21Z Build the whole tree after merge, so pull requests stop conflicting.
+- 2026-12-14T14:05Z Show how each pull request changes the tree, in an automatic comment.
+- 2026-12-14T13:34Z Keep a copy of every source document, and label pull request titles.
+- 2026-12-14T13:34Z Cypora Pincowska's birth is 28 July 1880, from her birth act.
+- 2026-12-14T12:12Z Check that the tree files are valid GEDCOM.
+- 2026-12-14T12:08Z Give the tree viewer a cleaner, softer look.
+- 2026-12-14T12:06Z Tag every photo with its type and link records to the facts they prove.
+- 2026-12-14T12:05Z Write three MyHeritage dates in GEDCOM date format.
+- 2026-12-14T12:05Z Wrap long photo titles in the details panel.
+- 2026-12-13T22:32Z Link every photo to its person, with captions, and show them in the viewer.
+- 2026-12-13T22:31Z README: the repository is the source of truth.
+- 2026-12-13T22:21Z Viewer: father on the left, eldest child on the left.
+- 2026-12-13T22:14Z Viewer: switch the interface to English.
+- 2026-12-13T22:04Z Build the full tree inside each pull request, never push to main.
+- 2026-12-13T21:47Z Viewer: fix 'null[object HTMLDivElement]' in a person's details.
+- 2026-12-13T21:47Z Split the tree into one file per person, family and source.
+- 2026-12-13T21:26Z Perlman branch: Yechiel's mother and grandparents (Yad Vashem).
+- 2026-12-13T21:26Z Aufgang branch: Dov's details, his parents and daughter Sarah (Yad Vashem).
+- 2026-12-13T21:25Z Winer branch: Rachel's details, her parents and daughter Chana (Yad Vashem).
+- 2026-12-13T21:24Z Daichowski branch: brothers Yaakov and Israel Mordechai (Yad Vashem).
+- 2026-12-13T21:23Z Rewrite README in English.
+- 2026-12-13T20:57Z Add an interactive tree viewer and link it from the README.
