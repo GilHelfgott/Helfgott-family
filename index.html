@@ -41,7 +41,6 @@ header:has(#res.on){z-index:12}
 #w > svg{position:absolute;left:0;top:0;overflow:visible;width:1px;height:1px}
 #w .edge{fill:none;stroke:var(--wire);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 #w .edge.secondary{stroke:var(--evidence2);stroke-dasharray:7 5}
-#w .edge.weak{stroke:var(--evidenceLow);stroke-dasharray:1 5}
 .evidence.secondary{--mark-ink:var(--evidence2);--mark-bg:var(--evidence2-bg)}
 .evidence.weak{--mark-ink:var(--evidenceLow);--mark-bg:var(--evidenceLow-bg)}
 .evidence-mark{display:inline-block;flex:none;width:1.05em;height:1.05em;vertical-align:-.16em;color:var(--mark-ink)}
@@ -53,7 +52,6 @@ header:has(#res.on){z-index:12}
 .edge-key[hidden]{display:none}
 .edge-key span{white-space:nowrap}
 .edge-key span::before{content:"";display:inline-block;width:18px;margin-inline-end:6px;vertical-align:.24em;border-top:2px dashed var(--evidence2)}
-.edge-key .weak::before{border-top:2px dotted var(--evidenceLow)}
 .source-mark{display:inline-block;margin-inline-end:.38em}
 .chip .evidence-mark{margin-inline-start:.25em}
 .n{position:absolute;width:196px;height:72px;direction:ltr;border:1px solid var(--line);border-left:4px solid var(--u);border-radius:14px;padding:8px 10px 8px 9px;background:var(--card);cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:0 1px 2px var(--shadow),0 4px 14px var(--shadow);user-select:none;-webkit-user-select:none;transition:box-shadow .15s,transform .15s}
@@ -229,8 +227,7 @@ const fd=d=>{d=(d||'').trim();if(!d)return '';let m=/^BET (.+) AND (.+)$/.exec(d
   return one(d)};
 const yr=d=>{const m=/\b(\d{4})\b/.exec(d||'');return m?+m[1]:null};
 const at=x=>(x||'').replace(/@/g,'');
-// QUAY belongs to a citation. FAMC/STAT belongs to one child's link to one family.
-// Missing, invalid and duplicate values are ungraded, never promoted to primary/proven.
+// QUAY belongs to a citation. Missing, invalid and duplicate grades are ungraded.
 const enumKid=(n,tag,allowed)=>{const a=n.kids.filter(k=>k.tag===tag);
   const v=a.length===1?a[0].val.trim().toLowerCase():'';return allowed.includes(v)?v:''};
 // one Sources entry per document: every fact that cites the same source (same record and copy) is listed under it,
@@ -257,6 +254,10 @@ const events=(n,srcs)=>{const r=[];for(const k of n.kids){if(!EVL[k.tag])continu
   // Show the copy linked by this particular citation, without asserting it proves the event.
   const cf=cs.find(c=>c.f);if(cf){e.f=cf.f;e.ft=cf.t;e.fq=cf.q;if(cf.n)e.fn=cf.n}
   if(cs.length||Object.keys(e).length>2||['DEAT','MARR','DIV'].includes(k.tag)){e.q=strongestCitation(cs);r.push(e)}}return r};
+// The project uses GEDCOM 5.5.1 with _STAT; older files may still use STAT.
+// If markers disagree, never turn an explicitly rejected or challenged link into a plain one.
+const childStatusTags=new Set(['_STAT','STAT']);
+const childStatuses=['proven','challenged','disproven'];
 const P={},F={};
 for(const n of root.kids){
   if(n.tag==='INDI'){const id=at(n.xref).replace(/^I/,'');const N=[],nsrc=[];
@@ -270,8 +271,16 @@ for(const n of root.kids){
     if(!N.length)N.push({g:'',s:''});
     const srcs=[],ev=events(n,srcs),so=[...cites(n),...noteCitations(n),...nsrc,...srcs];
     const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
+    const childLinks=new Map();
+    for(const k of n.kids)if(k.tag==='FAMC'){
+      const fid=at(k.val).replace(/^F/,'');
+      let rank=childLinks.get(fid)??-1;
+      for(const marker of k.kids)if(childStatusTags.has(marker.tag))rank=Math.max(rank,childStatuses.indexOf(marker.val.trim().toLowerCase()));
+      childLinks.set(fid,rank);
+    }
     const p={n:[N[0].g,N[0].s].filter(Boolean).join(' ')||'No name',N,s:kv(n,'SEX')||'U',
-      fc:n.kids.filter(k=>k.tag==='FAMC').map(k=>at(k.val).replace(/^F/,'')),fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
+      fc:[...childLinks.keys()],fcStatus:Object.fromEntries([...childLinks].filter(([,rank])=>rank>=0).map(([fid,rank])=>[fid,childStatuses[rank]])),
+      fs:n.kids.filter(k=>k.tag==='FAMS').map(k=>at(k.val).replace(/^F/,'')),ev};
     const by=yr(bi&&bi.d),dy=yr(de&&de.d);if(by)p.by=by;if(dy)p.dy=dy;if(de||ev.some(e=>e.k==='BURI'))p.dead=1;
     // photos and documents kept in the repo: OBJE FILE with a relative path (files on other sites are skipped),
     // with their caption (TITL), date and notes; the profile photo (_PRIM) is shown at the top
@@ -279,13 +288,15 @@ for(const n of root.kids){
         ty:clean(kv(o,'_TYPE')),d:fd(kv(o,'DATE')||kv(o,'_DATE')),n:notes(o).join('\n'),crop:kv(o,'_CROP')}))
       .filter(o=>safe(o.f))
       .map(o=>({...o,img:/\.(jpe?g|png|gif|webp)$/i.test(o.f),f:safe(o.f)}));
-    const status=n.kids.filter(k=>k.tag==='FAMC').map(k=>[at(k.val).replace(/^F/,''),enumKid(k,'STAT',['proven','challenged','disproven'])]);
-    p.fcStatus=Object.fromEntries(status.filter(([fid,v])=>v&&status.filter(([other])=>other===fid).length===1));
     if(ph.length)p.ph=ph;
     const nn=notes(n);if(nn.length)p.no=nn;if(so.length)p.so=grouped(so);P[id]=p}
   else if(n.tag==='FAM'){const id=at(n.xref).replace(/^F/,''),srcs=[];
     const f={h:at(kv(n,'HUSB')).replace(/^I/,''),w:at(kv(n,'WIFE')).replace(/^I/,''),c:n.kids.filter(k=>k.tag==='CHIL').map(k=>at(k.val).replace(/^I/,'')),ev:events(n,srcs)};
     const so=[...cites(n),...noteCitations(n),...srcs],nn=notes(n);if(nn.length)f.no=nn;if(so.length)f.so=grouped(so);F[id]=f}}
+// Remove disproven edges from both directions of the viewer's in-memory graph.
+// The people and the underlying GEDCOM records stay intact.
+for(const p of Object.values(P))p.fc=p.fc.filter(fid=>p.fcStatus[fid]!=='disproven');
+for(const [fid,f] of Object.entries(F))f.c=f.c.filter(id=>P[id]?.fcStatus[fid]!=='disproven');
 const want=(homeName||'').toLowerCase().split(/\s+/).filter(Boolean);
 const home=Object.keys(P).find(id=>want.length&&want.every(w=>P[id].n.toLowerCase().includes(w)))||Object.keys(P)[0];
 return{P,F,home,built:'',hidden:0,photos:1};
@@ -332,25 +343,27 @@ let focus=D.home,sel=null,tx=0,ty=0,k=1,box={x0:0,x1:0,y0:0,y1:0};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam=id=>F[id];
 const linkStatus=(child,fid)=>P[child]?.fcStatus?.[fid]||'';
-const childFamily=(parent,child)=>{const ids=(P[parent]?.fs||[]).filter(fid=>fam(fid)?.c.includes(child));return ids.length===1?ids[0]:''};
+const childLinkStatus=(parent,child)=>{const ids=(P[parent]?.fs||[]).filter(fid=>fam(fid)?.c.includes(child));
+  return ids.length&&ids.every(fid=>linkStatus(child,fid)==='challenged')?'challenged':''};
 // A neutral line means no warning is recorded, not that the relationship is proved.
-const linkMark={challenged:{kind:'secondary',shape:'diamond',label:'Child-to-family link challenged (not proved or disproved)'},
-  disproven:{kind:'weak',shape:'cross',label:'Child-to-family link disproved'}};
+const linkMark={challenged:{kind:'secondary',shape:'diamond',label:'Child-to-family link challenged (not proved or disproved)'}};
 const citationMark={2:{kind:'secondary',shape:'diamond',label:'Citation quality 2: secondary evidence'},
   1:{kind:'weak',shape:'triangle',label:'Citation quality 1: questionable evidence'},
   0:{kind:'weak',shape:'triangle',label:'Citation quality 0: no document'}};
 const factMark={...Object.fromEntries(Object.entries(citationMark).map(([q,m])=>[q,{...m,label:'Strongest citation: '+m.label.toLowerCase()}])),
   none:{kind:'weak',shape:'triangle',label:'No direct citation recorded'}};
 const glyph={diamond:'<polygon class="evidence-shape" points="0,-7 7,0 0,7 -7,0"/><circle fill="currentColor" r="1.35"/>',
-  triangle:'<polygon class="evidence-shape" points="0,-7 7,6 -7,6"/><path class="evidence-detail" d="M0 -2.2V1"/><circle fill="currentColor" cy="3.5" r=".85"/>',
-  cross:'<polygon class="evidence-shape" points="-3,-7 3,-7 7,-3 7,3 3,7 -3,7 -7,3 -7,-3"/><path class="evidence-detail" d="m-2.5 -2.5 5 5m0 -5-5 5"/>'};
+  triangle:'<polygon class="evidence-shape" points="0,-7 7,6 -7,6"/><path class="evidence-detail" d="M0 -2.2V1"/><circle fill="currentColor" cy="3.5" r=".85"/>'};
 // father first, so he is drawn on the left and the mother on the right
 const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.h,f.w].filter(x=>x&&P[x]):[]};
 const byYear=(a,b)=>(P[a].by||9999)-(P[b].by||9999);
 const kids=id=>{const out=[];for(const fid of P[id]?.fs||[])for(const c of fam(fid)?.c||[])if(P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
 const spouseOf=(f,id)=>f?(f.h===id?f.w:f.h):'';
 const spouses=id=>(P[id]?.fs||[]).map(fid=>spouseOf(fam(fid),id)).filter(x=>x&&P[x]);
-const siblings=id=>{const out=[];for(const fid of P[id]?.fc||[])for(const c of fam(fid)?.c||[])if(c!==id&&P[c]&&!out.includes(c))out.push(c);return out.sort(byYear)};
+const siblings=id=>{const out=new Map();for(const fid of P[id]?.fc||[])for(const c of fam(fid)?.c||[])if(c!==id&&P[c]){
+  const tentative=[c,id].some(person=>linkStatus(person,fid)==='challenged');
+  out.set(c,(out.get(c)??true)&&tentative);
+}return [...out].sort(([a],[b])=>byYear(a,b))};
 const yrs=p=>p.priv?'':p.by?(p.dy?`${p.by}–${p.dy}`:p.dead?`${p.by}–?`:`born ${p.by}`):p.dy?`died ${p.dy}`:'';
 const expA=(id,g)=>tog.get('a'+id)??g<AD;
 const expD=(id,g)=>tog.get('d'+id)??g<DD;
@@ -370,7 +383,7 @@ function placeD(id,g,left,N,E){
   if(!ks.length)x=left+SX/2;
   else{let l=left;const xs=[];for(const c of ks){xs.push(placeD(c,g+1,l,N,E));l+=wD(c,g+1)*SX}
     x=(xs[0]+xs[xs.length-1])/2;
-    xs.forEach((cx,i)=>E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2,linkMark[linkStatus(ks[i],childFamily(id,ks[i]))],false,ks.length]))}
+    xs.forEach((cx,i)=>E.push([x,g*SY+H/2,cx,(g+1)*SY-H/2,linkMark[childLinkStatus(id,ks[i])],false,ks.length]))}
   if(g)N.push({id,x,y:g*SY,g,d:1});return x}
 
 function render(){
@@ -406,8 +419,8 @@ function render(){
     painted.push(`<path class="edge ${mark.kind}" d="${branch}"/>`);
     return `<path class="edge" d="${trunk}"/>`;
   }).join('');
-  const key=[['secondary','Dashed: challenged'],['weak','Dotted: disproven']].filter(([kind])=>E.some(e=>e[4]?.kind===kind));
-  edgeKey.replaceChildren(...key.map(([kind,label])=>el('span',{class:kind},label)));edgeKey.hidden=!key.length;
+  const dashed=E.some(e=>e[4]?.kind==='secondary');
+  edgeKey.replaceChildren(...(dashed?[el('span',{class:'secondary'},'Dashed: challenged')]:[]));edgeKey.hidden=!dashed;
   w.innerHTML=`<svg aria-hidden="true">${paths}${painted.join('')}</svg>`+N.map(n=>{
     const p=P[n.id];
     const ua=n.a&&parents(n.id).length?expA(n.id,n.g):null,dd=n.d&&kids(n.id).length?expD(n.id,n.g):null;
@@ -543,7 +556,7 @@ function timeline(id){
   const p=P[id],out=(p.ev||[]).map(e=>({...e}));
   for(const fid of p.fs||[]){const f=fam(fid);if(!f)continue;const sp=spouseOf(f,id);
     for(const e of f.ev||[])if(e.r&&['MARR','ENGA','MARC','DIV'].includes(e.k))out.push({...e,who:sp&&P[sp]?sp:''});
-    for(const c of f.c||[]){const status=linkStatus(c,fid);if(status==='disproven')continue;
+    for(const c of f.c||[]){const status=linkStatus(c,fid);
       const b=(P[c]?.ev||[]).find(e=>e.k==='BIRT');if(!b?.r)continue;
       const existing=out.find(e=>e.k==='CB'&&e.who===c),tentative=status==='challenged';
       if(existing){if(!tentative){existing.tentative=false;existing.l=childBirthLabel(P[c].s)}continue}
@@ -567,9 +580,9 @@ function sources(list){
         return el('li',style(i),i.e?el('span',{},badge,i.e):null,...det(i,i.e?null:badge))})),
       s.f?el('p',{},el('a',{href:s.f,target:'_blank',rel:'noopener'},'Open the document')):null)}))}
 const notes=list=>(list||[]).map(t=>el('div',{class:'note',dir:'auto'},linkify(t)));
-// Disproven links never contribute to kinship. Challenged-only routes are tentative;
-// ordinary links are recorded, not necessarily proved.
-const parentFamilies=id=>(P[id]?.fc||[]).filter(fid=>linkStatus(id,fid)!=='disproven');
+// Count challenged links in kinship, but label a route that depends on them as uncertain.
+// Ordinary links are recorded, not necessarily proved.
+const parentFamilies=id=>P[id]?.fc||[];
 const familyParents=fid=>[fam(fid)?.h,fam(fid)?.w];
 const recordedParents=(id,includeChallenged=false)=>[...new Set(parentFamilies(id)
   .filter(fid=>includeChallenged||linkStatus(id,fid)!=='challenged').flatMap(familyParents).filter(x=>x&&P[x]))];
@@ -618,11 +631,11 @@ function viewerRelationship(from,to){
   if(spouses(from).includes(to))return {text:'This person is your recorded spouse.',route:{from,to,spouse:true}};
   const ordinary=bloodRelationship(from,to,false),including=bloodRelationship(from,to,true);
   if(ordinary&&(!including||ordinary.rank<=including.rank))return {text:`This person is your ${ordinary.label}.`,route:{from,to,shared:ordinary.shared}};
-  if(including)return {text:`Possible relationship: ${including.label}. This uses a challenged parent link.`,
+  if(including)return {text:`Recorded relationship: ${including.label}. Not confirmed: this uses a challenged parent link.`,
     route:{from,to,shared:including.shared,tentative:true}};
   // A route without a shared ancestor gets no kinship label.
   if(hasFamilyRoute(from,to,false))return {text:'This person is connected to you through marriage or another family link in the tree.',route:{from,to}};
-  if(hasFamilyRoute(from,to,true))return {text:'Possible family connection through a challenged parent link.',route:{from,to,tentative:true}};
+  if(hasFamilyRoute(from,to,true))return {text:'Recorded family connection. Not confirmed: this uses a challenged parent link.',route:{from,to,tentative:true}};
   return {text:'No relationship to you is recorded for this person in the tree.'};
 }
 // Find one path through the same recorded links used for the relationship label.
@@ -759,7 +772,7 @@ function show(id){
     p.priv?el('p',{class:'priv'},'Details of living people are hidden in this version.'):null,
     tl.length?el('h3',{},'Events'):null,events(tl,born),
     par.length?el('h3',{},'Parents'):null,par.length?el('div',{class:'chips'},par.map(parent=>chip(parent,linkStatus(id,p.fc[0])))):null,
-    sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(sibling=>chip(sibling))):null,
+    sib.length?el('h3',{},'Brothers and sisters'):null,sib.length?el('div',{class:'chips'},sib.map(([sibling,tentative])=>chip(sibling,tentative?'challenged':''))):null,
     famBlocks.length?el('h3',{},famHead):null,famBlocks,
     p.no?.length?el('h3',{},'Notes'):null,notes(p.no),
     gal.length?el('h3',{},'Photos and documents'):null,gal,
