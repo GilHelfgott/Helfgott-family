@@ -807,6 +807,8 @@ function viewerPanel(id){
 }
 function show(id){
   const p=P[id];if(!p)return;closeEvidence();closeNews();sel=id;
+  // the way back to the news stays while the panel it opened stays open
+  fromNews=viaNews||fromNews&&det.classList.contains('on');viaNews=false;
   for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel');
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
@@ -832,7 +834,7 @@ function show(id){
   const gal=gallery(p);
   det.replaceChildren(...[
     el('div',{class:'grab'}),
-    el('div',{class:'dh'},fromNews?el('button',{class:'back',type:'button',on:()=>openNews()},'‹ What\'s new'):null,el('h2',{dir:'auto'},p.n,indicator(factMark[p.N[0]?.q],'fact-mark')),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n,indicator(factMark[p.N[0]?.q],'fact-mark')),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt)),
     viewerPanel(id),
     id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide();else setBig(false)}},'Show the tree around '+p.n):null,
@@ -845,6 +847,7 @@ function show(id){
     gal.length?el('h3',{},'Photos and documents'):null,gal,
     p.so?.length?el('h3',{},'Sources'):null,sources(p.so),
     D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
+  if(fromNews)det.querySelector('.dh').prepend(el('button',{class:'back',type:'button',on:()=>openNews()},'‹ What\'s new'));
   det.scrollTop=0;det.classList.add('on');
 }
 // profile photo at the top of the details
@@ -871,8 +874,8 @@ function setBig(on){closeEvidence();det.classList.toggle('big',on);scrim.classLi
   if(on)det.setAttribute('aria-modal','true');else det.removeAttribute('aria-modal');
   const old=det.querySelector('.xb');if(old){const b=bigBtn();old.replaceWith(b);b.focus()}}
 scrim.addEventListener('click',()=>setBig(false));
-function hide(){fromNews=false;setBig(false);det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
-addEventListener('keydown',e=>{if(e.key==='Escape'){if(closeEvidence())return;if(closeNews()){newsBtn.focus();return}if(det.classList.contains('big'))setBig(false);else hide();res.classList.remove('on')}});
+function hide(){setBig(false);det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(closeEvidence())return;if(det.classList.contains('big'))setBig(false);else hide();res.classList.remove('on')}});
 
 // search
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ł/g,'l').replace(/[׳'"״]/g,'');
@@ -884,14 +887,14 @@ q.addEventListener('input',()=>{
   res.innerHTML=hits.length?hits.map(([id])=>`<li><button type="button" data-id="${esc(id)}"><span dir="auto">${esc(P[id].n)}</span><small>${esc(yrs(P[id]))}</small></button></li>`).join(''):'<li style="padding:10px 12px">No one found with that name</li>';
   res.classList.add('on');
 });
-res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();fromNews=false;setFocus(b.dataset.id);show(b.dataset.id)});
+res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();setFocus(b.dataset.id);show(b.dataset.id)});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.classList.remove('on')});
 
 // What's new: the updates listed in NEWS.md, one per line, "- 2026-12-23T20:33Z What changed." (times in UTC).
 // Times are shown in the reader's own time zone, and a person's name opens their profile.
 const news=document.getElementById('news'),newsBtn=document.getElementById('news-btn'),newsN=document.getElementById('news-n');
 const newsKey='helfgott-tree-news-seen';
-let newsItems=[],newsSince=Infinity,fromNews=false,nameIds,nameRe;
+let newsItems=[],newsSince=Infinity,fromNews=false,viaNews=false,nameIds,nameRe;
 function parseNews(text){
   return text.split('\n').map(l=>/^[-*] +(\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z) +(.*\S)/.exec(l)).filter(Boolean)
     .map(m=>({iso:m[1],t:Date.parse(m[1]),text:m[2]})).filter(x=>!isNaN(x.t)).sort((a,b)=>b.t-a.t)}
@@ -907,7 +910,7 @@ function indexNames(){
 function personLink(id,label){
   return el('a',{class:'pl',href:'#p'+id,on:e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey)return;
-    e.preventDefault();closeNews();fromNews=true;setFocus(id);show(id)}},el('bdi',{},label))}
+    e.preventDefault();closeNews();viaNews=true;setFocus(id);show(id)}},el('bdi',{},label))}
 function autoLink(text){
   indexNames();if(!nameRe||!text)return[text];
   const out=[];let last=0;
@@ -950,6 +953,7 @@ function closeNews(){
   if(!news.classList.contains('on'))return false;
   closeEvidence();news.classList.remove('on');newsBtn.setAttribute('aria-expanded','false');return true}
 newsBtn.addEventListener('click',()=>{if(!closeNews())openNews()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&closeNews())newsBtn.focus()});
 async function loadNews(){
   try{const r=await fetch('NEWS.md',{cache:'no-cache'});if(!r.ok)return;newsItems=parseNews(await r.text())}catch{return}
   if(!newsItems.length)return;
