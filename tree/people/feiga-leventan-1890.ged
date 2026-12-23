@@ -5,10 +5,13 @@
 2 SURN Leventan
 2 SOUR @S600129@
 3 PAGE Personal communication, 14 Dec 2026
+3 QUAY 1
 1 NAME פייגה /לויטן/
 2 GIVN פייגה
 2 SURN לויטן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Feiga /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME פייגא /שמיאטיצקא/
 2 GIVN פייגא
 2 SURN שמיאטיצקא
@@ -16,40 +19,50 @@
 2 NOTE Attested married name, from her Page of Testimony fields 1-2.
 2 SOUR @S600052@
 3 PAGE Item 1665150, fields 1-2
+3 QUAY 2
 1 NAME Feiga /Levitan/
 2 GIVN Feiga
 2 SURN Levitan
 2 TYPE aka
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 NAME Feiga /Siemiatycka/
 2 GIVN Feiga
 2 SURN Siemiatycka
 2 TYPE married
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 SEX F
 1 DEAT Y
 2 PLAC Lwów, occupied Poland
 3 NOTE During the war Lwów was under Soviet rule (Ukrainian SSR) from September 1939 and under German rule (District of Galicia, General Government) from June 1941. The record does not say when. Today: Lviv, Ukraine.
+2 SOUR @S600052@
+3 PAGE Item 1665150: during the war in Lwów, murdered in the Shoah
+3 QUAY 2
 1 BIRT
 2 DATE 1890
 2 PLAC Drohiczyn, Bielsk district, Grodno Governorate, Russian Empire
 3 NOTE Drohiczyn on the Bug. Today: Drohiczyn, Podlaskie Voivodeship, Poland.
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 NCHI 4
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 OCCU Seamstress
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 RESI
 2 PLAC Warsaw, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Warsaw, Poland.
 2 SOUR @S600052@
 3 PAGE Item 1665150
+3 QUAY 2
 1 NOTE Yad Vashem page 1665150 (filed by her daughter Yocheved) gives her parents as Hilel and Khana, her age as 50, and says she was in Lwow during the war. It gives no death place or date; the tree's death place Lviv is kept as it was.
 1 FAMS @F500017@
 1 FAMC @F500047@

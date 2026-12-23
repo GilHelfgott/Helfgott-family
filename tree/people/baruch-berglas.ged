@@ -5,15 +5,20 @@
 2 SURN Berglas
 2 SOUR @S600118@
 3 PAGE Named on p. 5 as the author's father
+3 QUAY 1
 1 NAME ברוך /ברגלס/
 2 GIVN ברוך
 2 SURN ברגלס
 2 NOTE Hebrew alternate name is an AI translation of the attested name Baruch /Berglas/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 PLAC Ryglice, Galicia, Austria-Hungary
 3 NOTE Undated; Baruch Berglas was born about 1896.
 3 NOTE Today: Ryglice, Lesser Poland Voivodeship, Poland.
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT
 2 DATE ABT APR 1938
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
@@ -21,6 +26,7 @@
 2 CAUS Heart failure, after many years of illness
 2 SOUR @S600118@
 3 PAGE p. 5
+3 QUAY 1
 2 NOTE His daughter's memoir says he died just after Passover 1938 (Passover ended on 23 April 1938), aged 42, which points to a birth about 1896.
 1 OCCU Shopkeeper
 2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
@@ -29,6 +35,7 @@
 2 NOTE Ran a small retail clothing store with his wife.
 2 SOUR @S600118@
 3 PAGE p. 5
+3 QUAY 1
 1 FAMS @F500066@
 1 RIN MH:I500187
 1 _UID 6AE8DEC33FA7C8955D7601AB887EDC68

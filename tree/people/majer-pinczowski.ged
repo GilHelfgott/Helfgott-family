@@ -1,0 +1,38 @@
+0 @I600170@ INDI
+1 NAME Majer /Pinczowski/
+2 GIVN Majer
+2 SURN Pinczowski
+2 SOUR @S600209@
+3 PAGE Act 8/1889
+3 QUAY 3
+1 NAME מאיר /פינצ׳ובסקי/
+2 GIVN מאיר
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Majer /Pinczowski/; this Hebrew form is not attested.
+2 SOUR @S600220@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE The later marriage act gives the birthplace; it reports age 23 at marriage but does not give a birth date.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, reported birthplace and age
+3 QUAY 2
+1 RESI
+2 DATE 1889
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE Living with his parents at the time of marriage.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, residence at marriage
+3 QUAY 3
+1 FAMS @F600092@
+1 NOTE The marriage act names him as the son of Mendel Pinczowski and Szajndla Rojza née Frydenberg.
+2 SOUR @S600209@
+3 PAGE Act 8/1889, groom’s parents
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600169.jpg
+2 TITL Stopnica marriage act 8/1889
+2 _TYPE Marriage record

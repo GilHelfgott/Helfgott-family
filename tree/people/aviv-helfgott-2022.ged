@@ -3,13 +3,19 @@
 1 NAME Aviv /Helfgott/
 2 GIVN Aviv
 2 SURN Helfgott
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME אביב /הלפגוט/
 2 GIVN אביב
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Aviv /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 16 MAY 2022
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMC @F500057@
 1 RIN MH:I500163
 1 _UID 68BB4FF41956B78DB8430CA7ACD5B0DA
