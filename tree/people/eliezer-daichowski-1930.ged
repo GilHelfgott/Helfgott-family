@@ -5,10 +5,13 @@
 2 NICK Leizer
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 1
 1 NAME אליעזר /דיכובסקי/
 2 GIVN אליעזר
 2 SURN דיכובסקי
 2 NOTE Hebrew alternate name is an AI translation of the attested name Eliezer /Daichowski/; the Hebrew form itself is not attested. The surname spelling דיכובסקי is attested in the Hebrew marriage certificate S600099; the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 22 NOV 1930
@@ -16,9 +19,11 @@
 3 NOTE Today: Israel.
 2 SOUR @S600101@
 3 PAGE Chapter 8, pp. 131-137
+3 QUAY 1
 2 NOTE His father's 1944 naturalization file gives the same date, and the place as Petah Tikva ("Petah-Tiqva" in English and "פתח-תקוה" in Hebrew), taken from his birth certificate. Kfar Ganim is part of Petah Tikva, so the two agree.
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 3, 8, 10 and 11
+3 QUAY 2
 1 NATU
 2 DATE 10 APR 1944
 2 PLAC Jerusalem, Mandatory Palestine
@@ -26,6 +31,7 @@
 2 NOTE As a minor, he was included in his father's certificate of naturalization No. 45976, which lists the children "Sholomit" (18.10.1927) and Eliezer (22.11.1930).
 2 SOUR @S600148@
 3 PAGE File מ-7028/19, pages 6-8
+3 QUAY 3
 1 FAMC @F500015@
 1 OBJE
 2 FORM pdf

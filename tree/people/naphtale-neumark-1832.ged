@@ -4,10 +4,13 @@
 2 SURN Neumark
 2 SOUR @S600176@
 3 PAGE Entry 8/1850, the groom
+3 QUAY 3
 1 NAME נפתלי /נוימרק/
 2 GIVN נפתלי
 2 SURN נוימרק
 2 NOTE Hebrew alternate name is an AI translation of the attested name Naphtale /Neumark/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE ABT 1832
@@ -16,12 +19,14 @@
 2 NOTE Worked out from his age, 18, in his marriage entry of February 1850, which gives Tarnów as his birthplace.
 2 SOUR @S600176@
 3 PAGE Entry 8/1850
+3 QUAY 3
 1 RESI
 2 DATE 1850
 2 PLAC House 49, suburb of Tarnów, Galicia, Austrian Empire
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600176@
 3 PAGE Entry 8/1850
+3 QUAY 3
 1 FAMS @F600073@
 1 FAMC @F600080@
 1 NOTE His marriage entry (1850) names his parents as Munisch and Ettel Neumark of Tarnów.
