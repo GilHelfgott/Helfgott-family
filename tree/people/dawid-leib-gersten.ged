@@ -1,0 +1,15 @@
+0 @I600188@ INDI
+1 NAME Dawid Leib /Gersten/
+2 GIVN Dawid Leib
+2 SURN Gersten
+2 SOUR @S600230@
+3 PAGE Marriage act 56/1911
+3 QUAY 3
+1 NAME דוד לייב /גרסטן/
+2 GIVN דוד לייב
+2 SURN גרסטן
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 FAMS @F600181@

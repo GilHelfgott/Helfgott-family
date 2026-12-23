@@ -1,0 +1,25 @@
+0 @I600180@ INDI
+1 NAME Schia /Weisenberg/
+2 GIVN Schia
+2 SURN Weisenberg
+2 SOUR @S600222@
+3 PAGE Birth act 40/1863
+3 QUAY 3
+1 NAME שיה /וייסנברג/
+2 GIVN שיה
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 30 JAN 1863
+2 PLAC Tarnow, Galicia, Austria-Hungary
+2 SOUR @S600222@
+3 PAGE Birth act 40/1863, parents Nute Mendel and Basche
+3 QUAY 3
+1 FAMC @F500045@
+1 NOTE Son of Nathan Mendel (written Nute Mendel) and Basche; brother of Chaim Weisenberg (b.1860).
+2 SOUR @S600222@
+3 PAGE Birth act 40/1863
+3 QUAY 3
