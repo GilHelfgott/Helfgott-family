@@ -12,22 +12,31 @@
 2 DATE 6 SEP 1997
 2 PLAC Israel
 2 AGE 72
+2 NOTE GRAVEZ and the gravestone give 5 Elul 5757, civil 7 September 1997; the tree has 6 September. The Hebrew date is primary and the one-day civil gap is left open, as with her siblings.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84 (5 Elul 5757 / 7 Sep 1997)
+3 QUAY 3
 1 BURI
 2 PLAC Block 14, area 1, row 7, place 17, Yarkon Cemetery, Israel
 2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84
+3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84 (Yarkon block 14, area 1, row 7, plot 17)
+3 QUAY 3
 1 FAMS @F500024@
 1 FAMC @F500014@
 1 SOUR @S500001@
 2 PAGE הניה רוחלה פליישמן (לבית פרלמן)
-2 QUAY 3
+2 QUAY 0
 2 DATA
 3 DATE 27 SEP 2022
 3 TEXT נוסף באמצעות Person Discovery
 2 EVEN Discovery
-1 NOTE <p style="text-align: right;" dir="rtl">פליישמן הניה ז"ל <br />בת יחיאל <br />&nbsp;<br />נולדה בפולין ב - 01/04/1925 <br />&nbsp;<br />עלתה לארץ ב - 1937 <br />&nbsp;<br />נפטרה בה' באלול תשנ"ז 07/09/1997 <br />&nbsp;<br />בת 72 בפטירתה&nbsp; <br />&nbsp;<br />&nbsp;<br />נקברה בבית העלמין ירקון <br />&nbsp;<br />גוש: 14 אזור: 1 שורה: 7 מקום: 17 <br /><br /></p>
+1 NOTE GRAVEZ record read live 22-23 Dec 2026: Henia Fleischman, daughter of Yechiel, died 5 Elul 5757 / 7 September 1997, buried Yarkon Cemetery block 14 area 1 row 7 plot 17. The gravestone photo reads 'Henia Fleischman, daughter of Yechiel and Tzipora, died 5 Elul 5757, 1925-1997' -- mother Tzipora on the stone supports Zipora as mother of this branch. The live record shows no birth, age or immigration fields, so exact birth day (legacy 2 August 1925 vs old kadisha transcription 1 April 1925, replaced here) and 1937 immigration stay unverified. See issue #115.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84 (gravestone photo: daughter of Yechiel and Tzipora, 1925-1997)
+3 QUAY 3
 1 RIN MH:I500065
 1 _UID 6332DED574D254CBF3918B784EB5F5B8
 1 NOTE Immigrated 1937 (burial database). The burial database gives her death as 7 September 1997 (tree: 6 September) and her birth as 1 April 1925, which conflicts with the tree's 2 August 1925.
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/7DE6EDA4-F0D8-4A49-9A50-6C58D249CB84
+3 QUAY 2
