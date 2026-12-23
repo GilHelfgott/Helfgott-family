@@ -5,23 +5,30 @@
 2 SURN Helfgott
 2 SOUR @S600083@
 3 PAGE The victim, in her own page
+3 QUAY 2
 1 NAME הינדה לאה /הלפגוט/
 2 GIVN הינדה לאה
 2 SURN הלפגוט
 2 NOTE Hebrew alternate name is an AI translation of the attested name Hinda Leah /Helfgott/; the Hebrew form itself is not attested. The surname spelling הלפגוט is attested in Hebrew sources in the tree (1949 immigration list, PR #137); the full Hebrew form is still our rendering.
+2 SOUR @S690001@
+3 QUAY 0
 1 NAME הינדע־לאה
 2 GIVN הינדע־לאה
 2 NOTE Attested given name only, from the first line of the children field in her Page of Testimony; no surname is claimed for this form.
 2 SOUR @S600083@
 3 PAGE Item 8771614, first line in children field
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE ABT 1922
+2 SOUR @S690002@
+3 QUAY 1
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600083@
 3 PAGE Item 8771614
 3 NOTE Supports only the murder; the page gives no date or place of death. Tarnów is the wartime residence (see RESI).
+3 QUAY 2
 1 EVEN
 2 TYPE Deportation
 2 DATE SEP 1943
@@ -30,7 +37,7 @@
 2 NOTE Their cousin Malka Glikstein's memoir places their mother Chaya with three of her children, Hinda, Sasia and Mendel, in the non-working part of the Tarnów ghetto, which was marched out first at its liquidation in September 1943; she heard after the war that most of those deported were shot in a nearby forest. This is the last trace of them; the memoir does not say what happened to each person afterwards (p. 59), so it gives no personal date of death.
 2 SOUR @S600118@
 3 PAGE pp. 26-27
-3 QUAY 2
+3 QUAY 1
 1 EDUC Esperanto lessons
 2 DATE BET 1940 AND 1941
 2 PLAC Tarnów, Kraków District, General Government (German-occupied Poland)
@@ -38,6 +45,7 @@
 2 NOTE With her cousins Sala, Malka and Zunia, aged 15 to 18, she was taught Esperanto by a refugee who stayed in the family's apartments.
 2 SOUR @S600118@
 3 PAGE p. 13
+3 QUAY 1
 1 FAMC @F500016@
 1 RIN MH:I500062
 1 _UID 512D4CE76FC420541DB8EACF420CD915
@@ -47,6 +55,7 @@
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600083@
 3 PAGE Item 8771614
+3 QUAY 2
 1 NOTE Yad Vashem page 8771614, filed by her brother Avigdor Helfgot, records Hinde Lea Helfgott Fertig, daughter of Moshe and Chaja Frimet née Veisenberg, a child of Tarnów, murdered in the Shoah, age 17. The page gives no date of death. Age 17 fits the tree's ABT 1922 if counted in 1939; if it is her age at death in 1943 it would point to about 1926, so the tree's year is kept. Malka Glikstein's memoir Threads of Life (photos/I500051-4.pdf, quoted on her mother Chaya's record) says Aunt Chaya was in the non-working ghetto with three of her children, Hinda, Sasia and Mendel, when it was deported in September 1943.
 1 OBJE
 2 FORM png

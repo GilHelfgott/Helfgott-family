@@ -5,12 +5,16 @@
 2 SURN Pinczowski
 2 SOUR @S600143@
 3 PAGE Act 66/1879
+3 QUAY 3
 2 SOUR @S600142@
 3 PAGE Entry 17/1905
+3 QUAY 3
 1 NAME משה וולף /פינצ׳ובסקי/
 2 GIVN משה וולף
 2 SURN פינצ׳ובסקי
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Moszek Wulf /Pinczowski/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 5 NOV 1879
@@ -19,6 +23,7 @@
 2 NOTE 24 October 1879 in the Julian calendar used in the act.
 2 SOUR @S600143@
 3 PAGE Act 66/1879
+3 QUAY 3
 1 FAMC @F600054@
 1 FAMS @F500059@
 1 NOTE Son of Lejzor Icek Pinczowski, a trader in Stopnica, and Udel née Strosberg (Strozberg in the 1905 marriage entry), according to his 1879 birth act and his 1905 marriage entry. His younger brother Monasza died in Stopnica in 1900, aged 14.

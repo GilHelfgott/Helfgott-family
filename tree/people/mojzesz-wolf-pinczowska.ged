@@ -5,40 +5,51 @@
 2 SURN Pinczowska
 2 SOUR @S600065@
 3 PAGE Father's name in his daughter Gitel's death act, 1902: "daughter of Moses Wolf and Racheli Pinczowski"
+3 QUAY 3
 2 SOUR @S600077@
 3 PAGE Named as the mother's father in his granddaughter's birth act, 1878
+3 QUAY 3
 1 NAME משה וולף //
 2 GIVN משה וולף
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded given names Mojzesz Wolf only; no surname is supplied because the existing records have differing surname forms. The Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 OCCU Grain dealer (handlarz zbożem, kupiec zboża)
 2 DATE FROM 1881 TO 1886
 2 SOUR @S600079@
 3 PAGE Act 342/1881
+3 QUAY 3
 2 SOUR @S600081@
 3 PAGE Act 401/1886
+3 QUAY 3
 1 RESI
 2 DATE 1878
 2 PLAC Chmielnik, Kielce Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Chmielnik, Świętokrzyskie Voivodeship, Poland.
 2 SOUR @S600077@
 3 PAGE Act 192/1878
+3 QUAY 3
 1 RESI
 2 DATE 1880
 2 PLAC Pińczów, Kielce Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Today: Pińczów, Świętokrzyskie Voivodeship, Poland.
 2 SOUR @S600078@
 3 PAGE Act 402/1880
+3 QUAY 3
 2 SOUR @S600080@
 3 PAGE Act 436/1883
+3 QUAY 3
 1 RESI
 2 DATE 1881
 2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
 3 NOTE The records write Stobnica. Today: Stopnica, Świętokrzyskie Voivodeship, Poland.
 2 SOUR @S600079@
 3 PAGE Act 342/1881
+3 QUAY 3
 2 SOUR @S600081@
 3 PAGE Act 401/1886
+3 QUAY 3
 1 NOTE The Tarnów birth acts of his daughter Gitel's children give his and his wife Rachel's place differently: Chmielnik (1878), Pińczów (1880, 1883) and Stobnica (1881, 1886, and Gitel's 1902 death act). The three towns lie close together in the Kielce region, so the family may have moved, or the clerks wrote different places. The surname Pinczowski itself points to Pińczów. In 1883 he and Gitel are entered under the surname Wolf, and he is called a merchant (kupiec).
 1 FAMS @F500042@
 1 RIN MH:I500116

@@ -3,27 +3,38 @@
 1 NAME Sosha (Susza) /Tepper/
 2 GIVN Sosha (Susza)
 2 SURN Tepper
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME סושה /טפר/
 2 GIVN סושה
 2 SURN טפר
 2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Sosha /Tepper/ as shown in this record; the Hebrew form itself is not attested. It does not resolve the separately noted name variants.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 DEAT Y
+2 SOUR @S690002@
+3 QUAY 1
 1 FAMS @F500062@
 1 NOTE The Suchy Grunt records name Chana Estera's mother as Sosia, Sose (Sosze), or Zofia Fertig. The identification with Sosche Tepper is inferred; no Suchy Grunt record cited here gives her maiden name. See the family
 2 CONC  note.
 1 SOUR @S600182@
 2 PAGE Chane and her parents of Suchy Grunt
+2 QUAY 2
 1 SOUR @S600183@
 2 PAGE Sosia and the two Fertig sponsors in act 69
+2 QUAY 2
 1 SOUR @S600184@
 2 PAGE Estera and the Sose (Sosze) name form
+2 QUAY 2
 1 SOUR @S600185@
 2 PAGE Chana Estera and the Zofia name form
+2 QUAY 2
 1 NAME Sosche /Tepper/
 2 TYPE aka
 2 SOUR @S600095@
 3 PAGE Act 139/1941
+3 QUAY 3
 1 NOTE Named as "Sosche Tepper", the mother of Józef Fertig, in Józef's 1941 death act in Tarnów.
 1 SOUR @S600095@
 2 PAGE Act 139/1941

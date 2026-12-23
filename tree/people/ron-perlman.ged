@@ -3,10 +3,14 @@
 1 NAME Ron /Perlman/
 2 GIVN Ron
 2 SURN Perlman
+2 SOUR @S690002@
+3 QUAY 1
 1 NAME רון /פרלמן/
 2 GIVN רון
 2 SURN פרלמן
 2 NOTE Hebrew alternate name is an AI translation of the attested name Ron /Perlman/; the Hebrew form itself is not attested. The surname spelling פרלמן is attested in his parents' Hebrew marriage certificate, source S600099.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 FAMS @F500005@
 1 FAMC @F500004@
