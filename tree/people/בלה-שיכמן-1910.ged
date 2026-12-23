@@ -8,18 +8,19 @@
 1 BIRT
 2 DATE 1 APR 1910
 1 DEAT Y
-2 DATE 26 MAR 1976
+2 DATE MAR 1976
 2 PLAC Israel
 2 AGE 65
+2 NOTE Died 24 Adar II 5736; the civil day is not settled -- GRAVEZ gives 25 March 1976, the old kadisha.biz transcription 26 March 1976, and without a time of death neither is asserted.
 2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/86366C4C-B9DD-4EFF-80CA-89418D0DDDEF (24 Adar II 5736; GRAVEZ civil date 25 Mar 1976)
+3 PAGE https://gravez.me/en/deceased/86366C4C-B9DD-4EFF-80CA-89418D0DDDEF (24 Adar II 5736 -- QUAY 3 for the Hebrew date; civil day unsettled, GRAVEZ 25 Mar 1976 vs old transcription 26 Mar 1976)
 3 QUAY 3
 1 BURI
-2 PLAC Block 1, area 4, row 9, place 15, Kiryat Shaul Cemetery, Tel Aviv, Israel
+2 PLAC Block 1, area 4, row 9, Kiryat Shaul Cemetery, Tel Aviv, Israel
 2 SOUR @S600155@
 3 PAGE https://gravez.me/en/deceased/86366C4C-B9DD-4EFF-80CA-89418D0DDDEF
 3 QUAY 3
-1 NOTE GRAVEZ (Chevra Kadisha Tel Aviv) record, read live 23 Dec 2026: Bella Shuchman (spelled שוכמן with vav in the record, שיכמן in the tree), daughter of Avraham, died 24 Adar II 5736, buried Kiryat Shaul Cemetery block 1 area 4 row 9 place 15. GRAVEZ gives the civil death date as 25 March 1976, where the tree and the old kadisha.biz transcription above give 26 March; the Hebrew date is identical and the Hebrew day begins the previous evening, so without a time of death neither civil date is asserted. Search by first name and surname gave three results; the other two (daughters of Mordechai, d.2003, and of Yitzhak, d.1993, both Yarkon) are different women, and a search under her married name Biskovitz gave no results. The record shows no mother, birth, age or spouse fields and no gravestone photo, so birth 1 April 1910 remains old-transcription only. See issue #115.
+1 NOTE GRAVEZ (Chevra Kadisha Tel Aviv) record, read live 23 Dec 2026: Bella Shuchman (spelled שוכמן with vav in the record, שיכמן in the tree), daughter of Avraham, died 24 Adar II 5736, buried Kiryat Shaul Cemetery block 1 area 4 row 9; the plot disagrees between the two GRAVEZ language versions of this record (15 in English, 37 in Hebrew), so no plot is recorded in BURI.PLAC. GRAVEZ gives the civil death date as 25 March 1976, where the old kadisha.biz transcription above gives 26 March; the Hebrew date is identical and the Hebrew day begins the previous evening, so without a time of death neither civil date is asserted. Search by first name and surname gave three results; the other two (daughters of Mordechai, d.2003, and of Yitzhak, d.1993, both Yarkon) are different women, and a search under her married name Biskovitz gave no results. The record shows no mother, birth, age or spouse fields and no gravestone photo, so birth 1 April 1910 remains old-transcription only. See issue #115.
 1 FAMS @F500028@
 1 SOUR @S500001@
 2 PAGE בלה ביסקוביץ (לבית שיכמן)
