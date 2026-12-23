@@ -102,7 +102,10 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .viewer-path bdi{font-weight:500}
 
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
-.ai{display:inline-block;margin-inline-start:.3em;color:var(--muted);cursor:help;font-size:.95em;line-height:1}
+.ai{position:relative;display:inline-block;margin-inline-start:.3em;color:var(--muted);cursor:help;line-height:1;vertical-align:-.1em;border-radius:4px}
+.ai svg{width:1em;height:1em;display:block}
+.ai:focus{outline:2px solid var(--line);outline-offset:1px}
+.ai:hover::after,.ai:focus::after{content:attr(aria-label);position:absolute;inset-block-end:125%;inset-inline-start:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:400;padding:2px 8px;border-radius:6px;background:var(--ink);color:var(--panel);z-index:5;pointer-events:none}
 .hero .alt:first-child{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
 .go{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:12px;background:var(--band);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer;margin:12px 0 4px;box-shadow:0 2px 8px var(--shadow)}
 .go:hover{background:var(--band2)}
@@ -663,8 +666,10 @@ function show(id){
     D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
   det.scrollTop=0;det.classList.add('on');
 }
-// star next to a name that is an AI translation; the word appears only on hover or to a screen reader
-function aiIcon(){return el('span',{class:'ai',title:'AI translation','aria-label':'AI translation',role:'img'},'\u2605')}
+// a sparkle next to a name that is an AI translation; "AI translation" appears on hover, keyboard focus or tap, and to a screen reader
+const AI_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.6 4.9L16.5 9.5l-4.9 1.6L10 16l-1.6-4.9L3.5 9.5l4.9-1.6z"/><path d="M18 13l.9 2.6 2.6.9-2.6.9L18 20l-.9-2.6-2.6-.9 2.6-.9z"/></svg>';
+function aiIcon(){const x=el('span',{class:'ai',tabindex:'0',role:'img','aria-label':'AI translation'});x.innerHTML=AI_SVG;
+  x.addEventListener('click',e=>{e.stopPropagation();x.focus()});return x}
 // profile photo at the top of the details
 function photo(id,p){
   const o=prof(p);if(!o)return null;
