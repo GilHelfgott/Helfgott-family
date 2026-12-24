@@ -1,0 +1,10 @@
+0 @S600215@ SOUR
+1 DATA
+2 AGNC New York State Department of Health
+1 TITL New York State FOIL death index, Fertig entries (1986, 2006, 2015)
+1 PUBL FOIL-released New York State Death Index, annual CSV files, arranged by Reclaim The Records; accessed 22 Dec 2026.
+2 CONC  https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017
+1 TEXT 1986: Leo I Fertig, age 58, died 30 July 1986; state file number 056846; recorded district 2951 (North Hempstead), Nassau County.
+2 CONT 2006: David M Fertig, age 76, died 28 August 2006; state file number 056884; recorded district 2951 (North Hempstead), Nassau County.
+2 CONT 2015: Edward S Fertig, age 76, died 16 August 2015; state file number 061346; recorded district 2951 (North Hempstead), Nassau County.
+1 NOTE Not stored in this repository: the statewide annual datasets include millions of unrelated records. The relevant index rows are transcribed here; no certificates were consulted.
