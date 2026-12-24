@@ -14,7 +14,8 @@
   --panel:light-dark(#ffffff,#17211d);--card:light-dark(#ffffff,#1a2521);--chip:light-dark(#f1f3ef,#212d28);
   --m:light-dark(#4f7fb8,#7aa6db);--f:light-dark(#c0607f,#e48eab);--u:light-dark(#8a958f,#7d8b84);
   --mt:light-dark(#e6eef8,#1d2b3a);--ft:light-dark(#f9e8ee,#3a222c);--ut:light-dark(#eceeea,#26302c);
-  --evidence2:light-dark(#8f6b00,#f4cd58);--evidence2-bg:light-dark(#fff2b9,#392e11);
+  --evidence2:light-dark(#6b8299,#93abc2);--evidence2-bg:light-dark(#e7edf3,#233240);
+  --unproven:light-dark(#8f6b00,#f4cd58);--unproven-bg:light-dark(#fff2b9,#392e11);
   --evidenceLow:light-dark(#b34b15,#ffac71);--evidenceLow-bg:light-dark(#ffeadc,#43271a);
   --acc:light-dark(#b6761a,#e3a948);--shadow:light-dark(#1c26221a,#0006)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -40,21 +41,23 @@ header:has(#res.on){z-index:12}
 #w.anim{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 #w > svg{position:absolute;left:0;top:0;overflow:visible;width:1px;height:1px}
 #w .edge{fill:none;stroke:var(--wire);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-#w .edge.secondary{stroke:var(--evidence2);stroke-dasharray:7 5}
+#w .edge.unproven{stroke:var(--unproven);stroke-dasharray:7 5}
 .evidence.secondary{--mark-ink:var(--evidence2);--mark-bg:var(--evidence2-bg)}
 .evidence.weak{--mark-ink:var(--evidenceLow);--mark-bg:var(--evidenceLow-bg)}
+.evidence.unproven{--mark-ink:var(--unproven);--mark-bg:var(--unproven-bg)}
 .evidence-mark{display:inline-grid;place-items:center;flex:none;min-width:24px;min-height:24px;vertical-align:middle;padding:0;border:0;border-radius:4px;background:transparent;color:var(--mark-ink);font:inherit;cursor:pointer}
 .evidence-mark svg{display:block;width:1.05em;height:1.05em}
 .evidence-mark:hover,.evidence-mark[aria-expanded=true]{background:var(--mark-bg)}
 .evidence-mark:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 .evidence-tip{position:fixed;z-index:13;width:max-content;max-width:min(19rem,calc(100% - 16px));padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);box-shadow:0 4px 16px #0003;font-size:13px;overflow-wrap:anywhere}
 .evidence-shape{fill:var(--mark-bg);stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.evidence-shape.hollow{fill:none}
 .evidence-detail{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round}
 .fact-mark{margin-inline-start:.32em}
 .edge-key{position:absolute;pointer-events:none;inset:12px auto auto 14px;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 90px);padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font-size:12px}
 .edge-key[hidden]{display:none}
 .edge-key span{white-space:nowrap}
-.edge-key span::before{content:"";display:inline-block;width:18px;margin-inline-end:6px;vertical-align:.24em;border-top:2px dashed var(--evidence2)}
+.edge-key span::before{content:"";display:inline-block;width:18px;margin-inline-end:6px;vertical-align:.24em;border-top:2px dashed var(--unproven)}
 .source-mark{margin-inline-end:.25em}
 .chip-wrap{display:inline-flex;align-items:center;gap:2px}
 .n{position:absolute;width:196px;height:72px;direction:ltr;border:1px solid var(--line);border-left:4px solid var(--u);border-radius:14px;padding:8px 10px 8px 9px;background:var(--card);cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:0 1px 2px var(--shadow),0 4px 14px var(--shadow);user-select:none;-webkit-user-select:none;transition:box-shadow .15s,transform .15s}
@@ -149,7 +152,6 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .src .cit{margin:6px 0 2px;padding:0;list-style:none;display:grid;gap:6px}
 .src .cit li{border:0;border-inline-start:2px solid var(--line);border-radius:0;padding-block:0;padding-inline:10px 0}
 .src li.evidence{border-inline-start:2px solid var(--mark-ink)}
-.src li.evidence.secondary{border-inline-start-style:dashed}
 .src li.evidence.weak{border-inline-start-style:dotted}
 .src .cit span{font-weight:500}
 .src .cit p{margin:1px 0}
@@ -384,13 +386,13 @@ const linkStatus=(child,fid)=>P[child]?.fcStatus?.[fid]||'';
 const childLinkStatus=(parent,child)=>{const ids=(P[parent]?.fs||[]).filter(fid=>fam(fid)?.c.includes(child));
   return ids.length&&ids.every(fid=>linkStatus(child,fid)==='challenged')?'challenged':''};
 // A neutral line means no warning is recorded, not that the relationship is proved.
-const linkMark={challenged:{kind:'secondary',shape:'diamond',label:'Child-to-family link challenged (not proved or disproved)'}};
-const citationMark={2:{kind:'secondary',shape:'diamond',label:'Citation quality 2: secondary evidence'},
-  1:{kind:'weak',shape:'triangle',label:'Citation quality 1: questionable evidence'},
-  0:{kind:'weak',shape:'triangle',label:'Citation quality 0: no document'}};
-const factMark={...Object.fromEntries(Object.entries(citationMark).map(([q,m])=>[q,{...m,label:'Strongest citation: '+m.label.toLowerCase()}])),
-  none:{kind:'weak',shape:'triangle',label:'No direct citation recorded'}};
-const glyph={diamond:'<polygon class="evidence-shape" points="0,-7 7,0 0,7 -7,0"/><circle fill="currentColor" r="1.35"/>',
+const linkMark={challenged:{kind:'unproven',shape:'diamond',label:'Child-to-family link challenged (not proved or disproved)'}};
+const citationMark={2:{kind:'secondary',shape:'openDiamond',label:'Citation quality 2: good source, not an official record, or indirect information (self-filled form, census, later summary)'},
+  1:{kind:'weak',shape:'triangle',label:'Citation quality 1: memoir or family story, or a weak match to the person'},
+  0:{kind:'weak',shape:'triangle',label:'Citation quality 0: unverified (copied tree, AI translation or no document)'}};
+const factMark={...citationMark,none:{kind:'weak',shape:'triangle',label:'No direct citation recorded'}};
+const glyph={openDiamond:'<polygon class="evidence-shape hollow" points="0,-7 7,0 0,7 -7,0"/>',
+  diamond:'<polygon class="evidence-shape" points="0,-7 7,0 0,7 -7,0"/><circle fill="currentColor" r="1.35"/>',
   triangle:'<polygon class="evidence-shape" points="0,-7 7,6 -7,6"/><path class="evidence-detail" d="M0 -2.2V1"/><circle fill="currentColor" cy="3.5" r=".85"/>'};
 // father first, so he is drawn on the left and the mother on the right
 const parents=id=>{const f=fam((P[id]?.fc||[])[0]);return f?[f.h,f.w].filter(x=>x&&P[x]):[]};
@@ -457,8 +459,8 @@ function render(){
     painted.push(`<path class="edge ${mark.kind}" d="${branch}"/>`);
     return `<path class="edge" d="${trunk}"/>`;
   }).join('');
-  const dashed=E.some(e=>e[4]?.kind==='secondary');
-  edgeKey.replaceChildren(...(dashed?[el('span',{class:'secondary'},'Dashed: challenged')]:[]));edgeKey.hidden=!dashed;
+  const dashed=E.some(e=>e[4]?.kind==='unproven');
+  edgeKey.replaceChildren(...(dashed?[el('span',{},'Dashed: challenged')]:[]));edgeKey.hidden=!dashed;
   w.innerHTML=`<svg aria-hidden="true">${paths}${painted.join('')}</svg>`+N.map(n=>{
     const p=P[n.id];
     const ua=n.a&&parents(n.id).length?expA(n.id,n.g):null,dd=n.d&&kids(n.id).length?expD(n.id,n.g):null;
