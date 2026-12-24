@@ -3,6 +3,10 @@
 One line per update to the family tree, newest first.
 Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DDTHH:MMZ`), so the tree viewer can show it in the reader's own time zone.
 
+- 2026-12-24T22:57Z Yitzhak Fleischman GRAVEZ death/burial record.
+- 2026-12-24T22:40Z Softer mark for citation quality 2 and clearer quality wording.
+- 2026-12-24T22:30Z Chaskel Helfgott's birth year from his 1905 death act.
+- 2026-12-24T22:11Z Abraham Jakob Weisenberg's probable 1929 role in the Tarnów war-invalids union.
 - 2026-12-24T21:57Z Add Chawa Mindel and Moszek Wulf Pinczowski's children from eight Tarnów acts.
 - 2026-12-24T21:50Z Bella Shichman GRAVEZ burial record.
 - 2026-12-24T21:47Z Grade first-hand family knowledge at QUAY 3.
