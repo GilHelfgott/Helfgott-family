@@ -194,6 +194,8 @@ a{color:var(--acc)}
 .nl a.pl{font-weight:500;text-underline-offset:3px;text-decoration-thickness:1px;border-radius:4px}
 .nl a:focus-visible,.back:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .back{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 100%;color:var(--acc);font-size:14px;font-weight:500;min-height:32px;display:flex;align-items:center;gap:4px;border-radius:6px}
+.hovercard{position:fixed;z-index:12;width:min(340px,calc(100vw - 16px));overflow:auto;overscroll-behavior:contain;background:var(--panel);color:var(--ink);border-radius:14px;box-shadow:0 10px 32px #0004}
+.hovercard .viewer-card{margin:0}
 .dh:has(.back){flex-wrap:wrap}
 .dh:has(.back) h2{flex-basis:60%}
 @media(prefers-reduced-motion:reduce){#det,#news,#scrim,#hint,#w.anim,.n{transition:none}}
@@ -774,7 +776,7 @@ let viewer='';
 try{const stored=localStorage.getItem(viewerKey);if(Object.hasOwn(P,stored))viewer=stored}catch{}
 const updateHomeLabel=()=>homeButton.setAttribute('aria-label',viewer?'Focus on the selected viewer':'Back to the start');
 updateHomeLabel();
-function viewerPanel(id){
+function viewerPanel(id,openPath){
   const panel=el('section',{class:'viewer-card','aria-label':'Viewer relationship'});
   const status=el('p',{'aria-live':'polite'}),controls=el('div',{class:'viewer-actions'}),pathArea=el('div',{});
   function save(value){
@@ -786,7 +788,7 @@ function viewerPanel(id){
   function summary(){
     const relation=viewer?viewerRelationship(viewer,id):{text:'Choose who is viewing to see your relationship to this person.'};
     status.textContent=relation.text;
-    const path=relationshipPath(relation.route);pathArea.replaceChildren(...(path?[path]:[]));
+    const path=relationshipPath(relation.route);if(path&&openPath)path.open=true;pathArea.replaceChildren(...(path?[path]:[]));
     const change=el('button',{class:'chip',type:'button',on:picker},viewer?'Switch viewer':'Choose viewer');
     controls.replaceChildren(change);
     if(viewer)controls.append(el('button',{class:'chip',type:'button',on:()=>save('')},'Remove viewer'));
@@ -908,7 +910,7 @@ document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.clas
 // Times are shown in the reader's own time zone, and a person's name opens their profile.
 const news=document.getElementById('news'),newsBtn=document.getElementById('news-btn'),newsN=document.getElementById('news-n');
 const newsKey='helfgott-tree-news-seen';
-let newsItems=[],newsSince=Infinity,fromNews=false,viaNews=false,nameIds,nameRe;
+let newsItems=[],newsSince=Infinity,fromNews=false,viaNews=false,nameIds,nameRe,card=null,cardLink=null,cardTimer;
 function parseNews(text){
   return text.split('\n').map(l=>/^[-*] +(\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z) +(.*\S)/.exec(l)).filter(Boolean)
     .map(m=>({iso:m[1],t:Date.parse(m[1]),text:m[2]})).filter(x=>!isNaN(x.t)).sort((a,b)=>b.t-a.t)}
@@ -922,9 +924,35 @@ function indexNames(){
   const keys=[...nameIds.keys()].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
   nameRe=keys.length?new RegExp('(?<![\\p{L}\\p{M}])(?:'+keys.join('|')+')(?![\\p{L}\\p{M}])','giu'):null}
 function personLink(id,label){
-  return el('a',{class:'pl',href:'#p'+id,on:e=>{
+  const a=el('a',{class:'pl',href:'#p'+id,on:e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey)return;
-    e.preventDefault();closeNews();viaNews=true;setFocus(id);show(id)}},el('bdi',{},label))}
+    e.preventDefault();closeNews();viaNews=true;setFocus(id);show(id)}},el('bdi',{},label));
+  a.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;clearTimeout(cardTimer);
+    if(cardLink!==a)cardTimer=setTimeout(()=>openCard(a,id),250)});
+  a.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')leaveCard()});
+  return a}
+// Hovering a name with a mouse shows the profile's viewer card, with the relationship path open.
+// Touch screens have no hover: there a tap opens the profile, which shows the same card.
+function openCard(link,id){
+  closeCard();
+  card=el('div',{class:'hovercard'},viewerPanel(id,true));cardLink=link;
+  card.addEventListener('pointerenter',()=>clearTimeout(cardTimer));
+  card.addEventListener('pointerleave',leaveCard);
+  document.body.append(card);
+  // under the name, or above it where there is more room there
+  const r=link.getBoundingClientRect(),below=innerHeight-r.bottom-14,above=r.top-14;
+  card.style.left=Math.max(8,Math.min(innerWidth-card.offsetWidth-8,r.left))+'px';
+  if(below>=320||below>=above){card.style.top=r.bottom+6+'px';card.style.maxHeight=below+'px'}
+  else{card.style.bottom=innerHeight-r.top+6+'px';card.style.maxHeight=above+'px'}
+}
+// close a moment after the mouse leaves, unless the reader is choosing a viewer in the card
+function leaveCard(){clearTimeout(cardTimer);cardTimer=setTimeout(()=>{
+  if(!(card?.contains(document.activeElement)&&document.activeElement.matches('input,select')))closeCard()},250)}
+function closeCard(){
+  clearTimeout(cardTimer);if(!card)return false;
+  card.remove();card=cardLink=null;return true}
+document.addEventListener('pointerdown',e=>{if(card&&!card.contains(e.target)&&!cardLink.contains(e.target))closeCard()});
+news.addEventListener('scroll',closeCard);addEventListener('resize',closeCard);
 function autoLink(text){
   indexNames();if(!nameRe||!text)return[text];
   const out=[];let last=0;
@@ -964,10 +992,10 @@ function openNews(){
   try{localStorage.setItem(newsKey,String(newsItems[0].t))}catch{}
   news.querySelector('.x').focus({preventScroll:true})}
 function closeNews(){
-  if(!news.classList.contains('on'))return false;
+  closeCard();if(!news.classList.contains('on'))return false;
   closeEvidence();news.classList.remove('on');newsBtn.setAttribute('aria-expanded','false');return true}
 newsBtn.addEventListener('click',()=>{if(!closeNews())openNews()});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&closeNews())newsBtn.focus()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(closeCard())return;if(closeNews())newsBtn.focus()});
 async function loadNews(){
   try{const r=await fetch('NEWS.md',{cache:'no-cache'});if(!r.ok)return;newsItems=parseNews(await r.text())}catch{return}
   if(!newsItems.length)return;
