@@ -10,20 +10,34 @@
 1 BIRT
 2 DATE 7 MAR 1924
 2 PLAC Austria
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (gravestone photo dates line 7.3.1924 - 24.8.2002; birth date only, Austria place not on stone or record)
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
 2 DATE 24 AUG 2002
 2 PLAC Austria
 2 AGE 78
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (death date only: 16 Elul 5762 / 24 Aug 2002; Austria place legacy-only, not in this record)
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 BURI
-2 PLAC Israel
+2 PLAC Yarkon Cemetery, Tel Aviv, Israel
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE (block 16, area 12, row 7; plot differs by language version, see note)
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMS @F500024@
 1 FAMC @F500029@
+1 NOTE GRAVEZ record read live 23 Dec 2026: Yitzhak Fleischman, son of Emanuel, died 16 Elul 5762 / 24 August 2002, buried Yarkon Cemetery (Tel Aviv) block 16 area 12 row 7; the same record gives plot 2 in English and plot 4 in Hebrew, so the specific plot is left out of the QUAY 3 burial citation until resolved. The record shows no age or birth fields; its gravestone photo shows the verse Tehillim 57:8, 'son of Emanuel and Helena', died 16 Elul 5762, and the full dates line 7.3.1924 - 24.8.2002, cited separately above for the birth date. Neither language version nor the stone establishes a place of birth or death. The family story from the old note is kept here in full, unverified and legacy-only: he was born in Vienna, Austria, and died in Vienna, Austria, while traveling there to perform as a cantor (יליד וינה, אוסטריה; נפטר בוינה, אוסטריה, כשנסע להופיע כחזן). That story rests only on the previous unsourced profile note -- not on GRAVEZ or the stone, and not on S500001, which is a person-level discovery citation that never carried this story; the old kadisha.biz transcription this note replaces gave age 79, its own wording (the dates give 78 completed years). See issue #115.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/C0C94A21-1B5A-40B3-9695-E3B4F03921EE
+3 QUAY 3
+1 NOTE Legacy kadisha.biz transcription below, kept as received; its plot 2 is disputed (GRAVEZ English 2 vs Hebrew 4), not a settled plot.
 1 NOTE <p><p style="text-align: right;" dir="rtl"><br />יליד וינה, אוסטריה.</p></p><p><p><p style="text-align: right;" dir="rtl">נפטר בוינה, אוסטריה, כשנסע להופיע כחזן</p></p></p><p><p><p style="text-align: right;" dir="rtl">++++</p></p></p><p><p style="text-align: right;" dir="rtl">פליישמן יצחק ז"ל <br />בן עמנואל <br />&nbsp;<br />נולד באוסטריה ב - 07/03/1924 <br />&nbsp;<br />&nbsp;<br />נפטר בט"ז באלול תשס"ב 24/08/2002 <br />&nbsp;<br />בן 79 בפטירתו&nbsp; <br />&nbsp;<br />&nbsp;<br />נקבר בבית העלמין ירקון <br />&nbsp;<br />גוש: 16 אזור: 12 שורה: 7 מקום: 2 </p>
 1 RIN MH:I500075
 1 _UID 6332DED6C1EE84FAF3918B784EB5F5B8
