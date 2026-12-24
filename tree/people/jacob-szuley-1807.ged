@@ -2,9 +2,15 @@
 1 NAME Jacob /Szuley/
 2 GIVN Jacob
 2 SURN Szuley
-2 NOTE Spelling in his son Awigdor's birth entry. The family's name is written Schilley elsewhere in this tree.
+2 NOTE As spelled in his children's birth entries of 1831, 1834 and 1846. Later acts of the family spell it Schillaj or Schilai.
 2 SOUR @S600192@
 3 PAGE Father's name in his son Awigdor's birth entry, 1834
+3 QUAY 3
+2 SOUR @S600231@
+3 PAGE Father's name in his daughter Chana's birth act 2128/1831
+3 QUAY 3
+2 SOUR @S600232@
+3 PAGE Father's name in his daughter Freide's birth act 4808/1846
 3 QUAY 3
 1 NAME יעקב /שולי/
 2 GIVN יעקב
@@ -12,6 +18,14 @@
 2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jacob /Szuley/; the Hebrew form itself is not attested.
 2 SOUR @S690001@
 3 QUAY 0
+1 NAME Jacob /Schulay/
+2 GIVN Jacob
+2 SURN Schulay
+2 TYPE aka
+2 NOTE As spelled in Tarnów death entry 196/1850, which is likely his.
+2 SOUR @S600194@
+3 PAGE Entry 196/1850
+3 QUAY 1
 1 SEX M
 1 RESI
 2 DATE 1834

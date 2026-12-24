@@ -1,21 +1,15 @@
 0 @I600142@ INDI
-1 NAME Jacob /Schilley/
-2 GIVN Jacob
-2 SURN Schilley
-2 NOTE The family's surname as spelled elsewhere in this tree; his death entry spells it Schilai.
-2 SOUR @S600193@
-3 PAGE Entry 109/1858
-3 QUAY 3
 1 NAME Jacob /Schilai/
-2 TYPE aka
-2 NOTE Spelling in his death entry.
+2 GIVN Jacob
+2 SURN Schilai
+2 NOTE As spelled in his death entry, his only record.
 2 SOUR @S600193@
 3 PAGE Entry 109/1858, "Jacob Schilai, Sohn des Vigdor u. Sara Feige Schilai"
 3 QUAY 3
-1 NAME יעקב /שיליי/
+1 NAME יעקב /שילאי/
 2 GIVN יעקב
-2 SURN שיליי
-2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jacob /Schilley/; the Hebrew form itself is not attested.
+2 SURN שילאי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Jacob /Schilai/; the Hebrew form itself is not attested.
 2 SOUR @S690001@
 3 QUAY 0
 1 SEX M

@@ -1,27 +1,39 @@
 0 @I500118@ INDI
 1 _UPD 30 AUG 2024 07:19:15 GMT -0600 
-1 NAME Wigdor /Schilley/
-2 GIVN Wigdor
-2 SURN Schilley
-2 SOUR @S600090@
-3 PAGE Father's name in his daughter Eiga's marriage act, 1887
-3 QUAY 3
-2 SOUR @S600093@
-3 PAGE Father's name in his daughter Eiga's death act, 1938
-3 QUAY 3
-1 NAME ויגדור /שיליי/
-2 GIVN ויגדור
-2 SURN שיליי
-2 NOTE Hebrew alternate name is an AI transliteration of the recorded name Wigdor /Schilley/; the Hebrew form itself is not attested.
-2 SOUR @S690001@
-3 QUAY 0
 1 NAME Awigdor /Szuley/
 2 GIVN Awigdor
 2 SURN Szuley
-2 TYPE aka
-2 NOTE Spelling in his birth entry. The 1808-1849 birth index spells it "Szilaÿ Avigdor".
+2 NOTE As spelled in his birth entry. The 1808-1849 birth index spells it "Szilaÿ Avigdor".
 2 SOUR @S600192@
 3 PAGE Birth 2598, page 298, 27 January 1834
+3 QUAY 3
+1 NAME אביגדור /שולי/
+2 GIVN אביגדור
+2 SURN שולי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Awigdor /Szuley/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 NAME Wigdor /Schillaj/
+2 GIVN Wigdor
+2 SURN Schillaj
+2 TYPE aka
+2 NOTE As spelled in the Tarnów acts of 1858, 1887 and 1889.
+2 SOUR @S600090@
+3 PAGE Father's name in his daughter Eiga's marriage act 57/1887
+3 QUAY 3
+2 SOUR @S600089@
+3 PAGE Grandfather's name in Chaja Frymet's birth act 42/1889
+3 QUAY 3
+2 SOUR @S600177@
+3 PAGE Witness in marriage entry 33/1858
+3 QUAY 3
+1 NAME Vigdor /Schilai/
+2 GIVN Vigdor
+2 SURN Schilai
+2 TYPE aka
+2 NOTE As spelled in his son Jacob's death entry.
+2 SOUR @S600193@
+3 PAGE Entry 109/1858, father's name
 3 QUAY 3
 1 SEX M
 1 BIRT
