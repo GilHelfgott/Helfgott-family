@@ -3,6 +3,25 @@
 One line per update to the family tree, newest first.
 Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DDTHH:MMZ`), so the tree viewer can show it in the reader's own time zone.
 
+- 2026-12-24T21:57Z Add Chawa Mindel and Moszek Wulf Pinczowski's children from eight Tarnów acts.
+- 2026-12-24T21:50Z Bella Shichman GRAVEZ burial record.
+- 2026-12-24T21:47Z Grade first-hand family knowledge at QUAY 3.
+- 2026-12-24T21:46Z A What's new panel in the tree viewer.
+- 2026-12-24T21:44Z Document Mendel Pinczowski's Stopnica family.
+- 2026-12-24T21:43Z Document five children of Max and Rose Fertig in Brooklyn.
+- 2026-12-24T21:43Z A list of what's new in the tree.
+- 2026-12-24T21:42Z Sparkle icon next to AI-translated names.
+- 2026-12-24T21:40Z Jacob Szuley's likely death in Tarnów, 8 July 1850.
+- 2026-12-24T21:38Z Add Wigdor Schilley's three sisters Chana, Nechame and Freide from Tarnów and Bochnia acts.
+- 2026-12-24T21:38Z Add Nathan Mendel and Basche Weisenberg's seven further children from Tarnów acts.
+- 2026-12-24T21:37Z Chava Hirsch GRAVEZ death/burial record.
+- 2026-12-24T21:36Z Add Ettel Sara Helfgott from her 1880 death act.
+- 2026-12-24T21:36Z Chaskel Helfgott, attendant of the sick in 1880.
+- 2026-12-24T21:35Z Rachel Weiss née Fertig, Józef's sister, from her US Social Security record.
+- 2026-12-23T22:23Z Open evidence badge explanations on tap.
+- 2026-12-23T22:21Z Shlomo Chaim Daichowski's Rabbi title rests on family knowledge only.
+- 2026-12-23T22:20Z Correct the source of a Hebrew name to first-hand knowledge.
+- 2026-12-23T22:19Z Remove 56 death entries with no date, place or document.
 - 2026-12-23T20:33Z Helena Fleischman GRAVEZ death/burial record.
 - 2026-12-23T20:21Z Show citation quality and explicit relationship status.
 - 2026-12-23T17:12Z Document Ester Marjem Helfgott’s seven children in Tarnów.
