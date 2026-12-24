@@ -1,0 +1,30 @@
+name: Pull request reminders
+
+# Every hour, remind in Slack about open pull requests that still lack approvals: tags whoever
+# opened each one and whoever hasn't approved its current head. Silent when all are approved.
+# How approvals are recognised is described at the top of tools/pr_nag.py.
+# Needs the repository secret SLACK_WEBHOOK_URL (a Slack incoming webhook); without it the run
+# prints the message and posts nothing.
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Post reminders
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python3 tools/pr_nag.py
