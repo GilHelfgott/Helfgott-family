@@ -1,0 +1,29 @@
+0 @I600185@ INDI
+1 NAME Abraham Izak /Kuentslinger/
+2 GIVN Abraham Izak
+2 SURN Kuentslinger
+2 SOUR @S600226@
+3 PAGE Birth act 282/1881
+3 QUAY 3
+1 NAME אברהם יצחק /קינסטלינגר/
+2 GIVN אברהם יצחק
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1881
+2 PLAC Tarnow, Galicia, Austria-Hungary
+2 SOUR @S600226@
+3 PAGE Birth act 282/1881, parents Nathan Mendel and Basche
+3 QUAY 3
+1 FAMC @F500045@
+1 NOTE Registered under his mother's surname, written Kuentslinger in the act.
+2 SOUR @S600226@
+3 PAGE Birth act 282/1881
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600185.jpg
+2 TITL Tarnow Jewish civil register, birth act 282/1881 (Abraham Izak Kuentslinger)

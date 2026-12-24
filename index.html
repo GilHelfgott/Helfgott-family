@@ -43,8 +43,11 @@ header:has(#res.on){z-index:12}
 #w .edge.secondary{stroke:var(--evidence2);stroke-dasharray:7 5}
 .evidence.secondary{--mark-ink:var(--evidence2);--mark-bg:var(--evidence2-bg)}
 .evidence.weak{--mark-ink:var(--evidenceLow);--mark-bg:var(--evidenceLow-bg)}
-.evidence-mark{display:inline-block;flex:none;width:1.05em;height:1.05em;vertical-align:-.16em;color:var(--mark-ink)}
-.evidence-mark svg{display:block;width:100%;height:100%}
+.evidence-mark{display:inline-grid;place-items:center;flex:none;min-width:24px;min-height:24px;vertical-align:middle;padding:0;border:0;border-radius:4px;background:transparent;color:var(--mark-ink);font:inherit;cursor:pointer}
+.evidence-mark svg{display:block;width:1.05em;height:1.05em}
+.evidence-mark:hover,.evidence-mark[aria-expanded=true]{background:var(--mark-bg)}
+.evidence-mark:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.evidence-tip{position:fixed;z-index:13;width:max-content;max-width:min(19rem,calc(100% - 16px));padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);box-shadow:0 4px 16px #0003;font-size:13px;overflow-wrap:anywhere}
 .evidence-shape{fill:var(--mark-bg);stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .evidence-detail{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round}
 .fact-mark{margin-inline-start:.32em}
@@ -52,8 +55,8 @@ header:has(#res.on){z-index:12}
 .edge-key[hidden]{display:none}
 .edge-key span{white-space:nowrap}
 .edge-key span::before{content:"";display:inline-block;width:18px;margin-inline-end:6px;vertical-align:.24em;border-top:2px dashed var(--evidence2)}
-.source-mark{display:inline-block;margin-inline-end:.38em}
-.chip .evidence-mark{margin-inline-start:.25em}
+.source-mark{margin-inline-end:.25em}
+.chip-wrap{display:inline-flex;align-items:center;gap:2px}
 .n{position:absolute;width:196px;height:72px;direction:ltr;border:1px solid var(--line);border-left:4px solid var(--u);border-radius:14px;padding:8px 10px 8px 9px;background:var(--card);cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:0 1px 2px var(--shadow),0 4px 14px var(--shadow);user-select:none;-webkit-user-select:none;transition:box-shadow .15s,transform .15s}
 .n:hover{box-shadow:0 2px 4px var(--shadow),0 8px 22px var(--shadow)}
 .n.M{border-left-color:var(--m)}.n.F{border-left-color:var(--f)}
@@ -81,9 +84,9 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .ctl svg{width:21px;height:21px}
 #hint{position:absolute;right:14px;bottom:16px;margin:0;max-width:calc(100% - 100px);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;color:var(--muted);z-index:3;transition:opacity .4s;box-shadow:0 4px 16px var(--shadow)}
 #hint.off{opacity:0;pointer-events:none}
-#det{position:fixed;z-index:10;background:var(--panel);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 -8px 36px #0003;left:0;right:0;bottom:0;max-height:78vh;border-radius:22px 22px 0 0;padding:6px 20px 30px;transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.7,.2,1);visibility:hidden}
-#det.on{transform:none;visibility:visible}
-@media(min-width:900px){#det{top:var(--ht,64px);left:auto;right:0;width:420px;max-height:none;border-radius:0;transform:translateX(105%);box-shadow:-8px 0 36px #0002;border-left:1px solid var(--line)}}
+#det,#news{position:fixed;z-index:10;background:var(--panel);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 -8px 36px #0003;left:0;right:0;bottom:0;max-height:78vh;border-radius:22px 22px 0 0;padding:6px 20px 30px;transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.7,.2,1);visibility:hidden}
+#det.on,#news.on{transform:none;visibility:visible}
+@media(min-width:900px){#det,#news{top:var(--ht,64px);left:auto;right:0;width:420px;max-height:none;border-radius:0;transform:translateX(105%);box-shadow:-8px 0 36px #0002;border-left:1px solid var(--line)}}
 .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 8px}
 @media(min-width:900px){.grab{display:none}}
 .dh{display:flex;gap:10px;align-items:flex-start;position:sticky;top:-6px;background:var(--panel);padding:8px 0 6px;z-index:1}
@@ -118,6 +121,11 @@ img.av.cropped,img.ph.cropped{object-fit:contain;background:var(--chip)}
 .viewer-path bdi{font-weight:500}
 
 .alt{color:var(--muted);font-size:14px;margin:2px 0}
+.ai{position:relative;display:inline-block;margin-inline-start:.3em;color:var(--muted);cursor:help;line-height:1;vertical-align:-.1em;border-radius:4px}
+.ai svg{width:1.05em;height:1.05em;display:block}
+.ai:focus{outline:2px solid var(--line);outline-offset:1px}
+.ai:hover::after,.ai:focus::after{content:attr(aria-label);position:absolute;inset-block-end:100%;border-bottom:5px solid transparent;background-clip:padding-box;inset-inline-start:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:400;padding:2px 8px;border-radius:6px;background:var(--ink);color:var(--panel);z-index:5}
+.ai.off::after{display:none}
 .hero .alt:first-child{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
 .go{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:12px;background:var(--band);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer;margin:12px 0 4px;box-shadow:0 2px 8px var(--shadow)}
 .go:hover{background:var(--band2)}
@@ -153,14 +161,40 @@ a{color:var(--acc)}
 .gi figcaption{font-size:14px;display:grid;gap:2px;min-width:0;overflow-wrap:anywhere}.gi b{font-weight:600}.gi small{color:var(--muted)}
 .gi p{margin:2px 0;white-space:pre-line;color:var(--muted);overflow-wrap:anywhere}
 .tag{justify-self:start;font-size:12px;font-weight:600;line-height:1.4;padding:2px 9px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--muted)}
-.ev a.sl{display:inline-block;font-size:13px;margin-top:3px}
+.ev .ev-source{margin-top:3px}
+.ev a.sl{font-size:13px}
 .ev .age{color:var(--muted);font-size:14px;white-space:nowrap}
 .ev .lk{all:unset;cursor:pointer;color:var(--acc);font-size:14px}.ev .lk:hover{text-decoration:underline}.ev .lk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .ev small.sn{font-style:italic}
 .ev small.pn{font-size:12px}
 .ev a.map{display:inline-block;vertical-align:-3px;width:16px;height:16px;color:var(--acc);border-radius:4px}.ev a.map svg{width:16px;height:16px}.ev a.map:hover{color:var(--ink)}.ev a.map:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .doc{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:500}
-@media(prefers-reduced-motion:reduce){#det,#scrim,#hint,#w.anim,.n{transition:none}}
+#news-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 14px;border:1px solid #ffffff40;border-radius:12px;background:#ffffff14;color:#fff;font-weight:500;font-size:15px;cursor:pointer;position:relative}
+#news-btn[hidden]{display:none}
+#news-btn:hover,#news-btn[aria-expanded=true]{background:#ffffff2b}
+#news-btn:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+#news-btn svg{width:19px;height:19px;flex:none}
+.badge{min-width:20px;padding:0 6px;border-radius:999px;background:var(--acc);color:#1c2622;font-size:12px;font-weight:600;line-height:20px;text-align:center}
+.badge[hidden]{display:none}
+@media(max-width:700px){.ttl{flex-basis:200px}.sw{order:2;flex-basis:100%}#news-btn{padding:0}#news-btn .lbl{display:none}#news-btn .badge{position:absolute;top:-6px;right:-6px}}
+.nh{display:flex;gap:10px;align-items:flex-start;position:sticky;top:-6px;background:var(--panel);padding:8px 0 10px;z-index:1;border-bottom:1px solid var(--line)}
+.nh>div{flex:1}
+.nh h2{margin:0;font:700 26px/1.15 "Frank Ruhl Libre",Georgia,serif}
+.nh p{margin:4px 0 0;color:var(--muted);font-size:13px}
+#news h3{margin:20px 0 10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nl{list-style:none;margin:0 0 0 5px;padding:0}
+.nl li{position:relative;padding:0 0 16px 18px;border-inline-start:2px solid var(--line);overflow-wrap:anywhere;font-size:15px}
+.nl li:last-child{padding-bottom:2px;border-inline-start-color:transparent}
+.nl li::before{content:"";position:absolute;left:-7px;top:4px;width:8px;height:8px;border:2px solid var(--wire);border-radius:50%;background:var(--panel)}
+.nl li.new::before{border-color:var(--acc);background:var(--acc)}
+.nl time{display:block;color:var(--muted);font-size:12.5px;line-height:1.35;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.nl .tag{margin-inline-start:8px;padding:0 7px;border-color:var(--acc);background:transparent;color:var(--ink);font-size:11px}
+.nl a.pl{font-weight:500;text-underline-offset:3px;text-decoration-thickness:1px;border-radius:4px}
+.nl a:focus-visible,.back:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.back{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 100%;color:var(--acc);font-size:14px;font-weight:500;min-height:32px;display:flex;align-items:center;gap:4px;border-radius:6px}
+.dh:has(.back){flex-wrap:wrap}
+.dh:has(.back) h2{flex-basis:60%}
+@media(prefers-reduced-motion:reduce){#det,#news,#scrim,#hint,#w.anim,.n{transition:none}}
 </style>
 </head>
 <body>
@@ -170,6 +204,7 @@ a{color:var(--acc)}
     <input id="q" type="search" placeholder="Search by name, in English or Hebrew" aria-label="Search for a person in the tree" autocomplete="off">
     <ul id="res"></ul>
   </div>
+  <button id="news-btn" type="button" aria-controls="news" aria-expanded="false" aria-label="What's new" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span class="lbl">What's new</span><span class="badge" id="news-n" hidden></span></button>
 </header>
 <main id="vp" aria-label="Family tree">
   <div id="w"></div>
@@ -183,6 +218,7 @@ a{color:var(--acc)}
 </main>
 <div id="scrim"></div>
 <aside id="det" aria-label="Person details"></aside>
+<aside id="news" aria-label="What's new in the tree"></aside>
 <script>
 // GEDCOM -> viewer data, the same rules as genealogy/tree-viewer/build_tree_page.py
 function parseGed(buf,homeName){
@@ -266,8 +302,10 @@ for(const n of root.kids){
       for(const[t,key]of[['_MARNM','m'],['NICK','k'],['_FORMERNAME','f'],['NPFX','x']])if(kv(k,t))nm[key]=clean(kv(k,t));
       // Keep direct NAME citations distinct from citations under a name note.
       const cs=cites(k,'Name');nm.q=strongestCitation(cs);
-      if(notes(k).some(t=>/AI (translation|transliteration)/i.test(t)))nm.ai=1;N.push(nm);
-      nsrc.push(...cs,...noteCitations(k,'Name note'))}
+      // a generated name (its NOTE says it is an AI translation or transliteration) gets the AI sparkle mark in place of
+      // a quality badge, and its placeholder "no document" citation is not listed as a source card
+      if(notes(k).some(t=>/\bAI\b[^.]*\btrans(lation|literation)/i.test(t)))nm.ai=1;N.push(nm);
+      if(!nm.ai)nsrc.push(...cs,...noteCitations(k,'Name note'))}
     if(!N.length)N.push({g:'',s:''});
     const srcs=[],ev=events(n,srcs),so=[...cites(n),...noteCitations(n),...nsrc,...srcs];
     const bi=ev.find(e=>e.k==='BIRT'),de=ev.find(e=>e.k==='DEAT');
@@ -510,13 +548,48 @@ function linkify(text){
       out.push(el('a',{href:part,target:'_blank',rel:'noopener noreferrer'},'Link to source'+(host?` (${host})`:'')))}
     else if(part)out.push(document.createTextNode(part))}
   return out}
+// One viewport-positioned explanation, outside the scrolling details panel so it is not clipped.
+const evidenceTip=el('div',{id:'evidence-tip',class:'evidence-tip',hidden:'','aria-hidden':'true'});
+document.body.append(evidenceTip);
+let activeBadge=null,pinned=false,tipTimer;
+function closeEvidence(){
+  clearTimeout(tipTimer);
+  if(!activeBadge)return false;
+  activeBadge.setAttribute('aria-expanded','false');activeBadge=null;pinned=false;evidenceTip.hidden=true;
+  return true;
+}
+function openEvidence(badge,pin){
+  closeEvidence();activeBadge=badge;pinned=pin;
+  badge.setAttribute('aria-expanded','true');evidenceTip.textContent=badge.getAttribute('aria-label');evidenceTip.hidden=false;
+  const r=badge.getBoundingClientRect(),width=evidenceTip.offsetWidth,height=evidenceTip.offsetHeight;
+  evidenceTip.style.left=Math.max(8,Math.min(innerWidth-width-8,r.left+(r.width-width)/2))+'px';
+  evidenceTip.style.top=Math.max(8,r.bottom+4+height<=innerHeight-8?r.bottom+4:r.top-height-4)+'px';
+}
+function leaveEvidence(){if(!pinned){clearTimeout(tipTimer);tipTimer=setTimeout(closeEvidence,160)}}
+evidenceTip.addEventListener('pointerenter',()=>clearTimeout(tipTimer));
+evidenceTip.addEventListener('pointerleave',leaveEvidence);
+document.addEventListener('pointerdown',e=>{if(activeBadge&&!activeBadge.contains(e.target)&&!evidenceTip.contains(e.target))closeEvidence()});
+det.addEventListener('scroll',closeEvidence);addEventListener('resize',closeEvidence);
 function indicator(mark,extra=''){
   if(!mark)return null;
-  const badge=el('span',{class:`evidence-mark evidence ${mark.kind}${extra?' '+extra:''}`,role:'img',title:mark.label,'aria-label':mark.label});
-  badge.innerHTML=`<svg viewBox="-9 -9 18 18" aria-hidden="true">${glyph[mark.shape]}</svg>`;return badge;
+  const badge=el('button',{type:'button',class:`evidence-mark evidence ${mark.kind}${extra?' '+extra:''}`,
+    'aria-label':mark.label,'aria-controls':evidenceTip.id,'aria-expanded':'false',on:()=>{
+      if(activeBadge===badge&&pinned)closeEvidence();else openEvidence(badge,true);
+    }});
+  badge.innerHTML=`<svg viewBox="-9 -9 18 18" aria-hidden="true">${glyph[mark.shape]}</svg>`;
+  badge.addEventListener('pointerenter',e=>{
+    if(e.pointerType!=='mouse')return;
+    if(activeBadge===badge)clearTimeout(tipTimer);else if(!pinned)openEvidence(badge,false);
+  });
+  badge.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&activeBadge===badge)leaveEvidence()});
+  badge.addEventListener('blur',()=>{if(activeBadge===badge&&pinned)closeEvidence()});
+  return badge;
 }
-const chip=(id,status)=>el('button',{class:'chip',type:'button',dir:'auto',on:()=>show(id)},P[id].n,
-  yrs(P[id])?el('small',{},yrs(P[id])):null,indicator(linkMark[status]));
+function chip(id,status){
+  const person=el('button',{class:'chip',type:'button',dir:'auto',on:()=>show(id)},P[id].n,
+    yrs(P[id])?el('small',{},yrs(P[id])):null);
+  const badge=indicator(linkMark[status]);return badge?el('span',{class:'chip-wrap'},person,badge):person;
+}
 function events(list,born){
   if(!list?.length)return null;
   return el('dl',{class:'ev'},list.map(e=>{const age=born&&e.k!=='BIRT'&&!e.a?ageText(born,e.r):'';
@@ -529,7 +602,8 @@ function events(list,born){
     e.a?el('small',{},'Age: '+e.a):null,
     e.c?el('small',{},'Cause: '+e.c):null,
     e.n?el('small',{},linkify(e.n)):null,
-    e.f?el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},indicator(citationMark[e.fq],'source-mark'),'Source: '+e.ft):null,
+    e.f?el('div',{class:'ev-source'},indicator(citationMark[e.fq],'source-mark'),
+      el('a',{class:'sl',href:e.f,target:'_blank',rel:'noopener'},'Source: '+e.ft)):null,
     e.fn?el('small',{class:'sn',dir:'auto'},e.fn):null))}))}
 // a person's life in date order: their own events, and from their families the marriage and the
 // births of their children. Undated events keep their place: birth first, death and burial last,
@@ -739,12 +813,14 @@ function viewerPanel(id){
   panel.append(el('p',{},el('strong',{},'Viewer: '),who),status,controls,pathArea);summary();return panel;
 }
 function show(id){
-  const p=P[id];if(!p)return;sel=id;
+  const p=P[id];if(!p)return;closeEvidence();closeNews();sel=id;
+  // the way back to the news stays while the panel it opened stays open
+  fromNews=viaNews||fromNews&&det.classList.contains('on');viaNews=false;
   for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel');
   w.querySelector(`.n[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const alt=[];
   p.N.forEach((n,i)=>{const full=[n.x,n.g,n.s].filter(Boolean).join(' ');
-    if(i&&full)alt.push(el('div',{class:'alt',dir:'auto'},'Also known as: '+full,indicator(factMark[n.q],'fact-mark'),n.ai?' (AI transliteration, not attested)':null));
+    if(i&&full)alt.push(el('div',{class:'alt',dir:'auto'},'Also known as: '+full,n.ai?aiIcon():indicator(factMark[n.q],'fact-mark')));
     else if(n.x)alt.push(el('div',{class:'alt'},'Title: '+n.x));
     for(const [label,value] of [['Married name',n.m],['Nickname',n.k],['Former name',n.f]])if(value)alt.push(el('div',{class:'alt',dir:'auto'},label+': '+value));});
   const par=parents(id),sib=siblings(id),tl=timeline(id),born=gdate((p.ev||[]).find(e=>e.k==='BIRT')?.r);
@@ -765,7 +841,7 @@ function show(id){
   const gal=gallery(p);
   det.replaceChildren(...[
     el('div',{class:'grab'}),
-    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n,indicator(factMark[p.N[0]?.q],'fact-mark')),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
+    el('div',{class:'dh'},el('h2',{dir:'auto'},p.n,p.N[0]?.ai?aiIcon():indicator(factMark[p.N[0]?.q],'fact-mark')),bigBtn(),el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:hide},'×')),
     el('div',{class:'hero'},photo(id,p),el('div',{},yrs(p)?el('div',{class:'alt'},yrs(p)):null,alt)),
     viewerPanel(id),
     id!==focus?el('button',{class:'go',type:'button',on:()=>{setFocus(id);if(innerWidth<900)hide();else setBig(false)}},'Show the tree around '+p.n):null,
@@ -778,8 +854,14 @@ function show(id){
     gal.length?el('h3',{},'Photos and documents'):null,gal,
     p.so?.length?el('h3',{},'Sources'):null,sources(p.so),
     D.photos?el('p',{class:'priv'},'Tree ID: I'+id):null].flat().filter(c=>c!=null&&c!==''));
+  if(fromNews)det.querySelector('.dh').prepend(el('button',{class:'back',type:'button',on:()=>openNews()},'‹ What\'s new'));
   det.scrollTop=0;det.classList.add('on');
 }
+// a sparkle next to a name that is an AI translation; "AI translation" appears on hover, keyboard focus or tap, and to a screen reader
+const AI_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 1.2Q11.16 7.84 17.8 9.5Q11.16 11.16 9.5 17.8Q7.84 11.16 1.2 9.5Q7.84 7.84 9.5 1.2Z" fill="#2196F3" stroke="#2196F3" stroke-width="1.2" stroke-linejoin="round"/><path d="M19 14.8Q19.84 18.16 23.2 19Q19.84 19.84 19 23.2Q18.16 19.84 14.8 19Q18.16 18.16 19 14.8Z" fill="#7E57C2" stroke="#7E57C2" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+function aiIcon(){const x=el('span',{class:'ai',tabindex:'0',role:'img','aria-label':'AI translation'});x.innerHTML=AI_SVG;
+  x.addEventListener('click',e=>{e.stopPropagation();x.classList.remove('off');x.focus()});
+  const on=()=>x.classList.remove('off');x.addEventListener('mouseleave',on);x.addEventListener('blur',on);return x}
 // profile photo at the top of the details
 function photo(id,p){
   const o=prof(p);if(!o)return null;
@@ -800,12 +882,12 @@ const ICON_SHRINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 function bigBtn(){const on=det.classList.contains('big'),label=on?'Back to the side panel':'Open in a large window';
   const b=el('button',{class:'x xb',type:'button','aria-label':label,title:label,'aria-pressed':on?'true':'false',on:()=>setBig(!det.classList.contains('big'))});
   b.innerHTML=on?ICON_SHRINK:ICON_GROW;return b}
-function setBig(on){det.classList.toggle('big',on);scrim.classList.toggle('on',on);
+function setBig(on){closeEvidence();det.classList.toggle('big',on);scrim.classList.toggle('on',on);
   if(on)det.setAttribute('aria-modal','true');else det.removeAttribute('aria-modal');
   const old=det.querySelector('.xb');if(old){const b=bigBtn();old.replaceWith(b);b.focus()}}
 scrim.addEventListener('click',()=>setBig(false));
 function hide(){setBig(false);det.classList.remove('on');sel=null;for(const n of w.querySelectorAll('.n.sel'))n.classList.remove('sel')}
-addEventListener('keydown',e=>{if(e.key==='Escape'){if(det.classList.contains('big'))setBig(false);else hide();res.classList.remove('on')}});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(closeEvidence())return;const t=document.querySelector('.ai:hover:not(.off),.ai:focus:not(.off)');if(t){t.classList.add('off');return}if(det.classList.contains('big'))setBig(false);else hide();res.classList.remove('on')}});
 
 // search
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ł/g,'l').replace(/[׳'"״]/g,'');
@@ -820,6 +902,80 @@ q.addEventListener('input',()=>{
 res.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value='';res.classList.remove('on');q.blur();setFocus(b.dataset.id);show(b.dataset.id)});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.sw'))res.classList.remove('on')});
 
+// What's new: the updates listed in NEWS.md, one per line, "- 2026-12-23T20:33Z What changed." (times in UTC).
+// Times are shown in the reader's own time zone, and a person's name opens their profile.
+const news=document.getElementById('news'),newsBtn=document.getElementById('news-btn'),newsN=document.getElementById('news-n');
+const newsKey='helfgott-tree-news-seen';
+let newsItems=[],newsSince=Infinity,fromNews=false,viaNews=false,nameIds,nameRe;
+function parseNews(text){
+  return text.split('\n').map(l=>/^[-*] +(\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z) +(.*\S)/.exec(l)).filter(Boolean)
+    .map(m=>({iso:m[1],t:Date.parse(m[1]),text:m[2]})).filter(x=>!isNaN(x.t)).sort((a,b)=>b.t-a.t)}
+// Full names (given name and surname) as they appear in the tree. A name shared by two people is left
+// as plain text; a line can name the person with a link instead: [Name](#p500113), or the full address.
+function indexNames(){
+  if(nameIds)return;nameIds=new Map();
+  for(const[id,p]of Object.entries(P))for(const n of p.N)for(const s of [n.s,n.m,n.f]){
+    if(!n.g||!s)continue;const key=(n.g+' '+s).replace(/\s+/g,' ').toLowerCase();
+    nameIds.set(key,nameIds.has(key)&&nameIds.get(key)!==id?'':id)}
+  const keys=[...nameIds.keys()].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+  nameRe=keys.length?new RegExp('(?<![\\p{L}\\p{M}])(?:'+keys.join('|')+')(?![\\p{L}\\p{M}])','giu'):null}
+function personLink(id,label){
+  return el('a',{class:'pl',href:'#p'+id,on:e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+    e.preventDefault();closeNews();viaNews=true;setFocus(id);show(id)}},el('bdi',{},label))}
+function autoLink(text){
+  indexNames();if(!nameRe||!text)return[text];
+  const out=[];let last=0;
+  for(const m of text.matchAll(nameRe)){const id=nameIds.get(m[0].toLowerCase());if(!id)continue;
+    out.push(text.slice(last,m.index),personLink(id,m[0]));last=m.index+m[0].length}
+  out.push(text.slice(last));return out}
+function newsText(text){
+  const out=[],link=/\[([^\]]+)\]\(([^)\s]+)\)/g;text=text.replace(/`/g,'');let last=0;
+  for(const m of text.matchAll(link)){
+    out.push(...autoLink(text.slice(last,m.index)));last=m.index+m[0].length;
+    const person=/^(?:https:\/\/gilhelfgott\.github\.io\/Helfgott-family\/(?:index\.html)?)?#p(\d+)$/i.exec(m[2]);
+    if(person&&P[person[1]])out.push(personLink(person[1],m[1]));
+    else if(/^https:\/\//.test(m[2])&&!person)out.push(el('a',{href:m[2],target:'_blank',rel:'noopener noreferrer'},m[1]));
+    else out.push(m[1])}
+  out.push(...autoLink(text.slice(last)));return out}
+function renderNews(){
+  const day=d=>d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  const now=new Date(),today=day(now),yesterday=day(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1));
+  const zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const out=[el('div',{class:'grab'}),el('div',{class:'nh'},
+    el('div',{},el('h2',{},'What\'s new'),el('p',{},'Updates to the family tree, in your local time'+(zone?` (${zone.replace(/_/g,' ')})`:''))),
+    el('button',{class:'x',type:'button','aria-label':'Close',title:'Close',on:()=>{closeNews();newsBtn.focus()}},'×'))];
+  let last='',list;
+  for(const item of newsItems){
+    const d=new Date(item.t),label=day(d);
+    if(label!==last){last=label;list=el('ul',{class:'nl'});
+      out.push(el('h3',{},label===today?'Today · '+label:label===yesterday?'Yesterday · '+label:label),list)}
+    const fresh=item.t>newsSince;
+    list.append(el('li',fresh?{class:'new'}:{},el('time',{datetime:item.iso},d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}),
+      fresh?el('span',{class:'tag'},'New'):null),newsText(item.text)))}
+  news.replaceChildren(...out)}
+function openNews(){
+  hide();closeEvidence();res.classList.remove('on');
+  if(!news.childElementCount)renderNews();
+  news.classList.add('on');newsBtn.setAttribute('aria-expanded','true');newsN.hidden=true;
+  newsBtn.setAttribute('aria-label','What\'s new');
+  try{localStorage.setItem(newsKey,String(newsItems[0].t))}catch{}
+  news.querySelector('.x').focus({preventScroll:true})}
+function closeNews(){
+  if(!news.classList.contains('on'))return false;
+  closeEvidence();news.classList.remove('on');newsBtn.setAttribute('aria-expanded','false');return true}
+newsBtn.addEventListener('click',()=>{if(!closeNews())openNews()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&closeNews())newsBtn.focus()});
+async function loadNews(){
+  try{const r=await fetch('NEWS.md',{cache:'no-cache'});if(!r.ok)return;newsItems=parseNews(await r.text())}catch{return}
+  if(!newsItems.length)return;
+  // what arrived since the reader last opened the panel; nothing is marked on a first visit
+  let seen=0;try{seen=+localStorage.getItem(newsKey)||0;if(!seen)localStorage.setItem(newsKey,String(newsItems[0].t))}catch{}
+  newsSince=seen||Infinity;
+  const n=newsItems.filter(x=>x.t>newsSince).length;
+  if(n){newsN.textContent=n>99?'99+':n;newsN.hidden=false;newsBtn.setAttribute('aria-label',`What's new, ${n} new`)}
+  newsBtn.hidden=false;setHt()}
+
 // start
 document.getElementById('sub').textContent=`${Object.keys(P).length} people`+(D.built?` · updated ${new Date(D.built+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`:'')+(D.hidden?' · living people hidden':'');
 const setHt=()=>document.documentElement.style.setProperty('--ht',document.querySelector('header').offsetHeight+'px');
@@ -830,6 +986,7 @@ let rw=vp.clientWidth;
 const ro=new ResizeObserver(()=>{setHt();if(Math.abs(vp.clientWidth-rw)>40){rw=vp.clientWidth;center()}});
 ro.observe(vp);
 setTimeout(()=>hint.classList.add('off'),9000);
+loadNews();
 })();
 </script>
 </body>

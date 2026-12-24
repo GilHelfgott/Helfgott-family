@@ -1,0 +1,38 @@
+0 @I600205@ INDI
+1 NAME Ksiel /Pinczowski/
+2 GIVN Ksiel
+2 SURN Pinczowski
+2 SOUR @S600267@
+3 PAGE Birth act 506/1902 (no surname in the child's name field; surname from the signed paternity acknowledgment by Moszek Wulf Pinczowski and legitimation by the parents' marriage 17/1905)
+3 QUAY 3
+1 NAME קסיאל /פינצ׳ובסקי/
+2 GIVN קסיאל
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1902
+2 PLAC House 6, Pogwizdów, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600267@
+3 PAGE Birth act 506/1902, mother Chawa Mindel Pencowska, father column blank, signed paternity acknowledgment by Moszek Wulf Pinczowski
+3 QUAY 3
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 31 DEC 1902
+2 PLAC House 6, Pogwizdów, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600267@
+3 PAGE Birth act 506/1902
+3 QUAY 3
+1 FAMC @F500059@
+1 NOTE Son of Moszek Wulf Pinczowski of Tarnów and Chawa Mindel Pencowska, daughter of Gitla Pencowska and Chaskel Helfgott of Tarnów. Born out of wedlock; the father column of his birth act is blank, but a signed remark in the act records Moszek Wulf Pinczowski acknowledging paternity, and the act notes the child was legitimated following his parents' marriage in Tarnów on 6 March 1905 (marriage act 17/1905) -- unlike his brother Abraham Mendel, whose act has no acknowledgment. Witnesses: Leib Halberstam, Talmudist, and Pinkas Unterberger, synagogue attendant, of Tarnów; circumciser Pinkas Goldwasser and midwife Sara Reinhold (readings from the scan). No parental ages recorded. Nothing found of him after 1902 so far: no Tarnów death 1904-1939 or marriage 1920-1939 in JRI-Poland, and no match in Yad Vashem Names, Arolsen online or USHMM Survivors and Victims (searched 24 December 2026, variants in Slack #main).
+2 SOUR @S600267@
+3 PAGE Birth act 506/1902
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600205.jpg
+2 TITL Tarnow Jewish civil register, birth act 506/1902 (Ksiel Pinczowski)

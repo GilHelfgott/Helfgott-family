@@ -1,0 +1,57 @@
+0 @I600172@ INDI
+1 NAME David Morris /Fertig/
+2 GIVN David Morris
+2 SURN Fertig
+2 SOUR @S600211@
+3 PAGE application rid 1997634
+3 QUAY 2
+1 NAME דוד מוריס /פרטיג/
+2 GIVN דוד מוריס
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name David Morris /Fertig/; this Hebrew form is not attested.
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
+1 NAME Dave /Fertig/
+2 GIVN Dave
+2 SURN Fertig
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, line 15, enumerated name
+3 QUAY 2
+1 SEX M
+1 FAMC @F600072@
+1 BIRT
+2 DATE BET 17 OCT 1929 AND 18 OCT 1929
+2 PLAC Brooklyn, Kings County, New York, United States
+2 NOTE The two application-file records differ by one day. The death file repeats 18 October; no original birth record has been used to settle the discrepancy.
+2 SOUR @S600212@
+3 PAGE application rid 1997635, 17 October
+3 QUAY 2
+2 SOUR @S600211@
+3 PAGE application rid 1997634, 18 October
+3 QUAY 2
+2 SOUR @S600214@
+3 PAGE death record rid 1234837, 18 October
+3 QUAY 2
+1 DEAT Y
+2 DATE 28 AUG 2006
+2 PLAC North Hempstead, Nassau County, New York, United States
+2 SOUR @S600214@
+3 PAGE death record rid 1234837
+3 QUAY 2
+2 SOUR @S600215@
+3 PAGE FOIL death-index row, state file no. 056884
+3 QUAY 2
+1 NOTE Both Social Security applications name Max Fertig and Rose Cooper as his parents. The 1940 census lists David; the 1950 census lists Dave.
+2 SOUR @S600211@
+3 PAGE application rid 1997634, parents
+3 QUAY 2
+2 SOUR @S600212@
+3 PAGE application rid 1997635, parents
+3 QUAY 2
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, David or Dave Fertig
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, David or Dave Fertig
+3 QUAY 2

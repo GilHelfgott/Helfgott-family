@@ -2,6 +2,11 @@
 1 HUSB @I500108@
 1 WIFE @I600107@
 1 CHIL @I600108@
+1 CHIL @I600171@
+1 CHIL @I600172@
+1 CHIL @I600173@
+1 CHIL @I600174@
+1 CHIL @I600175@
 1 MARR
 2 DATE 30 JAN 1926
 2 PLAC Bronx, New York City, New York, United States
@@ -11,4 +16,21 @@
 1 NOTE The 1950 census lists Hilda as daughter in Max and Rose Fertig's household.
 2 SOUR @S600173@
 3 PAGE Kings County, New York, Fertig household
+3 QUAY 2
+1 NOTE The 1940 and 1950 census schedules name Leo, David or Dave, Gloria, Martin and Edward in the household, with son or daughter relationships to the head.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, Fertig household
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, Fertig household
+3 QUAY 2
+1 NOTE The applications of Leo Israel and David Morris separately name Max Fertig and Rose Cooper as their parents. The records for the other children do not supply that same independent named-parent confirmation.
+2 SOUR @S600210@
+3 PAGE application rid 1997618, parents
+3 QUAY 2
+2 SOUR @S600211@
+3 PAGE application rid 1997634, parents
+3 QUAY 2
+2 SOUR @S600212@
+3 PAGE application rid 1997635, parents
 3 QUAY 2
