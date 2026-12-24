@@ -1,0 +1,29 @@
+0 @I600190@ INDI
+1 NAME Chana /Szuley/
+2 GIVN Chana
+2 SURN Szuley
+2 SOUR @S600231@
+3 PAGE Birth act 2128/1831
+3 QUAY 3
+1 NAME חנה /שולי/
+2 GIVN חנה
+2 SURN שולי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600235@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE 14 MAY 1831
+2 PLAC Tarnow, Galicia, Austrian Empire
+2 SOUR @S600231@
+3 PAGE Birth act 2128/1831, parents Jacob Szuley and Chaje
+3 QUAY 3
+1 FAMC @F600082@
+1 NOTE Sister of Wigdor Schilley (b.1834): her birth act names the same parents, Jacob Szuley and Chaje, as his.
+2 SOUR @S600231@
+3 PAGE Birth act 2128/1831
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600190.jpg
+2 TITL Tarnow Jewish civil register, birth act 2128/1831 (Chana Szuley)
