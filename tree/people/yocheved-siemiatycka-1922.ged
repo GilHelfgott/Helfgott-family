@@ -65,10 +65,13 @@
 1 BURI
 2 DATE 12 APR 2015
 2 PLAC Zikim Cemetery, Israel
-2 NOTE The film shows pictures from her funeral at Kibbutz Zikim, captioned 12 April 2015.
+2 NOTE The film shows pictures from her funeral at Kibbutz Zikim, captioned 12 April 2015. The date comes from that caption only; Gil's own knowledge confirms the place, not the date.
 2 SOUR @S600145@
 3 PAGE 20:51
 3 QUAY 1
+2 SOUR @S690003@
+3 PAGE Gil's own knowledge that his grandmother is buried at Kibbutz Zikim
+3 QUAY 3
 1 EVEN
 2 TYPE Flight from Warsaw
 2 DATE BET 1939 AND 1940
@@ -121,6 +124,9 @@
 2 SOUR @S600145@
 3 PAGE 16:55-17:04, 18:09, 21:11
 3 QUAY 1
+2 SOUR @S690003@
+3 PAGE Gil's own knowledge that his grandmother lived at Kibbutz Zikim; not when she moved there
+3 QUAY 3
 1 NAME Julja /Helfgott/
 2 GIVN Julja
 2 TYPE aka

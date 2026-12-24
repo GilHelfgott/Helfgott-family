@@ -1,0 +1,43 @@
+0 @I600164@ INDI
+1 NAME Mendel /Pinczowski/
+2 GIVN Mendel
+2 SURN Pinczowski
+2 SOUR @S600206@
+3 PAGE Act 63/1889
+3 QUAY 3
+1 NAME מנדל /פינצ׳ובסקי/
+2 GIVN מנדל
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Mendel /Pinczowski/; this Hebrew form is not attested.
+2 SOUR @S600219@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE ABT 1826
+2 NOTE Estimated from age 63 at death.
+2 SOUR @S600206@
+3 PAGE Act 63/1889, age at death
+3 QUAY 2
+1 DEAT Y
+2 DATE @#DJULIAN@ 17 DEC 1889
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE 17 December as written, the day before the act. Treated as Old Style; the record does not give a paired date.
+2 SOUR @S600206@
+3 PAGE Act 63/1889
+3 QUAY 3
+1 OCCU Baker
+2 DATE 1889
+2 SOUR @S600206@
+3 PAGE Act 63/1889
+3 QUAY 3
+1 FAMS @F600090@
+1 NOTE The act names his parents as Mowsz Wolf and Entla née Szmuklerz. Their identities outside this record are not established.
+2 SOUR @S600206@
+3 PAGE Act 63/1889, parent names
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600164.jpg
+2 TITL Stopnica death act 63/1889
+2 _TYPE Death record

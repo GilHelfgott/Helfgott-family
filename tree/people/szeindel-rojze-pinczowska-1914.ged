@@ -1,0 +1,38 @@
+0 @I600204@ INDI
+1 NAME Szeindel Rojze /Pinczowska/
+2 GIVN Szeindel Rojze
+2 SURN Pinczowska
+2 SOUR @S600265@
+3 PAGE Birth act 21/1914
+3 QUAY 3
+1 NAME שיינדל רויזה /פינצ׳ובסקה/
+2 GIVN שיינדל רויזה
+2 SURN פינצ׳ובסקה
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE 17 JAN 1914
+2 PLAC ul. Lwowska 73, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600265@
+3 PAGE Birth act 21/1914, parents Moszek Wulf Pinczowski and Chawa Mindel Pencowska
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 24 JAN 1914
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600265@
+3 PAGE Birth act 21/1914 (no house or synagogue specified)
+3 QUAY 3
+1 FAMC @F500059@
+1 NOTE Daughter of Moszek Wulf Pinczowski, poultry dealer (handlarz drobiu) in Tarnów, and Chawa Mindel Pencowska, described in the act as the out-of-wedlock daughter of Gitla Pencowska and Chaskel Helfgott of Tarnów; the act refers to the parents' civil marriage 17/1905. Born in wedlock. Witness column: Mayer Schidler and Chaim Mendel Rossler of Tarnów; midwife S. Reinhold. A faint purple date in the midwife column appears to end in 1926; its exact reading and purpose are not confirmed.
+2 SOUR @S600265@
+3 PAGE Birth act 21/1914
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600204.jpg
+2 TITL Tarnow Jewish civil register, birth act 21/1914 (Szeindel Rojze Pinczowska)

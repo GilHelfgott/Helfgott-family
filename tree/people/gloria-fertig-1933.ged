@@ -1,0 +1,36 @@
+0 @I600173@ INDI
+1 NAME Gloria /Fertig/
+2 GIVN Gloria
+2 SURN Fertig
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9
+3 QUAY 2
+1 NAME גלוריה /פרטיג/
+2 GIVN גלוריה
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Gloria /Fertig/; this Hebrew form is not attested.
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
+1 SEX F
+1 FAMC @F600072@
+1 BIRT
+2 DATE ABT 1933
+2 PLAC New York, United States
+2 NOTE Estimated from the census, not an exact birth date.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, age 7
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, line 16, age 17
+3 QUAY 2
+1 NOTE Both census schedules list Gloria as a daughter in the Fertig household. A 1955 Brooklyn marriage-license index entry for Gloria Fertig and Irwin Greenblatt is a name and place match; the index does not name her parents.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, Gloria Fertig
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, Gloria Fertig
+3 QUAY 2
+2 SOUR @S600217@
+3 PAGE Brooklyn 1955, sequence 3989
+3 QUAY 2

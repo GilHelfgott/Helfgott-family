@@ -1,0 +1,49 @@
+0 @I600183@ INDI
+1 NAME Lazar /Weisenberg/
+2 GIVN Lazar
+2 SURN Weisenberg
+2 SOUR @S600227@
+3 PAGE Marriage act 71/1894 (= 72/1894)
+3 QUAY 3
+1 NAME לזר /וייסנברג/
+2 GIVN לזר
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE ABT 1869
+2 NOTE From his age, 37, in his death act of March 1906.
+2 SOUR @S600228@
+3 PAGE Death act 48/1906
+3 QUAY 2
+1 DEAT
+2 DATE 5 MAR 1906
+2 PLAC Tarnow, Galicia, Austria-Hungary
+2 AGE 37
+2 SOUR @S600228@
+3 PAGE Death act 48/1906
+3 QUAY 3
+1 FAMC @F500045@
+1 FAMS @F600180@
+1 NOTE His marriage act names his parents Nathan Mendel (written Mendel in the /30 copy) and Basia (written Winzlinger in the /31 copy). A later note on the act records that a court dissolved the marriage in 1900.
+2 SOUR @S600227@
+3 PAGE Marriage act 71/1894 (= 72/1894) and later note
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600183.jpg
+2 TITL Tarnow Jewish civil register, marriage act 71/1894 (Lazar Weisenberg and Beile Schmindling), vol. 33/276/0/-/30, scan 228
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600183-2.jpg
+2 TITL Tarnow Jewish civil register, marriage act 72/1894 (Lazar Weisenberg and Beile Schmindling), vol. 33/276/0/-/31, scan 42
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600183-3.jpg
+2 TITL Tarnow Jewish civil register, marriage act 72/1894 continuation and dissolution note (Lazar Weisenberg and Beile Schmindling), vol. 33/276/0/-/31, scan 43
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600183-4.jpg
+2 TITL Tarnow Jewish civil register, death act 48/1906 (Lazar Weisenberg)

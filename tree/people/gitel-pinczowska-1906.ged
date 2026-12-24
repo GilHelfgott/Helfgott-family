@@ -1,0 +1,38 @@
+0 @I600201@ INDI
+1 NAME Gitel /Pinczowska/
+2 GIVN Gitel
+2 SURN Pinczowska
+2 SOUR @S600261@
+3 PAGE Birth act 519/1906
+3 QUAY 3
+1 NAME גיטל /פינצ׳ובסקה/
+2 GIVN גיטל
+2 SURN פינצ׳ובסקה
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE 31 AUG 1906
+2 PLAC ul. Lwowska 72, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600261@
+3 PAGE Birth act 519/1906, parents Moszek Wulf Pinczowski and Chawa Mindel Pencowska
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 1 SEP 1906
+2 PLAC Synagogue, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600261@
+3 PAGE Birth act 519/1906
+3 QUAY 3
+1 FAMC @F500059@
+1 NOTE Daughter of Moszek Wulf Pinczowski, poultry dealer (handlarz drobiu) in Tarnów, and Chawa Mindel Pencowska, described in the act as the out-of-wedlock daughter of Gitla Pencowska and Chaskel Helfgott of Tarnów; the act refers to the parents' civil marriage 17/1905. Born in wedlock. Witness column: Mortche Feingold and Benzion Bochner of Tarnów; midwife Sara Reinhold. The act was entered subsequently by order of the Imperial-Royal district administration in Tarnów, 30 October 1906, no. 53334. A faint later purple date in the midwife column appears to end in 1926; its day, month and purpose are not confirmed.
+2 SOUR @S600261@
+3 PAGE Birth act 519/1906
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600201.jpg
+2 TITL Tarnow Jewish civil register, birth act 519/1906 (Gitel Pinczowska)

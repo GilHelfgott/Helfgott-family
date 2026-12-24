@@ -1,0 +1,58 @@
+0 @I600171@ INDI
+1 NAME Leo Israel /Fertig/
+2 GIVN Leo Israel
+2 SURN Fertig
+2 SOUR @S600210@
+3 PAGE application rid 1997618
+3 QUAY 2
+1 NAME ליאו ישראל /פרטיג/
+2 GIVN ליאו ישראל
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Leo Israel /Fertig/; this Hebrew form is not attested.
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
+1 SEX M
+1 FAMC @F600072@
+1 BIRT
+2 DATE 28 DEC 1927
+2 PLAC New York, United States
+2 NOTE The application city field reads NEW YORK BRO, likely Brooklyn. The field is abbreviated, so the recorded place is kept at New York.
+2 SOUR @S600210@
+3 PAGE application rid 1997618
+3 QUAY 2
+1 DEAT Y
+2 DATE 30 JUL 1986
+2 PLAC North Hempstead, Nassau County, New York, United States
+2 NOTE NUMIDENT records July 1986 without a day; the FOIL death index supplies the day.
+2 SOUR @S600215@
+3 PAGE FOIL death-index row, state file no. 056846
+3 QUAY 2
+2 SOUR @S600213@
+3 PAGE death record rid 1259351, month and year only
+3 QUAY 2
+1 OCCU Accountant
+2 DATE 1950
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, line 14, occupation
+3 QUAY 3
+1 NOTE The Social Security application names Max Fertig and Rose Cooper as his parents; both censuses list Leo as a son in their household. The original 1950 image gives age 22.
+2 SOUR @S600210@
+3 PAGE application rid 1997618, parents
+3 QUAY 2
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, Leo Fertig
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, Leo Fertig
+3 QUAY 2
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600171.jpg
+2 TITL 1950 census, ED 24-3689, printed sheet 8 (NARA image 9)
+2 _TYPE Census
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600171-2.jpg
+2 TITL 1940 census, ED 24-2719, sheet 4B
+2 _TYPE Census

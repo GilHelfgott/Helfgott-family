@@ -1,0 +1,19 @@
+0 @I600187@ INDI
+1 NAME Beile /Schmindling/
+2 GIVN Beile
+2 SURN Schmindling
+2 SOUR @S600227@
+3 PAGE Marriage act 71/1894 (= 72/1894)
+3 QUAY 3
+1 NAME בילה /שמינדלינג/
+2 GIVN בילה
+2 SURN שמינדלינג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX F
+1 FAMS @F600180@
+1 NOTE Wife of Lazar Weisenberg from 31 August 1894; a later note on the marriage act records that a court dissolved the marriage in 1900.
+2 SOUR @S600227@
+3 PAGE Marriage act 71/1894 (= 72/1894) and later note
+3 QUAY 3

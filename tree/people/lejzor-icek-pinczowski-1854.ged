@@ -33,6 +33,30 @@
 2 SOUR @S600143@
 3 PAGE Act 66/1879
 3 QUAY 3
+1 DEAT Y
+2 DATE 4 MAY 1912
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE The act gives 21 April Julian / 4 May Gregorian and says he died that morning.
+2 SOUR @S600204@
+3 PAGE Act 17/1912
+3 QUAY 3
+1 OCCU Tailor
+2 DATE 1882
+2 SOUR @S600205@
+3 PAGE Act 23/1882, occupation of father
+3 QUAY 3
+1 FAMC @F600090@
 1 FAMS @F600054@
 1 NOTE Called Lejzor Icek in his son Moszek Wulf's 1879 birth act and 1905 marriage entry, and Lejzor in his son Monasza's 1900 death act. He could not write in 1879.
-2 CONT Gil's direct ancestor Gitel Pinczowska (born about 1848) was the daughter of Moses Wolf and Rachel Pinczowski "of Stobnica". Lejzor Icek, born about 1854 and also of Stopnica, named his eldest known son Moszek Wulf, so he may be Gitel's younger brother, but no document found so far says so.
+1 NOTE Stopnica death act 17/1912 names his parents as Mendel Pinczowski and Szajndla née Frydenberg, and names Udla as his surviving wife.
+2 SOUR @S600204@
+3 PAGE Act 17/1912, parents named in the act
+3 QUAY 3
+2 SOUR @S600204@
+3 PAGE Act 17/1912, names surviving wife Udla
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600072.jpg
+2 TITL Stopnica death act 17/1912
+2 _TYPE Death record
