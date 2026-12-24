@@ -1,0 +1,19 @@
+0 @I600188@ INDI
+1 NAME Dawid Leib /Gersten/
+2 GIVN Dawid Leib
+2 SURN Gersten
+2 SOUR @S600230@
+3 PAGE Marriage act 56/1911
+3 QUAY 3
+1 NAME דוד לייב /גרסטן/
+2 GIVN דוד לייב
+2 SURN גרסטן
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 FAMS @F600181@
+1 NOTE The margin of his son Moses Chaim's birth act 151/1903 explicitly names Dawid Leib Gersten acknowledging his paternity; the same margin separately records his 1911 marriage to Reisel Frymet.
+2 SOUR @S600229@
+3 PAGE Birth act 151/1903, margin
+3 QUAY 3
