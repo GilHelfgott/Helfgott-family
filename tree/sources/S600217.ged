@@ -1,0 +1,9 @@
+0 @S600217@ SOUR
+1 DATA
+2 AGNC New York City Clerk
+1 TITL New York City FOIL marriage-license index, two Fertig entries (1955, 1961)
+1 PUBL FOIL-released New York City Marriage Index, Brooklyn CSV, distributed by Reclaim The Records; accessed 22 Dec 2026.
+2 CONC  https://archive.org/details/nycmarriageindex_1950-1995_data_csv
+1 TEXT 1955 Brooklyn license index: Gloria Fertig and Irwin Greenblatt, sequence 3989.
+2 CONT 1961 Brooklyn license index: Renee Goldspiel and Martin Fertig, sequence 16312. The index does not name parents or show the wedding date.
+1 NOTE Not stored in this repository: the original export contains records outside this change. The relevant index rows are transcribed here.

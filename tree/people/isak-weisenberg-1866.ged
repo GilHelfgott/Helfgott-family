@@ -1,0 +1,25 @@
+0 @I600181@ INDI
+1 NAME Isak /Weisenberg/
+2 GIVN Isak
+2 SURN Weisenberg
+2 SOUR @S600223@
+3 PAGE Birth act 203/1866
+3 QUAY 3
+1 NAME יצחק /וייסנברג/
+2 GIVN יצחק
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1866
+2 PLAC Tarnow, Galicia, Austria-Hungary
+2 SOUR @S600223@
+3 PAGE Birth act 203/1866, parents Nathan Mendel and Basche
+3 QUAY 3
+1 FAMC @F500045@
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600181.jpg
+2 TITL Tarnow Jewish civil register, birth act 203/1866 (Isak Weisenberg)

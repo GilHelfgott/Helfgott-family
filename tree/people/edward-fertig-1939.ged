@@ -1,0 +1,43 @@
+0 @I600175@ INDI
+1 NAME Edward /Fertig/
+2 GIVN Edward
+2 SURN Fertig
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9
+3 QUAY 2
+1 NAME אדוארד /פרטיג/
+2 GIVN אדוארד
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Edward /Fertig/; this Hebrew form is not attested.
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
+1 SEX M
+1 FAMC @F600072@
+1 BIRT
+2 DATE ABT 1939
+2 PLAC New York, United States
+2 NOTE Estimated from the census. The FOIL death index confirms the age of the later candidate but gives no birth date or birthplace. An exact birth lead remains unverified against an identifiable source.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, age 1
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, line 18, age 11
+3 QUAY 2
+1 DEAT Y
+2 DATE 16 AUG 2015
+2 PLAC North Hempstead, Nassau County, New York, United States
+2 NOTE The indexed Edward S Fertig is a strong name, age and New York match; the index does not name his parents.
+2 SOUR @S600215@
+3 PAGE FOIL death-index row, state file no. 061346
+3 QUAY 2
+1 NOTE Both census schedules list Edward as a son in the Fertig household. The link to the later Edward S Fertig death-index entry is based on name, age and place, not a record naming his parents.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, Edward Fertig
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, Edward Fertig
+3 QUAY 2
+2 SOUR @S600215@
+3 PAGE FOIL death-index row, state file no. 061346
+3 QUAY 2

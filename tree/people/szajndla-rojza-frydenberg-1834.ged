@@ -1,0 +1,54 @@
+0 @I600165@ INDI
+1 NAME Szajndla Rojza /Frydenberg/
+2 GIVN Szajndla Rojza
+2 SURN Frydenberg
+2 SOUR @S600204@
+3 PAGE Act 17/1912, Szajndla née Frydenberg, named as Lejzor Icek’s mother
+3 QUAY 3
+2 SOUR @S600207@
+3 PAGE Act 13/1896, daughter of spouses Frydenberg
+3 QUAY 2
+1 NAME שיינדלה רויזה /פרידנברג/
+2 GIVN שיינדלה רויזה
+2 SURN פרידנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Szajndla Rojza /Frydenberg/; this Hebrew form is not attested.
+2 SOUR @S600219@
+3 PAGE AI search form; Hebrew spelling not attested
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE ABT 1834
+2 NOTE Estimated from age 62 at death.
+2 SOUR @S600207@
+3 PAGE Act 13/1896, age at death
+3 QUAY 2
+1 DEAT Y
+2 DATE @#DJULIAN@ 14 FEB 1896
+2 PLAC Stopnica, Kielce Governorate, Kingdom of Poland, Russian Empire
+2 NOTE 14 February as written, the day before the act. Treated as Old Style; the record does not give a paired date.
+2 SOUR @S600207@
+3 PAGE Act 13/1896
+3 QUAY 3
+1 FAMS @F600090@
+1 NOTE Her death act calls her the widow Szajndla Rojza Pinczowska, daughter of Lejzor and Hinda Frydenberg. It does not name her husband.
+2 SOUR @S600207@
+3 PAGE Act 13/1896, her parents Lejzor and Hinda Frydenberg
+3 QUAY 3
+2 SOUR @S600207@
+3 PAGE Act 13/1896, widow’s name
+3 QUAY 2
+1 NOTE Identification as Mendel’s widow rests on the matching given names, married and maiden surnames, and locality across the three acts.
+2 SOUR @S600207@
+3 PAGE Act 13/1896, evidence used for the cross-record identification
+3 QUAY 2
+2 SOUR @S600206@
+3 PAGE Act 63/1889, name of Mendel’s widow
+3 QUAY 3
+2 SOUR @S600204@
+3 PAGE Act 17/1912, name and maiden surname of Lejzor Icek’s mother
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600165.jpg
+2 TITL Stopnica death act 13/1896
+2 _TYPE Death record

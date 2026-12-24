@@ -4,10 +4,12 @@
 1 WIFE @I500179@
 1 CHIL @I500103@
 1 CHIL @I600128@
+1 CHIL @I600154@
 1 NOTE Identification is an inference from several records, not a statement in a single act. Suchy Grunt birth entries name Chaim Lejb Fertig there as Beile Reizel's father and name Chaim Leib and Sosia, Sose (Sosze), or
 2 CONC  Zofia Fertig of Suchy Grunt as Chana Estera's parents. In Dąbrowa birth act 1894/69, Chaim Leib Fertig and a Józef Fertig, both of Suchy Grunt, are named as sponsors. Józef's 1941 Tarnów death act independently names
 2 CONC  his parents as Chaim Leib Fertig and Sosche Tepper. It does not give a birthplace or name siblings; the 1894 act does not identify the sponsor as that Józef, and the birth acts do not give Sosia's maiden name. The
 2 CONC  tree treats these as the same parent profiles on the combined evidence, with Beile Reizel's mother left unknown.
+2 CONT Rachela Leja Fertig (Rachel Weiss) is placed in this family as a likely, unproven daughter: her US Social Security index names her parents as Leib Fertig and Sophie Topper; see her profile note.
 1 SOUR @S600181@
 2 PAGE Beile Reizel and her father of Suchy Grunt
 2 QUAY 3
@@ -26,5 +28,8 @@
 1 SOUR @S600095@
 2 PAGE Józef's parents in his death act, 1941
 2 QUAY 3
+1 SOUR @S610467@
+2 PAGE Rachel's parents, Leib Fertig and Sophie Topper, in her Social Security entry
+2 QUAY 2
 1 RIN MH:F500062
 1 _UID 6AE740350953B6143EB61584E83218E1

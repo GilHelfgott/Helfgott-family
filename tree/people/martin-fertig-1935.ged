@@ -1,0 +1,36 @@
+0 @I600174@ INDI
+1 NAME Martin /Fertig/
+2 GIVN Martin
+2 SURN Fertig
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9
+3 QUAY 2
+1 NAME מרטין /פרטיג/
+2 GIVN מרטין
+2 SURN פרטיג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Martin /Fertig/; this Hebrew form is not attested.
+2 SOUR @S600218@
+3 PAGE Unattested Hebrew search spelling
+3 QUAY 0
+1 SEX M
+1 FAMC @F600072@
+1 BIRT
+2 DATE ABT 1935
+2 PLAC New York, United States
+2 NOTE Estimated from the census, not an exact birth date.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, age 5
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, line 17, age 15
+3 QUAY 2
+1 NOTE The 1940 schedule lists Martin as a son, age five. The 1950 schedule lists him as age 15 and corrects the relationship to son, though the original F in the sex column was not corrected. A 1961 Brooklyn marriage-license index entry for Martin Fertig and Renee Goldspiel is consistent by name and place; it does not name his parents. A later birth, death and burial lead remains unverified against an identifiable source; the absence of a death entry is not evidence that he is living.
+2 SOUR @S600216@
+3 PAGE ED 24-2719, sheet 4B, Martin Fertig
+3 QUAY 2
+2 SOUR @S600173@
+3 PAGE ED 24-3689, p. 9, Martin Fertig
+3 QUAY 2
+2 SOUR @S600217@
+3 PAGE Brooklyn 1961, sequence 16312
+3 QUAY 2

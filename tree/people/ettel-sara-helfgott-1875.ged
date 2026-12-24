@@ -1,0 +1,36 @@
+0 @I600156@ INDI
+1 NAME Ettel Sara /Helfgott/
+2 GIVN Ettel Sara
+2 SURN Helfgott
+2 SOUR @S600196@
+3 PAGE Act 436/1880, name of deceased
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE ABT 1875
+2 NOTE Derived from age five at death; no birth record verified.
+2 SOUR @S600196@
+3 PAGE Act 436/1880, age column
+3 QUAY 2
+1 DEAT Y
+2 DATE 12 DEC 1880
+2 PLAC Zawale 289, Tarnów, Galicia, Austria-Hungary
+2 CAUS Smallpox (ospa)
+2 SOUR @S600196@
+3 PAGE Act 436/1880, death details
+3 QUAY 3
+1 BURI
+2 DATE 14 DEC 1880
+2 PLAC Pogwizdów, Tarnów, Galicia, Austria-Hungary
+2 SOUR @S600196@
+3 PAGE Act 436/1880, burial columns
+3 QUAY 3
+1 FAMC @F500041@
+1 SOUR @S600196@
+2 PAGE Act 436/1880, identifies both parents and records sex
+2 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600156.jpg
+2 TITL Tarnów Jewish death act 436/1880
+2 _TYPE Death record
