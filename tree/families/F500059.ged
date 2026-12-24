@@ -2,19 +2,35 @@
 1 _UPD 30 JUL 2026 14:35:07 GMT -0600
 1 HUSB @I500173@
 1 WIFE @I500167@
+1 CHIL @I600205@
+1 CHIL @I600201@
 1 CHIL @I500172@
+1 CHIL @I600202@
+1 CHIL @I600203@
+1 CHIL @I600204@
+1 SOUR @S600267@
+2 PAGE Ksiel's parents, birth act 506/1902 (signed paternity acknowledgment, legitimated 1905)
+2 QUAY 3
+1 SOUR @S600261@
+2 PAGE Gitel's parents, birth act 519/1906
+2 QUAY 3
+1 SOUR @S600262@
+2 PAGE Chaskel's parents, birth act 294/1910
+2 QUAY 3
+1 SOUR @S600263@
+2 PAGE Riwen's parents, birth act 401/1911
+2 QUAY 3
+1 SOUR @S600264@
+2 PAGE Lazar Izak's parents, birth act 383/1912
+2 QUAY 3
+1 SOUR @S600265@
+2 PAGE Szeindel Rojze's parents, birth act 21/1914
+2 QUAY 3
 1 MARR
-2 DATE BEF 6 MAR 1905
-2 NOTE Their religious marriage. Its date and place are unknown: the civil entry of 6 March 1905 in Tarnów (entry 17/1905) cites the rabbi's report of an earlier wedding and does not give either.
-2 SOUR @S600142@
-3 PAGE Entry 17/1905
-3 QUAY 3
-1 MARR
-2 TYPE Civil registration
 2 DATE 6 MAR 1905
 2 PLAC Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
-2 NOTE The civil registration of their earlier religious marriage, before Abraham Schnür, rabbi in Tarnów, with Moses Feldbaum and Bernhard Schnür as witnesses.
+2 NOTE Married before Abraham Schnür, rabbi in Tarnów, with Moses Feldbaum and Bernhard Schnür as witnesses. The act's remark, "Doniesienie rabina o danym ślubie", cites the rabbi's report of this wedding.
 2 SOUR @S600142@
 3 PAGE Entry 17/1905
 3 QUAY 3

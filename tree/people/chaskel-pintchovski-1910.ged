@@ -1,0 +1,42 @@
+0 @I500172@ INDI
+1 _UPD 30 JUL 2026 14:35:44 GMT -0600 
+1 NAME Chaskel /Pintchovski/
+2 GIVN Chaskel
+2 SURN Pintchovski
+2 SOUR @S690002@
+3 QUAY 1
+2 SOUR @S600262@
+3 PAGE Birth act 294/1910 (named Chaskel Pinczowski)
+3 QUAY 3
+1 SEX M
+1 FAMS @F500060@
+1 FAMC @F500059@
+1 BIRT
+2 DATE 27 AUG 1910
+2 PLAC ul. Lwowska 73, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600262@
+3 PAGE Birth act 294/1910, parents Moszek Wulf Pinczowski and Chawa Mindel Pencowska
+3 QUAY 3
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 3 SEP 1910
+2 PLAC House 73, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600262@
+3 PAGE Birth act 294/1910
+3 QUAY 3
+1 NOTE Son of Moszek Wulf Pinczowski, poultry dealer (handlarz drobiu) in Tarnów, and Chawa Mindel Pencowska, described in the act as the out-of-wedlock daughter of Gitla Pencowska and Chaskel Helfgott of Tarnów; the act refers to the parents' civil marriage 17/1905. Born in wedlock. Witness column: L. Halberstam and Alter Frenkel of Tarnów; circumciser Salomon Kiffel; midwife Sara Reinhold. The Pintchovski spelling comes from the Brazil branch of the family (his son Luiz and grandson Laercio Hillel Pintchovski, b. 1973).
+2 SOUR @S600262@
+3 PAGE Birth act 294/1910
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500172.jpg
+2 TITL Tarnow Jewish civil register, birth act 294/1910 (Chaskel Pinczowski)
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500172-2.jpg
+2 TITL Tarnow Jewish civil register, birth act 294/1910 (Chaskel Pinczowski), right-page capture
+1 RIN MH:I500172
+1 _UID 6A6BA76B08CCF8EDAE4C4B1742D4ED56
