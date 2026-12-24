@@ -5,4 +5,7 @@
 1 PUBL Archiwum Narodowe w Krakowie, Oddzial w Tarnowie; Akta stanu cywilnego Izraelickiego Okregu Metrykalnego w Tarnowie, sygn. 33/276/0/-/2, scan 230; scan read in the original image by Instinct, posted in Slack #ancestors 23 Dec 2026.
 2 CONC  https://photos.szukajwarchiwach.gov.pl/a1280ab31acb5de1b651b01202f2eb22de7b32f63b49086a2e623dfc1a91544d_mid
 1 TEXT Act 40/1863: Schia, born 30 January 1863, son of Nute Mendel and Basche.
-1 NOTE Not stored in this repository yet: full original scan linked above, to be uploaded to this branch before merge (Muse's connector is text-only).
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600180.jpg
+2 TITL Tarnow Jewish civil register, birth act 40/1863 (Schia Weisenberg)

@@ -5,4 +5,7 @@
 1 PUBL Archiwum Narodowe w Krakowie, Oddzial w Tarnowie; Akta stanu cywilnego Izraelickiego Okregu Metrykalnego w Tarnowie, sygn. 33/276/0/-/44, scan 22; scan read in the original image by Instinct, posted in Slack #ancestors 23 Dec 2026.
 2 CONC  https://www.szukajwarchiwach.gov.pl/skan/-/skan/0cf9dc0c169141ee454aa6187601015e081d8b4ad03ece31afa8bd3454a2cdbf
 1 TEXT Act 56/1911: 4 June 1911, Dawid Leib Gersten and Reisli Frimet Weissenberg (Kinstlinger); her parents are not named in the bride's line. The number noted in her son's birth act is 56, not 66. This act evidences the marriage only, not Reisel's parents.
-1 NOTE Not stored in this repository yet: full original scan linked above, to be uploaded to this branch before merge (Muse's connector is text-only).
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600186.jpg
+2 TITL Tarnow Jewish civil register, marriage act 56/1911 (Dawid Leib Gersten and Reisli Frimet Weissenberg)
