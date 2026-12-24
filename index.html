@@ -387,9 +387,9 @@ const childLinkStatus=(parent,child)=>{const ids=(P[parent]?.fs||[]).filter(fid=
   return ids.length&&ids.every(fid=>linkStatus(child,fid)==='challenged')?'challenged':''};
 // A neutral line means no warning is recorded, not that the relationship is proved.
 const linkMark={challenged:{kind:'unproven',shape:'diamond',label:'Child-to-family link challenged (not proved or disproved)'}};
-const citationMark={2:{kind:'secondary',shape:'openDiamond',label:'Citation quality 2: reliable but not official, such as a self-reported detail, a census or a later summary'},
-  1:{kind:'weak',shape:'triangle',label:'Citation quality 1: a memoir, an interview or a family story'},
-  0:{kind:'weak',shape:'triangle',label:'Citation quality 0: unverified, such as an AI translation or no document'}};
+const citationMark={2:{kind:'secondary',shape:'openDiamond',label:'Citation quality 2: good source, not an official record (self-filled form, census, later summary)'},
+  1:{kind:'weak',shape:'triangle',label:'Citation quality 1: memoir or family story'},
+  0:{kind:'weak',shape:'triangle',label:'Citation quality 0: unverified (copied tree, AI translation or no document)'}};
 const factMark={...citationMark,none:{kind:'weak',shape:'triangle',label:'No direct citation recorded'}};
 const glyph={openDiamond:'<polygon class="evidence-shape hollow" points="0,-7 7,0 0,7 -7,0"/>',
   diamond:'<polygon class="evidence-shape" points="0,-7 7,0 0,7 -7,0"/><circle fill="currentColor" r="1.35"/>',
