@@ -15,13 +15,13 @@ How approvals are recognised (the convention the agents use in this repository):
   - Claude's comments start with "[Claude]".
   An approving comment starts with "Approved", or says "Approved at", "approving comment",
   "-- approving", "Approved (" or "I approve"; "please approve", "not approved" and "once approved"
-  don't count. It counts for the
-  current head when it names the head commit's short sha, or was posted after the head reached
-  GitHub (the later of the commit date and its first check run).
+  don't count. It counts only for the head whose short sha (first 7 characters) it names.
   On Instinct's pull requests Muse and Claude can give a formal review too, and since both post
   from Gil's account, its body must be signed the same way ("Muse (Meta AI)" / "[Claude]") to count.
 - A later "changes requested" review, or a later comment from the same agent that says "approval
-  withdrawn", "withdrawing my approval" or "do not merge", cancels its earlier approval of the head.
+  withdrawn", "withdrawing my approval" or "do not merge", cancels its earlier approval of the head
+  when it names the head's sha or was posted after the head reached GitHub (the later of the
+  commit date and its first check run).
 - If the opener can't be told, the pull request waits for all three agents.
 
 Who opened a pull request: instinct-gil-assistant is Instinct. Under Gil's account, the body
@@ -72,10 +72,11 @@ def agent_of_text(login, body):
     body = body or ''
     if login == 'instinct-gil-assistant':
         return 'Instinct'
-    if 'Muse (Meta AI)' in body:
-        return 'Muse'
+    # Claude first: a Claude comment may quote Muse's signature
     if body.lstrip().startswith('[Claude]'):
         return 'Claude'
+    if 'Muse (Meta AI)' in body:
+        return 'Muse'
     return None
 
 
@@ -83,10 +84,10 @@ def opener(pr):
     login, body = pr['user']['login'], pr.get('body') or ''
     if login == 'instinct-gil-assistant':
         return 'Instinct'
-    if 'Muse (Meta AI)' in body:
-        return 'Muse'
     if re.search(r'Generated (with|by) \[Claude Code\]', body) or body.lstrip().startswith('[Claude]'):
         return 'Claude'
+    if 'Muse (Meta AI)' in body:
+        return 'Muse'
     return None
 
 
@@ -111,11 +112,11 @@ def approvals(repo, pr):
         if not a:
             continue
         t = when(c['created_at'])
-        if t < head_time and head[:7] not in body:
-            continue
+        names_head = head[:7] in body
         if WITHDRAW.search(body):
-            events.append((t, a, False))
-        elif APPROVE.search(body) and not NOT_APPROVE.search(body):
+            if names_head or t >= head_time:
+                events.append((t, a, False))
+        elif names_head and APPROVE.search(body) and not NOT_APPROVE.search(body):
             events.append((t, a, True))
     state = {}
     for _, a, ok in sorted(events):

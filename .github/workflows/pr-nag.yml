@@ -10,6 +10,12 @@ on:
     - cron: '7 * * * *'
   workflow_dispatch:
 
+# one run at a time, so a manual run and the hourly one can't post twice at once
+concurrency:
+  group: pr-nag
+  cancel-in-progress: false
+
+# The reminder repeats every hour while a pull request still waits: that repeat is the point.
 permissions:
   contents: read
   pull-requests: read
