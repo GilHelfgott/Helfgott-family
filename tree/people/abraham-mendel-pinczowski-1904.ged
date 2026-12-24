@@ -1,0 +1,62 @@
+0 @I600200@ INDI
+1 NAME Abraham Mendel /Pinczowski/
+2 GIVN Abraham Mendel
+2 SURN Pinczowski
+2 SOUR @S600266@
+3 PAGE Death act 9/1906 (surname Pinczowski is attested here; his birth act gives only his given names)
+3 QUAY 3
+1 NAME אברהם מנדל /פינצ׳ובסקי/
+2 GIVN אברהם מנדל
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1904
+2 PLAC ul. Lwowska 113, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600260@
+3 PAGE Birth act 476/1904, mother Chawa Mindel Pencowska, father column blank
+3 QUAY 3
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 4 DEC 1904
+2 PLAC House 113, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600260@
+3 PAGE Birth act 476/1904
+3 QUAY 3
+1 DEAT
+2 DATE 13 JAN 1906
+2 PLAC ul. Lwowska 75, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 AGE 1y 2m
+2 CAUS Meningitis (zapalenie opon mózgowych)
+2 NOTE Died at 4 p.m.; residence Tarnów 75. Examination card Tarnów, 14 January 1906, no. 29, Dr Pilcer.
+2 SOUR @S600266@
+3 PAGE Death act 9/1906, mother Chawa Mindel, no father named
+3 QUAY 3
+1 BURI
+2 DATE 15 JAN 1906
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S600266@
+3 PAGE Death act 9/1906
+3 QUAY 3
+1 FAMC @F600200@
+1 NOTE Son of Chawa Mindel Pencowska, daughter of Gitla Pencowska and Chaskel Helfgott of Tarnów. He is linked to his mother only: the father column of his birth act is blank (a faint pencil note reads approximately "Moses Wolf Pinczowski", with no statement of relationship, signature or legitimation, so it is not an acknowledgment of paternity), and his death act names no father. Witness column of the birth act: L. Halberstam, talmudist, and Chaskel Helfgott, both of Tarnów; circumciser Pinkas Goldwasser; midwife Sara Reinhold. Not the Abram Mendel Pinczowski who married in Tarnów in 1918 (act 18/1918, born in Stopnica in 1891).
+2 SOUR @S600260@
+3 PAGE Birth act 476/1904
+3 QUAY 3
+2 SOUR @S600266@
+3 PAGE Death act 9/1906
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600200.jpg
+2 TITL Tarnow Jewish civil register, birth act 476/1904 (Abraham Mendel)
+1 OBJE
+2 FORM jpg
+2 FILE photos/I600200-2.jpg
+2 TITL Tarnow Jewish civil register, death act 9/1906 (Abraham Mendel Pinczowski)
