@@ -196,6 +196,9 @@ a{color:var(--acc)}
 .back{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 100%;color:var(--acc);font-size:14px;font-weight:500;min-height:32px;display:flex;align-items:center;gap:4px;border-radius:6px}
 .hovercard{position:fixed;z-index:12;width:min(340px,calc(100vw - 16px));overflow:auto;overscroll-behavior:contain;background:var(--panel);color:var(--ink);border-radius:14px;box-shadow:0 10px 32px #0004}
 .hovercard .viewer-card{margin:0}
+/* in the hover card the path shows straight away, with no heading to open or close it */
+.hovercard .viewer-path{padding-top:10px}
+.hovercard .viewer-path>summary{display:none}
 .dh:has(.back){flex-wrap:wrap}
 .dh:has(.back) h2{flex-basis:60%}
 @media(prefers-reduced-motion:reduce){#det,#news,#scrim,#hint,#w.anim,.n{transition:none}}
