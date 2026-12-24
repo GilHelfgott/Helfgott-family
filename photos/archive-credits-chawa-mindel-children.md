@@ -12,3 +12,4 @@ Originals: Archiwum Narodowe w Krakowie, Oddział w Tarnowie, fonds Akta stanu c
 | `I600202.jpg` | 33/276/0/-/25, scan 74, Riwen birth 401/1911 | [Szukaj w Archiwach](https://photos.szukajwarchiwach.gov.pl/fa450066170e832e6564f3fa0d1b0a8e0646737907f372a12675e6c13b30224c_max) |
 | `I600203.jpg` | 33/276/0/-/26, scan 74, Lazar Izak birth 383/1912 | [Szukaj w Archiwach](https://photos.szukajwarchiwach.gov.pl/9d2e1af8d2cb06af54293f2d3c4d282814cf7a387cc177e36f9c288a095fa85b_max) |
 | `I600204.jpg` | 33/276/0/-/82, scan 8, Szeindel Rojze birth 21/1914 | [Szukaj w Archiwach](https://photos.szukajwarchiwach.gov.pl/aaf9dfc3ea028196bea704a20dad5546832edac65271ad30bbe5dd09ec9ee3f6_max) |
+| `I600205.jpg` | 33/276/0/-/16, scan 89, Ksiel birth 506/1902 | [Szukaj w Archiwach](https://photos.szukajwarchiwach.gov.pl/a73c123fedaee3acc23aeb072f70fbab6efe8f598f4c2e92c97a883f9b26d3bb_max) |
