@@ -918,14 +918,15 @@ function parseNews(text){
   return text.split('\n').map(l=>/^[-*] +(\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z) +(.*\S)/.exec(l)).filter(Boolean)
     .map(m=>({iso:m[1],t:Date.parse(m[1]),text:m[2]})).filter(x=>!isNaN(x.t)).sort((a,b)=>b.t-a.t)}
 // Full names (given name and surname) as they appear in the tree. A name shared by two people is left
-// as plain text; a line can name the person with a link instead: [Name](#p500113), or the full address.
+// as plain text, and so is one that opens a parenthesis (the spelling a record uses, which may be someone else);
+// a line can name the person with a link instead: [Name](#p500113), or the full address.
 function indexNames(){
   if(nameIds)return;nameIds=new Map();
   for(const[id,p]of Object.entries(P))for(const n of p.N)for(const s of [n.s,n.m,n.f]){
     if(!n.g||!s)continue;const key=(n.g+' '+s).replace(/\s+/g,' ').toLowerCase();
     nameIds.set(key,nameIds.has(key)&&nameIds.get(key)!==id?'':id)}
   const keys=[...nameIds.keys()].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
-  nameRe=keys.length?new RegExp('(?<![\\p{L}\\p{M}])(?:'+keys.join('|')+')(?![\\p{L}\\p{M}])','giu'):null}
+  nameRe=keys.length?new RegExp('(?<![\\p{L}\\p{M}(])(?:'+keys.join('|')+')(?![\\p{L}\\p{M}])','giu'):null}
 function personLink(id,label){
   const a=el('a',{class:'pl',href:'#p'+id,on:e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey)return;

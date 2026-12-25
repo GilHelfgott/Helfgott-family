@@ -34,7 +34,7 @@ Link every person a line names to their profile, so the viewer can open it: `[Na
 - 2026-12-23T17:09Z Document [Rajzla Pinczowska](https://gilhelfgott.github.io/Helfgott-family/#p600167) and the Stopnica Najman family.
 - 2026-12-23T17:07Z Add [Ester Marjem Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p600157) from Tarnów birth act 332/1897.
 - 2026-12-23T17:01Z QUAY for every fact.
-- 2026-12-23T16:57Z Tarnów death entry 196/1850 ([Jacob Schulay](https://gilhelfgott.github.io/Helfgott-family/#p600153)), kept as a source, not linked.
+- 2026-12-23T16:57Z Tarnów death entry 196/1850 (Jacob Schulay), kept as a source, not linked.
 - 2026-12-21T22:20Z [Chana](https://gilhelfgott.github.io/Helfgott-family/#p600155), born 19 March 1891 in Tarnów.
 - 2026-12-21T20:31Z Rule and check: every fact has a source with a QUAY.
 - 2026-12-21T20:29Z [Munisz Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108): Bratislava as manifest claim, not a residence fact.
