@@ -3,6 +3,7 @@
 One line per update to the family tree, newest first.
 Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DDTHH:MMZ`), so the tree viewer can show it in the reader's own time zone.
 
+- 2026-12-24T23:22Z [Henia Fleischman](https://gilhelfgott.github.io/Helfgott-family/#p500065) GRAVEZ death/burial record.
 - 2026-12-24T22:57Z Yitzhak Fleischman GRAVEZ death/burial record.
 - 2026-12-24T22:40Z Softer mark for citation quality 2 and clearer quality wording.
 - 2026-12-24T22:30Z Chaskel Helfgott's birth year from his 1905 death act.
