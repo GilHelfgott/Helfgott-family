@@ -2,44 +2,45 @@
 
 One line per update to the family tree, newest first.
 Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DDTHH:MMZ`), so the tree viewer can show it in the reader's own time zone.
+Link every person a line names to their profile, so the viewer can open it: `[Name](https://gilhelfgott.github.io/Helfgott-family/#p500114)`.
 
-- 2026-12-24T22:57Z Yitzhak Fleischman GRAVEZ death/burial record.
+- 2026-12-24T22:57Z [Yitzhak Fleischman](https://gilhelfgott.github.io/Helfgott-family/#p500075) GRAVEZ death/burial record.
 - 2026-12-24T22:40Z Softer mark for citation quality 2 and clearer quality wording.
-- 2026-12-24T22:30Z Chaskel Helfgott's birth year from his 1905 death act.
-- 2026-12-24T22:11Z Abraham Jakob Weisenberg's probable 1929 role in the Tarnów war-invalids union.
-- 2026-12-24T21:57Z Add Chawa Mindel and Moszek Wulf Pinczowski's children from eight Tarnów acts.
-- 2026-12-24T21:50Z Bella Shichman GRAVEZ burial record.
+- 2026-12-24T22:30Z [Chaskel Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500114)'s birth year from his 1905 death act.
+- 2026-12-24T22:11Z [Abraham Jakob Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500188)'s probable 1929 role in the Tarnów war-invalids union.
+- 2026-12-24T21:57Z Add [Chawa Mindel](https://gilhelfgott.github.io/Helfgott-family/#p500167) and [Moszek Wulf Pinczowski](https://gilhelfgott.github.io/Helfgott-family/#p500173)'s children from eight Tarnów acts.
+- 2026-12-24T21:50Z [Bella Shichman](https://gilhelfgott.github.io/Helfgott-family/#p500082) GRAVEZ burial record.
 - 2026-12-24T21:47Z Grade first-hand family knowledge at QUAY 3.
 - 2026-12-24T21:46Z A What's new panel in the tree viewer.
-- 2026-12-24T21:44Z Document Mendel Pinczowski's Stopnica family.
-- 2026-12-24T21:43Z Document five children of Max and Rose Fertig in Brooklyn.
+- 2026-12-24T21:44Z Document [Mendel Pinczowski](https://gilhelfgott.github.io/Helfgott-family/#p600164)'s Stopnica family.
+- 2026-12-24T21:43Z Document five children of [Max](https://gilhelfgott.github.io/Helfgott-family/#p500108) and [Rose Fertig](https://gilhelfgott.github.io/Helfgott-family/#p600107) in Brooklyn.
 - 2026-12-24T21:43Z A list of what's new in the tree.
 - 2026-12-24T21:42Z Sparkle icon next to AI-translated names.
-- 2026-12-24T21:40Z Jacob Szuley's likely death in Tarnów, 8 July 1850.
-- 2026-12-24T21:38Z Add Wigdor Schilley's three sisters Chana, Nechame and Freide from Tarnów and Bochnia acts.
-- 2026-12-24T21:38Z Add Nathan Mendel and Basche Weisenberg's seven further children from Tarnów acts.
-- 2026-12-24T21:37Z Chava Hirsch GRAVEZ death/burial record.
-- 2026-12-24T21:36Z Add Ettel Sara Helfgott from her 1880 death act.
-- 2026-12-24T21:36Z Chaskel Helfgott, attendant of the sick in 1880.
-- 2026-12-24T21:35Z Rachel Weiss née Fertig, likely Józef's sister, from her US Social Security record.
+- 2026-12-24T21:40Z [Jacob Szuley](https://gilhelfgott.github.io/Helfgott-family/#p600153)'s likely death in Tarnów, 8 July 1850.
+- 2026-12-24T21:38Z Add [Wigdor Schilley](https://gilhelfgott.github.io/Helfgott-family/#p500118)'s three sisters [Chana](https://gilhelfgott.github.io/Helfgott-family/#p600190), [Nechame](https://gilhelfgott.github.io/Helfgott-family/#p600191) and [Freide](https://gilhelfgott.github.io/Helfgott-family/#p600193) from Tarnów and Bochnia acts.
+- 2026-12-24T21:38Z Add [Nathan Mendel](https://gilhelfgott.github.io/Helfgott-family/#p500123) and [Basche Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500124)'s seven further children from Tarnów acts.
+- 2026-12-24T21:37Z [Chava Hirsch](https://gilhelfgott.github.io/Helfgott-family/#p500066) GRAVEZ death/burial record.
+- 2026-12-24T21:36Z Add [Ettel Sara Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p600156) from her 1880 death act.
+- 2026-12-24T21:36Z [Chaskel Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500114), attendant of the sick in 1880.
+- 2026-12-24T21:35Z [Rachel Weiss née Fertig](https://gilhelfgott.github.io/Helfgott-family/#p600154), likely [Józef](https://gilhelfgott.github.io/Helfgott-family/#p500103)'s sister, from her US Social Security record.
 - 2026-12-23T22:23Z Open evidence badge explanations on tap.
-- 2026-12-23T22:21Z Shlomo Chaim Daichowski's Rabbi title rests on family knowledge only.
+- 2026-12-23T22:21Z [Shlomo Chaim Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500156)'s Rabbi title rests on family knowledge only.
 - 2026-12-23T22:20Z Correct the source of a Hebrew name to first-hand knowledge.
 - 2026-12-23T22:19Z Remove 56 death entries with no date, place or document.
-- 2026-12-23T20:33Z Helena Fleischman GRAVEZ death/burial record.
+- 2026-12-23T20:33Z [Helena Fleischman](https://gilhelfgott.github.io/Helfgott-family/#p500084) GRAVEZ death/burial record.
 - 2026-12-23T20:21Z Show citation quality and explicit relationship status.
-- 2026-12-23T17:12Z Document Ester Marjem Helfgott’s seven children in Tarnów.
-- 2026-12-23T17:10Z Add Basia and Chaim Najman from Stopnica marriage acts.
-- 2026-12-23T17:09Z Document Rajzla Pinczowska and the Stopnica Najman family.
-- 2026-12-23T17:07Z Add Ester Marjem Helfgott from Tarnów birth act 332/1897.
+- 2026-12-23T17:12Z Document [Ester Marjem Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p600157)’s seven children in Tarnów.
+- 2026-12-23T17:10Z Add [Basia](https://gilhelfgott.github.io/Helfgott-family/#p619151) and [Chaim Najman](https://gilhelfgott.github.io/Helfgott-family/#p619152) from Stopnica marriage acts.
+- 2026-12-23T17:09Z Document [Rajzla Pinczowska](https://gilhelfgott.github.io/Helfgott-family/#p600167) and the Stopnica Najman family.
+- 2026-12-23T17:07Z Add [Ester Marjem Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p600157) from Tarnów birth act 332/1897.
 - 2026-12-23T17:01Z QUAY for every fact.
 - 2026-12-23T16:57Z Tarnów death entry 196/1850 (Jacob Schulay), kept as a source, not linked.
-- 2026-12-21T22:20Z Chana, born 19 March 1891 in Tarnów.
+- 2026-12-21T22:20Z [Chana](https://gilhelfgott.github.io/Helfgott-family/#p600155), born 19 March 1891 in Tarnów.
 - 2026-12-21T20:31Z Rule and check: every fact has a source with a QUAY.
-- 2026-12-21T20:29Z Munisz Fertig: Bratislava as manifest claim, not a residence fact.
-- 2026-12-21T20:17Z Chaskel Helfgott's grave in the Tarnów Jewish cemetery.
-- 2026-12-21T11:44Z Munisz (Max) Fertig's 1921 arrival in New York (S.S. Imperator manifest).
-- 2026-12-21T11:42Z Add Zvi Daichowski's attested Hebrew signature as a search alias.
+- 2026-12-21T20:29Z [Munisz Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108): Bratislava as manifest claim, not a residence fact.
+- 2026-12-21T20:17Z [Chaskel Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500114)'s grave in the Tarnów Jewish cemetery.
+- 2026-12-21T11:44Z [Munisz (Max) Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108)'s 1921 arrival in New York (S.S. Imperator manifest).
+- 2026-12-21T11:42Z Add [Zvi Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500048)'s attested Hebrew signature as a search alias.
 - 2026-12-21T11:42Z Add six conservative Hebrew search aliases for historical profiles.
 - 2026-12-21T11:41Z Add four Hebrew search names from the Weisenberg testimony group.
 - 2026-12-21T11:41Z Add six Hebrew search names for historical Tarnow relatives.
@@ -49,125 +50,125 @@ Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DD
 - 2026-12-21T11:40Z Add Hebrew search names for seven Weisenberg relatives.
 - 2026-12-19T21:22Z Add Hebrew search names for five Fertig family profiles.
 - 2026-12-19T21:08Z Use the original Tarnow birth register scan for entry 2598.
-- 2026-12-19T20:56Z Yechezkel (Chaskel) Helfgott's wife Rachela, their daughter and their 1946-1948 emigration files (JDC cards).
-- 2026-12-19T20:46Z Wigdor Schilley born 1834, son of Jacob Szuley and Chaje (Tarnów birth 2598).
-- 2026-12-19T20:44Z Add Jacob Schilley (died 1858), son of Wigdor and Sara Feige.
+- 2026-12-19T20:56Z [Yechezkel (Chaskel) Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500113)'s wife [Rachela](https://gilhelfgott.github.io/Helfgott-family/#p600150), their daughter and their 1946-1948 emigration files (JDC cards).
+- 2026-12-19T20:46Z [Wigdor Schilley](https://gilhelfgott.github.io/Helfgott-family/#p500118) born 1834, son of [Jacob Szuley](https://gilhelfgott.github.io/Helfgott-family/#p600153) and [Chaje](https://gilhelfgott.github.io/Helfgott-family/#p600152) (Tarnów birth 2598).
+- 2026-12-19T20:44Z Add [Jacob Schilley](https://gilhelfgott.github.io/Helfgott-family/#p600142) (died 1858), son of [Wigdor](https://gilhelfgott.github.io/Helfgott-family/#p500118) and [Sara Feige](https://gilhelfgott.github.io/Helfgott-family/#p500122).
 - 2026-12-19T20:40Z Add documented Hebrew names for the Siemiatycka branch.
 - 2026-12-19T20:30Z Add Hebrew search names for the Fertig, Bloch and Praw branch.
 - 2026-12-19T19:55Z Add the documented Suchy Grunt Fertig, Praw and Bloch family.
-- 2026-12-19T19:55Z Add Leiser Braaf as Munisz Fertig's documented cousin.
+- 2026-12-19T19:55Z Add [Leiser Braaf](https://gilhelfgott.github.io/Helfgott-family/#p600111) as [Munisz Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108)'s documented cousin.
 - 2026-12-19T19:39Z Biskowitz and Baumgarten families: occupations and homes in the Dubienka acts, and one registration date fixed.
-- 2026-12-19T19:38Z Munisz (Max) Fertig was a waiter in 1926 (Bronx marriage affidavit).
-- 2026-12-19T19:38Z Naphtale Neumark's parents, Munisch and Ettel Neumark of Tarnów (marriage entry 8/1850).
-- 2026-12-19T19:37Z Chawa Helfgott was born and named at Zawale 119/120 (act 383/1894).
+- 2026-12-19T19:38Z [Munisz (Max) Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108) was a waiter in 1926 (Bronx marriage affidavit).
+- 2026-12-19T19:38Z [Naphtale Neumark](https://gilhelfgott.github.io/Helfgott-family/#p600110)'s parents, [Munisch](https://gilhelfgott.github.io/Helfgott-family/#p600140) and [Ettel Neumark](https://gilhelfgott.github.io/Helfgott-family/#p600141) of Tarnów (marriage entry 8/1850).
+- 2026-12-19T19:37Z [Chawa Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500105) was born and named at Zawale 119/120 (act 383/1894).
 - 2026-12-19T19:37Z Bilingual names: Hebrew names for the four people added since #139.
 - 2026-12-19T19:25Z Perlman siblings: cemetery and plot on each burial (Chevra Kadisha database).
 - 2026-12-19T19:18Z Bilingual names: attestation audit fixes.
-- 2026-12-18T22:03Z Cite Eiga Schilley’s death act for her birth date.
-- 2026-12-18T21:34Z Link Mathel Künstliker to Basche’s family as a probable sister.
-- 2026-12-18T20:33Z Wigdor Schillaj was a marriage witness in Tarnów in 1858.
-- 2026-12-18T20:33Z Mathel Künstliker, likely Basche's older sister, married in Tarnów in 1850.
-- 2026-12-18T20:31Z Add Rose Cooper and Hilda Leah Fertig to Munisz Fertig's family.
+- 2026-12-18T22:03Z Cite [Eiga Schilley](https://gilhelfgott.github.io/Helfgott-family/#p500058)’s death act for her birth date.
+- 2026-12-18T21:34Z Link [Mathel Künstliker](https://gilhelfgott.github.io/Helfgott-family/#p600109) to [Basche](https://gilhelfgott.github.io/Helfgott-family/#p500124)’s family as a probable sister.
+- 2026-12-18T20:33Z [Wigdor Schillaj](https://gilhelfgott.github.io/Helfgott-family/#p500118) was a marriage witness in Tarnów in 1858.
+- 2026-12-18T20:33Z [Mathel Künstliker](https://gilhelfgott.github.io/Helfgott-family/#p600109), likely [Basche](https://gilhelfgott.github.io/Helfgott-family/#p500124)'s older sister, married in Tarnów in 1850.
+- 2026-12-18T20:31Z Add [Rose Cooper](https://gilhelfgott.github.io/Helfgott-family/#p600107) and [Hilda Leah Fertig](https://gilhelfgott.github.io/Helfgott-family/#p600108) to [Munisz Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500108)'s family.
 - 2026-12-18T20:30Z Photo captions: check warnings + Helfgott group.
-- 2026-12-18T20:27Z Basche Kunstlinger's death in 1901 names her parents, Izak and Frymeta of Wiśnicz.
+- 2026-12-18T20:27Z [Basche Kunstlinger](https://gilhelfgott.github.io/Helfgott-family/#p500124)'s death in 1901 names her parents, [Izak](https://gilhelfgott.github.io/Helfgott-family/#p500125) and [Frymeta](https://gilhelfgott.github.io/Helfgott-family/#p500126) of Wiśnicz.
 - 2026-12-18T16:22Z Center the tree on the selected viewer from Home.
 - 2026-12-18T16:01Z Show the profile person's relationship to the viewer.
 - 2026-12-18T15:46Z Show the viewer's relationship in the person panel.
 - 2026-12-18T15:28Z Bilingual names: Hebrew alternate names, 112 people.
 - 2026-12-18T15:28Z Dubienka marriage, parents, and three Biskupicz births.
-- 2026-12-17T21:54Z Add Hinda Winer's married surname.
-- 2026-12-17T21:41Z Set Sosha Helfgott's sex to unknown.
+- 2026-12-17T21:54Z Add [Hinda Winer](https://gilhelfgott.github.io/Helfgott-family/#p500049)'s married surname.
+- 2026-12-17T21:41Z Set [Sosha Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500056)'s sex to unknown.
 - 2026-12-17T21:40Z Support cropped profile photos without adding image files.
-- 2026-12-17T21:11Z Document Chawa Helfgott’s birth and mother.
-- 2026-12-17T21:09Z Remove superseded-error notes from Hinda Winer and other tree profiles.
-- 2026-12-17T20:22Z Chaskel Helfgott died on 4 July 1905.
+- 2026-12-17T21:11Z Document [Chawa Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500105)’s birth and mother.
+- 2026-12-17T21:09Z Remove superseded-error notes from [Hinda Winer](https://gilhelfgott.github.io/Helfgott-family/#p500049) and other tree profiles.
+- 2026-12-17T20:22Z [Chaskel Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500114) died on 4 July 1905.
 - 2026-12-17T20:20Z Side panel: spouses in date order, with how many spouses and children.
 - 2026-12-17T20:19Z README: contact details.
-- 2026-12-17T20:18Z Zvi and Hinda Daichowski: 1944 naturalization file and portraits.
-- 2026-12-17T20:14Z Alter Ksyel Pincowska was born at Pogwizdów 52/53, not 58.
-- 2026-12-17T20:14Z Link Chaim Weisenberg's burial to his Tarnów gravestone record.
-- 2026-12-17T20:13Z Biskowitz branch: Yaakov Biskowitz's Sobibor testimony and the Hrubieszów Yizkor necrology.
-- 2026-12-17T20:12Z Remaining legacy-only people: Chevra Kadisha records and Amnon Magor's obituary.
-- 2026-12-17T20:11Z Perlman/Aufgang branch: Chevra Kadisha burial records, Tova Biskowitz identified.
+- 2026-12-17T20:18Z [Zvi](https://gilhelfgott.github.io/Helfgott-family/#p500048) and [Hinda Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500049): 1944 naturalization file and portraits.
+- 2026-12-17T20:14Z [Alter Ksyel Pincowska](https://gilhelfgott.github.io/Helfgott-family/#p500169) was born at Pogwizdów 52/53, not 58.
+- 2026-12-17T20:14Z Link [Chaim Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500057)'s burial to his Tarnów gravestone record.
+- 2026-12-17T20:13Z Biskowitz branch: [Yaakov Biskowitz](https://gilhelfgott.github.io/Helfgott-family/#p500072)'s Sobibor testimony and the Hrubieszów Yizkor necrology.
+- 2026-12-17T20:12Z Remaining legacy-only people: Chevra Kadisha records and [Amnon Magor](https://gilhelfgott.github.io/Helfgott-family/#p500074)'s obituary.
+- 2026-12-17T20:11Z Perlman/Aufgang branch: Chevra Kadisha burial records, [Tova Biskowitz](https://gilhelfgott.github.io/Helfgott-family/#p500064) identified.
 - 2026-12-16T20:08Z 1949 immigrants list: Israel State Archives, ship "Abbazia" from Italy, page 1.
-- 2026-12-16T18:41Z Avigdor and Yocheved Helfgott and their daughter on the 26 February 1949 immigrants list.
-- 2026-12-16T18:37Z Yocheved and Avigdor Helfgott: approximate dates so their facts read in order.
+- 2026-12-16T18:41Z [Avigdor](https://gilhelfgott.github.io/Helfgott-family/#p500004) and [Yocheved Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500005) and their daughter on the 26 February 1949 immigrants list.
+- 2026-12-16T18:37Z [Yocheved](https://gilhelfgott.github.io/Helfgott-family/#p500005) and [Avigdor Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500004): approximate dates so their facts read in order.
 - 2026-12-16T18:36Z Side panel: each source once, and "before" dates in life order.
 - 2026-12-16T14:02Z Search results open above the details panel.
 - 2026-12-16T12:12Z Daichowski family: Vasilishki birth records; father registered in Derechin.
-- 2026-12-16T12:12Z Chawa Mindel Pencowska's husband Moszek Wulf Pinczowski and his Stopnica family: 1905 marriage, 1879 birth, 1900 death of his brother.
-- 2026-12-15T19:32Z Chaim Perlman: remove the note under his burial place.
+- 2026-12-16T12:12Z [Chawa Mindel Pencowska](https://gilhelfgott.github.io/Helfgott-family/#p500167)'s husband [Moszek Wulf Pinczowski](https://gilhelfgott.github.io/Helfgott-family/#p500173) and his Stopnica family: 1905 marriage, 1879 birth, 1900 death of his brother.
+- 2026-12-15T19:32Z [Chaim Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500010): remove the note under his burial place.
 - 2026-12-14T21:51Z A map link next to each place in the person details.
-- 2026-12-14T21:42Z Yosef and Chana Siemiatycki as Mosze's probable parents.
+- 2026-12-14T21:42Z [Yosef](https://gilhelfgott.github.io/Helfgott-family/#p500150) and [Chana Siemiatycki](https://gilhelfgott.github.io/Helfgott-family/#p500151) as [Mosze](https://gilhelfgott.github.io/Helfgott-family/#p500052)'s probable parents.
 - 2026-12-14T21:41Z Give each place as it was at the time of the event.
 - 2026-12-14T21:39Z Show the sources cited for a person's name.
 - 2026-12-14T21:39Z README: drop the direct-line chart and move MyHeritage to a closing paragraph.
 - 2026-12-14T21:37Z Cite the documents that name each person and each parent-child link.
 - 2026-12-14T21:32Z Let the person details open in a large window.
-- 2026-12-14T21:17Z What the 1946 marriage certificate of Chaim Perlman and Leah Daichowski says.
-- 2026-12-14T21:14Z Parents and full names in the 1923 marriage record of Zvi Daichowski and Hinda Winer.
+- 2026-12-14T21:17Z What the 1946 marriage certificate of [Chaim Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500010) and [Leah Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500011) says.
+- 2026-12-14T21:14Z Parents and full names in the 1923 marriage record of [Zvi Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500048) and [Hinda Winer](https://gilhelfgott.github.io/Helfgott-family/#p500049).
 - 2026-12-14T21:13Z Remove the Yad Vashem permission note from all sources.
-- 2026-12-14T21:08Z Feiga Leventan's brothers in their Pages of Testimony: Baruch a eulogist in Drohiczyn, Faivel a carpenter and Shalom a craftsman in Warsaw.
-- 2026-12-14T21:05Z Haim Aron Winer, Hinda Daichowski's brother (Yad Vashem).
-- 2026-12-14T21:04Z Yocheved registered as a survivor in Warsaw after the war, as "Julia Siemiatycka" (USHMM list).
-- 2026-12-14T21:01Z Marriage act 81/1923 of Mojżesz Helfgott and Chaja Frymet Weissenberg.
-- 2026-12-14T21:01Z Eiga Schilley's death date was filed under her Hebrew name.
+- 2026-12-14T21:08Z [Feiga Leventan](https://gilhelfgott.github.io/Helfgott-family/#p500053)'s brothers in their Pages of Testimony: [Baruch](https://gilhelfgott.github.io/Helfgott-family/#p500131) a eulogist in Drohiczyn, [Faivel](https://gilhelfgott.github.io/Helfgott-family/#p500132) a carpenter and [Shalom](https://gilhelfgott.github.io/Helfgott-family/#p500137) a craftsman in Warsaw.
+- 2026-12-14T21:05Z [Haim Aron Winer](https://gilhelfgott.github.io/Helfgott-family/#p600068), [Hinda Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500049)'s brother (Yad Vashem).
+- 2026-12-14T21:04Z [Yocheved](https://gilhelfgott.github.io/Helfgott-family/#p500005) registered as a survivor in Warsaw after the war, as "[Julia Siemiatycka](https://gilhelfgott.github.io/Helfgott-family/#p500005)" (USHMM list).
+- 2026-12-14T21:01Z Marriage act 81/1923 of [Mojżesz Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500050) and [Chaja Frymet Weissenberg](https://gilhelfgott.github.io/Helfgott-family/#p500051).
+- 2026-12-14T21:01Z [Eiga Schilley](https://gilhelfgott.github.io/Helfgott-family/#p500058)'s death date was filed under her Hebrew name.
 - 2026-12-14T21:00Z Cite the source records instead of bare "Birth record" / "Death record" citations.
-- 2026-12-14T20:57Z Leah Daichowski's naturalization in 1944 and her arrival in 1925, from her citizenship file.
-- 2026-12-14T20:53Z Hinda Daichowski died on 30 March 1984, not 29 February (her gravestone).
-- 2026-12-14T20:49Z The Daichowski family in the book "Tuvia Levin": Zvi's sister Chana and brother Shemaya-Eliezer, Leah's sister and brother.
-- 2026-12-14T20:48Z Lea Wachsstock's birth about 1899 and her parents, from marriage act 106/1923 with Pinkas Szmelke Weisenberg.
-- 2026-12-14T20:47Z Elias Izak Weisenberg's birth house and his 1910 marriage, a registration of an earlier religious marriage (acts 489/1887 and 74/1910).
-- 2026-12-14T20:47Z Cypora Helfgott died at home at Zawale 18 and was buried in Pogwizdów (death entry 460/1880).
-- 2026-12-14T20:46Z Mojżesz Helfgott's gravestone text and his Hebrew death date, 20 Sivan 5696, from the memorial page by his son.
+- 2026-12-14T20:57Z [Leah Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500011)'s naturalization in 1944 and her arrival in 1925, from her citizenship file.
+- 2026-12-14T20:53Z [Hinda Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p500049) died on 30 March 1984, not 29 February (her gravestone).
+- 2026-12-14T20:49Z The Daichowski family in the book "[Tuvia Levin](https://gilhelfgott.github.io/Helfgott-family/#p600057)": [Zvi](https://gilhelfgott.github.io/Helfgott-family/#p500048)'s sister [Chana](https://gilhelfgott.github.io/Helfgott-family/#p600056) and brother [Shemaya-Eliezer](https://gilhelfgott.github.io/Helfgott-family/#p600058), [Leah](https://gilhelfgott.github.io/Helfgott-family/#p500011)'s sister and brother.
+- 2026-12-14T20:48Z [Lea Wachsstock](https://gilhelfgott.github.io/Helfgott-family/#p500191)'s birth about 1899 and her parents, from marriage act 106/1923 with [Pinkas Szmelke Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500190).
+- 2026-12-14T20:47Z [Elias Izak Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500192)'s birth house and his 1910 marriage, a registration of an earlier religious marriage (acts 489/1887 and 74/1910).
+- 2026-12-14T20:47Z [Cypora Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500168) died at home at Zawale 18 and was buried in Pogwizdów (death entry 460/1880).
+- 2026-12-14T20:46Z [Mojżesz Helfgott](https://gilhelfgott.github.io/Helfgott-family/#p500050)'s gravestone text and his Hebrew death date, 20 Sivan 5696, from the memorial page by his son.
 - 2026-12-14T20:44Z The surname Levital is Leventan.
-- 2026-12-14T20:44Z The Siemiatycki sisters' Pages of Testimony: Henia and Sara were clerks in Hashomer Hatzair, the family lived on Stawki, Mosze was in the Bund.
-- 2026-12-14T20:43Z Mojżesz's 1936 obituary: a Mizrachi activist and co-founder and teacher of the Jabne school in Tarnów.
-- 2026-12-14T20:39Z Malka Glikstein's memoir: Avigdor survived the war in Gorky, Chaya's last years in Tarnów, and her brothers Pinchas and Yaakov.
-- 2026-12-14T20:36Z Vasilishki memorial book: Yaakov and Israel Mordechai Daichowski's wives and children.
-- 2026-12-14T20:36Z Shmuel Eliyahu Perlman in the Mińsk Mazowiecki memorial book.
-- 2026-12-14T20:35Z Woronowo memoir: Zeev Eliezer and Rachel Winer (probable), with leads to a son Isaac and Rachel's maiden name.
-- 2026-12-14T20:30Z Yechiel Perlman's first family: Nathan, Lea and Shmuel Eliyahu, children of Sheindl, from his own Pages of Testimony.
-- 2026-12-14T20:28Z Minsk Mazowiecki memorial book lists Esther Malka, Yisrael and Mordechai Perlman among the murdered.
-- 2026-12-14T20:27Z Baruch Levital's daughters Lea and Feiga: their Pages of Testimony and the Drohiczyn memorial book.
-- 2026-12-14T20:23Z Chaim Perlman is buried in Kiryat Shaul, Tel Aviv, not "Givat Shaul".
-- 2026-12-14T18:51Z Helfgott line: birth acts of Chaskel and Gitel's first five children (1878-1886), Gitel's parents, and the unnamed 1883 daughter's dates (21 Oct 1883).
-- 2026-12-14T18:51Z Weisenberg branch: Chaim Weisenberg was a Torah scribe (Chaja Frymet's 1889 birth act); her grandfather Wigdor a private teacher.
+- 2026-12-14T20:44Z The Siemiatycki sisters' Pages of Testimony: [Henia](https://gilhelfgott.github.io/Helfgott-family/#p500182) and [Sara](https://gilhelfgott.github.io/Helfgott-family/#p500130) were clerks in Hashomer Hatzair, the family lived on Stawki, [Mosze](https://gilhelfgott.github.io/Helfgott-family/#p500052) was in the Bund.
+- 2026-12-14T20:43Z [Mojżesz](https://gilhelfgott.github.io/Helfgott-family/#p500050)'s 1936 obituary: a Mizrachi activist and co-founder and teacher of the Jabne school in Tarnów.
+- 2026-12-14T20:39Z Malka Glikstein's memoir: [Avigdor](https://gilhelfgott.github.io/Helfgott-family/#p500004) survived the war in Gorky, [Chaya](https://gilhelfgott.github.io/Helfgott-family/#p500051)'s last years in Tarnów, and her brothers [Pinchas](https://gilhelfgott.github.io/Helfgott-family/#p500190) and [Yaakov](https://gilhelfgott.github.io/Helfgott-family/#p500188).
+- 2026-12-14T20:36Z Vasilishki memorial book: [Yaakov](https://gilhelfgott.github.io/Helfgott-family/#p600031) and [Israel Mordechai Daichowski](https://gilhelfgott.github.io/Helfgott-family/#p600032)'s wives and children.
+- 2026-12-14T20:36Z [Shmuel Eliyahu Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500088) in the Mińsk Mazowiecki memorial book.
+- 2026-12-14T20:35Z Woronowo memoir: [Zeev Eliezer](https://gilhelfgott.github.io/Helfgott-family/#p500157) and [Rachel Winer](https://gilhelfgott.github.io/Helfgott-family/#p500159) (probable), with leads to a son Isaac and [Rachel](https://gilhelfgott.github.io/Helfgott-family/#p500159)'s maiden name.
+- 2026-12-14T20:30Z [Yechiel Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500046)'s first family: [Nathan](https://gilhelfgott.github.io/Helfgott-family/#p600064), [Lea](https://gilhelfgott.github.io/Helfgott-family/#p600065) and [Shmuel Eliyahu](https://gilhelfgott.github.io/Helfgott-family/#p500088), children of [Sheindl](https://gilhelfgott.github.io/Helfgott-family/#p600063), from his own Pages of Testimony.
+- 2026-12-14T20:28Z Minsk Mazowiecki memorial book lists [Esther Malka](https://gilhelfgott.github.io/Helfgott-family/#p600001), [Yisrael](https://gilhelfgott.github.io/Helfgott-family/#p600049) and [Mordechai Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500070) among the murdered.
+- 2026-12-14T20:27Z [Baruch Levital](https://gilhelfgott.github.io/Helfgott-family/#p500131)'s daughters [Lea](https://gilhelfgott.github.io/Helfgott-family/#p500143) and [Feiga](https://gilhelfgott.github.io/Helfgott-family/#p500146): their Pages of Testimony and the Drohiczyn memorial book.
+- 2026-12-14T20:23Z [Chaim Perlman](https://gilhelfgott.github.io/Helfgott-family/#p500010) is buried in Kiryat Shaul, Tel Aviv, not "Givat Shaul".
+- 2026-12-14T18:51Z Helfgott line: birth acts of [Chaskel](https://gilhelfgott.github.io/Helfgott-family/#p500114) and [Gitel](https://gilhelfgott.github.io/Helfgott-family/#p500115)'s first five children (1878-1886), [Gitel](https://gilhelfgott.github.io/Helfgott-family/#p500115)'s parents, and the unnamed 1883 daughter's dates (21 Oct 1883).
+- 2026-12-14T18:51Z Weisenberg branch: [Chaim Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500057) was a Torah scribe ([Chaja Frymet](https://gilhelfgott.github.io/Helfgott-family/#p500051)'s 1889 birth act); her grandfather [Wigdor](https://gilhelfgott.github.io/Helfgott-family/#p500118) a private teacher.
 - 2026-12-14T18:48Z Show each source once per person in the viewer, and drop repeated citations (31 people).
-- 2026-12-14T18:48Z Pinkas Szmelke Weisenberg was born on 15 October 1895 (birth act 430/1895, found by Instinct).
+- 2026-12-14T18:48Z [Pinkas Szmelke Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500190) was born on 15 October 1895 (birth act 430/1895, found by Instinct).
 - 2026-12-14T18:47Z Show each person's events in date order, with their age and their children's births.
-- 2026-12-14T15:07Z Cite the 1925 marriage act for Abraham and Freude Weisenberg.
-- 2026-12-14T15:01Z Annotate Henia Epstein testimony 11672777.
-- 2026-12-14T15:01Z Annotate Sara Siemiatycka testimony 11672776.
-- 2026-12-14T15:00Z Helfgott line: Avigdor's 1920 birth act as Wiktor Leib, Mojżesz's acknowledgement of paternity and the 1923 legitimation.
-- 2026-12-14T15:00Z Aufgang branch: Zipora's siblings Abraham, Lea, Sonia and Bella, plus their sister Khana's pages (Yad Vashem).
-- 2026-12-14T14:59Z Daichowski branch: Zvi's sisters Feigel and Chaya (Yad Vashem).
-- 2026-12-14T14:59Z Perlman branch: Yechiel's siblings Nathaniel and Israel, details for Mordechai and Henia (Yad Vashem).
-- 2026-12-14T14:59Z Aufgang branch: Yosefa's parents Meir and Rachel Volman, and her birth in 1877 Warsaw (Yad Vashem).
-- 2026-12-14T14:59Z Siemiatycki branch: Moshe's and Feiga's occupations and Warsaw home (Yad Vashem).
-- 2026-12-14T14:58Z Helfgott line: Jakób Izak's 1896 birth act, with Józef Fertig's acknowledgement of paternity and a note that Hinda Lea came from Stobnica.
-- 2026-12-14T14:58Z Weisenberg branch: Abraham Jakob, Freude, Rywka Lea and Pinkas murdered in Tarnów, 1943 (Yad Vashem).
-- 2026-12-14T14:57Z Helfgott line: Mojżesz's 1893 birth act and 1936 death act, with Józef Fertig's acknowledgement of paternity.
-- 2026-12-14T14:57Z Helfgott line: Hinda Lea's 1922 death act, with her parents, cause of death and burial.
-- 2026-12-14T14:57Z Helfgott line: Gitel Pinczowska's 1902 death act, and her parents' home in Stobnica, Kingdom of Poland.
-- 2026-12-14T14:56Z Helfgott line: Chaskel's 1905 death act, his work as synagogue servant, and his parents' origin in Stobnica, Kingdom of Poland.
-- 2026-12-14T14:56Z Helfgott line: Ksiel Wolf's and Munisz's birth acts (1898, 1900), with Chaskel and Gitel as synagogue attendants.
-- 2026-12-14T14:56Z Helfgott line: Avigdor's Yad Vashem pages for his mother Chaja Frimet and his siblings Hinde Lea, Nute Menakhem and Sosha.
-- 2026-12-14T14:56Z Siemiatycki branch: Yocheved's IRO card, arrival in Austria in 1947 and departure for Palestine on 11 February 1949.
-- 2026-12-14T14:55Z Helfgott line: Avigdor and Yocheved and their daughter on JDC Vienna emigration cards, 1948-1950.
-- 2026-12-14T14:54Z Helfgott line: birth acts of Hinda Lea's children 1902-1911, with the 1909 District Office order and Chaskel as sandek.
-- 2026-12-14T14:52Z Weisenberg branch: Chaim and Eiga's 1887 marriage act, with Natan Mendel Weisenberg a synagogue servant.
-- 2026-12-14T14:51Z Weisenberg branch: Chaim's 1935 death act, with cause of death and burial.
-- 2026-12-14T14:51Z Weisenberg branch: Chaim's 1860 birth entry, and why his birth day may be 3 or 8 December.
-- 2026-12-14T14:50Z Weisenberg branch: Eiga's 1938 death act and gravestone, with cause of death, burial and her Hebrew name.
-- 2026-12-14T14:49Z Józef Fertig: cite his 1941 death act (cause, burial, occupation, address).
-- 2026-12-14T14:49Z Annotate Sara Hauben testimony 488141.
-- 2026-12-14T14:48Z Annotate Henia Epstein testimony 308312.
-- 2026-12-14T14:48Z Cite the 1890 birth act for Abraham Jakob Weisenberg.
+- 2026-12-14T15:07Z Cite the 1925 marriage act for [Abraham](https://gilhelfgott.github.io/Helfgott-family/#p500188) and [Freude Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500189).
+- 2026-12-14T15:01Z Annotate [Henia Epstein](https://gilhelfgott.github.io/Helfgott-family/#p500182) testimony 11672777.
+- 2026-12-14T15:01Z Annotate [Sara Siemiatycka](https://gilhelfgott.github.io/Helfgott-family/#p500130) testimony 11672776.
+- 2026-12-14T15:00Z Helfgott line: [Avigdor](https://gilhelfgott.github.io/Helfgott-family/#p500004)'s 1920 birth act as [Wiktor Leib](https://gilhelfgott.github.io/Helfgott-family/#p500004), [Mojżesz](https://gilhelfgott.github.io/Helfgott-family/#p500050)'s acknowledgement of paternity and the 1923 legitimation.
+- 2026-12-14T15:00Z Aufgang branch: [Zipora](https://gilhelfgott.github.io/Helfgott-family/#p500047)'s siblings [Abraham](https://gilhelfgott.github.io/Helfgott-family/#p600041), [Lea](https://gilhelfgott.github.io/Helfgott-family/#p600042), [Sonia](https://gilhelfgott.github.io/Helfgott-family/#p600052) and [Bella](https://gilhelfgott.github.io/Helfgott-family/#p600043), plus their sister [Khana](https://gilhelfgott.github.io/Helfgott-family/#p500078)'s pages (Yad Vashem).
+- 2026-12-14T14:59Z Daichowski branch: [Zvi](https://gilhelfgott.github.io/Helfgott-family/#p500048)'s sisters [Feigel](https://gilhelfgott.github.io/Helfgott-family/#p600045) and [Chaya](https://gilhelfgott.github.io/Helfgott-family/#p600046) (Yad Vashem).
+- 2026-12-14T14:59Z Perlman branch: [Yechiel](https://gilhelfgott.github.io/Helfgott-family/#p500046)'s siblings [Nathaniel](https://gilhelfgott.github.io/Helfgott-family/#p600047) and [Israel](https://gilhelfgott.github.io/Helfgott-family/#p600049), details for [Mordechai](https://gilhelfgott.github.io/Helfgott-family/#p500070) and [Henia](https://gilhelfgott.github.io/Helfgott-family/#p500071) (Yad Vashem).
+- 2026-12-14T14:59Z Aufgang branch: [Yosefa](https://gilhelfgott.github.io/Helfgott-family/#p500069)'s parents [Meir](https://gilhelfgott.github.io/Helfgott-family/#p600054) and [Rachel Volman](https://gilhelfgott.github.io/Helfgott-family/#p600055), and her birth in 1877 Warsaw (Yad Vashem).
+- 2026-12-14T14:59Z Siemiatycki branch: [Moshe](https://gilhelfgott.github.io/Helfgott-family/#p500052)'s and [Feiga](https://gilhelfgott.github.io/Helfgott-family/#p500053)'s occupations and Warsaw home (Yad Vashem).
+- 2026-12-14T14:58Z Helfgott line: [Jakób Izak](https://gilhelfgott.github.io/Helfgott-family/#p500106)'s 1896 birth act, with [Józef Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500103)'s acknowledgement of paternity and a note that [Hinda Lea](https://gilhelfgott.github.io/Helfgott-family/#p500104) came from Stobnica.
+- 2026-12-14T14:58Z Weisenberg branch: [Abraham Jakob](https://gilhelfgott.github.io/Helfgott-family/#p500188), [Freude](https://gilhelfgott.github.io/Helfgott-family/#p500189), [Rywka Lea](https://gilhelfgott.github.io/Helfgott-family/#p500186) and [Pinkas](https://gilhelfgott.github.io/Helfgott-family/#p500190) murdered in Tarnów, 1943 (Yad Vashem).
+- 2026-12-14T14:57Z Helfgott line: [Mojżesz](https://gilhelfgott.github.io/Helfgott-family/#p500050)'s 1893 birth act and 1936 death act, with [Józef Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500103)'s acknowledgement of paternity.
+- 2026-12-14T14:57Z Helfgott line: [Hinda Lea](https://gilhelfgott.github.io/Helfgott-family/#p500104)'s 1922 death act, with her parents, cause of death and burial.
+- 2026-12-14T14:57Z Helfgott line: [Gitel Pinczowska](https://gilhelfgott.github.io/Helfgott-family/#p500115)'s 1902 death act, and her parents' home in Stobnica, Kingdom of Poland.
+- 2026-12-14T14:56Z Helfgott line: [Chaskel](https://gilhelfgott.github.io/Helfgott-family/#p500114)'s 1905 death act, his work as synagogue servant, and his parents' origin in Stobnica, Kingdom of Poland.
+- 2026-12-14T14:56Z Helfgott line: [Ksiel Wolf](https://gilhelfgott.github.io/Helfgott-family/#p500107)'s and [Munisz](https://gilhelfgott.github.io/Helfgott-family/#p500108)'s birth acts (1898, 1900), with [Chaskel](https://gilhelfgott.github.io/Helfgott-family/#p500114) and [Gitel](https://gilhelfgott.github.io/Helfgott-family/#p500115) as synagogue attendants.
+- 2026-12-14T14:56Z Helfgott line: [Avigdor](https://gilhelfgott.github.io/Helfgott-family/#p500004)'s Yad Vashem pages for his mother [Chaja Frimet](https://gilhelfgott.github.io/Helfgott-family/#p500051) and his siblings [Hinde Lea](https://gilhelfgott.github.io/Helfgott-family/#p500062), [Nute Menakhem](https://gilhelfgott.github.io/Helfgott-family/#p500054) and [Sosha](https://gilhelfgott.github.io/Helfgott-family/#p500056).
+- 2026-12-14T14:56Z Siemiatycki branch: [Yocheved](https://gilhelfgott.github.io/Helfgott-family/#p500005)'s IRO card, arrival in Austria in 1947 and departure for Palestine on 11 February 1949.
+- 2026-12-14T14:55Z Helfgott line: [Avigdor](https://gilhelfgott.github.io/Helfgott-family/#p500004) and [Yocheved](https://gilhelfgott.github.io/Helfgott-family/#p500005) and their daughter on JDC Vienna emigration cards, 1948-1950.
+- 2026-12-14T14:54Z Helfgott line: birth acts of [Hinda Lea](https://gilhelfgott.github.io/Helfgott-family/#p500104)'s children 1902-1911, with the 1909 District Office order and [Chaskel](https://gilhelfgott.github.io/Helfgott-family/#p500114) as sandek.
+- 2026-12-14T14:52Z Weisenberg branch: [Chaim](https://gilhelfgott.github.io/Helfgott-family/#p500057) and [Eiga](https://gilhelfgott.github.io/Helfgott-family/#p500058)'s 1887 marriage act, with [Natan Mendel Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500123) a synagogue servant.
+- 2026-12-14T14:51Z Weisenberg branch: [Chaim](https://gilhelfgott.github.io/Helfgott-family/#p500057)'s 1935 death act, with cause of death and burial.
+- 2026-12-14T14:51Z Weisenberg branch: [Chaim](https://gilhelfgott.github.io/Helfgott-family/#p500057)'s 1860 birth entry, and why his birth day may be 3 or 8 December.
+- 2026-12-14T14:50Z Weisenberg branch: [Eiga](https://gilhelfgott.github.io/Helfgott-family/#p500058)'s 1938 death act and gravestone, with cause of death, burial and her Hebrew name.
+- 2026-12-14T14:49Z [Józef Fertig](https://gilhelfgott.github.io/Helfgott-family/#p500103): cite his 1941 death act (cause, burial, occupation, address).
+- 2026-12-14T14:49Z Annotate [Sara Hauben](https://gilhelfgott.github.io/Helfgott-family/#p500130) testimony 488141.
+- 2026-12-14T14:48Z Annotate [Henia Epstein](https://gilhelfgott.github.io/Helfgott-family/#p500182) testimony 308312.
+- 2026-12-14T14:48Z Cite the 1890 birth act for [Abraham Jakob Weisenberg](https://gilhelfgott.github.io/Helfgott-family/#p500188).
 - 2026-12-14T14:21Z Build the whole tree after merge, so pull requests stop conflicting.
 - 2026-12-14T14:05Z Show how each pull request changes the tree, in an automatic comment.
 - 2026-12-14T13:34Z Keep a copy of every source document, and label pull request titles.
-- 2026-12-14T13:34Z Cypora Pincowska's birth is 28 July 1880, from her birth act.
+- 2026-12-14T13:34Z [Cypora Pincowska](https://gilhelfgott.github.io/Helfgott-family/#p500168)'s birth is 28 July 1880, from her birth act.
 - 2026-12-14T12:12Z Check that the tree files are valid GEDCOM.
 - 2026-12-14T12:08Z Give the tree viewer a cleaner, softer look.
 - 2026-12-14T12:06Z Tag every photo with its type and link records to the facts they prove.
@@ -180,9 +181,9 @@ Each line starts with the time the update came in, in UTC (ISO 8601, `YYYY-MM-DD
 - 2026-12-13T22:04Z Build the full tree inside each pull request, never push to main.
 - 2026-12-13T21:47Z Viewer: fix 'null[object HTMLDivElement]' in a person's details.
 - 2026-12-13T21:47Z Split the tree into one file per person, family and source.
-- 2026-12-13T21:26Z Perlman branch: Yechiel's mother and grandparents (Yad Vashem).
-- 2026-12-13T21:26Z Aufgang branch: Dov's details, his parents and daughter Sarah (Yad Vashem).
-- 2026-12-13T21:25Z Winer branch: Rachel's details, her parents and daughter Chana (Yad Vashem).
-- 2026-12-13T21:24Z Daichowski branch: brothers Yaakov and Israel Mordechai (Yad Vashem).
+- 2026-12-13T21:26Z Perlman branch: [Yechiel](https://gilhelfgott.github.io/Helfgott-family/#p500046)'s mother and grandparents (Yad Vashem).
+- 2026-12-13T21:26Z Aufgang branch: [Dov](https://gilhelfgott.github.io/Helfgott-family/#p500068)'s details, his parents and daughter [Sarah](https://gilhelfgott.github.io/Helfgott-family/#p600012) (Yad Vashem).
+- 2026-12-13T21:25Z Winer branch: [Rachel](https://gilhelfgott.github.io/Helfgott-family/#p500159)'s details, her parents and daughter [Chana](https://gilhelfgott.github.io/Helfgott-family/#p600023) (Yad Vashem).
+- 2026-12-13T21:24Z Daichowski branch: brothers [Yaakov](https://gilhelfgott.github.io/Helfgott-family/#p600031) and [Israel Mordechai](https://gilhelfgott.github.io/Helfgott-family/#p600032) (Yad Vashem).
 - 2026-12-13T21:23Z Rewrite README in English.
 - 2026-12-13T20:57Z Add an interactive tree viewer and link it from the README.
