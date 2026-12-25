@@ -1,0 +1,32 @@
+0 @I600206@ INDI
+1 NAME Sala /Berglas/
+2 GIVN Sala
+2 SURN Berglas
+2 SOUR @S600118@
+3 PAGE p. 5, "my eldest sister, Sala (Sara Feiga)"
+3 QUAY 1
+1 NAME סלה /ברגלס/
+2 GIVN סלה
+2 SURN ברגלס
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Sala /Berglas/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 NAME Sara Feiga /Berglas/
+2 GIVN Sara Feiga
+2 SURN Berglas
+2 TYPE aka
+2 SOUR @S600118@
+3 PAGE p. 5
+3 QUAY 1
+1 SEX F
+1 BIRT
+2 DATE ABT 1921
+2 NOTE Her sister writes that Sala was almost 17 when their father died just after Passover 1938, and two years older than herself.
+2 SOUR @S600118@
+3 PAGE p. 5
+3 QUAY 1
+1 FAMC @F500066@
+1 NOTE Eldest daughter of Baruch Berglas and Rywka Lea Weisenberg, per her sister Malka's memoir. In 1938 she was training as a corsetière and helped in the family's clothing shop. In the Tarnów ghetto she worked in a leather-goods workshop with her uncle Pinchas Weisenberg, and in September 1943 she left the ghetto with his workers' group. Her sister never saw her again.
+2 SOUR @S600118@
+3 PAGE pp. 5, 25-27
+3 QUAY 1
