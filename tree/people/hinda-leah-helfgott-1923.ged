@@ -18,14 +18,28 @@
 2 SOUR @S600083@
 3 PAGE Item 8771614, first line in children field
 3 QUAY 2
+1 NAME Hinda Lea
+2 GIVN Hinda Lea
+2 NOTE Given names as written in the child's column. Her father's surname, Helfgott, is entered separately.
+2 SOUR @S628355@
+3 PAGE Act 355/1923, child's given names
+3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE 28 SEP 1923
-2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
+2 PLAC ul. Brodzińskiego 18, Tarnów, Kraków Voivodeship, Second Polish Republic
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
-2 NOTE This original register entry replaces the tree's previous estimate of about 1922. The parents' marriage reference, Tarnów act 81/1923, also appears in her brother Wiktor Leib (Avigdor)'s birth act 117/1920.
+2 NOTE The parents' marriage reference, Tarnów act 81/1923, also appears in birth act 117/1920 for her brother Wiktor Leib (Avigdor). The register names her maternal grandparents as Chaim Weihsenberg and Eiga née Schillaj.
 2 SOUR @S628355@
 3 PAGE Act 355/1923, scan 63, folio 60 (pp. 120-121)
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 29 SEP 1923
+2 PLAC Tarnów, Kraków Voivodeship, Second Polish Republic
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S628355@
+3 PAGE Act 355/1923, naming column
 3 QUAY 3
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
