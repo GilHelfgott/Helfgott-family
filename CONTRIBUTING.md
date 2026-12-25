@@ -97,9 +97,9 @@ Every source citation of a fact, and every source cited on a person or a family 
 3 QUAY 3
 ```
 
-- **3:** a primary record made at the time of the event, such as a civil register act, a certificate or a gravestone.
+- **3:** a primary record made at the time of the event, such as a civil register act, a certificate or a gravestone; also what Gil knows first-hand.
 - **2:** secondary evidence, such as a Page of Testimony, a yizkor book, an obituary, an index or database, or a fact a primary record gives only second-hand (for example a birth year from the age in a death act).
-- **1:** questionable evidence, such as a memoir, an interview or a personal communication.
-- **0:** no document. A fact with no document still gets a citation with `QUAY 0`, to a source record that says no document was found, until one is. Someone else's family tree is also 0: it is a lead for where to look, never a source, and facts are not copied from it.
+- **1:** questionable evidence, such as a memoir, an interview, a personal communication, or what the family recorded in the tree this repository started from (source `S690002`) before a document is attached.
+- **0:** no document and no family knowledge. A fact with neither still gets a citation with `QUAY 0`, to a source record that says no document was found, until one is. Someone else's family tree is also 0: it is a lead for where to look, never a source, and facts are not copied from it.
 
 This holds for every citation in a person or a family file, including a citation under a note, and each citation has exactly one QUAY. The automatic check lists facts with no source, citations with no QUAY or more than one, and QUAY values other than 0 to 3. It warns for now; once every existing fact has a QUAY it fails instead.

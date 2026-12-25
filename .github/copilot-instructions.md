@@ -22,8 +22,8 @@ Read [CONTRIBUTING.md](../CONTRIBUTING.md) for the full rules. Review against th
 **QUAY, as the owner set it**
 - 3: an official civil record (birth, marriage, death act), including the parents it names; a gravestone; what the owner knows first-hand.
 - 2: a self-declared detail in a record (age, birth date or place, parents on a ship list, aid card, naturalization or social-security form); a Page of Testimony; a yizkor book; an index or database; a census; a year worked out from an age.
-- 1: a memoir, an interview, what family members heard; an illegible or uncertain reading.
-- 0: an AI translation or transliteration of a name, such as a Hebrew form of a Latin name; anything copied from another person's tree.
+- 1: a memoir, an interview, what family members heard; the family's own earlier tree (source `S690002`), until a document is attached; an illegible or uncertain reading.
+- 0: an AI translation or transliteration of a name, such as a Hebrew form of a Latin name; anything copied from another person's tree. The family's own earlier tree (`S690002`) is not someone else's tree: don't ask to lower it to 0.
 - The label shown for a fact is its strongest citation. A citation placed under a `NOTE` doesn't count for the fact itself.
 
 **Sources and copies**
