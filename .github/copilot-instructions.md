@@ -12,7 +12,7 @@ Read [CONTRIBUTING.md](../CONTRIBUTING.md) for the full rules. Review against th
 - The title starts with `[New fact]`, `[Correction]`, `[Sources]` or `[Technical]`.
 
 **Every fact rests on a document**
-- No guesses. Every fact has a source citation, and every citation has exactly one `QUAY`. A reference-only link that no fact rests on (for example a grave's page on a gravestone site) carries no `QUAY`.
+- No guesses. Every fact has a source citation, and every citation has exactly one `QUAY`. A reference-only link that no fact rests on (for example a grave's page on a gravestone site) is written as plain `NOTE` text, not as a `SOUR` citation, so it carries no `QUAY`.
 - Another person's family tree (Geni, MyHeritage, Ancestry and so on) is a lead, never a source. A fact copied from one must not enter.
 - A family link that is likely but unproven is kept and marked `_STAT challenged`. A disproven link is removed.
 - When two sources differ by a day, the date is a range (`BET 25 MAR 1976 AND 26 MAR 1976`), with a note saying which source says what.
