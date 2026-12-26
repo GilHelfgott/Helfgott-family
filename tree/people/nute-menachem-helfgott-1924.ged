@@ -3,6 +3,9 @@
 1 NAME Nute Menachem /Helfgott/
 2 GIVN Nute Menachem
 2 SURN Helfgott
+2 SOUR @S600084@
+3 PAGE Item 8771615: Nute Menakhem Helfgott Fertig, child of Moshe and Chaja Frimet; tree spelling Nute Menachem and surname without Fertig are legacy forms
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME נטע מנחם //
@@ -28,6 +31,7 @@
 3 QUAY 1
 1 BIRT
 2 DATE ABT 1924
+2 NOTE His Page of Testimony (item 8771615, S600084) gives age 15 with no year it refers to, so it does not establish this birth year, which stays legacy. Hypothetical only: age 15 counted in 1939 would fit ABT 1924; counted at the September 1943 deportation the memoir places him in (no individual death date is given) it would point to about 1928.
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMC @F500016@
