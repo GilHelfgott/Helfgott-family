@@ -3,12 +3,18 @@
 1 NAME אברהם משה /פרלמן/
 2 GIVN אברהם משה
 2 SURN פרלמן
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69 (record gives Avraham Perlman, son of Yechiel; the second name Moshe is not in the record)
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 SEX M
 1 BIRT
 2 DATE 14 JUL 1920
 2 PLAC Second Polish Republic
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/070D18C6-8078-45BA-A9FA-D7EB2A4F4E69 (record gives birth 1 Apr 1920 in Poland, conflicting with the tree's 14 Jul 1920; neither preferred)
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
