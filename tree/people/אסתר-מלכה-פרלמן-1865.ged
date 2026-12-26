@@ -7,13 +7,17 @@
 3 PAGE Item 1029509
 1 SEX F
 1 BIRT
-2 DATE 1863
+2 DATE 1 JAN 1865
 2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
 3 NOTE Officially called Nowo-Mińsk for part of the Russian period, until 1916.
 3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
-2 SOUR @S600001@
-3 QUAY 2
-3 PAGE Item 1029509
+2 NOTE Her son Meir Yekhiel Perlman gave 1863 in his Yad Vashem Page of Testimony (item 1029509). The civil act recorded the day after her birth gives 1 January 1865.
+3 SOUR @S600001@
+4 PAGE Item 1029509
+4 QUAY 2
+2 SOUR @S627907@
+3 PAGE Act 7/1865, folio 6, scan 7 (upper half)
+3 QUAY 3
 1 RESI
 2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
