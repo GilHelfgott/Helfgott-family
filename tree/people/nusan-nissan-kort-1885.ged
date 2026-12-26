@@ -1,0 +1,56 @@
+0 @I600225@ INDI
+1 NAME Nusan Nissan /Kort/
+2 GIVN Nusan Nissan
+2 SURN Kort
+2 SOUR @S600292@
+3 PAGE Deportation list record 7851871
+3 QUAY 2
+1 NAME Nussan /Korth/
+2 GIVN Nussan
+2 SURN Korth
+2 TYPE aka
+2 NOTE Spelling in his Bochnia birth index row, akta 58/1885.
+2 SOUR @S600291@
+3 PAGE Birth index akta 58/1885
+3 QUAY 2
+1 NAME נתן ניסן /קורט/
+2 GIVN נתן ניסן
+2 SURN קורט
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Nusan Nissan /Kort/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 12 MAY 1885
+2 PLAC Bochnia, Galicia, Austria-Hungary
+2 SOUR @S600292@
+3 PAGE Born 12/05/1885, Bochnia
+3 QUAY 2
+2 SOUR @S600291@
+3 PAGE Birth index akta 58/1885, parents Moses and Freide Schilley
+3 QUAY 2
+1 OCCU Merchant
+2 SOUR @S600292@
+3 PAGE Profession: merchant
+3 QUAY 2
+1 EVEN
+2 TYPE Deportation
+2 DATE 26 SEP 1942
+2 PLAC Caserne Dossin, Mechelen, Belgium
+2 NOTE Deported to Auschwitz, prisoner number in transport 1579; stateless; married to J. Rozenzweig (initial only in the record, no person entered).
+2 SOUR @S600292@
+3 PAGE Deportation list record 7851871
+3 QUAY 2
+1 DEAT Y
+2 NOTE Murdered in the Shoah: deported from Mechelen to Auschwitz on 26 September 1942; the record gives no exact death date or place, so none is entered.
+2 SOUR @S600292@
+3 PAGE Status: deported to an extermination camp
+3 QUAY 2
+1 FAMC @F600204@
+1 NOTE Son of Freide Szuley (b.1846 Tarnow, married Samuel Mojzesz Kort in Bochnia in 1900 recorded single). His birth index row (akta 58/1885) names his parents Moses and Freide Schilley; identifying that Freide with Freide Szuley rests on the same name in this family's Schilley/Szuley spelling variants, Bochnia, and her age, 38-39 in 1885. Whether his father Moses is Samuel Mojzesz Kort is unproven, so Samuel is not entered as his father. Identifying him with Nusan Nissan Kort of the Mechelen deportation list rests on the same rare name, birth year 1885 and Bochnia in both records.
+2 SOUR @S600291@
+3 PAGE Birth index akta 58/1885
+3 QUAY 2
+2 SOUR @S600292@
+3 PAGE Deportation list record 7851871
+3 QUAY 2
