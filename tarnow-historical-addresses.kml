@@ -1,0 +1,390 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Historical addresses in Tarnów</name>
+    <Placemark>
+      <name>Brodzinskiego 15</name>
+      <description>Present-day address match; historical continuity not established.
+Kazimierza Brodzińskiego 15
+רישום הפטירה מציין Brodzińskiego 15. אותו שם ומספר מופיעים במרשם המבנים ההיסטוריים ובמפה העדכנית. הנקודה היא של המבנה הרשום כיום.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>b15</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1938</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600093</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600093.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.989007,50.016124,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ul. Brudzińskiego</name>
+      <description>Present-day address match; historical continuity not established.
+Kazimierza Brodzińskiego 19
+בעץ שם הרחוב נכתב Brudzińskiego ללא מספר בשדה המקום. ברישום הלידה Brodzińskiego 19; המבנה בכתובת זו מופיע במרשם העירוני. הנקודה היא של המבנה הרשום כיום.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>b19</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1920</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600086</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600086.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.989077,50.016482,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rybna 2 / ul. Rybna 2</name>
+      <description>Present-day address match; historical continuity not established.
+ul. Rybna 2
+תמלול רישום 1941 נותן Rybna 2 כמקום מגורים. כתובת הנישואין מ־1923 נמצאת בעץ אך לא באקט הנישואין. זוהי כתובת מודרנית נפרדת מ־Plac Rybny 2.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>r2</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1923, 1941</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600095; S600097</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600095.ged; https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600097.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.tarnowskasynagoga.pl/placrybny.pdf</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.988725,50.013623,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>pl. Rybna 2</name>
+      <description>Present-day address match; historical continuity not established.
+Plac Rybny 2
+ברישום הפטירה מופיע במפורש pl. Rybna 2. מרשם העיר מציג Plac Rybny 2 ו־ul. Rybna 2 בנפרד; זו נקודת הכתובת של הכיכר.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>pr2</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1936</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600071</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600071.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.tarnowskasynagoga.pl/placrybny.pdf</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.988767,50.013471,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pl. Rybny 7</name>
+      <description>Present-day address match; historical continuity not established.
+Plac Rybny 7
+זו הכתובת בתמלול רישום הלידה, מול Żydowska 20 בשדה העץ. מופה מספר 7 של היום לפי OpenStreetMap; רציפות המספור עד 1908 לא הוכחה.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>pr7</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1908</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600075</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600075.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://www.tarnowskasynagoga.pl/placrybny.pdf; https://www.openstreetmap.org/copyright</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.989323,50.013204,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ul. Żydowska 20</name>
+      <description>Conflicting sources; any point marks a candidate, not a verified historical location.
+Żydowska 20, Dom florencki
+בית מס׳ 20 מזוהה, אך רישום הלידה נותן Plac Rybny 7. הסמן מציין את הכתובת הרשומה בעץ, לא מקום לידה מאומת.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>zy20</value>
+        </Data>
+        <Data name="precision">
+          <value>candidate_point</value>
+        </Data>
+        <Data name="status">
+          <value>conflict</value>
+        </Data>
+        <Data name="years">
+          <value>1908</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600075</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600075.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.mmtarnow.com/2013/01/dom-florencki.html</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.990304,50.013117,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ul. Szeroka 7 / Szeroka 7</name>
+      <description>Present-day address match; historical continuity not established.
+Szeroka 7
+רישום הלידה נותן Szeroka 7. השם Szeroka מתועד מאז 1848 והמבנה שמספרו כיום 7 מופיע במרשם העירוני. הנקודה היא של המבנה הנוכחי.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>sz7</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>1904</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600073</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600073.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/; https://bip.malopolska.pl/api/files/3788560</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.9907,50.012214,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Goldhammera 1</name>
+      <description>Present-day address match; historical continuity not established.
+Eliasza Goldhammera 1
+מרשם העירייה מזהה את הבניין במס׳ 1. הכרטיס מוסר כתובת קשר דרך הוועד היהודי, לא כתובת מגורים. מרכז המידע העירוני מתעד את בית התפילה האחרון במס׳ 1 ואת מטה הקהילה במס׳ 3 בשלב אחר.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>gol1</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>match</value>
+        </Data>
+        <Data name="years">
+          <value>אחרי המלחמה, הכרטיס לא מתוארך</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600191</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600191.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://bip.malopolska.pl/api/files/3788560; https://www.it.tarnow.pl/object/ulica-goldhammera/; https://www.jewishgen.org/yizkor/Tarnow/tar2_315.html</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.989354,50.013982,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>General hospital (szpital powszechny)</name>
+      <description>Identified historical site; position does not identify an individual room or grave.
+Szpitalna 13, מתחם בית החולים העירוני
+תולדות בית החולים מזהות את המתחם ההיסטורי של בית החולים הכללי. הסמן מציין את המתחם, לא את הביתן שבו אירעה הפטירה.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>hosp</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>site</value>
+        </Data>
+        <Data name="years">
+          <value>1922</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600066</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600066.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://ssz.tar.pl/nasz-szpital/o-nas; https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.994765,50.016808,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jewish hospital</name>
+      <description>Identified historical site; position does not identify an individual room or grave.
+Szpitalna 38, מבנה בית החולים היהודי
+מוזיאון POLIN מזהה את המבנה ששימש את בית החולים היהודי בכתובת Szpitalna 38 של היום.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>jhosp</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>site</value>
+        </Data>
+        <Data name="years">
+          <value>1941</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600095</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600095.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://sztetl.org.pl/en/node/28832; https://ssz.tar.pl/nasz-szpital/o-nas; https://bip.malopolska.pl/api/files/3788560</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.994086,50.018682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jewish cemetery, Pogwizdów</name>
+      <description>Identified historical site; position does not identify an individual room or grave.
+Cmentarz żydowski, ul. Szpitalna
+סקר ESJF מזהה את בית העלמין. נקודת הסקר מסמנת את האתר, ולא את קברי האנשים שבשבילם הרשומות אינן מציינות חלקה.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>cemet</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>site</value>
+        </Data>
+        <Data name="years">
+          <value>1880, 1883 ועוד</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600106; S600096; S600149</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600106.ged; https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600096.ged; https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600149.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://www.esjf-cemeteries.org/survey/tarnow-jewish-cemetery/; https://cemetery.jewish.org.pl/info/id_151913</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.99547,50.01915,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jabne (Yavneh)</name>
+      <description>Identified historical site; position does not identify an individual room or grave.
+Stanisława Westwalewicza 6 (לשעבר Topolowa)
+ההספד בעץ מזכיר את בית הספר. ספר יזכור קושר את Jabne לבית ספר הירש לשעבר ברחוב Topolowa; POLIN מזהה את המבנה בכתובת של היום.</description>
+      <ExtendedData>
+        <Data name="record_id">
+          <value>yav</value>
+        </Data>
+        <Data name="precision">
+          <value>point</value>
+        </Data>
+        <Data name="status">
+          <value>site</value>
+        </Data>
+        <Data name="years">
+          <value>תקופת בין המלחמות</value>
+        </Data>
+        <Data name="source_ids">
+          <value>S600117</value>
+        </Data>
+        <Data name="tree_sources">
+          <value>https://github.com/GilHelfgott/Helfgott-family/blob/7076974554826ab8fb31dead827953b2c693dbc5/tree/sources/S600117.ged</value>
+        </Data>
+        <Data name="map_references">
+          <value>https://www.jewishgen.org/yizkor/Tarnow/tar2_315.html; https://sztetl.org.pl/pl/miejscowosci/t/625-tarnow/113-zabytki-kultury-materialnej/28990-budynek-dawnego-liceum-hebrajskiego-ul-westwalewicza-6</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>20.994203,50.011564,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
