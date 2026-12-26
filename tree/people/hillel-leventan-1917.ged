@@ -15,13 +15,35 @@
 1 NAME הלל
 2 GIVN הלל
 2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 54, photos/I500148.jpg); the combined form above keeps its AI label.
-2 SOUR @S600129@
-3 QUAY 1
+2 SOUR @S600293@
+3 PAGE Subject given-name field, form 54
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1917
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
+2 SOUR @S600293@
+3 PAGE Page of Testimony, form 54: born 1917 in Warsaw
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
+1 OCCU Yeshiva student (תלמיד ישיבה)
+2 SOUR @S600293@
+3 PAGE Page of Testimony, form 54
+3 QUAY 2
+1 RESI
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
+2 SOUR @S600293@
+3 PAGE Page of Testimony, form 54: permanent residence Warsaw
+3 QUAY 2
+1 DEAT Y
+2 NOTE Murdered in the Shoah; the Page gives no date or place of death.
+2 SOUR @S600293@
+3 PAGE Page of Testimony, form 54: circumstances of death "murdered", date/place blank
+3 QUAY 2
+1 NOTE Parent discrepancy, unresolved: this Page names the parents as Eliyahu and Ita, but the tree attaches this child to Shalom and Michal Leventan (F500051; Shalom's Page S600115 names wife Michal and 2 children at Stawki 77, Warsaw). The link is left as it was until the discrepancy is resolved.
 1 FAMC @F500051@
 1 RIN MH:I500148
 1 _UID 66D4AA47CDC5DD6FD03F004603F3CF6D

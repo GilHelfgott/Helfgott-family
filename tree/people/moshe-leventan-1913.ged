@@ -12,11 +12,38 @@
 2 NOTE Hebrew alternate name is an AI translation of the attested name Moshe /Leventan/; the Hebrew form itself is not attested. The surname spelling לויטן is attested in Hebrew text in Leventan files; the full Hebrew form is still our rendering.
 2 SOUR @S690001@
 3 QUAY 0
+1 NAME משה
+2 GIVN משה
+2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 55, photos/I500149.jpg); the combined Hebrew form above keeps its AI label.
+2 SOUR @S600294@
+3 PAGE Subject given-name field, form 55
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1913
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
+2 SOUR @S600294@
+3 PAGE Page of Testimony, form 55: born 1913 in Warsaw
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
+1 OCCU Yeshiva student (תלמיד ישיבה)
+2 SOUR @S600294@
+3 PAGE Page of Testimony, form 55
+3 QUAY 2
+1 RESI
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
+2 SOUR @S600294@
+3 PAGE Page of Testimony, form 55: permanent residence Warsaw
+3 QUAY 2
+1 DEAT Y
+2 NOTE Murdered in the Shoah; the Page gives no date or place of death.
+2 SOUR @S600294@
+3 PAGE Page of Testimony, form 55: circumstances of death "murdered", date/place blank
+3 QUAY 2
+1 NOTE Parent discrepancy, unresolved: this Page names the parents as Eliyahu and Ita, but the tree attaches this child to Shalom and Michal Leventan (F500051; Shalom's Page S600115 names wife Michal and 2 children at Stawki 77, Warsaw). The link is left as it was until the discrepancy is resolved.
 1 FAMC @F500051@
 1 RIN MH:I500149
 1 _UID 66D4AAD23F4EAE8BAFD4C0E20444F278
