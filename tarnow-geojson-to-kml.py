@@ -24,7 +24,8 @@ for feature in geojson['features']:
     mark = ET.SubElement(document, 'Placemark')
     ET.SubElement(mark, 'name').text = props['title']
     ET.SubElement(mark, 'description').text = '\n'.join(filter(None, [
-        props['location_meaning'], props['identified_place'], props['evidence_note_he'],
+        props['location_meaning'], props['identified_place'],
+        props['evidence_note_en'], props['evidence_note_he'],
     ]))
     fields = {
         'record_id': feature['id'], 'precision': props['precision'],
