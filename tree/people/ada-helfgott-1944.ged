@@ -20,6 +20,13 @@
 2 SOUR @S600087@
 3 PAGE File AUS 96, card 31157_176235-01070
 3 QUAY 2
+1 NAME Idla /Helfgott/
+2 GIVN Idla
+2 TYPE aka
+2 NOTE The name on the 1949 Abbazia immigration list (written אידלה), entry 113 with her parents Avigdor and Yocheved Helfgott, entries 111-112.
+2 SOUR @S600147@
+3 PAGE Entry 113: Idla, born 1944
+3 QUAY 3
 1 BIRT
 2 DATE 21 JUL 1944
 2 PLAC Gorky, Russian SFSR, Soviet Union
