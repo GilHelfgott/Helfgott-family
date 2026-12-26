@@ -2,12 +2,6 @@
 1 _UPD 27 SEP 2022 06:30:29 GMT -0600 
 1 NAME  /פרלמן/
 2 SURN פרלמן
-2 SOUR @S600156@
-3 PAGE Israel Hayom profile names Yaakov Biskowitz's wives Bella and Tova; identifying Tova with this Perlman daughter is an inference from combining sources, and the surname Perlman is not in the article
-3 QUAY 2
-2 SOUR @S600158@
-3 PAGE Obituary of her son Amnon Magor names his mother Tova; the surname Perlman is not in the obituary
-3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 SEX F
@@ -18,6 +12,8 @@
 1 _UID 6332DED55A61A4C9F3918B784EB5F5B8
 1 NOTE Identified as Tova nee Perlman, by combining sources: the Israel Hayom profile of her second husband Yaakov Biskowitz names his wives Bella and Tova, and Bella Shekhman is his first wife in the tree. Separately, her son Amnon Magor's obituary names his mother Tova.
 2 SOUR @S600156@
+3 PAGE Israel Hayom profile names Yaakov Biskowitz's wives Bella and Tova; the surname Perlman is not in the article
 3 QUAY 2
 2 SOUR @S600158@
+3 PAGE Obituary of her son Amnon Magor names his mother Tova; the surname Perlman is not in the obituary
 3 QUAY 2
