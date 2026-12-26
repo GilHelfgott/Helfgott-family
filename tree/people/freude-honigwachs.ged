@@ -4,6 +4,9 @@
 2 GIVN Freude
 2 SURN Hönigwachs
 2 _MARNM Weisenberg
+2 SOUR @S610038@
+3 PAGE Marriage act 38/1925, scan 17: bride Freude Honigwachs, age 42 years and 7.5 months, daughter of Josef and Elka Honigwachs; the married name Weisenberg is her husband's surname in the act
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME פרוידה /הוניגווקס/
@@ -40,6 +43,11 @@
 3 PAGE Item 10106809
 3 QUAY 2
 1 FAMS @F500067@
+1 FAMC @F600205@
+1 NOTE Her marriage act 38/1925 names her parents as Josef and Elka Honigwachs and gives her age as 42 years and 7.5 months (born about September 1882); the register cites her Tarnow birth entry 221/1876, which names the same parents. The 1876 entry and the stated age conflict, so no birth year is entered until the birth act itself is read.
+2 SOUR @S610038@
+3 PAGE Marriage act 38/1925, scan 17: bride Freude Honigwachs, age 42 years and 7.5 months, daughter of Josef and Elka Honigwachs
+3 QUAY 3
 1 RIN MH:I500189
 1 _UID 6B09FF391717C2CD354BC6CF5D357263
 1 OBJE
