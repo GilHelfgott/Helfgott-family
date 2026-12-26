@@ -21,7 +21,7 @@
 1 SEX M
 1 BIRT
 2 DATE 1913
-2 PLAC Warsaw, Second Polish Republic
+2 PLAC Warsaw
 3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
 2 SOUR @S600297@
 3 PAGE Page of Testimony, form 62: born 1913 in Warsaw
@@ -33,7 +33,7 @@
 3 PAGE Page of Testimony, form 62
 3 QUAY 2
 1 RESI
-2 PLAC Warsaw, Second Polish Republic
+2 PLAC Warsaw
 3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
 2 SOUR @S600297@
 3 PAGE Page of Testimony, form 62: permanent residence Warsaw
@@ -43,7 +43,7 @@
 2 SOUR @S600297@
 3 PAGE Page of Testimony, form 62: circumstances of death "murdered", date/place blank
 3 QUAY 2
-1 NOTE Parent discrepancy, unresolved: this Page names the father as Feivel, matching Faivel Leventan in the tree, but the mother as Beila, while Faivel's Page (S600114) names his wife as Feiga with 3 children. The link is left as it was until the discrepancy is resolved.
+1 NOTE Parents as read on this Page: Feivel and Feiga, agreeing with the tree link and with Faivel's Page (S600114), which names his wife as Feiga with 3 children.
 1 FAMC @F500048@
 1 RIN MH:I500135
 1 _UID 66D3A3E4C026FE1DBDE06E8B321E0A37

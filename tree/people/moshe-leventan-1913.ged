@@ -21,7 +21,7 @@
 1 SEX M
 1 BIRT
 2 DATE 1913
-2 PLAC Warsaw, Second Polish Republic
+2 PLAC Warsaw
 3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
 2 SOUR @S600294@
 3 PAGE Page of Testimony, form 55: born 1913 in Warsaw
@@ -33,7 +33,7 @@
 3 PAGE Page of Testimony, form 55
 3 QUAY 2
 1 RESI
-2 PLAC Warsaw, Second Polish Republic
+2 PLAC Warsaw
 3 NOTE Today: Warsaw, Poland. Street written סטוקי/סטקי on the Page, likely Stawki; Shalom Leventan's Page (S600115) gives Stawki 77, Warsaw.
 2 SOUR @S600294@
 3 PAGE Page of Testimony, form 55: permanent residence Warsaw
@@ -43,7 +43,7 @@
 2 SOUR @S600294@
 3 PAGE Page of Testimony, form 55: circumstances of death "murdered", date/place blank
 3 QUAY 2
-1 NOTE Parent discrepancy, unresolved: this Page names the parents as Eliyahu and Ita, but the tree attaches this child to Shalom and Michal Leventan (F500051; Shalom's Page S600115 names wife Michal and 2 children at Stawki 77, Warsaw). The link is left as it was until the discrepancy is resolved.
+1 NOTE Parents as read on this Page: Shalom (שלום) and Michal (מיכל), agreeing with the tree link (F500051; Shalom's Page S600115 names wife Michal and 2 children at Stawki 77, Warsaw).
 1 FAMC @F500051@
 1 RIN MH:I500149
 1 _UID 66D4AAD23F4EAE8BAFD4C0E20444F278
