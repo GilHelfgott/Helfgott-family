@@ -1,6 +1,12 @@
 0 @I600021@ INDI
 1 NAME Noach //
 2 GIVN Noach
+2 SOUR @S600021@
+3 PAGE Item 1548803, Rachel's father named "Noakh"
+3 QUAY 2
+2 SOUR @S600098@
+3 PAGE 1923 marriage entry 3, Hebrew column: the bride's mother is "Rachel daughter of Noach"
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME נח //

@@ -3,6 +3,9 @@
 1 NAME Rachel //
 2 GIVN Rachel
 2 _MARNM Winer
+2 SOUR @S600021@
+3 PAGE Item 1548803, "Rachel Viner"; the page spells the married surname Viner
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME רחל //
@@ -15,12 +18,18 @@
 2 DATE 1879
 2 PLAC Woronowo, Lida district, Vilna Governorate, Russian Empire
 3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 SOUR @S600021@
+3 PAGE Item 1548803, born 1879 in Woronowo
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 RESI
 2 PLAC Woronowo, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 SOUR @S600021@
+3 PAGE Item 1548803, lived in Woronowo
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
@@ -28,6 +37,9 @@
 2 PLAC Woronowo, Reichskommissariat Ostland (German-occupied)
 3 NOTE Today: Voranava, Grodno Region, Belarus.
 2 CAUS Murdered in the Holocaust
+2 SOUR @S600021@
+3 PAGE Item 1548803, murdered in Woronowo in 1942
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NOTE Her daughter Hinda's 1923 marriage record names her in Hebrew as Rachel daughter of Noach (רחל בת ה' נח), the same father as on her Page of Testimony. The Polish column gives "Rochyl Avrin"; whether Avrin is her maiden name the record doesn't say.
