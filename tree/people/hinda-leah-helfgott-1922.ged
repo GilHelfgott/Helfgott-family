@@ -21,9 +21,7 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1922
-2 SOUR @S600083@
-3 PAGE Item 8771614 gives age 17, not tied to a year; fits ABT 1922 only if counted in 1939 (at death in 1943 it would point to about 1926), so the year stays approximate
-3 QUAY 2
+2 NOTE Her Page of Testimony (item 8771614, S600083) gives age 17 with no year it refers to, so it does not establish this birth year, which stays legacy. Hypothetical only: age 17 counted in 1939 would fit ABT 1922; counted at the September 1943 deportation the memoir places her in (no individual death date is given) it would point to about 1926.
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
