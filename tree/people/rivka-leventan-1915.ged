@@ -15,13 +15,31 @@
 1 NAME ריבקה
 2 GIVN ריבקה
 2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 60, photos/I500133.jpg); the combined form above keeps its AI label.
-2 SOUR @S600129@
-3 QUAY 1
+2 SOUR @S600295@
+3 PAGE Subject given-name field, form 60
+3 QUAY 2
 1 SEX F
 1 BIRT
 2 DATE 1915
+2 PLAC Warsaw
+3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
+2 SOUR @S600295@
+3 PAGE Page of Testimony, form 60: born 1915 in Warsaw
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
+1 RESI
+2 PLAC Warsaw
+3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
+2 SOUR @S600295@
+3 PAGE Page of Testimony, form 60: permanent residence Warsaw
+3 QUAY 2
+1 DEAT Y
+2 NOTE Murdered in the Shoah; the Page gives no date or place of death.
+2 SOUR @S600295@
+3 PAGE Page of Testimony, form 60: circumstances of death "murdered", date/place blank
+3 QUAY 2
+1 NOTE Parents as read on this Page: Feivel and Feiga, agreeing with the tree link and with Faivel's Page (S600114), which names his wife as Feiga with 3 children.
 1 FAMC @F500048@
 1 RIN MH:I500133
 1 _UID 66D3A37DE9CAD78E0E5A143139001830

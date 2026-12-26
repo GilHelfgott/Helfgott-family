@@ -15,13 +15,35 @@
 1 NAME יעקב
 2 GIVN יעקב
 2 NOTE Attested given name only, from the subject given-name field of the Page of Testimony attached to this profile (form 62, photos/I500135.jpg); the combined form above keeps its AI label.
-2 SOUR @S600129@
-3 QUAY 1
+2 SOUR @S600297@
+3 PAGE Subject given-name field, form 62
+3 QUAY 2
 1 SEX M
 1 BIRT
 2 DATE 1913
+2 PLAC Warsaw
+3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
+2 SOUR @S600297@
+3 PAGE Page of Testimony, form 62: born 1913 in Warsaw
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
+1 OCCU Carpenter (נגר)
+2 SOUR @S600297@
+3 PAGE Page of Testimony, form 62
+3 QUAY 2
+1 RESI
+2 PLAC Warsaw
+3 NOTE Today: Warsaw, Poland. Street written גרודזינסקה (Grodzienska) on the Page, parenthetical word illegible.
+2 SOUR @S600297@
+3 PAGE Page of Testimony, form 62: permanent residence Warsaw
+3 QUAY 2
+1 DEAT Y
+2 NOTE Murdered in the Shoah; the Page gives no date or place of death.
+2 SOUR @S600297@
+3 PAGE Page of Testimony, form 62: circumstances of death "murdered", date/place blank
+3 QUAY 2
+1 NOTE Parents as read on this Page: Feivel and Feiga, agreeing with the tree link and with Faivel's Page (S600114), which names his wife as Feiga with 3 children.
 1 FAMC @F500048@
 1 RIN MH:I500135
 1 _UID 66D3A3E4C026FE1DBDE06E8B321E0A37
