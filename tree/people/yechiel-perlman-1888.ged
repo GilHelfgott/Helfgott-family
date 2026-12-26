@@ -22,7 +22,21 @@
 2 SOUR @S600099@
 3 PAGE Certificate No. H 87021
 3 QUAY 3
+1 NAME Chil Majer /Perelman/
+2 GIVN Chil Majer
+2 SURN Perelman
+2 NOTE Name as indexed and read in his 1888 civil birth record; the 1946 marriage certificate of his son gives his Hebrew name as Yechiel Meir Perlman.
+2 SOUR @S626171@
+3 PAGE Birth act 171/1888, scan 47, upper left
+3 QUAY 3
 1 SEX M
+1 BIRT
+2 DATE JUL 1888
+2 PLAC Nowo-Mińsk (now Mińsk Mazowiecki), Congress Poland, Russian Empire
+2 NOTE The act writes 6 July Old Style and 17 July New Style. Those dates differ by 11 days, but the calendars differed by 12 days in 1888. The month and year are certain; the exact day is unresolved.
+2 SOUR @S626171@
+3 PAGE Birth act 171/1888, scan 47, upper left
+3 QUAY 3
 1 FAMS @F500014@
 1 FAMC @F500020@
 1 NOTE <p>Lived in HaQishon 82, Tel Aviv<br />הקישון 82, תל אביב</p>
