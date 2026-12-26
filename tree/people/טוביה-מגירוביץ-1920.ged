@@ -10,7 +10,8 @@
 1 SEX M
 1 BIRT
 2 DATE 1 APR 1920
-2 PLAC Second Polish Republic
+2 PLAC Brzesko, Second Polish Republic
+2 NOTE Birth town Brzesko (Briegel) is family testimony in the profile note below (per Giora); no document yet.
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
@@ -21,6 +22,8 @@
 2 SOUR @S690002@
 3 QUAY 1
 1 BURI
+2 PLAC Kiryat Shaul Cemetery, Tel Aviv, Israel
+2 NOTE Block 7, area 5, row 8, plot 8, per the profile note below; no cemetery record read yet -- GRAVEZ check owed by the team.
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMS @F500023@
