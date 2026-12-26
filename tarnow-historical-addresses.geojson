@@ -1,0 +1,1468 @@
+{
+  "type": "FeatureCollection",
+  "name": "Historical addresses in Tarnów",
+  "tree_snapshot": "74839ec6ae45e8ee5e72c9a9e103603683e15bdc",
+  "scope": "Edition 1 inventory with reviewed citation updates, not a rescan of the current tree. Null geometry means no point was warranted. Point coordinates are [longitude, latitude], WGS84.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "z11",
+      "geometry": null,
+      "properties": {
+        "title": "Zawale 11",
+        "original_address": "Zawale 11",
+        "years": "1901",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "רישום הפטירה מציין את פרבר Zawale ובית 11. לא נמצא מפתח לחלקה.",
+        "tree_sources": [
+          {
+            "id": "S600160",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600160.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The death register gives Zawale suburb, house 11. No matching parcel has been established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z18",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Zawale 18 / Zawale 18",
+        "original_address": "ul. Zawale 18 / Zawale 18",
+        "years": "1880",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "בית 18 בפרבר מופיע ברישומי הלידה והפטירה. הקבורה ב־Pogwizdów היא מקום נפרד.",
+        "tree_sources": [
+          {
+            "id": "S600078",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600078.ged"
+          },
+          {
+            "id": "S600106",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600106.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth and death records give house 18 in the suburb. The burial in Pogwizdów is a separate location."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z38",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Zawale 38 / Zawale 38/163",
+        "original_address": "ul. Zawale 38 / Zawale 38/163",
+        "years": "1898",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "הרישום מציין 38/163. לא נמצא מפתח שמסביר את הצירוף או מזהה את הבית; 38 לבדו הוא נוסח נוסף בעץ.",
+        "tree_sources": [
+          {
+            "id": "S600068",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600068.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The register gives 38/163. No cross-reference explains the paired numbers or identifies the house. The tree also gives 38 alone."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z75",
+      "geometry": null,
+      "properties": {
+        "title": "Zawale 75",
+        "original_address": "Zawale 75",
+        "years": "1897",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "מספר הבית מופיע במקור המצורף לעץ, ברישום הלידה 332/1897.",
+        "tree_sources": [
+          {
+            "id": "S600197",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600197.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The house number appears in birth act 332/1897, attached to the tree."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z119",
+      "geometry": null,
+      "properties": {
+        "title": "Zawale 119/120",
+        "original_address": "Zawale 119/120",
+        "years": "1894",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "119 נכתב מעל 120. אין בסיס לבחור מספר אחד או לפרש אותם כשתי כתובות.",
+        "tree_sources": [
+          {
+            "id": "S610383",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S610383.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "119 is written over 120. The record does not establish which number to use or whether they represent two addresses."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z122",
+      "geometry": null,
+      "properties": {
+        "title": "Zawale 122",
+        "original_address": "Zawale 122",
+        "years": "1887, 1889, 1890, 1895",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "מספר 122 חוזר בכמה רישומי לידה, ובהם רישום 174/1890 (S610174). כתובות מאוחרות יותר ברחוב Brodzińskiego לא מוכיחות שזה אותו בית.",
+        "tree_sources": [
+          {
+            "id": "S600104",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600104.ged"
+          },
+          {
+            "id": "S600089",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600089.ged"
+          },
+          {
+            "id": "S610430",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S610430.ged"
+          },
+          {
+            "id": "S610174",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S610174.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "תולדות הרחוב ברובע Zawale",
+            "url": "https://www.zso.tarnow.pl/index.php/w-kolorach-sepii/dzieje-kamienicy"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "House 122 recurs in several birth registers, including act 174/1890 (S610174). Later addresses on Brodzińskiego do not establish that this was the same house."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z181",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Zawale 181 / Zawale 181",
+        "original_address": "ul. Zawale 181 / Zawale 181",
+        "years": "1893",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "ברישום הלידה זהו בית בפרבר, לא רחוב בשם Zawale.",
+        "tree_sources": [
+          {
+            "id": "S600070",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600070.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth record places the house in the suburb, rather than on a street called Zawale."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z186",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Zawale 186 / Zawale 186",
+        "original_address": "ul. Zawale 186 / Zawale 186",
+        "years": "1900",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "ברישום הלידה זהו בית בפרבר. לא נמצא מפתח לחלקה.",
+        "tree_sources": [
+          {
+            "id": "S600069",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600069.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth record places the house in the suburb. No matching parcel has been established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z289",
+      "geometry": null,
+      "properties": {
+        "title": "Zawale 289",
+        "original_address": "Zawale 289",
+        "years": "1878",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "המספר מופיע ברישום הלידה. מספר דומה על מפת חלקות אינו מספיק לזיהוי.",
+        "tree_sources": [
+          {
+            "id": "S600077",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600077.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The number appears in the birth record. A similar number on a parcel map does not identify the house."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "z0",
+      "geometry": null,
+      "properties": {
+        "title": "Tarnów-Zawale",
+        "original_address": "Tarnów-Zawale",
+        "years": "1890",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Zawale",
+        "evidence_note_he": "רישום הלידה קושר את האירוע לפרבר Zawale. התמלול בעץ לא מוסר מספר בית.",
+        "tree_sources": [
+          {
+            "id": "S619101",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S619101.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth record places the event in Zawale. The transcription in the tree gives no house number."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p43",
+      "geometry": null,
+      "properties": {
+        "title": "Pogwizdów 43",
+        "original_address": "Pogwizdów 43",
+        "years": "1902",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Pogwizdów",
+        "evidence_note_he": "מקום הפטירה והמגורים ברישום הוא בית 43 בפרבר. לא נמצא מפתח לחלקה.",
+        "tree_sources": [
+          {
+            "id": "S600065",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600065.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The death record gives house 43 in the suburb as both the residence and place of death. No matching parcel has been established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p52",
+      "geometry": null,
+      "properties": {
+        "title": "Pogwizdów 52/53",
+        "original_address": "Pogwizdów 52/53",
+        "years": "1881",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Pogwizdów",
+        "evidence_note_he": "צירוף המספרים מופיע ברישום הלידה. המשמעות והמיקום המדויק לא אומתו.",
+        "tree_sources": [
+          {
+            "id": "S600079",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600079.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The paired numbers appear in the birth register. Their meaning and exact location are unverified."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p72",
+      "geometry": null,
+      "properties": {
+        "title": "Pogwizdów 72",
+        "original_address": "Pogwizdów 72",
+        "years": "1883",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Pogwizdów",
+        "evidence_note_he": "רישומי הלידה והפטירה מציינים את אותו הבית. בית העלמין אינו כתובת הבית.",
+        "tree_sources": [
+          {
+            "id": "S600080",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600080.ged"
+          },
+          {
+            "id": "S600096",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600096.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth and death records give the same house. The cemetery is not the home address."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p77",
+      "geometry": null,
+      "properties": {
+        "title": "Pogwizdów 77",
+        "original_address": "Pogwizdów 77",
+        "years": "1891",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Pogwizdów",
+        "evidence_note_he": "בית 77 בפרבר ברישום הלידה. לא נמצא מפתח לחלקה.",
+        "tree_sources": [
+          {
+            "id": "S600195",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600195.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth record gives house 77 in the suburb. No matching parcel has been established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p91",
+      "geometry": null,
+      "properties": {
+        "title": "Pogwizdów 91",
+        "original_address": "Pogwizdów 91",
+        "years": "1886",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Pogwizdów",
+        "evidence_note_he": "בית 91 בפרבר ברישום הלידה. לא נמצא מפתח לחלקה.",
+        "tree_sources": [
+          {
+            "id": "S600081",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600081.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The birth record gives house 91 in the suburb. No matching parcel has been established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "g25",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Grabówka 25 / Grabówka 25",
+        "original_address": "ul. Grabówka 25 / Grabówka 25",
+        "years": "1902",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Grabówka",
+        "evidence_note_he": "תמלול המקור אומר פרבר Grabówka. אין התאמה מאומתת בין מספר הבית לבין כתובת של היום.",
+        "tree_sources": [
+          {
+            "id": "S600072",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600072.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The source transcription says Grabówka suburb. No verified link ties the house number to a present-day address."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "g63",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Grabówka 63",
+        "original_address": "ul. Grabówka 63",
+        "years": "1905",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Grabówka",
+        "evidence_note_he": "רישום הפטירה מוסר Grabówka ומספר 63. המספור לא הוצלב עם חלקה או כתובת עדכנית.",
+        "tree_sources": [
+          {
+            "id": "S600064",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600064.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The death record gives Grabówka and number 63. The number has not been linked to a parcel or current address."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "g163",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Grabówka 163 / Strusina 163",
+        "original_address": "ul. Grabówka 163 / Strusina 163",
+        "years": "1896",
+        "status": "conflict",
+        "location_meaning": "Conflicting sources; any point marks a candidate, not a verified historical location.",
+        "identified_place": "Strusina",
+        "evidence_note_he": "העץ מציג את שתי הגרסאות. תמלול רישום הלידה אומר במפורש פרבר Strusina, בית 163. לא נמצא הבית, ולא הוצמד סמן ל־Grabówka.",
+        "tree_sources": [
+          {
+            "id": "S600067",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600067.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "precision": "unresolved",
+        "evidence_note_en": "The tree gives both versions. The birth record transcription explicitly says Strusina suburb, house 163. The house was not located, and no pin marks Grabówka."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h49",
+      "geometry": null,
+      "properties": {
+        "title": "House 49, suburb of Tarnów",
+        "original_address": "House 49, suburb of Tarnów",
+        "years": "1850",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "במקור נכתב Vorstadt, כלומר פרבר, בלי שם הפרבר. אין בסיס לבחור רובע.",
+        "tree_sources": [
+          {
+            "id": "S600176",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600176.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.2.pdf"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "The source says Vorstadt (suburb), without naming it. There is no basis for choosing a district."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h54",
+      "geometry": null,
+      "properties": {
+        "title": "House 54, Tarnów",
+        "original_address": "House 54, Tarnów",
+        "years": "1858",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "מספר 54 במקור. לא נמצאה ראיה שקושרת את הרישום למספר מסוים במפה מוקדמת יותר.",
+        "tree_sources": [
+          {
+            "id": "S600193",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600193.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "The source gives number 54. No evidence ties the record to a particular number on an earlier map."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h60",
+      "geometry": null,
+      "properties": {
+        "title": "House 60, town of Tarnów",
+        "original_address": "House 60, town of Tarnów",
+        "years": "1850",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Stadt Tarnów",
+        "evidence_note_he": "המקור מגדיר Stadt ולא Vorstadt. לא הוכחה רציפות בין המספר במקור לבין תוכנית 1814.",
+        "tree_sources": [
+          {
+            "id": "S600194",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600194.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The source says Stadt (town), not Vorstadt (suburb). Continuity between the record number and the 1814 plan is unproven."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h73",
+      "geometry": null,
+      "properties": {
+        "title": "House 73, town of Tarnów",
+        "original_address": "House 73, town of Tarnów",
+        "years": "1858",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Stadt Tarnów",
+        "evidence_note_he": "המקור מגדיר Stadt ולא Vorstadt. מספר זהה בתוכנית מוקדמת אינו הוכחה שהמספור נשמר.",
+        "tree_sources": [
+          {
+            "id": "S600177",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600177.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The source says Stadt (town), not Vorstadt (suburb). The same number on an earlier plan does not prove that numbering stayed the same."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h85",
+      "geometry": null,
+      "properties": {
+        "title": "House 85, Tarnów",
+        "original_address": "House 85, Tarnów",
+        "years": "1834",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "מספר 85 ברישום הלידה. בלי מסמך מקשר, אין בסיס לזהות את הבית מול תוכנית 1814.",
+        "tree_sources": [
+          {
+            "id": "S600192",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600192.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "The birth record gives number 85. Without a linking source, the house cannot be identified on the 1814 plan."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h105",
+      "geometry": null,
+      "properties": {
+        "title": "House 105, Tarnów",
+        "original_address": "House 105, Tarnów",
+        "years": "1860",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "מספר 105 מופיע בתמלול רישום הלידה. שם השכונה או הרחוב אינם מבוססים.",
+        "tree_sources": [
+          {
+            "id": "S600092",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600092.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תוכנית העיר עם מספור בתים, 1814",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.4.pdf"
+          },
+          {
+            "title": "מפת החלקות 1848–1852, מרכז העיר",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_1.1.pdf"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "Number 105 appears in the birth record transcription. The district or street is not established."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989007,
+          50.016124
+        ]
+      },
+      "properties": {
+        "title": "Brodzinskiego 15",
+        "original_address": "Brodzinskiego 15",
+        "years": "1938",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Kazimierza Brodzińskiego 15",
+        "evidence_note_he": "רישום הפטירה מציין Brodzińskiego 15. אותו שם ומספר מופיעים במרשם המבנים ההיסטוריים ובמפה העדכנית. הנקודה היא של המבנה הרשום כיום.",
+        "tree_sources": [
+          {
+            "id": "S600093",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600093.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The death register gives Brodzińskiego 15. The same name and number appear in the historic-building register and on the present-day map. The point is the building listed today."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989077,
+          50.016482
+        ]
+      },
+      "properties": {
+        "title": "ul. Brudzińskiego",
+        "original_address": "ul. Brudzińskiego",
+        "years": "1920",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Kazimierza Brodzińskiego 19",
+        "evidence_note_he": "בעץ שם הרחוב נכתב Brudzińskiego ללא מספר בשדה המקום. ברישום הלידה Brodzińskiego 19; המבנה בכתובת זו מופיע במרשם העירוני. הנקודה היא של המבנה הרשום כיום.",
+        "tree_sources": [
+          {
+            "id": "S600086",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600086.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The tree gives Brudzińskiego with no number in the place field. The birth register gives Brodzińskiego 19. The point is the building listed at that address today."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bst",
+      "geometry": null,
+      "properties": {
+        "title": "Brodzińskiego Street",
+        "original_address": "Brodzińskiego Street",
+        "years": "Until spring 1942",
+        "status": "street",
+        "location_meaning": "Street only; no house position established.",
+        "identified_place": "Kazimierza Brodzińskiego",
+        "evidence_note_he": "המקור המשפחתי נותן את הרחוב, לא מספר בית. המפה מדגישה את הרחוב כולו; אין לחבר אוטומטית ל־15 או ל־19.",
+        "tree_sources": [
+          {
+            "id": "S600118",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600118.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          },
+          {
+            "title": "תולדות הרחוב ברובע Zawale",
+            "url": "https://www.zso.tarnow.pl/index.php/w-kolorach-sepii/dzieje-kamienicy"
+          }
+        ],
+        "precision": "street",
+        "evidence_note_en": "The family source gives the street, not a house number. It cannot establish a link to numbers 15 or 19."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "r2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.988725,
+          50.013623
+        ]
+      },
+      "properties": {
+        "title": "Rybna 2 / ul. Rybna 2",
+        "original_address": "Rybna 2 / ul. Rybna 2",
+        "years": "1923, 1941",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "ul. Rybna 2",
+        "evidence_note_he": "תמלול רישום 1941 נותן Rybna 2 כמקום מגורים. כתובת הנישואין מ־1923 נמצאת בעץ אך לא באקט הנישואין. זוהי כתובת מודרנית נפרדת מ־Plac Rybny 2.",
+        "tree_sources": [
+          {
+            "id": "S600095",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600095.ged"
+          },
+          {
+            "id": "S600097",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600097.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "תולדות כיכר הדגים, Marek Trusz",
+            "url": "https://www.tarnowskasynagoga.pl/placrybny.pdf"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The 1941 transcription gives Rybna 2 as the residence. The 1923 marriage address appears in the tree but not in the marriage act. This is a separate present-day address from Plac Rybny 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pr2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.988767,
+          50.013471
+        ]
+      },
+      "properties": {
+        "title": "pl. Rybna 2",
+        "original_address": "pl. Rybna 2",
+        "years": "1936",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Plac Rybny 2",
+        "evidence_note_he": "ברישום הפטירה מופיע במפורש pl. Rybna 2. מרשם העיר מציג Plac Rybny 2 ו־ul. Rybna 2 בנפרד; זו נקודת הכתובת של הכיכר.",
+        "tree_sources": [
+          {
+            "id": "S600071",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600071.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "תולדות כיכר הדגים, Marek Trusz",
+            "url": "https://www.tarnowskasynagoga.pl/placrybny.pdf"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The death register explicitly says pl. Rybna 2. The municipal register distinguishes Plac Rybny 2 from ul. Rybna 2; the point marks the square address."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pr7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989323,
+          50.013204
+        ]
+      },
+      "properties": {
+        "title": "Pl. Rybny 7",
+        "original_address": "Pl. Rybny 7",
+        "years": "1908",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Plac Rybny 7",
+        "evidence_note_he": "זו הכתובת בתמלול רישום הלידה, מול Żydowska 20 בשדה העץ. מופה מספר 7 של היום לפי OpenStreetMap; רציפות המספור עד 1908 לא הוכחה.",
+        "tree_sources": [
+          {
+            "id": "S600075",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600075.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תולדות כיכר הדגים, Marek Trusz",
+            "url": "https://www.tarnowskasynagoga.pl/placrybny.pdf"
+          },
+          {
+            "title": "נתוני המפה: OpenStreetMap",
+            "url": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The birth transcription gives this address, while the tree's place field says Żydowska 20. The point marks the present-day number 7 from OpenStreetMap; continuity back to 1908 is unproven."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zy20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.990304,
+          50.013117
+        ]
+      },
+      "properties": {
+        "title": "ul. Żydowska 20",
+        "original_address": "ul. Żydowska 20",
+        "years": "1908",
+        "status": "conflict",
+        "location_meaning": "Conflicting sources; any point marks a candidate, not a verified historical location.",
+        "identified_place": "Żydowska 20, Dom florencki",
+        "evidence_note_he": "בית מס׳ 20 מזוהה, אך רישום הלידה נותן Plac Rybny 7. הסמן מציין את הכתובת הרשומה בעץ, לא מקום לידה מאומת.",
+        "tree_sources": [
+          {
+            "id": "S600075",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600075.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "תולדות הבית הפלורנטיני",
+            "url": "https://www.mmtarnow.com/2013/01/dom-florencki.html"
+          }
+        ],
+        "marker-color": "#a64333",
+        "precision": "candidate_point",
+        "evidence_note_en": "Building 20 is identified, but the birth record gives Plac Rybny 7. The point marks the address in the tree, not a verified birthplace."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sz7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9907,
+          50.012214
+        ]
+      },
+      "properties": {
+        "title": "ul. Szeroka 7 / Szeroka 7",
+        "original_address": "ul. Szeroka 7 / Szeroka 7",
+        "years": "1904",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Szeroka 7",
+        "evidence_note_he": "רישום הלידה נותן Szeroka 7. השם Szeroka מתועד מאז 1848 והמבנה שמספרו כיום 7 מופיע במרשם העירוני. הנקודה היא של המבנה הנוכחי.",
+        "tree_sources": [
+          {
+            "id": "S600073",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600073.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          },
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The birth record gives Szeroka 7. The name Szeroka is documented from 1848 and today's number 7 appears in the municipal register. The point marks the present building."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "no12",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Nowa 12",
+        "original_address": "ul. Nowa 12",
+        "years": "1906",
+        "status": "street",
+        "location_meaning": "Street only; no house position established.",
+        "identified_place": "Nowa",
+        "evidence_note_he": "המקור מוסר Nowa 12. הרחוב מזוהה, אבל לא נמצא בסיס למקם את מס׳ 12 כיום. תוואי הרחוב השתנה; ההדגשה במפה מסמנת את הרחוב של היום בלבד. אין לבלבל עם רחוב אחר שנקרא Nowa עד 1884 בקירוב והיום נקרא Zakątna.",
+        "tree_sources": [
+          {
+            "id": "S600074",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600074.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          },
+          {
+            "title": "תולדות רחוב Nowa",
+            "url": "https://www.mmtarnow.com/2012/07/ulica-nowa.html"
+          }
+        ],
+        "precision": "street",
+        "evidence_note_en": "The source gives Nowa 12. The street is identified, but number 12 cannot be located today. The street's route changed. This is not the other street called Nowa until about 1884, now Zakątna."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gn2",
+      "geometry": null,
+      "properties": {
+        "title": "Spytkowska 2 / Gumnicka 2",
+        "original_address": "Spytkowska 2 / Gumnicka 2",
+        "years": "1911",
+        "status": "conflict",
+        "location_meaning": "Conflicting sources; any point marks a candidate, not a verified historical location.",
+        "identified_place": null,
+        "evidence_note_he": "שדה המקום בעץ אומר Spytkowska 2. הסריקה תומכת בקריאה Gumnicka 2, אך לא נמצא מקור שמזהה את הרחוב בוודאות או מקשר אותו ל־Gumniska המודרני.",
+        "tree_sources": [
+          {
+            "id": "S600076",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600076.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          },
+          {
+            "title": "מפה קדסטרלית שעודכנה ב־1927",
+            "url": "https://maps.geshergalicia.org/cadastral/tarnow-tarnau-tarna-1927-1/"
+          }
+        ],
+        "precision": "unresolved",
+        "evidence_note_en": "The tree gives Spytkowska 2. The scan supports Gumnicka 2, but no source identifies the street with certainty or ties it to modern Gumniska."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sie5",
+      "geometry": null,
+      "properties": {
+        "title": "ul. Sienkiewicza 5",
+        "original_address": "ul. Sienkiewicza 5",
+        "years": "1935",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "המקור נותן ul. Sienkiewicza. רשימת העירייה מקשרת את הכיכר שנקראה pl. Sienkiewicza ל־pl. Szczepanika, אבל אינה מוכיחה שהכתובת ברישום היתה בכיכר או שמס׳ 5 נשמר.",
+        "tree_sources": [
+          {
+            "id": "S600091",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600091.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: שמות רחובות",
+            "url": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/ulice-nowe-i-stare-nazwy/"
+          },
+          {
+            "title": "מפה קדסטרלית שעודכנה ב־1927",
+            "url": "https://maps.geshergalicia.org/cadastral/tarnow-tarnau-tarna-1927-1/"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "The source says ul. Sienkiewicza. The municipal list links the square formerly called pl. Sienkiewicza to pl. Szczepanika, but does not establish that this record refers to the square or that number 5 survived."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gol1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989354,
+          50.013982
+        ]
+      },
+      "properties": {
+        "title": "Goldhammera 1",
+        "original_address": "Goldhammera 1",
+        "years": "After the war; card undated",
+        "status": "match",
+        "location_meaning": "Present-day address match; historical continuity not established.",
+        "identified_place": "Eliasza Goldhammera 1",
+        "evidence_note_he": "מרשם העירייה מזהה את הבניין במס׳ 1. הכרטיס מוסר כתובת קשר דרך הוועד היהודי, לא כתובת מגורים. מרכז המידע העירוני מתעד את בית התפילה האחרון במס׳ 1 ואת מטה הקהילה במס׳ 3 בשלב אחר.",
+        "tree_sources": [
+          {
+            "id": "S600191",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600191.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          },
+          {
+            "title": "מרכז המידע העירוני: רחוב Goldhammera",
+            "url": "https://www.it.tarnow.pl/object/ulica-goldhammera/"
+          },
+          {
+            "title": "ספר יזכור: הוועד היהודי ובית הספר",
+            "url": "https://www.jewishgen.org/yizkor/Tarnow/tar2_315.html"
+          }
+        ],
+        "marker-color": "#215d99",
+        "precision": "point",
+        "evidence_note_en": "The municipal register identifies building 1. The card gives a contact address through the Jewish Committee, not a residence. The city information center documents the last prayer house at number 1 and the community offices at number 3 at a different time."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hosp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.994765,
+          50.016808
+        ]
+      },
+      "properties": {
+        "title": "General hospital (szpital powszechny)",
+        "original_address": "General hospital (szpital powszechny)",
+        "years": "1922",
+        "status": "site",
+        "location_meaning": "Identified historical site; position does not identify an individual room or grave.",
+        "identified_place": "Szpitalna 13, מתחם בית החולים העירוני",
+        "evidence_note_he": "תולדות בית החולים מזהות את המתחם ההיסטורי של בית החולים הכללי. הסמן מציין את המתחם, לא את הביתן שבו אירעה הפטירה.",
+        "tree_sources": [
+          {
+            "id": "S600066",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600066.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "תולדות בית החולים העירוני",
+            "url": "https://ssz.tar.pl/nasz-szpital/o-nas"
+          },
+          {
+            "title": "האטלס ההיסטורי: תולדות העיר והפרברים",
+            "url": "https://atlasmiast.umk.pl/pliki/tarnow/AHMP_Tarnow_intro.pdf"
+          }
+        ],
+        "marker-color": "#187451",
+        "precision": "point",
+        "evidence_note_en": "The hospital's history identifies its historic complex. The point marks the complex, not the ward where the death occurred."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jhosp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.994086,
+          50.018682
+        ]
+      },
+      "properties": {
+        "title": "Jewish hospital",
+        "original_address": "Jewish hospital",
+        "years": "1941",
+        "status": "site",
+        "location_meaning": "Identified historical site; position does not identify an individual room or grave.",
+        "identified_place": "Szpitalna 38, מבנה בית החולים היהודי",
+        "evidence_note_he": "מוזיאון POLIN מזהה את המבנה ששימש את בית החולים היהודי בכתובת Szpitalna 38 של היום.",
+        "tree_sources": [
+          {
+            "id": "S600095",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600095.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "POLIN: בית החולים היהודי",
+            "url": "https://sztetl.org.pl/en/node/28832"
+          },
+          {
+            "title": "תולדות בית החולים העירוני",
+            "url": "https://ssz.tar.pl/nasz-szpital/o-nas"
+          },
+          {
+            "title": "מרשם המבנים ההיסטוריים של העיר, 2025",
+            "url": "https://bip.malopolska.pl/api/files/3788560"
+          }
+        ],
+        "marker-color": "#187451",
+        "precision": "point",
+        "evidence_note_en": "POLIN identifies the Jewish hospital building at today's Szpitalna 38."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cemet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.99547,
+          50.01915
+        ]
+      },
+      "properties": {
+        "title": "Jewish cemetery, Pogwizdów",
+        "original_address": "Jewish cemetery, Pogwizdów",
+        "years": "1880, 1883 and other years",
+        "status": "site",
+        "location_meaning": "Identified historical site; position does not identify an individual room or grave.",
+        "identified_place": "Cmentarz żydowski, ul. Szpitalna",
+        "evidence_note_he": "סקר ESJF מזהה את בית העלמין. נקודת הסקר מסמנת את האתר, ולא את קברי האנשים שבשבילם הרשומות אינן מציינות חלקה.",
+        "tree_sources": [
+          {
+            "id": "S600106",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600106.ged"
+          },
+          {
+            "id": "S600096",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600096.ged"
+          },
+          {
+            "id": "S600149",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600149.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "סקר בית העלמין היהודי של ESJF",
+            "url": "https://www.esjf-cemeteries.org/survey/tarnow-jewish-cemetery/"
+          },
+          {
+            "title": "רישום הקבר: חלקה tar29, קבר 34",
+            "url": "https://cemetery.jewish.org.pl/info/id_151913"
+          }
+        ],
+        "marker-color": "#187451",
+        "precision": "point",
+        "evidence_note_en": "The ESJF survey identifies the cemetery. Its point marks the site, not individual graves where the records give no plot."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "syn",
+      "geometry": null,
+      "properties": {
+        "title": "Synagogue",
+        "original_address": "Synagogue",
+        "years": "1906",
+        "status": "open",
+        "location_meaning": "Not located.",
+        "identified_place": null,
+        "evidence_note_he": "ברישום הטקס נמסר רק ״בבית הכנסת״. בטרנוב היו כמה בתי כנסת, ולכן לא הוצמד סמן לבימה או לבית כנסת מסוים.",
+        "tree_sources": [
+          {
+            "id": "S600074",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600074.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "מרכז המידע העירוני: אתרים יהודיים",
+            "url": "https://www.it.tarnow.pl/en/worth-seeing/tarnow-13/jewish-historic-sites/"
+          }
+        ],
+        "precision": "unlocated",
+        "evidence_note_en": "The ceremony record says only that it took place in a synagogue. Tarnów had several, so no particular synagogue or bimah is identified."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ghe",
+      "geometry": null,
+      "properties": {
+        "title": "Tarnów ghetto",
+        "original_address": "Tarnów ghetto",
+        "years": "1942–1943",
+        "status": "area",
+        "location_meaning": "Area only; no house position established.",
+        "identified_place": "Tarnów ghetto",
+        "evidence_note_he": "מפת הגטו ורשימת הרחובות מתעדות את האזור. האזכורים בעץ לא נותנים כתובת בתוך הגטו; המפה אינה מציגה סמן של בית.",
+        "tree_sources": [],
+        "map_references": [
+          {
+            "title": "מפת הגטו, USHMM",
+            "url": "https://encyclopedia.ushmm.org/content/en/map/tarnow-ghetto-plan"
+          },
+          {
+            "title": "POLIN: תולדות הגטו ורשימת הרחובות",
+            "url": "https://sztetl.org.pl/en/towns/t/625-tarnow/116-sites-of-martyrdom/51496-ghetto-tarnow"
+          }
+        ],
+        "precision": "area",
+        "evidence_note_en": "The ghetto map and street lists document the area. The tree references give no address within it, so no house is marked."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yav",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.994203,
+          50.011564
+        ]
+      },
+      "properties": {
+        "title": "Jabne (Yavneh)",
+        "original_address": "Jabne (Yavneh)",
+        "years": "Interwar period",
+        "status": "site",
+        "location_meaning": "Identified historical site; position does not identify an individual room or grave.",
+        "identified_place": "Stanisława Westwalewicza 6 (לשעבר Topolowa)",
+        "evidence_note_he": "ההספד בעץ מזכיר את בית הספר. ספר יזכור קושר את Jabne לבית ספר הירש לשעבר ברחוב Topolowa; POLIN מזהה את המבנה בכתובת של היום.",
+        "tree_sources": [
+          {
+            "id": "S600117",
+            "url": "https://github.com/GilHelfgott/Helfgott-family/blob/74839ec6ae45e8ee5e72c9a9e103603683e15bdc/tree/sources/S600117.ged"
+          }
+        ],
+        "map_references": [
+          {
+            "title": "ספר יזכור: הוועד היהודי ובית הספר",
+            "url": "https://www.jewishgen.org/yizkor/Tarnow/tar2_315.html"
+          },
+          {
+            "title": "POLIN: מבנה בית הספר, Westwalewicza 6",
+            "url": "https://sztetl.org.pl/pl/miejscowosci/t/625-tarnow/113-zabytki-kultury-materialnej/28990-budynek-dawnego-liceum-hebrajskiego-ul-westwalewicza-6"
+          }
+        ],
+        "marker-color": "#187451",
+        "precision": "point",
+        "evidence_note_en": "The obituary in the tree mentions the school. The Yizkor book associates Jabne with the former Hirsch school on Topolowa; POLIN identifies the building at its present address."
+      }
+    }
+  ],
+  "inventory_baseline": "7076974554826ab8fb31dead827953b2c693dbc5"
+}
