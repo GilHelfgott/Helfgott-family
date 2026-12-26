@@ -2,6 +2,9 @@
 1 NAME Yaakov /Daichowski/
 2 GIVN Yaakov
 2 SURN Daichowski
+2 SOUR @S600031@
+3 PAGE Item 1496084, "Jacob (Yaakov) Dichovsky / Deikhovski"
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME יעקב /דייכובסקי/
@@ -24,16 +27,25 @@
 2 PLAC Wasiliszki, Lida district, Vilna Governorate, Russian Empire
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
 2 NOTE His birth record (as Iakov, son of Shlëma Khaim and Pesia) gives 15 February 1903. The tree keeps 1901 from the testimony and adds the record's date here.
+2 SOUR @S600031@
+3 PAGE Item 1496084, born 1901 in Wasiliszki (the year and place entered here)
+3 QUAY 2
 2 SOUR @S600141@
 3 PAGE Birth of Iakov, 15 Feb 1903, NHABGrodno/472/2/20, record M1
 3 QUAY 2
 1 OCCU Shochet (ritual slaughterer)
+2 SOUR @S600031@
+3 PAGE Item 1496084, ritual slaughterer
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 RESI
 2 PLAC Wasiliszki, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
 3 NOTE Today: Vasilishki, Grodno Region, Belarus.
+2 SOUR @S600031@
+3 PAGE Item 1496084, lived in Wasiliszki
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
@@ -45,6 +57,9 @@
 3 PAGE pp. 275-288, entry "Diekovsky | Yakob | Freidel and 3 children"
 3 QUAY 2
 3 NOTE Supports only the murder; the necrology gives no place or date for this entry. Place and year above are from his Page of Testimony.
+2 SOUR @S600031@
+3 PAGE Item 1496084, murdered in Wasiliszki in 1942
+3 QUAY 2
 1 NOTE Married; his wife's name is not given in the testimony. The Vasilishki memorial book's necrology (1966) names his wife Freidel and three children, under the spelling Diekovsky.
 1 NCHI 3
 2 SOUR @S600119@
