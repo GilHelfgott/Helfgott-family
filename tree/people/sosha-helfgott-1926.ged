@@ -29,6 +29,9 @@
 3 QUAY 1
 1 BIRT
 2 DATE ABT 1926
+2 SOUR @S600085@
+3 PAGE Item 8771616 gives age 13, not tied to a particular year; the approximate birth year is unchanged
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 FAMC @F500016@

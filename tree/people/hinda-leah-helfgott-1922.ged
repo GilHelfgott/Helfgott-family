@@ -21,6 +21,9 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1922
+2 SOUR @S600083@
+3 PAGE Item 8771614 gives age 17, not tied to a year; fits ABT 1922 only if counted in 1939 (at death in 1943 it would point to about 1926), so the year stays approximate
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
