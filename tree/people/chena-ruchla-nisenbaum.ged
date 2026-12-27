@@ -1,0 +1,31 @@
+0 @I600003@ INDI
+1 NAME Chena Ruchla /Nisenbaum/
+2 GIVN Chena Ruchla
+2 SURN Nisenbaum
+2 SOUR @S627907@
+3 PAGE Act 7/1865: named as Estera Malka Klejman's mother; maiden-family wording "z Nisenbaumów"
+3 QUAY 3
+1 NAME הניה רחל //
+2 GIVN הניה רחל
+2 SOUR @S600001@
+3 QUAY 2
+3 PAGE Item 1029509
+1 SEX F
+1 NOTE Birth year estimated at about 1843, based on a reported age of 22 on 2 January 1865. If the age was exact, either 1842 or 1843 is possible; the act does not give a birth date.
+2 SOUR @S627907@
+3 PAGE Act 7/1865: reported age 22, not a birth date
+3 QUAY 2
+1 FAMS @F600001@
+1 NOTE The identification of Chena Ruchla Nisenbaum and Henia Rakhel as the same person is an inference. The two sources name parents for Estera Malka and both associate her with Mińsk, but use different parent name forms. The act directly establishes the name recorded there, not that the testimony and act refer to the same person.
+2 SOUR @S627907@
+3 PAGE Act 7/1865, compared with Yad Vashem item 1029509
+3 QUAY 2
+2 SOUR @S600001@
+3 PAGE Item 1029509, compared with act 7/1865
+3 QUAY 2
+1 SOUR @S600001@
+2 PAGE Item 1029509: mother's first name Henia Rakhel
+2 QUAY 2
+1 SOUR @S627907@
+2 PAGE Act 7/1865: named as Estera Malka Klejman's mother; maiden-family wording "z Nisenbaumów"
+2 QUAY 3
