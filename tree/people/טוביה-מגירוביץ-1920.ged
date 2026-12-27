@@ -10,7 +10,8 @@
 1 SEX M
 1 BIRT
 2 DATE 1 APR 1920
-2 PLAC Second Polish Republic
+2 PLAC Brzesko, Second Polish Republic
+2 NOTE Birth town Brzesko (Briegel) is family testimony in the profile note below (per Giora).
 2 SOUR @S690002@
 3 QUAY 1
 1 DEAT Y
@@ -18,11 +19,21 @@
 2 PLAC Israel
 2 AGE 37
 2 CAUS Cancer
+2 NOTE Died 7 Tevet 5718, the date on the gravestone and in the GRAVEZ Hebrew date field, corresponding to 30 December 1957, which is retained here; the GRAVEZ civil-date field reads 29 December 1957. Both source fields are recorded and no time of death is inferred.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/65155718-DDBB-4C97-BB6C-6D2D3BEB2ADA (7 Tevet 5718 on the stone and in the Hebrew date field -- QUAY 3 for the Hebrew date; civil-date field 29 Dec 1957 differs)
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 BURI
+2 PLAC Kiryat Shaul Cemetery, Tel Aviv, Israel
+2 NOTE Block 7, area 5, row 8, plot 8, per the family note in the profile below and confirmed by the GRAVEZ cemetery entry.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/65155718-DDBB-4C97-BB6C-6D2D3BEB2ADA (Kiryat Shaul block 7, area 5, row 8, plot 8)
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
+1 NOTE GRAVEZ entry and pictured gravestone identify Tuvia Megirovich, son of Avraham, buried Kiryat Shaul Cemetery block 7, area 5, row 8, plot 8; the stone gives the death date as 7 Tevet 5718.
 1 FAMS @F500023@
 1 NOTE <p><p style="text-align: right;" dir="rtl">מגירוביץ טוביה ז"ל <br />בן אברהם <br />&nbsp;<br />נולד ב - 01/04/1920</p></p><p><p style="text-align: right;" dir="rtl">לדבריו של גיורא, טוביה נולד בעיירה בשם בז'סקו בפולין<br />&nbsp;</p></p><p><p style="text-align: right;" dir="rtl">בז'סקו (Brzesko, פולנית: brezsku, יידיש: Briegel, בריגל) היא עיר באזור גליציה, בדרום פולין באזור פולין קטן, כ-25 קילומטר מערבית לטרנוב ו-50 ק"מ מזרחה לקרקוב.<br />&nbsp;<br />נפטר בז' בטבת תשי"ח 30/12/1957 <br />&nbsp;<br />בן 38 בפטירתו&nbsp; <br />&nbsp;<br />&nbsp;<br />נקבר בבית העלמין קרית שאול <br />&nbsp;<br />גוש: 7 אזור: 5 שורה: 8 מקום: 8&nbsp; <br /><br /></p></p><p><p style="text-align: right;" dir="rtl">שמו במקור היה טוביה מנדל, היה בקפריסין עם חבר בשם מאירוביץ, וכשהגיע לארץ עם החבר החבר טען שהוא אחיו ומאז שמו&nbsp;הפך למאירוביץ. הפקיד שרשם את פרטיו בכניסה לישראל טעה באיות ורשם מגירוביץ.</p></p><p><p style="text-align: right;" dir="rtl">היה בצבא אנדרסון, הצבא הפולני, שרת גם במצריים וגם בפרס.</p></p><p style="text-align: right;" dir="rtl">&nbsp;שרת בחטיבה 7 בגבעתי.</p>
 1 RIN MH:I500073
