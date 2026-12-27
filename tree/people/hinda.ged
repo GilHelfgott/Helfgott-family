@@ -1,6 +1,9 @@
 0 @I600022@ INDI
 1 NAME Hinda //
 2 GIVN Hinda
+2 SOUR @S600021@
+3 PAGE Item 1548803, Rachel's mother named "Hinda"
+3 QUAY 2
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME הינדה //
