@@ -5,11 +5,16 @@
 2 NICK אילוש
 2 SURN שטעדלר
 2 _MARNM פליישמן
-2 SOUR @S600155@
-3 PAGE https://gravez.me/en/deceased/31F3CDCE-98BB-42A1-9C47-18AB76547437 (record and gravestone give Helena Fleischman, daughter of Menachem; maiden name Stadler and nickname Ilush are not in the record)
-3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
+1 NAME Helena /Fleischman/
+2 TYPE married
+2 GIVN Helena
+2 SURN Fleischman
+2 NOTE Documented married form, as on the GRAVEZ record and gravestone; maiden name Stadler and nickname Ilush are not in the record.
+2 SOUR @S600155@
+3 PAGE https://gravez.me/en/deceased/31F3CDCE-98BB-42A1-9C47-18AB76547437 (record and gravestone give Helena Fleischman, daughter of Menachem)
+3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE 1 APR 1896
