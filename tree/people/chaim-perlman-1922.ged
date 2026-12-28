@@ -25,10 +25,17 @@
 1 DEAT Y
 2 DATE 28 FEB 1990
 2 PLAC Givatayim, Israel
+2 NOTE The gravestone gives 3 Adar 5750, which corresponds to 28 February 1990; the GRAVEZ record shows both.
+2 SOUR @S600300@
+3 PAGE Gravestone photograph in the GRAVEZ record: died 3 Adar 5750
+3 QUAY 3
 2 SOUR @S690003@
 3 QUAY 3
 1 BURI
 2 PLAC Kiryat Shaul, Tel Aviv, Israel
+2 SOUR @S600300@
+3 PAGE Kiryat Shaul cemetery block 23, area 1, row 6, plot 28
+3 QUAY 2
 2 SOUR @S600128@
 3 PAGE Own visits to the grave, reported 14 Dec 2026
 3 QUAY 3
