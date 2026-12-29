@@ -1,0 +1,48 @@
+0 @I627203@ INDI
+1 NAME Chana Rechel /Schilaj/
+2 GIVN Chana Rechel
+2 SURN Schilaj
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892
+3 QUAY 3
+1 NAME חנה רחל /שיליי/
+2 GIVN חנה רחל
+2 SURN שיליי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Tarnów, Galicia, Austrian Empire
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland. The year is derived from her age, 24, in her marriage act of 8 September 1892; no birth record has been found.
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892, age column
+3 QUAY 2
+1 RESI
+2 DATE 1892
+2 PLAC Zabłocie 41, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 NOTE Her marriage act gives her residence as Tarnów, house 41 in the suburb Zabłocie.
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892
+3 QUAY 3
+1 FAMC @F500043@
+1 SOUR @S627957@
+2 PAGE Marriage act 68/1892: names both parents
+2 QUAY 3
+1 SOUR @S627956@
+2 PAGE Birth act 145/1903: names her as the child's mother and names her parents
+2 QUAY 3
+1 NOTE She is named as the mother of Samuel Bek, born 4 April 1903 in Tarnów, in his birth act, which calls her "Chana Rechel Schilaj w Tarnowie, córka Wigidora i Sary Feigi Schilaj".
+1 NOTE Her marriage to Nusin Bek on 8 September 1892 is recorded in the Tarnów marriage register, act 68/1892. Neither the marriage nor her children are entered in this tree yet; they are follow-ups.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627203.jpg
+2 TITL Tarnów Jewish civil register, birth act 145/1903 (Samuel Bek)
+2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627203-2.jpg
+2 TITL Tarnów Jewish civil register, marriage act 68/1892 (Nusin Bek and Chana Rechel Schilaj)
+2 _TYPE Marriage record
