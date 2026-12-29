@@ -1,0 +1,45 @@
+0 @I627202@ INDI
+1 NAME Chawa /Weisenberg/
+2 GIVN Chawa
+2 SURN Weisenberg
+2 SOUR @S627952@
+3 PAGE Birth act 56/1892
+3 QUAY 3
+1 NAME חוה /וייסנברג/
+2 GIVN חוה
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+2 SOUR @S627952@
+3 PAGE Birth act 56/1892
+3 QUAY 3
+1 BIRT
+2 DATE 20 JAN 1892
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627952@
+3 PAGE Birth act 56/1892
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 23 JAN 1892
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627952@
+3 PAGE Birth act 56/1892
+3 QUAY 3
+1 FAMC @F500018@
+1 SOUR @S627952@
+2 PAGE Birth act 56/1892: names both parents
+2 QUAY 3
+1 NOTE Her birth act records her as born in wedlock (ślubne), unlike her sisters Reizel (1884) and Syma Bina (1886), who were born before their parents' marriage of 16 June 1887 and legitimated by it; under the father's name the act cites that marriage as register of marriages 1887, page 113, entry 57.
+2 SOUR @S627952@
+3 PAGE Birth act 56/1892
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627202.jpg
+2 TITL Tarnów Jewish civil register, birth act 56/1892 (Chawa Weissenberg)
+2 _TYPE Birth record

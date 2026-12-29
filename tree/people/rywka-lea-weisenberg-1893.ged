@@ -4,6 +4,9 @@
 2 GIVN Rywka Lea
 2 SURN Weisenberg
 2 _MARNM Berglas
+2 SOUR @S627953@
+3 PAGE Act 244/1893
+3 QUAY 3
 2 SOUR @S690002@
 3 QUAY 1
 1 NAME רבקה לאה /וייסנברג/
@@ -26,13 +29,24 @@
 3 QUAY 2
 1 SEX F
 1 BIRT
-2 DATE 1895
-2 PLAC Tarnów, Galicia, Austria-Hungary
+2 DATE 1 JUL 1893
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627953@
+3 PAGE Act 244/1893
+3 QUAY 3
 2 SOUR @S600057@
 3 PAGE Item 10106818
-3 NOTE Supports the birth year 1895 only. The page gives no birthplace; Tarnow was already in the tree before this source was added.
+3 NOTE The testimony gives the birth year as 1895 only; the birth act of 1893 supersedes that year.
 3 QUAY 2
+1 EVEN
+2 TYPE Naming
+2 DATE 8 JUL 1893
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627953@
+3 PAGE Act 244/1893
+3 QUAY 3
 1 DEAT Y
 2 DATE 1943
 2 PLAC Tarnów, Kraków District, General Government (German-occupied Poland)
@@ -81,14 +95,22 @@
 2 NOTE Four daughters: Sala (Sara Feiga), about two years older than Malka; Malka (the author); Basia; and Hannah, born in February 1929.
 1 FAMS @F500066@
 1 FAMC @F500018@
+2 SOUR @S627953@
+3 PAGE Act 244/1893: names both parents
+3 QUAY 3
 1 SOUR @S500005@
 2 PAGE https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832141 scan 8 (sygn. 114, akt 11/1923)
 2 QUAY 3
 1 RIN MH:I500186
 1 _UID 6AE8DE44E8D6E684C986FD07DCC9DCF5
-1 NOTE Yad Vashem page 10106818, filed by her daughter Malka Berglas Glickstein, records Rivka Leah Berglas née Weisenberg, born 1895 to Chaim and Agee (Eiga), of Tarnów, murdered at a murder site in Tarnów in 1943. The page gives the death date as "10/09/1943", which can be read as 10 September or 9 October 1943, so only the year is entered. Chaya Frymet's death in the tree is ABT SEP 1943 in Tarnów. Her brother Pinkas is also recorded as born in 1895 (Tarnów birth entry 430/1895), so one of the two years may be approximate. Her daughter Malka survived and is not in the tree.
+1 NOTE Yad Vashem page 10106818, filed by her daughter Malka Berglas Glickstein, records Rivka Leah Berglas née Weisenberg, born 1895 to Chaim and Agee (Eiga), of Tarnów, murdered at a murder site in Tarnów in 1943. The page gives the death date as "10/09/1943", which can be read as 10 September or 9 October 1943, so only the year is entered. Chaya Frymet's death in the tree is ABT SEP 1943 in Tarnów. Her brother Pinkas is also recorded as born in 1895 (Tarnów birth entry 430/1895); her own birth act of 1 July 1893 removes the doubt about her year, so only his remains as recorded. Her daughter Malka survived and is not in the tree.
 1 OBJE
 2 FORM png
 2 FILE photos/I500186.png
 2 TITL Yad Vashem Page of Testimony, item 10106818
 2 _TYPE Testimony record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500186-2.jpg
+2 TITL Tarnów Jewish civil register, birth act 244/1893 (Rywka Lea Weissenberg)
+2 _TYPE Birth record
