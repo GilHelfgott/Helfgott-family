@@ -39,7 +39,13 @@
 2 SOUR @S600044@
 3 PAGE Item 1542576
 3 QUAY 2
-1 NOTE Yad Vashem spells the surname Daichovsky / Deikhovski. The page gives no marital status.
+2 SOUR @S600302@
+3 PAGE Item 15033328, Feiga murdered, place of death Wasiliszki cemetery; no date given
+3 QUAY 2
+1 NOTE Yad Vashem spells the surname Daichovsky / Deikhovski. Her Page of Testimony gives no marital status; a second Yad Vashem record (O.41.3, item 15033328) says she was married, without naming her husband.
+2 SOUR @S600302@
+3 PAGE Item 15033328, Feiga Dikhovski, married, daughter of Shlomo Chaim and Pesia Rivka
+3 QUAY 2
 1 FAMC @F500054@
 1 OBJE
 2 FORM png
