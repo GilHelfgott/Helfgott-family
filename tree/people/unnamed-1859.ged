@@ -7,27 +7,28 @@
 1 SEX M
 1 BIRT
 2 DATE 27 DEC 1859
-2 PLAC Zabłocie 118, Tarnów, Galicia, Austrian Empire
-3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 PLAC Tarnów, Galicia, Austrian Empire
+3 NOTE House 118. The place column of his birth act reads "V. St." (Vorstadt, the suburb of Tarnów) and names no suburb. Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 SOUR @S627960@
 3 PAGE Birth act 534/1859
 3 QUAY 3
 1 DEAT Y
 2 DATE 21 JAN 1860
 2 PLAC Tarnów, Galicia, Austrian Empire
-3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+3 NOTE House 118, with "Stadt" written after the house number. Today: Tarnów, Lesser Poland Voivodeship, Poland.
 2 CAUS Convulsionen
 2 NOTE Died at house 118 in Tarnów, aged 21 days by the death act.
 2 SOUR @S627961@
 3 PAGE Death act 19/1860
 3 QUAY 3
 1 FAMC @F500043@
-1 NOTE He is recorded in two acts of the Tarnów Jewish register, neither of which gives him a name. His birth act 534/1859 enters "unbenamset gestorben" (unnamed, died) for a legitimate male child, born on 27 December 1859 at house 118 in the suburb Zabłocie, son of Awigdor Schylaj and Sure Feige Schylaj. His death act 19/1860 enters "Ein Knabe ohne Nahme des Wigdor Schylaj", a male, at house 118, dead of convulsions ("Convulsionen") on 21 January 1860.
+1 NOTE He is recorded in two acts of the Tarnów Jewish register, neither of which gives him a name. His birth act 534/1859 enters "unbenamset gestorben" (unnamed, died) for a legitimate male child, born on 27 December 1859 at house 118 in the Vorstadt ("V. St."), son of Awigdor Schilaj and Sure Feige Schilaj. His death act 19/1860 enters "Ein Knabe ohne Nahme des Wigdor Schylaj", a male, at house 118 in the Stadt, dead of convulsions ("Convulsionen") on 21 January 1860.
+1 NOTE The two acts spell the family name differently: "Schilaj" in the birth act, "Schylaj" in the death act. Both are transcribed here as written.
 1 NOTE Open point: the death act gives his age as 21 days, while the two dates give 25 days from 27 December 1859 to 21 January 1860. Both readings are on the scans and neither has been corrected against the other; the four-day gap is left open rather than resolved.
 1 OBJE
 2 FORM jpg
 2 FILE photos/I627204.jpg
-2 TITL Tarnów Jewish civil register, birth act 534/1859 (unnamed son of Wigdor Schylaj)
+2 TITL Tarnów Jewish civil register, birth act 534/1859 (unnamed son of Awigdor Schilaj)
 2 _TYPE Birth record
 1 OBJE
 2 FORM jpg
