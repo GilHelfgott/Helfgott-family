@@ -1,9 +1,13 @@
 0 @F619102@ FAM
 1 HUSB @I619108@
 1 WIFE @I619102@
+1 CHIL @I627018@
 1 MARR Y
 2 DATE 3 MAR 1918
 2 PLAC Tarnów, Galicia, Austria-Hungary
 2 SOUR @S619103@
 3 PAGE Marriage act 18/1918
 3 QUAY 3
+1 SOUR @S627918@
+2 PAGE Lazar Icek's parents, birth act 18/1919
+2 QUAY 3

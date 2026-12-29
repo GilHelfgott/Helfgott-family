@@ -1,0 +1,45 @@
+0 @I627018@ INDI
+1 NAME Lazar Icek /Pinczowski/
+2 GIVN Lazar Icek
+2 SURN Pinczowski
+2 SOUR @S627918@
+3 PAGE Birth act 18/1919
+3 QUAY 3
+1 NAME לזר איצק /פינצ׳ובסקי/
+2 GIVN לזר איצק
+2 SURN פינצ׳ובסקי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+2 SOUR @S627918@
+3 PAGE Birth act 18/1919
+3 QUAY 3
+1 BIRT
+2 DATE 16 JAN 1919
+2 PLAC ul. Szpitalna 4, Tarnów, Poland
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627918@
+3 PAGE Birth act 18/1919
+3 QUAY 3
+1 EVEN
+2 TYPE Circumcision and naming (brit milah)
+2 DATE 23 JAN 1919
+2 PLAC Tarnów, Poland
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627918@
+3 PAGE Birth act 18/1919
+3 QUAY 3
+1 FAMC @F619102@
+1 SOUR @S627918@
+2 PAGE Birth act 18/1919: names both parents
+2 QUAY 3
+1 NOTE The child's column of the act gives only the given names Lazar Icek; the surname is his father's, the child being recorded as born in wedlock (ślubne). Son of Abraham Mendel Pinczowski, cholewkarz (boot and shoe maker) of Tarnów, and Chaja Cypra Helfgott, described in the act as the out-of-wedlock daughter of Estera Marjem Helfgott of Tarnów. The remarks column refers to the parents' marriage in Tarnów, act 18/1918. Witness column: Chiel Horowitz and Mendel Bogen; circumciser Chaim Halberstam; midwife Kleinzahler. A later annotation in purple ink, reading "nr 13/1925", stands in the midwife column; its purpose is not established.
+2 SOUR @S627918@
+3 PAGE Birth act 18/1919
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627018.jpg
+2 TITL Tarnow Jewish civil register, birth act 18/1919 (Lazar Icek Pinczowski)
+2 _TYPE Birth record
