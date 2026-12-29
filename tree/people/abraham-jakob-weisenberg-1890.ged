@@ -18,6 +18,13 @@
 2 SOUR @S600056@
 3 PAGE Item 10106808
 3 QUAY 2
+1 NAME Abraham Jakob /Weissenberg/
+2 GIVN Abraham Jakob
+2 SURN Weissenberg
+2 TYPE aka
+2 SOUR @S610174@
+3 PAGE Act 174/1890, child named "Abraham Jakob", father Chaim Weissenberg; the child's surname is taken from the father and the act spells it Weissenberg
+3 QUAY 3
 1 SEX M
 1 BIRT
 2 DATE 10 MAY 1890
