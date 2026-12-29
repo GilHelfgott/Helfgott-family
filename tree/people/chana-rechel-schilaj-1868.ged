@@ -17,16 +17,18 @@
 2 PLAC Tarnów, Galicia, Austrian Empire
 3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland. The year is derived from her age, 24, in her marriage act of 8 September 1892; no birth record has been found.
 2 SOUR @S627957@
-3 PAGE Marriage act 68/1892, age column
+3 PAGE Marriage act 68/1892, age column: the year is derived from her age of 24
 3 QUAY 2
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892: names her as born in Tarnów ("rodem w Tarnowie")
+3 QUAY 3
 1 RESI
 2 DATE 1892
-2 PLAC Zabłocie 41, Tarnów, Galicia, Austria-Hungary
-3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
-2 NOTE Her marriage act gives her residence as Tarnów, house 41 in the suburb Zabłocie.
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland. The house is inferred, not stated: act 68/1892 gives house 41 in the suburb Zabłocie for her parents and says only that she was born in Tarnów, so her own residence is not recorded.
 2 SOUR @S627957@
-3 PAGE Marriage act 68/1892
-3 QUAY 3
+3 PAGE Marriage act 68/1892: her parents are given at house 41 Zabłocie; no residence of her own is stated
+3 QUAY 2
 1 FAMC @F500043@
 1 SOUR @S627957@
 2 PAGE Marriage act 68/1892: names both parents
