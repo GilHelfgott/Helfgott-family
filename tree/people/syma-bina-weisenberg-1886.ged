@@ -1,0 +1,51 @@
+0 @I627201@ INDI
+1 NAME Syma Bina /Weisenberg/
+2 GIVN Syma Bina
+2 SURN Weisenberg
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886
+3 QUAY 3
+1 NAME סימה בינה /וייסנברג/
+2 GIVN סימה בינה
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886
+3 QUAY 3
+1 BIRT
+2 DATE 24 OCT 1886
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 30 OCT 1886
+2 PLAC Zawale 122, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886
+3 QUAY 3
+1 DEAT
+2 DATE 1909
+2 NOTE A red marginal note in her birth act records that she died in 1909; the day and month written there are not legible on the scan, so only the year is entered. The JRI-Poland death index (index only) gives her death in 1909, act 196.
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886, marginal note
+3 QUAY 2
+1 FAMC @F500018@
+1 SOUR @S627951@
+2 PAGE Birth act 394/1886: names both parents
+2 QUAY 3
+1 NOTE Her birth act records her as born out of wedlock (nieślubne). Its remarks column says her father acknowledged paternity before unrelated witnesses, and that she was legitimated by her parents' marriage on 16 June 1887, in the register of marriages, page 113, entry 57 - the marriage act already cited for her parents. The act writes her mother's surname Schylaj; the same family is written Schillay in the other acts.
+2 SOUR @S627951@
+3 PAGE Birth act 394/1886, remarks column
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627201.jpg
+2 TITL Tarnów Jewish civil register, birth act 394/1886 (Syma Bina Weisenberg)
+2 _TYPE Birth record
