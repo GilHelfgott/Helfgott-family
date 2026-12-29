@@ -1,0 +1,45 @@
+0 @I627200@ INDI
+1 NAME Reizel /Weisenberg/
+2 GIVN Reizel
+2 SURN Weisenberg
+2 SOUR @S627950@
+3 PAGE Birth act 401/1884
+3 QUAY 3
+1 NAME רייזל /וייסנברג/
+2 GIVN רייזל
+2 SURN וייסנברג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+2 SOUR @S627950@
+3 PAGE Birth act 401/1884
+3 QUAY 3
+1 BIRT
+2 DATE 23 OCT 1884
+2 PLAC Zawale 26, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627950@
+3 PAGE Birth act 401/1884
+3 QUAY 3
+1 EVEN
+2 TYPE Naming
+2 DATE 25 OCT 1884
+2 PLAC Zawale 26, Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland.
+2 SOUR @S627950@
+3 PAGE Birth act 401/1884
+3 QUAY 3
+1 FAMC @F500018@
+1 SOUR @S627950@
+2 PAGE Birth act 401/1884: names both parents
+2 QUAY 3
+1 NOTE Her birth act records her as born out of wedlock (nieślubne). Its remarks column says her father acknowledged paternity before unrelated witnesses, and that she was legitimated by her parents' marriage on 16 June 1887, in the register of marriages, page 113, entry 57 - the marriage act already cited for her parents.
+2 SOUR @S627950@
+3 PAGE Birth act 401/1884, remarks column
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627200.jpg
+2 TITL Tarnów Jewish civil register, birth act 401/1884 (Reizel Weisenberg)
+2 _TYPE Birth record
