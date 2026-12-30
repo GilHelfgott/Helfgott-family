@@ -1,0 +1,19 @@
+0 @I627222@ INDI
+1 NAME Mina /Kort/
+2 GIVN Mina
+2 SURN Kort
+2 _MARNM Kort
+2 NOTE Her married name. Her maiden name, Strauss, is as the Page of Testimony gives it.
+2 SOUR @S627974@
+3 QUAY 2
+1 NAME Mina /Strauss/
+2 GIVN Mina
+2 SURN Strauss
+2 TYPE maiden
+2 SOUR @S627974@
+3 QUAY 2
+1 SEX F
+1 FAMS @F619161@
+1 NOTE Named as Herman Kort's spouse on the Page of Testimony submitted in or after 1953, as Mina Kort née Strauss. Nothing further about her is recorded there.
+2 SOUR @S627974@
+3 QUAY 2
