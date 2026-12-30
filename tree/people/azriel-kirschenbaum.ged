@@ -1,0 +1,31 @@
+0 @I600235@ INDI
+1 NAME Azriel /Kirschenbaum/
+2 GIVN Azriel
+2 SURN Kirschenbaum
+2 SOUR @S600305@
+3 PAGE Item 8895482, Azriel, son of Moshe and Lea nee Perlman, age 6
+3 QUAY 2
+1 NAME עזריאל /קירשנבאום/
+2 GIVN עזריאל
+2 SURN קירשנבאום
+2 NOTE Hebrew alternate name is an AI translation of the attested Latin name; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 RESI
+2 PLAC Mińsk Mazowiecki, Warsaw Voivodeship, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S600305@
+3 PAGE Item 8895482, Azriel, son of Moshe and Lea nee Perlman, age 6
+3 QUAY 2
+1 DEAT Y
+2 CAUS Murdered in the Shoah
+2 SOUR @S600305@
+3 PAGE Item 8895482, Azriel, son of Moshe and Lea nee Perlman, age 6
+3 QUAY 2
+1 NOTE Son of Moshe Kirschenbaum and Lea nee Perlman. Page of Testimony by his uncle Meir Yekhiel Perlman (item 8895482) gives his age as 6, residence and place during the war Mińsk Mazowiecki, murdered; no birth or death date or place is given, so none is entered. Surname also written Kirshenbaum.
+2 SOUR @S600305@
+3 PAGE Item 8895482, Azriel, son of Moshe and Lea nee Perlman, age 6
+3 QUAY 2
+1 FAMC @F600052@
