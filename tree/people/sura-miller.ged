@@ -1,0 +1,25 @@
+0 @I627215@ INDI
+1 NAME Sura /Miller/
+2 GIVN Sura
+2 SURN Miller
+2 _MARNM Miller
+2 SOUR @S627971@
+3 PAGE Marriage act 9/1867, scan 58
+3 QUAY 3
+1 NAME Sura /Ostrowska/
+2 GIVN Sura
+2 SURN Ostrowska
+2 TYPE maiden
+2 NOTE Named as the bride's mother in the 1867 marriage act of her daughter Estera Etta, written "Sury z Ostrowskich małżonków Miller", that is Sura née Ostrowska, wife of Miller.
+2 SOUR @S627971@
+3 PAGE Marriage act 9/1867, scan 58
+3 QUAY 3
+1 SEX F
+1 FAMS @F619158@
+1 NOTE A waggoner's wife living in Mińsk in 1867, as her daughter's marriage act records.
+2 SOUR @S627971@
+3 PAGE Marriage act 9/1867, scan 58
+3 QUAY 3
+1 SOUR @S627971@
+2 PAGE Marriage act 9/1867, scan 58
+2 QUAY 3
