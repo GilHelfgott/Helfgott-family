@@ -30,6 +30,21 @@
 2 SOUR @S627965@
 3 PAGE Marriage act 2/1860, scan 30
 3 QUAY 3
+1 NOTE His wife Estera died in Stojadła on 10 May 1860, leaving him a widower, as her death act records.
+2 SOUR @S627968@
+3 PAGE Death act 10/1860, scan 51
+3 QUAY 3
+1 DEAT
+2 DATE 21 OCT 1869
+2 PLAC Nowo-Mińsk, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Died on 21 October 1869 at five in the morning in Nowo-Mińsk and registered there on 22 October 1869. Officially called Nowo-Mińsk for part of the Russian period, until 1916. Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 NOTE The two acts that give his age do not agree: 42 in his daughter's birth act of 1840 implies a birth about 1798, and 78 in his death act of 1869 implies about 1791. No birth date and no birth window is recorded, since the two ages cannot both be right.
+2 SOUR @S627969@
+3 PAGE Death act 37/1869, scan 84
+3 QUAY 3
+2 SOUR @S627967@
+3 PAGE Birth act 11/1840, scan 6
+3 QUAY 3
 1 SOUR @S627965@
 2 PAGE Marriage act 2/1860, scan 30
 2 QUAY 3
