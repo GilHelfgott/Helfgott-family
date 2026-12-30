@@ -1,0 +1,89 @@
+0 @I627226@ INDI
+1 NAME Hinde Leije /Kort/
+2 GIVN Hinde Leije
+2 SURN Kort
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883
+3 QUAY 3
+1 NAME Chinda Laje /Kort/
+2 GIVN Chinda Laje
+2 SURN Kort
+2 TYPE aka
+2 NOTE Spelling in her death act 21/1890; the birth act 1/1883 gives Hinde Leije.
+2 SOUR @S628356@
+3 PAGE Death act 21/1890
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE 2 JAN 1883
+2 PLAC House 78, Bochnia, Galicia, Austria-Hungary
+3 NOTE Today: Bochnia, Lesser Poland Voivodeship, Poland.
+2 NOTE Born in house 78 in Bochnia and named on 6 January 1883; the act records the birth as illegitimate (nieślubne / unehelich).
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883, father Mozes Kort, Haendler, mother Freide Schillaj
+3 QUAY 3
+1 DEAT
+2 DATE 11 APR 1890
+2 PLAC Bochnia, Galicia, Austria-Hungary
+3 NOTE Today: Bochnia, Lesser Poland Voivodeship, Poland.
+2 AGE 7y
+2 CAUS Meningitis basilaris (meningitis bas.)
+2 NOTE Died in Bochnia and was buried there on 13 April 1890. Examination card Bochnia, 13 April 1890, no. 107, Dr Lewandowsky.
+2 SOUR @S628356@
+3 PAGE Death act 21/1890
+3 QUAY 3
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883, remarks column: per a death certificate of Bochnia 13/4/1890 she died 11/4/1890
+3 QUAY 3
+1 BURI
+2 DATE 13 APR 1890
+2 PLAC Bochnia, Galicia, Austria-Hungary
+3 NOTE Today: Bochnia, Lesser Poland Voivodeship, Poland.
+2 SOUR @S628356@
+3 PAGE Death act 21/1890
+3 QUAY 3
+1 FAMC @F619164@
+2 SOUR @S628356@
+3 PAGE Death act 21/1890, mother Frajda nee Schillaj of Bochnia
+3 QUAY 3
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883, mother Freide Schillaj, daughter of Jacob and Chaje Schillaj of Tarnow
+3 QUAY 3
+1 NOTE Daughter of Freide Szuley (I600193) and of Mozes (Mojżesz) Kort of Bochnia. The mother link is established by her birth act 1/1883: it names her mother as Freide Schillaj of Bochnia, daughter of Jacob Schillaj, deceased, of Tarnow, and of Chaje Schillaj of Tarnow, the same parents Freide Szuley's own birth act 4808/1846 names, and Freide is the mother entered here (F619164, mother only).
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883
+3 QUAY 3
+1 NOTE Her father is named in both acts but is not linked: the birth act 1/1883 gives Mozes Kort, Haendler (merchant), of Bochnia, in an illegitimate birth, and the death act 21/1890 gives Mojżesz Kort, fiaker (cab driver). That name and town are also what Nusan Nissan Kort's birth act 58/1885 gives his father Moses Korth, but whether that man is Samuel Mojzesz Kort (I600194) is unproven, so no husband is entered in F619164 and no father is linked here.
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883, father column
+3 QUAY 3
+2 SOUR @S628356@
+3 PAGE Death act 21/1890, father Mojżesz Kort, fiaker
+3 QUAY 3
+1 NOTE The two records are one person: the birth act's remarks column records that, per a death certificate issued in Bochnia on 13 April 1890, she died on 11 April 1890 and the death was entered in the death register T II page 4, no. 21 - the death act 21/1890 transcribed here. The age in the death act, 7 years, agrees with the birth on 2 January 1883.
+2 SOUR @S628357@
+3 PAGE Birth act 1/1883, remarks column
+3 QUAY 3
+2 SOUR @S628356@
+3 PAGE Death act 21/1890, age 7
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627226-2.jpg
+2 TITL Bochnia Jewish civil register, birth act 1/1883 (Hinde Leije Kort), child and father page
+2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627226-3.jpg
+2 TITL Bochnia Jewish civil register, birth act 1/1883 (Hinde Leije Kort), mother page
+2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627226.jpg
+2 TITL Bochnia Jewish civil register, death act 21/1890 (Chinda Laje Kort)
+2 _TYPE Death record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627226-1.jpg
+2 TITL Bochnia Jewish civil register, death act 21/1890, facing page (sex, age, marital status, cause)
+2 _TYPE Death record
