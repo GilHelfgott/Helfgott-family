@@ -25,17 +25,18 @@
 1 SEX M
 1 DEAT
 2 DATE 31 MAY 1961
-3 NOTE Died on 31 May 1961, 16 Sivan 5721, aged 73. The record gives no birth date, and the age is the stone's own.
-2 SOUR @S690004@
+3 NOTE Died on 31 May 1961, 16 Sivan 5721, aged 73. The record gives no birth date, and the age is the stone's own. It conflicts by a year with the July 1888 birth that #240 records for him: a man born in July 1888 would be 72 on 31 May 1961, not 73, so either the stone's age or the birth month is a year out.
+2 SOUR @S627973@
 3 PAGE Record 20024538
 3 QUAY 2
 1 BURI
 2 PLAC Bnei Brak Cemetery, 129 Simtat Avnei HaHoshen, Ramat Gan, Israel
-2 SOUR @S690004@
+2 SOUR @S627973@
 3 PAGE Record 20024538
 3 QUAY 2
 1 NOTE His headstone, which he shares with his wife Zipora, names his father as עזריאל פרלמן (Azriel Perlman), which agrees with the father this tree already gives him. The stone also gives his Hebrew name as יחיאל מאיר, as the marriage certificate does.
-2 SOUR @S690004@
+2 CONT The epitaph over his name reads אהוב לבריות יר"א אוהב צדקה וחסד, that is: beloved of people, God-fearing, a lover of charity and kindness.
+2 SOUR @S627973@
 3 PAGE Record 20024538
 3 QUAY 2
 1 FAMS @F500014@
