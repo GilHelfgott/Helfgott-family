@@ -22,7 +22,12 @@
 3 NOTE Deported from Theresienstadt to Auschwitz, as the record states. The record gives no death date; he is "declared dead".
 2 SOUR @S627974@
 3 QUAY 2
-1 FAMC @F619162@
+1 FAMC @F600183@
+2 _STAT challenged
+1 NOTE Linked to Samuel Mojzesz Kort and Freide Szuley as their son on an inference, not on his own record. For it: the Page of Testimony he is the subject of names his parents as Moses and Frieda; birth act 58/1885 of Bochnia names Moses Korth and Freide Schilley, daughter of Jakob and Chaja Schilley of Tarnów, as the parents of a son born there on 12 May 1885, and the couple in this tree married in Bochnia in 1900; the given names Moses and Freide match, and Freide's family name appears as Szuley and Schilley. Against it, and why the link is challenged: Herman's own birth record of 1875 has not been found, and the act of 1885 is about a different child. Nothing here proves the two are the same couple.
+2 SOUR @S627976@
+3 PAGE Birth act 58/1885
+3 QUAY 1
 1 FAMS @F619161@
 1 BIRT
 2 DATE 15 OCT 1875
