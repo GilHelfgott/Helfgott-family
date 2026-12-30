@@ -1,0 +1,29 @@
+0 @I627210@ INDI
+1 NAME Moszko /Klejman/
+2 GIVN Moszko
+2 SURN Klejman
+2 SOUR @S627970@
+3 PAGE Marriage act 18/1851, scan 22
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 NOTE Born about 1832 or 1833: his marriage act of 1851 gives his age as 18, which implies a birth between July 1832 and July 1833. No birth date and no birthplace is attested by that act.
+2 SOUR @S627970@
+3 PAGE Marriage act 18/1851, scan 22
+3 QUAY 3
+1 RESI
+2 DATE 1851
+2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Living with his parents in Mińsk in 1851, as his marriage act states.
+2 SOUR @S627970@
+3 PAGE Marriage act 18/1851, scan 22
+3 QUAY 3
+1 FAMS @F619155@
+1 FAMC @F619153@
+1 NOTE His marriage act of 1851 records him as Moszko Klejman, bachelor, age 18, living with his parents Herszek and Gitla Klejman in Mińsk.
+2 SOUR @S627970@
+3 PAGE Marriage act 18/1851, scan 22
+3 QUAY 3
+1 SOUR @S627970@
+2 PAGE Marriage act 18/1851, scan 22
+2 QUAY 3
