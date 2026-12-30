@@ -4,8 +4,27 @@
 2 SOUR @S600001@
 3 QUAY 2
 3 PAGE Item 1029509
+1 NAME Chenia Ruchla /Nisenbaum/
+2 GIVN Chenia Ruchla
+2 SURN Nisenbaum
+2 TYPE maiden
+2 NOTE Her daughter Esther Malka's birth act of 1865 names her mother as "Cheni Ruchli dwojga imion z Nisenbaumów", that is Chenia Ruchla, of two names, née Nisenbaum, age 22.
+2 SOUR @S627964@
+3 PAGE Birth act 7/1865, scan 7
+3 QUAY 3
 1 SEX F
+1 BIRT
+2 PLAC Stojadła, Kingdom of Poland, Russian Empire
+3 NOTE Born in Stojadła, as her marriage act of 1860 states ("born in Stojadła and living there"). The act gives her age as 20, which implies a birth between August 1839 and August 1840. No birth date is given by this act. Today: Stojadła, Mińsk County, Masovian Voivodeship, Poland.
+2 SOUR @S627965@
+3 PAGE Marriage act 2/1860, scan 30
+3 QUAY 3
 1 FAMS @F600001@
+1 FAMC @F619154@
+1 NOTE The marriage act of 1860 records her as Henia Ruchla, of two names, née Nisenbaum, maiden, age 20, born in Stojadła and living there, daughter of Sana and Estera Nisenbaum.
+2 SOUR @S627965@
+3 PAGE Marriage act 2/1860, scan 30
+3 QUAY 3
 1 SOUR @S600001@
 2 PAGE Item 1029509: mother's first name Henia Rakhel
 2 QUAY 2
