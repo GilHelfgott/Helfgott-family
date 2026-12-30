@@ -5,6 +5,12 @@
 2 SOUR @S628358@
 3 PAGE Birth act 41/1848
 3 QUAY 3
+1 NAME יאכנעם /קורז/
+2 GIVN יאכנעם
+2 SURN קורז
+2 NOTE Hebrew alternate name is an AI translation of the attested name Jochenem /Korz/; the Hebrew form itself is not attested, and because Jochenem is a Yiddish form the Hebrew spelling is our rendering and is uncertain.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 BIRT
 2 DATE 3 NOV 1848
@@ -18,7 +24,7 @@
 2 _STAT challenged
 2 SOUR @S628358@
 3 PAGE Birth act 41/1848, father Nisen, mother Riwe
-3 QUAY 3
+3 QUAY 2
 1 NOTE Given name and surname are spelled as the act writes them: Jochenem Korz. The family's later acts spell the surname Kort.
 2 SOUR @S628358@
 3 PAGE Birth act 41/1848

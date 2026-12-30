@@ -5,6 +5,13 @@
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
+1 NAME גיטל /קורז/
+2 GIVN גיטל
+2 SURN קורז
+2 NOTE Hebrew alternate name is an AI translation of the attested name Güttel /Korz/; the Hebrew form itself is not attested, and the Hebrew spelling of the surname is our rendering.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
 1 BIRT
 2 DATE 13 FEB 1844
 2 PLAC Nowy Wiśnicz, Galicia, Austrian Empire
@@ -17,14 +24,18 @@
 2 _STAT challenged
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844, the child's entry
-3 QUAY 3
+3 QUAY 2
 1 NOTE Given name and surname are spelled as the act writes them: Güttel Korz. The family's later acts spell the surname Kort.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
-1 NOTE The parents are unproven and the link to this family is a challenge, not a statement of the act. In this scan the parents' cells are faint: the father's name is not legible to me, and the mother's
-2 CONC cell cannot be read at all. A second reader gives the father as Nissen. The link to Nissen Kort (I627224) and Riwa Steuer (I627225) rests on that reading of the father's name together with the child's
-2 CONC surname Korz and the family's town Nowy Wiśnicz; it is recorded as challenged so the viewer shows it as unproven.
+1 NOTE The act marks her entry in the female (weiblich) column of the sex pair and in the legitimate (ehelich) column, so she is recorded as female and legitimate.
+2 SOUR @S628359@
+3 PAGE Birth act 6/1844
+3 QUAY 3
+1 NOTE The parents are unproven and the link to this family is a challenge, not a statement of the act. In this scan the mother's cell cannot be read at all and the father's cell is faint enough that the
+2 CONC name is a reading, not a certainty. That reading, Nissen, is our own: it comes from a second, closer reading by Instinct's main reader, not from an independent researcher. The link to Nissen Kort
+2 CONC (I627224) and Riwa Steuer (I627225) rests on it together with the child's surname Korz and the family's town Nowy Wiśnicz; it is recorded as challenged so the viewer shows it as unproven.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
