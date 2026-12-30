@@ -2,13 +2,15 @@
 1 NAME Güttel /Korz/
 2 GIVN Güttel
 2 SURN Korz
+2 NOTE The given name Güttel is clear in the act. The surname as entered here is not: the act's first letter is not a K and reads closer to a W, so the word reads closer to Wort than to Korz, and its last
+3 CONC letter sits under a blue cross mark. Korz is the family's working name for her, not a reading the act supports.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
-3 QUAY 3
+3 QUAY 2
 1 NAME גיטל /קורז/
 2 GIVN גיטל
 2 SURN קורז
-2 NOTE Hebrew alternate name is an AI translation of the attested name Güttel /Korz/; the Hebrew form itself is not attested, and the Hebrew spelling of the surname is our rendering.
+2 NOTE Hebrew alternate name is an AI translation: the given name renders Güttel, and the surname follows the working name Korz. Neither Hebrew form is attested, and the Hebrew spelling is our rendering.
 2 SOUR @S690001@
 3 QUAY 0
 1 SEX F
@@ -25,7 +27,7 @@
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844, the child's entry
 3 QUAY 2
-1 NOTE Given name and surname are spelled as the act writes them: Güttel Korz. The family's later acts spell the surname Kort.
+1 NOTE The given name is spelled as the act writes it, Güttel. The surname in the act is uncertain (see the name note): it reads closer to Wort than to Korz, so the Korz form used here is not the act's own spelling.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
@@ -33,9 +35,10 @@
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
-1 NOTE The parents are unproven and the link to this family is challenged, not a statement of the act. In this scan the mother's cell cannot be read at all and the father's cell is faint enough that the
-2 CONC name is a reading, not a certainty. That reading, Nissen, is our own: it comes from a second, closer reading by Instinct's main reader, not from an independent researcher. The link to Nissen Kort
-2 CONC (I627224) and Riwa Steuer (I627225) rests on it together with the child's surname Korz and the family's town Nowy Wiśnicz; it is recorded as challenged so the viewer shows it as unproven.
+1 NOTE The parents are unproven and the link to this family is challenged, not a statement of the act. In this scan the mother's cell cannot be read at all and the father's cell is faint: the name there is a
+2 CONC tentative reading, closer to Nefien or Nesien than to Nissen, and it is our own reading, from a second, closer look by Instinct's main reader rather than an independent researcher. Because the child's
+2 CONC surname does not read as Korz either, the link rests on that faint reading and on the family's town Nowy Wiśnicz alone, and it may be wrong. It is recorded as challenged so the viewer shows it as
+2 CONC unproven.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
@@ -45,5 +48,5 @@
 1 OBJE
 2 FORM jpg
 2 FILE photos/I627228.jpg
-2 TITL Nowy Wiśnicz Jewish civil register, birth act 6/1844 (Güttel Korz)
+2 TITL Nowy Wiśnicz Jewish civil register, birth act 6/1844 (Güttel, surname read as Wor?)
 2 _TYPE Birth record
