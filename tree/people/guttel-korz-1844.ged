@@ -22,11 +22,6 @@
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
-1 FAMC @F619163@
-2 _STAT challenged
-2 SOUR @S628359@
-3 PAGE Birth act 6/1844, the child's entry
-3 QUAY 2
 1 NOTE The given name is spelled as the act writes it, Güttel. The surname in the act is uncertain (see the name note): it reads closer to Wort than to Korz, so the Korz form used here is not the act's own spelling.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
@@ -35,15 +30,12 @@
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
 3 QUAY 3
-1 NOTE The parents are unproven and the link to this family is challenged, not a statement of the act. In this scan the mother's cell cannot be read at all and the father's cell is faint: the name there is a
-2 CONC tentative reading, closer to Nefien or Nesien than to Nissen, and it is our own reading, from a second, closer look by Instinct's main reader rather than an independent researcher. Because the child's
-2 CONC surname does not read as Korz either, the link rests on that faint reading and on the family's town Nowy Wiśnicz alone, and it may be wrong. It is recorded as challenged so the viewer shows it as
-2 CONC unproven.
+1 NOTE Kept as an open lead, not as a member of any family in this tree. The parents' cells are faint: the mother's cell cannot be read at all and the father's name is a tentative reading, closer to Nefien
+2 CONC or Nesien than to Nissen. The child's surname does not read as Korz either: its first letter is not a K and reads closer to a W, so the word is closer to Wort, and its last letter sits under a blue
+2 CONC cross mark. Nothing in the act ties her to Nissen Kort (I627224) and Riwa Steuer (I627225), so she is not linked to them; a better scan of the surname or of the father's name is what would settle
+2 CONC whether this is the same family.
 2 SOUR @S628359@
 3 PAGE Birth act 6/1844
-3 QUAY 3
-2 SOUR @S600233@
-3 PAGE Marriage act 15/1900, Bochnia, the groom's parents Nissen Kort and Riwa Steuer
 3 QUAY 3
 1 OBJE
 2 FORM jpg
