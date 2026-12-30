@@ -1,0 +1,32 @@
+0 @I600207@ INDI
+1 NAME Malka /Berglas/
+2 GIVN Malka
+2 SURN Berglas
+2 SOUR @S600118@
+3 PAGE Title page and throughout: the author, Malka Glikstein
+3 QUAY 1
+1 NAME מלכה /ברגלס/
+2 GIVN מלכה
+2 SURN ברגלס
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Malka /Berglas/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 NAME Malka /Glikstein/
+2 TYPE married
+2 GIVN Malka
+2 SURN Glikstein
+2 SOUR @S600118@
+3 PAGE Title page
+3 QUAY 1
+1 SEX F
+1 BIRT
+2 DATE 28 APR 1924
+2 NOTE She writes that 28 April 1944 was her twentieth birthday.
+2 SOUR @S600118@
+3 PAGE p. 53
+3 QUAY 1
+1 FAMC @F500066@
+1 NOTE Daughter of Baruch Berglas and Rywka Lea Weisenberg, and author of the memoir "The Threads of Life" (Jerusalem, 2011), under her married name Malka Glikstein. She survived the Tarnów ghetto, Płaszów, Auschwitz and later camps, and reached Theresienstadt on 28 April 1945.
+2 SOUR @S600118@
+3 PAGE pp. 3-5, 53, 92, and the title page
+3 QUAY 1
