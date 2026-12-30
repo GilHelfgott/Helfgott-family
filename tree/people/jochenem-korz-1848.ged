@@ -1,0 +1,45 @@
+0 @I627227@ INDI
+1 NAME Jochenem /Korz/
+2 GIVN Jochenem
+2 SURN Korz
+2 SOUR @S628358@
+3 PAGE Birth act 41/1848
+3 QUAY 3
+1 NAME יאכנעם /קורז/
+2 GIVN יאכנעם
+2 SURN קורז
+2 NOTE Hebrew alternate name is an AI translation of the attested name Jochenem /Korz/; the Hebrew form itself is not attested, and because Jochenem is a Yiddish form the Hebrew spelling is our rendering and is uncertain.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 3 NOV 1848
+2 PLAC House 14, Nowy Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+2 NOTE Born in house 14 in Nowy Wiśnicz and registered as the legitimate (ehelich) son of Nisen and Riwe.
+2 SOUR @S628358@
+3 PAGE Birth act 41/1848
+3 QUAY 3
+1 FAMC @F619163@
+2 _STAT challenged
+2 SOUR @S628358@
+3 PAGE Birth act 41/1848, father Nisen, mother Riwe
+3 QUAY 2
+1 NOTE Given name and surname are spelled as the act writes them: Jochenem Korz. The family's later acts spell the surname Kort.
+2 SOUR @S628358@
+3 PAGE Birth act 41/1848
+3 QUAY 3
+1 NOTE The parents are an inference, not a statement of the act. The act gives them by given names only, Nisen and Riwe, without surname, age or trade. The link to Nissen Kort (I627224) and Riwa Steuer
+2 CONC (I627225) rests on those given names matching the parents named in Samuel Mojzesz Kort's marriage act 15/1900 in Bochnia, on the child's surname Korz, and on the family's town Nowy Wiśnicz fitting.
+2 CONC Samuel Mojzesz Kort (I600194) is entered in this same family as his brother by the same inference.
+2 SOUR @S628358@
+3 PAGE Birth act 41/1848
+3 QUAY 3
+2 SOUR @S600233@
+3 PAGE Marriage act 15/1900, Bochnia, the groom's parents Nissen Kort and Riwa Steuer
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627227.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth act 41/1848 (Jochenem Korz)
+2 _TYPE Birth record
