@@ -1,0 +1,57 @@
+0 @I627203@ INDI
+1 NAME Chana Rechel /Schilaj/
+2 GIVN Chana Rechel
+2 SURN Schilaj
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892
+3 QUAY 3
+1 NAME חנה רחל /שיליי/
+2 GIVN חנה רחל
+2 SURN שיליי
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Tarnów, Galicia, Austrian Empire
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland. The year is derived from her age, 24, in her marriage act of 8 September 1892; no birth record has been found.
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892, age column: the year is derived from her age of 24
+3 QUAY 2
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892: names her as born in Tarnów ("rodem w Tarnowie")
+3 QUAY 3
+1 RESI
+2 DATE 1892
+2 PLAC Tarnów, Galicia, Austria-Hungary
+3 NOTE Today: Tarnów, Lesser Poland Voivodeship, Poland. The house is inferred, not stated: act 68/1892 gives house 41 in the suburb Zabłocie for her parents and says only that she was born in Tarnów, so her own residence is not recorded.
+2 SOUR @S627957@
+3 PAGE Marriage act 68/1892: her parents are given at house 41 Zabłocie; no residence of her own is stated
+3 QUAY 2
+1 FAMC @F500043@
+1 SOUR @S627957@
+2 PAGE Marriage act 68/1892: names both parents
+2 QUAY 3
+1 SOUR @S627956@
+2 PAGE Birth act 145/1903: names her as the child's mother and names her parents
+2 QUAY 3
+1 NOTE She is named as the mother of Samuel Bek, born 4 April 1903 in Tarnów, in his birth act, which calls her "Chana Rechel Schilaj w Tarnowie, córka Wigidora i Sary Feigi Schilaj".
+1 NOTE Her marriage to Nusin Bek on 8 September 1892 is recorded in the Tarnów marriage register, act 68/1892. The marriage itself is not entered in this tree yet; it is a follow-up. Two of her children are recorded at Yad Vashem, in the note below.
+1 NOTE Two of her children are recorded at Yad Vashem. Ita Lea Beck, born in Tarnów in 1897, was murdered at Auschwitz in 1943; her Page of Testimony was submitted by her sister Dina Foiershtein and gives her parents as "Natan and Khana Rekhel", so the mother's names match while the father is named Natan where the civil acts name him Nusin. Samuel Beck, born in Tarnów on 4 April 1903, the same date as the birth recorded in act 145/1903, was deported from Poprad to Auschwitz on 23 April 1942, prisoner number 307 in the transport, and died at Auschwitz on 16 May 1942. Both are cited at QUAY 2, because a Page of Testimony and the lists behind these records are testimony and later compilations rather than civil records. Ita Lea's birth year rests on the Yad Vashem index alone: the Tarnów birth act for 1897, index 285/1897, has not been read.
+1 SOUR @S627958@
+2 PAGE Page of Testimony for Ita Lea Beck, record 790401: names her mother as Khana Rekhel
+2 QUAY 2
+1 SOUR @S627959@
+2 PAGE Deportation list and Auschwitz death list for Samuel Beck, record 14775330: gives his birth as 4 April 1903 in Tarnów
+2 QUAY 2
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627203.jpg
+2 TITL Tarnów Jewish civil register, birth act 145/1903 (Samuel Bek)
+2 _TYPE Birth record
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627203-2.jpg
+2 TITL Tarnów Jewish civil register, marriage act 68/1892 (Nusin Bek and Chana Rechel Schilaj)
+2 _TYPE Marriage record
