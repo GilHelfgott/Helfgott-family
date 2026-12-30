@@ -11,6 +11,13 @@
 2 SOUR @S690002@
 3 QUAY 1
 1 SEX F
+1 NOTE Her surname is recorded two ways and neither is settled. The ketubah transcription of her daughter's 1923 marriage (S600098) reads "Rochyl Avrin" and, in Hebrew, as daughter of Noach; the LitvakSIG index row for the same marriage (S627975) reads "Arkin, Rochyl". The difference is left unresolved here, and no surname is asserted for her.
+2 SOUR @S627975@
+3 PAGE 1923, entry 3, the bride's mother
+3 QUAY 2
+2 SOUR @S600098@
+3 PAGE Entry 3, the bride's mother
+3 QUAY 3
 1 BIRT
 2 DATE 1879
 2 PLAC Woronowo, Lida district, Vilna Governorate, Russian Empire
