@@ -5,12 +5,17 @@
 2 SOUR @S600233@
 3 PAGE Marriage act 15/1900, Bochnia
 3 QUAY 3
+1 NAME ניסן /קורט/
+2 GIVN ניסן
+2 SURN קורט
+2 NOTE Hebrew alternate name is an AI translation of the attested name Nissen /Kort/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX M
 1 FAMS @F619163@
 1 RESI
-2 DATE 1900
 2 PLAC Nowy Wiśnicz, Galicia, Austria-Hungary
-3 NOTE Living in Nowy Wiśnicz in 1900, as his son's marriage act states. Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+3 NOTE The act records his son as the illegitimate son of Nissen Kort and Riwa Steuer "w Wiśniczu nowym", that is of Nowy Wiśnicz; the wording places the couple there and does not say whether they were living in 1900. Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
 2 SOUR @S600233@
 3 PAGE Marriage act 15/1900, Bochnia
 3 QUAY 3
