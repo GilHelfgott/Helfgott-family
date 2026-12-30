@@ -5,6 +5,18 @@
 2 SOUR @S627965@
 3 PAGE Marriage act 2/1860, scan 30
 3 QUAY 3
+1 OCCU labourer
+2 NOTE The birth act of his daughter in 1840 gives his trade as labourer and his age as 42; no birth window is derived from that age here, because a later act gives a different one.
+2 SOUR @S627967@
+3 PAGE Birth act 11/1840, scan 6
+3 QUAY 3
+1 RESI
+2 DATE 1840
+2 PLAC Stojadła, Kingdom of Poland, Russian Empire
+3 NOTE Living in Stojadła in 1840, as his daughter's birth act states.
+2 SOUR @S627967@
+3 PAGE Birth act 11/1840, scan 6
+3 QUAY 3
 1 SEX M
 1 FAMS @F619154@
 1 NOTE Named as the father of the bride in the marriage act of his daughter Henia Ruchla in 1860, written "Sany ... Nisenbaumów". The act gives no age or other detail for him.
