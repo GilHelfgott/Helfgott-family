@@ -5,6 +5,17 @@
 2 SOUR @S600001@
 3 QUAY 2
 3 PAGE Item 1029509
+1 NAME Esther Malka /Klejman/
+2 GIVN Esther Malka
+2 SURN Klejman
+2 TYPE maiden
+2 NOTE The birth acts of her two sons name her as Estera-Malka née Klejman, wife of Ezryl (Azriel) Perelman.
+2 SOUR @S626171@
+3 PAGE Birth act 171/1888, scan 47, upper left
+3 QUAY 3
+2 SOUR @S627963@
+3 PAGE Birth act 148/1893, scan 45, right page top
+3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE 1863
@@ -29,6 +40,8 @@
 2 SOUR @S600124@
 3 PAGE p. 599, under Perlman
 3 QUAY 2
+1 NOTE Her maiden name Klejman is recorded in the birth acts of two sons: act 171/1888 names her "Estera-Malka née Klejman, age 24", and act 148/1893 names her "Estera-Malka née Klejman, age 25", with the surname in Russian and glossed in Latin letters "z Klejmanow".
+1 NOTE The ages in the two acts do not agree: 24 in 1888 implies a birth about 1864, and 25 in 1893 implies about 1868, so she would have aged one year in five. Neither age supports the birth year 1863 that this record carried before the maiden name was added, and the two conflict with each other. The birth year is left at 1863; the acts do not settle it.
 1 FAMS @F500020@
 1 FAMC @F600001@
 1 SOUR @S600001@
