@@ -1,0 +1,42 @@
+0 @I600002@ INDI
+1 NAME ישראל //
+2 GIVN ישראל
+2 SOUR @S600001@
+3 QUAY 2
+3 PAGE Item 1029509
+1 NAME Srul /Klejman/
+2 GIVN Srul
+2 SURN Klejman
+2 NOTE The marriage act of 1860 records him as Srul Klejman; his birth act of 1841 writes the same surname Kleyman, the Polish spelling of the same name. Klejman is used as the surname here, with Kleyman kept as a variant below.
+2 SOUR @S627965@
+3 PAGE Marriage act 2/1860, scan 30
+3 QUAY 3
+1 NAME Srul /Kleyman/
+2 GIVN Srul
+2 SURN Kleyman
+2 TYPE aka
+2 NOTE The surname as his own birth act of 1841 writes it.
+2 SOUR @S627966@
+3 PAGE Birth act 18/1841, scan 12
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE 10 OCT 1841
+2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Born on 10 October 1841 at 10 a.m. and registered on 2 November 1841. Officially called Nowo-Mińsk for part of the Russian period, until 1916. Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S627966@
+3 PAGE Birth act 18/1841, scan 12
+3 QUAY 3
+1 NOTE His birth act of 1841 records him as Srul, son of Herszek Kleyman and Gitla, age 36.
+2 SOUR @S627966@
+3 PAGE Birth act 18/1841, scan 12
+3 QUAY 3
+1 FAMS @F600001@
+1 FAMC @F619153@
+1 NOTE The marriage act of 1860 records him as Srul Klejman, bachelor, age 18, born in Mińsk and living there with his mother, son of the late Herszek and the living Gitla Klejman. Srul is the Yiddish form of Yisrael.
+2 SOUR @S627965@
+3 PAGE Marriage act 2/1860, scan 30
+3 QUAY 3
+1 SOUR @S600001@
+2 PAGE Item 1029509: father's first name Yisrael
+2 QUAY 2
