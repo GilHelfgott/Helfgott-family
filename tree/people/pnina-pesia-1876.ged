@@ -21,6 +21,14 @@
 2 SOUR @S600101@
 3 PAGE Printed p. 132, PDF p. 3, prose
 3 QUAY 1
+1 NAME Pese /Burinski/
+2 GIVN Pese
+2 SURN Burinski
+2 TYPE maiden
+2 NOTE Her maiden name as the LitvakSIG index row for her son Girsza's 1923 marriage gives it: "Burinski, Pese", as the groom's mother. It comes from her son's marriage record and not from any document of her own; the ketubah transcription in this tree (S600098) could not read that surname, so this is the index's reading and is graded QUAY 2.
+2 SOUR @S627975@
+3 PAGE 1923, entry 3, the groom's mother
+3 QUAY 2
 1 SEX F
 1 DEAT Y
 2 DATE 3 AUG 1939
