@@ -1,0 +1,34 @@
+0 @I600238@ INDI
+1 NAME Eliezer /Aishishki/
+2 GIVN Eliezer
+2 SURN Aishishki
+2 SOUR @S600310@
+3 PAGE Item 1956362
+3 QUAY 2
+1 NAME אליעזר /איישישקי/
+2 GIVN אליעזר
+2 SURN איישישקי
+2 NOTE Hebrew alternate name is an AI translation of the attested name Eliezer /Aishishki/; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 1934
+2 PLAC Woronowo, Lida County, Nowogródek Voivodeship, Second Polish Republic
+3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 SOUR @S600310@
+3 PAGE Item 1956362
+3 QUAY 2
+1 DEAT Y
+2 DATE 1942
+2 PLAC Woronowo, Reichskommissariat Ostland (German-occupied)
+3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600310@
+3 PAGE Item 1956362
+3 QUAY 2
+1 FAMC @F600022@
+1 NOTE Son of Chana Winer and Reuven Eishishki: his Page, submitted by his uncle Tzvi Dikhovski, names his parents Reuven and Hana of Woronowo.
+2 SOUR @S600310@
+3 PAGE Item 1956362
+3 QUAY 2

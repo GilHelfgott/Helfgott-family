@@ -10,6 +10,25 @@
 3 PAGE Item 5248756, spouse's given name in Hana's testimony and in the Hebrew catalog entry.
 3 QUAY 2
 1 SEX M
+1 BIRT
+2 DATE 1904
+2 PLAC Woronowo, Lida district, Vilna Governorate, Russian Empire
+3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 SOUR @S600309@
+3 PAGE Item 1780085
+3 QUAY 2
+1 DEAT Y
+2 DATE 1942
+2 PLAC Woronowo, Reichskommissariat Ostland (German-occupied)
+3 NOTE Today: Voranava, Grodno Region, Belarus.
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600309@
+3 PAGE Item 1780085
+3 QUAY 2
+1 NOTE His own Page of Testimony (Ruvim Eishishki, item 1780085) names his parents Khaim and Miriam and his wife Khana; they are not entered as people here.
+2 SOUR @S600309@
+3 PAGE Item 1780085
+3 QUAY 2
 1 FAMS @F600022@
 1 SOUR @S600022@
 2 PAGE Item 5248756: spouse's first name Reuven
