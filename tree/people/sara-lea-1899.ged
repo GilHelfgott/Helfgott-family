@@ -20,6 +20,22 @@
 2 SOUR @S619104@
 3 PAGE Birth act 190/1899
 3 QUAY 3
+1 NAME Sara /Sendrowicz/
+2 TYPE aka
+2 SOUR @S600318@
+3 PAGE Item 1445750, married name
+3 QUAY 2
+1 DEAT Y
+2 DATE 1943
+2 PLAC Chełm, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600318@
+3 PAGE Item 1445750
+3 QUAY 2
+1 NOTE Identified, by inference, with Sara Sendrowicz of Yad Vashem Page 1445750, submitted by her sister Reizil: the Page names her parents as Chaim Leib and Ester Miriam and gives no birth year or maiden name; Sendrowicz is read as her married name. The Page adds that she was married, in Tarnow before the war and Chelm during it, and was murdered in Chelm in 1943.
+2 SOUR @S600318@
+3 PAGE Item 1445750
+3 QUAY 2
 1 FAMC @F619101@
 1 NOTE The father column is blank. A faint remark reads Chaim Leib Tuchverderber. No signed acknowledgment is visible; the remark does not establish a paternal link.
 2 SOUR @S619104@

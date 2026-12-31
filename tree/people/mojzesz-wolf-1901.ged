@@ -20,6 +20,31 @@
 2 SOUR @S619105@
 3 PAGE Birth act 258/1901
 3 QUAY 3
+1 NAME Moiche Volf /Helfgatt/
+2 TYPE aka
+2 SOUR @S600316@
+3 PAGE Item 899418
+3 QUAY 2
+1 OCCU Shoe manufactory owner
+2 SOUR @S600316@
+3 PAGE Item 899418
+3 QUAY 2
+1 RESI
+2 PLAC Vienna, Austria
+2 SOUR @S600316@
+3 PAGE Item 899418, residence
+3 QUAY 2
+1 DEAT Y
+2 DATE 1944
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600316@
+3 PAGE Item 899418
+3 QUAY 2
+1 NOTE Identified, by inference, with Moiche Volf Helfgatt of Yad Vashem Page 899418, submitted by his sister Reizil: the Page names his parents as Chaim Leib and Ester Miriam and gives his birth as 1896 in Tarnow, five years before this man's birth act of 26 June 1901; the Tarnow index read by the team has no 1896 birth to Ester Marjem, so the Page year is treated as the sister's error and the act date is kept. The Page adds that he was married, lived in Vienna, owned a shoe manufactory and was murdered in Tarnow in 1944.
+2 SOUR @S600316@
+3 PAGE Item 899418
+3 QUAY 2
 1 FAMC @F619101@
 1 NOTE The father column is blank. A faint remark reads Chaim Leib Tuchverderber. No signed acknowledgment is visible; the remark does not establish a paternal link.
 2 SOUR @S619105@
