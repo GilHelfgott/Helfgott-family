@@ -5,6 +5,12 @@
 2 SOUR @S619103@
 3 PAGE Marriage act 18/1918, bride
 3 QUAY 3
+1 NAME Chaya Cywia
+2 GIVN Chaya Cywia
+2 NOTE Variant as the birth act writes it: the given names only, with the clerk's note 2 = im. beneath them. The act writes no surname for the child.
+2 SOUR @S600197@
+3 PAGE Birth act 332/1897, given names as the act writes them
+3 QUAY 3
 1 NAME חיה ציפורה /הלפגוט/
 2 GIVN חיה ציפורה
 2 SURN הלפגוט
@@ -24,9 +30,10 @@
 3 QUAY 3
 1 FAMC @F619101@
 1 FAMS @F619102@
-1 NOTE The father column is blank; Chaim Leib Tuchverderber acknowledged paternity in a signed birth-act remark. The remark describes him as teaching in Tarnów in 1897; it does not record a marriage.
+1 NOTE The father column is blank; Chaim Leib Tuchverderber acknowledged paternity in a signed birth-act remark. The remark's word for his relation to the child reads
+2 CONT ojczym chłopca (the boy's stepfather) in Tarnów, which is read with doubt; the remark does not record a marriage.
 2 SOUR @S600197@
-3 PAGE Birth act 332/1897, signed acknowledgment and description of his work
+3 PAGE Birth act 332/1897, signed acknowledgment and the words naming his relation to the child
 3 QUAY 3
 1 OBJE
 2 FORM jpg
