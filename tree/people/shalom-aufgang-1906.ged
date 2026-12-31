@@ -1,0 +1,52 @@
+0 @I600236@ INDI
+1 NAME Shalom /Aufgang/
+2 GIVN Shalom
+2 SURN Aufgang
+2 SOUR @S600306@
+3 PAGE Item 1487867, Shalom Aufgang, son of Dov and Yosefa
+3 QUAY 2
+1 NAME Sulem /Aufgang/
+2 GIVN Sulem
+2 SURN Aufgang
+2 TYPE aka
+2 SOUR @S600306@
+3 PAGE Item 1266499, Sulem Aufgang, son of Dov and Yosefa
+3 QUAY 2
+1 NAME שלום /אופגנג/
+2 GIVN שלום
+2 SURN אופגנג
+2 NOTE Hebrew alternate name is an AI translation of the attested Latin name; the Hebrew form itself is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 1906
+2 PLAC Warsaw, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Today: Warsaw, Poland.
+2 SOUR @S600306@
+3 PAGE Items 1266499 and 1487867, born 1906 in Warszawa
+3 QUAY 2
+1 OCCU Industrialist; owner of a textile workshop
+2 SOUR @S600306@
+3 PAGE Item 1266499 (industrialist); item 1487867 (textile workshop owner, in Hebrew)
+3 QUAY 2
+1 RESI
+2 PLAC Warsaw, Second Polish Republic
+3 NOTE Undated; the place is given as it was between the world wars.
+3 NOTE Today: Warsaw, Poland.
+2 SOUR @S600306@
+3 PAGE Items 1266499 and 1487867, lived in Warszawa
+3 QUAY 2
+1 DEAT Y
+2 PLAC Warsaw, Warsaw District, General Government (German-occupied Poland)
+3 NOTE Undated death in the Holocaust; the place is given as it was under German occupation.
+3 NOTE Today: Warsaw, Poland.
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600306@
+3 PAGE Items 1266499 and 1487867, murdered, place of death Warszawa
+3 QUAY 2
+1 NOTE Son of Dov and Yosefa Aufgang, named as his parents on both Pages of Testimony: his sister Khana Rutenberg's (item 1266499, as Sulem) and his brother-in-law Yekhiel Perlman's (item 1487867, as Shalom). He is the ninth child of the family: Dov Aufgang's own Page of Testimony (item 1266484) gives nine children, and the tree previously listed eight. Both Pages say he was married but neither names his spouse, so no spouse is entered.
+2 SOUR @S600306@
+3 PAGE Items 1266499 and 1487867, parents Dov and Yosefa, married, spouse unnamed
+3 QUAY 2
+1 FAMC @F500021@
