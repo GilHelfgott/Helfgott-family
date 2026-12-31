@@ -1,0 +1,49 @@
+0 @I600188@ INDI
+1 NAME Dawid Leib /Gersten/
+2 GIVN Dawid Leib
+2 SURN Gersten
+2 SOUR @S600230@
+3 PAGE Marriage act 56/1911
+3 QUAY 3
+1 NAME דוד לייב /גרסטן/
+2 GIVN דוד לייב
+2 SURN גרסטן
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S600234@
+3 QUAY 0
+1 SEX M
+1 NAME Lejb David /Gersten/
+2 TYPE aka
+2 SOUR @S600320@
+3 PAGE Item 643119
+3 QUAY 2
+1 BIRT
+2 DATE 1875
+2 PLAC Sokołów, Poland
+2 SOUR @S600320@
+3 PAGE Item 643119
+3 QUAY 2
+1 OCCU Merchant
+2 SOUR @S600320@
+3 PAGE Item 643119
+3 QUAY 2
+1 RESI
+2 PLAC Tarnów, Poland
+2 SOUR @S600320@
+3 PAGE Item 643119, residence
+3 QUAY 2
+1 DEAT Y
+2 PLAC Tarnów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600320@
+3 PAGE Item 643119, murdered in Tarnow; no year shown
+3 QUAY 2
+1 NOTE Identified, by inference, with Lejb David Gersten of Yad Vashem Page 643119, submitted by his nephew Moshe Zamrani: the Page names his spouse Rozel, maiden name Frumet, matching Reisel Frymet, and his residence as Tarnow. The Page gives his birth as 1875 in Sokolow, his parents as Moshe and Seril (not entered as people; first names only), his occupation as merchant, and his death as murdered in Tarnow with no year shown. No portrait photograph is attached.
+2 SOUR @S600320@
+3 PAGE Item 643119
+3 QUAY 2
+1 FAMS @F600181@
+1 NOTE The margin of his son Moses Chaim's birth act 151/1903 explicitly names Dawid Leib Gersten acknowledging his paternity; the same margin separately records his 1911 marriage to Reisel Frymet.
+2 SOUR @S600229@
+3 PAGE Birth act 151/1903, margin
+3 QUAY 3
