@@ -1,11 +1,23 @@
 0 @S619101@ SOUR
 1 DATA
 2 AGNC Archiwum Narodowe w Krakowie, Oddział w Tarnowie
-1 TITL Tarnów Jewish civil register, Birth act 12/1890 (Rachel)
-1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie; Tarnów Jewish civil register; unit 33/276/0/-/8, scan 274; accessed 23 December 2026.
+1 TITL Tarnów Jewish civil register, birth act 12/1890 (Rachel, daughter of Ester Marjem Helfgott)
+1 PUBL Archiwum Narodowe w Krakowie, Oddział w Tarnowie; Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, sygn. 33/276/0/-/8, unit 5832229, scan 274; read at zoom by Instinct, 31 December 2026.
 2 CONT https://photos.szukajwarchiwach.gov.pl/2aca1a6fbf0b447f8c6ae00583d0e0def0c0c160e4251189a6028e8e6fe3ecce_max
-1 TEXT Rachel was born 9 January 1890 in Tarnów-Zawale. The mother is Ester Marjem Helfgott, daughter of Chaskel and Gitli Helfgott. The father column is blank. Mojzesz Juda Jam acknowledges paternity in signed remarks.
+1 TEXT Act 12/1890, Tarnów Jewish civil register. The child: Rachel, female, born 9 January 1890 in Tarnów, in the Zawale suburb, house 35; naming ceremony 11
+2 CONT January 1890 at the same address, house 35. The birth is entered in the illegitimate (nieślubne) column.
+2 CONT Father: the father column is blank.
+2 CONT Mother: Ester Marjem Helfgott of Tarnów, daughter of Chaskel and Gitli Helfgott of Tarnów; the name Chaskla is written above the line. The page is torn at
+2 CONT the left edge of this column, but the words are legible. The act gives no age or occupation for her.
+2 CONT Witnesses: Jakob Weltin, synagogue servant (sługa bożniczy izr.) of Tarnów, and Lewi Bilet, cyrulik (barber-surgeon) of Tarnów. The circumciser column is
+2 CONT blank, as for a girl; the stillborn column is blank.
+2 CONT Midwife: Reisel Horn of Tarnów, with the words poświadczający Lewi Bilet (certifying, Lewi Bilet) written under her name.
+2 CONT Remarks column: the acknowledging father is named Mojżesz Juda Jam, appearing in Tarnów, who acknowledges paternity of this child before two witnesses; the
+2 CONT signature line carries his name and the words podpisujący Lewi Bilet (signing, Lewi Bilet). The act does not say whether Lewi Bilet wrote the name for him.
+1 NOTE Readings marked with doubt: the first letter of the midwife's surname reads H or K, transcribed here as Horn. The acknowledgment remark and its signature
+2 CONT words run together in one hand; the transcript keeps the words in their order without supplying grammar. Everything else is written plainly in the act.
+1 NOTE The act gives the child's given name only, Rachel. The surname Jam comes from death act 211/1890, which names Mojzesz Juda Jam and Estera Marjem Helfgott as her parents.
 1 OBJE
 2 FORM jpg
 2 FILE photos/I619101.jpg
-2 TITL Birth act 12/1890 (Rachel)
+2 TITL Tarnów Jewish birth act 12/1890 (Rachel)
