@@ -2,7 +2,13 @@
 1 NAME Mojzesz Wolf
 2 GIVN Mojzesz Wolf
 2 SOUR @S619105@
-3 PAGE Birth act 258/1901, given name
+3 PAGE Birth act 258/1901, identity: the act's child Chajesz Wolf, same birth date and same mother. The act does not write Mojzesz Wolf.
+3 QUAY 2
+1 NAME Chajesz Wolf
+2 GIVN Chajesz Wolf
+2 NOTE Variant as the birth act writes it: the given names only, with the clerk's note 2 g. m. beneath them. The act writes no surname for the child.
+2 SOUR @S619105@
+3 PAGE Birth act 258/1901, given names as the act writes them
 3 QUAY 3
 1 NAME משה וולף
 2 GIVN משה וולף
