@@ -1,0 +1,30 @@
+0 @I627251@ INDI
+1 NAME Dawid /Goldfarb/
+2 GIVN Dawid
+2 SURN Goldfarb
+2 SOUR @S628391@
+3 PAGE Birth act 52/1916, the child
+3 QUAY 3
+1 NAME דוד /גולדפרב/
+2 GIVN דוד
+2 SURN גולדפרב
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Dawid /Goldfarb/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1916
+2 PLAC Mińsk Mazowiecki, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 SOUR @S628391@
+3 PAGE Birth act 52/1916
+3 QUAY 3
+1 NOTE Son of Abram-Leer Goldfarb of the gmina of Glinianka and Tauba-Necha née Klejman, whom the act records as unmarried; the name Dawid was given at the religious ceremony. Neither parent is entered as a person record here, and no link is made to anyone already in the tree: the mother's surname Klejman is the same as the mother's in the note on the 1914 act 88 at ישראל פרלמן (I600049), but nothing in either act connects the two.
+2 SOUR @S628391@
+3 PAGE Birth act 52/1916
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627251.jpg
+2 TITL Mińsk Mazowiecki Jewish civil register, birth act 52/1916 (Dawid Goldfarb)
+2 _TYPE Birth record
