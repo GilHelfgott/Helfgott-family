@@ -6,6 +6,13 @@
 2 SOUR @S600011@
 3 QUAY 2
 3 PAGE Item 1266484
+1 NAME Dow /Augang/
+2 GIVN Dow
+2 SURN Augang
+2 TYPE aka
+2 SOUR @S600329@
+3 PAGE Item 1826530
+3 QUAY 2
 1 NAME Berak Dov /Ofgang/
 2 GIVN Berak Dov
 2 SURN Ofgang
@@ -53,6 +60,15 @@
 1 SOUR @S600054@
 2 PAGE Item 606978
 2 QUAY 2
+1 NOTE A third Page, item 1826530 (Dow Augang, submitted by Tzipora Perlman as his daughter), gives his birth as 1872 in Minsk Mazowiecki, parents Shlomo and Lea, spouse Josefa, residence and death in Warszawa. That conflicts with Page 1266484 (born 1875 in Ujazdow, parents Shlomo Zalman and Lea) and with Page 606978 (age 60, born in Poland to Zalman and Lea). The entered birth year stays 1875 from Page 1266484; the 1872 Minsk Mazowiecki figure is kept here, not silently picked over or dropped, and no single figure is treated as settled.
+2 SOUR @S600329@
+3 PAGE Item 1826530
+3 QUAY 2
+1 OBJE
+2 FORM jpg
+2 FILE photos/I500068-3.jpg
+2 TITL Yad Vashem Page of Testimony, item 1826530
+2 _TYPE Testimony record
 1 OBJE
 2 FORM png
 2 FILE photos/I500068.png
