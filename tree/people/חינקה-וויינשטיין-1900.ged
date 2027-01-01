@@ -1,0 +1,38 @@
+0 @I500095@ INDI
+1 _UPD 27 SEP 2022 06:32:29 GMT -0600 
+1 NAME חינקה /וויינשטיין/
+2 GIVN חינקה
+2 SURN וויינשטיין
+2 _MARNM אופגנג
+2 SOUR @S690002@
+3 QUAY 1
+1 NAME Khinka /Ofgang/
+2 TYPE aka
+2 SOUR @S600325@
+3 PAGE Item 1777044, maiden name Vainshtein/Veinshtein
+3 QUAY 2
+1 SEX F
+1 BIRT
+2 DATE 1900
+2 PLAC Warszawa, Poland
+2 SOUR @S600325@
+3 PAGE Item 1777044
+3 QUAY 2
+1 RESI
+2 PLAC Warszawa, Poland
+2 SOUR @S600325@
+3 PAGE Item 1777044, residence
+3 QUAY 2
+1 DEAT Y
+2 PLAC Węgrów, Poland
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600325@
+3 PAGE Item 1777044, murdered at Wegrow; no year shown
+3 QUAY 2
+1 NOTE Identified, by inference, with Khinka Ofgang nee Vainshtein (also shown Veinshtein) of Yad Vashem Page 1777044, submitted by her great-granddaughter Liat Karmon: the name pair Chinke Weinstein with spouse Leibel is unique in the Names searches (Aufgang+Chinke with synonyms returns eight records, only this one with maiden name Weinstein and spouse Leibel; maiden Weinstein+Chinke returns thirty-five, the rest with different married names). The Page gives her birth as 1900 in Warszawa, her father as Nakhman (first name only, not entered as a person), her residence as Warszawa, and her death as murdered at Wegrow with no year shown. No portrait photograph is attached.
+2 SOUR @S600325@
+3 PAGE Item 1777044
+3 QUAY 2
+1 FAMS @F500034@
+1 RIN MH:I500095
+1 _UID 6332DED905A3C53FF3918B784EB5F5B8
