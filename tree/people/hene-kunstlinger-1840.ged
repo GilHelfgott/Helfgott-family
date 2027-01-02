@@ -3,8 +3,14 @@
 2 GIVN Hene
 2 SURN Kunstlinger
 2 SOUR @S628399@
-3 PAGE Birth entry no. 5/1840 (page 80)
+3 PAGE Birth entry no. 5 (page 80)
 3 QUAY 3
+1 NAME חנה /קינסטלינגר/
+2 GIVN חנה
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name: חנה is the Hebrew form behind the Yiddish given name Hene, and the surname is spelled as the tree's other Künstlingers spell it. No document gives her name in Hebrew.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE BET 1840 AND 1841
@@ -12,7 +18,10 @@
 3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
 2 NOTE Born on 10 May in house 25 in Nowy Wiśnicz, registered as the legitimate (ehelich) daughter of Isac and Fromet. The year is not settled: it is written once at the head of the page, in the scribe's hand, in a form that reads "1820" -- which cannot be right in a register that begins in 1826 -- and the preceding page carries entries marked 1840, while the next year mark on this page stands before the June entries. The birth is therefore 10 May 1840 or 10 May 1841; the reading is set out in the source.
 2 SOUR @S628399@
-3 PAGE Birth entry no. 5 (page 80), 10 May
+3 PAGE Birth entry no. 5 (page 80), day cell 10, month May
+3 QUAY 2
+2 SOUR @S628399@
+3 PAGE Birth entry no. 5 (page 80), "Haus No." 25, Nowy Wiśnicz
 3 QUAY 3
 1 FAMC @F500046@
 2 SOUR @S628399@
