@@ -1,0 +1,34 @@
+0 @I627261@ INDI
+1 NAME Dawid /Klejman/
+2 GIVN Dawid
+2 SURN Klejman
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863, the groom
+3 QUAY 3
+1 NAME דוד /קליימן/
+2 GIVN דוד
+2 SURN קליימן
+2 NOTE Hebrew alternate name: דוד is the Hebrew form behind the Polish Dawid, and the surname is spelled as the tree spells Klejman. No document gives his name in Hebrew.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE ABT 1845
+2 PLAC Mińsk Mazowiecki, Warsaw Governorate, Kingdom of Poland, Russian Empire
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 NOTE Worked out from his age, eighteen, in his marriage act of 4 June 1863.
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863, the groom, aged eighteen
+3 QUAY 2
+1 FAMC @F619153@
+1 FAMS @F619154@
+2 NOTE The act calls his parents "niegdyś Moszka i Rywki Gitli ... małżonków Klejmanów", that is the late Moszek and Rywka Gitla Klejman of Mińsk Mazowiecki.
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863, the groom's parents
+3 QUAY 3
+1 NOTE The first Klejman in this tree. The act gives no house number, no trade and no age for either parent.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627261.jpg
+2 TITL Mińsk Mazowiecki marriage act 3/1863 (Dawid Klejman)
+2 _TYPE Marriage record
