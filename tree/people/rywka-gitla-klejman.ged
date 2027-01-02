@@ -1,0 +1,28 @@
+0 @I627263@ INDI
+1 NAME Rywka Gitla /Klejman/
+2 GIVN Rywka Gitla
+2 SURN Klejman
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863 of her son Dawid, "Rywki Gitli z [Łotyzbergów?] małżonków Klejmanów"
+3 QUAY 3
+1 NAME רבקה גיטל /קליימן/
+2 GIVN רבקה גיטל
+2 SURN קליימן
+2 NOTE Hebrew alternate name: רבקה גיטל is the Hebrew form behind the Polish Rywka Gitla, and the surname is spelled as the tree spells Klejman. No document gives her name in Hebrew.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 DEAT Y
+2 DATE BEF 1863
+2 NOTE Dead by 4 June 1863: her son's marriage act calls her husband "niegdyś Moszek" and lists the couple as the late parents. The act gives no date or place of death.
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863 of her son Dawid
+3 QUAY 3
+1 NAME [Łotyzberg?] //
+2 GIVN [Łotyzberg?]
+2 TYPE birth
+2 NOTE The act writes her as "Rywki Gitli z [Łotyzbergów?]", which reads as a maiden name, but the letters are not settled and the reading stays bracketed.
+2 SOUR @S628401@
+3 PAGE Marriage act 3/1863, the groom's mother
+3 QUAY 2
+1 FAMS @F619153@
