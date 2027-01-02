@@ -1,0 +1,36 @@
+0 @I627259@ INDI
+1 NAME Hene /Kunstlinger/
+2 GIVN Hene
+2 SURN Kunstlinger
+2 SOUR @S628399@
+3 PAGE Birth entry no. 5 (page 80)
+3 QUAY 3
+1 NAME חנה /קינסטלינגר/
+2 GIVN חנה
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name: חנה is the Hebrew form behind the Yiddish given name Hene, and the surname is spelled as the tree's other Künstlingers spell it. No document gives her name in Hebrew.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 BIRT
+2 DATE BET 1840 AND 1841
+2 PLAC House 25, Nowy Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+2 NOTE Born on 10 May in house 25 in Nowy Wiśnicz, registered as the legitimate (ehelich) daughter of Isac and Fromet. The year is not settled: it is written once at the head of the page, in the scribe's hand, in a form that reads "1820" -- which cannot be right in a register that begins in 1826 -- and the preceding page carries entries marked 1840, while the next year mark on this page stands before the June entries. The birth is therefore 10 May 1840 or 10 May 1841; the reading is set out in the source.
+2 SOUR @S628399@
+3 PAGE Birth entry no. 5 (page 80), day cell 10, month May
+3 QUAY 2
+2 SOUR @S628399@
+3 PAGE Birth entry no. 5 (page 80), "Haus No." 25, Nowy Wiśnicz
+3 QUAY 3
+1 FAMC @F500046@
+2 SOUR @S628399@
+3 PAGE Birth entry no. 5, father Isac, mother Fromet
+3 QUAY 2
+1 NOTE The act writes the surname Kunstlinger. The family is recorded in this tree as Künstlinger (Basche, I500124) and Künstliker (Mathel, I600109): the same rare name in another spelling, in the same town.
+1 NOTE The parents are given by given names only, Isac and Fromet, with no surname, age or trade. The link to Isak Künstlinger (I500125) and Frymet (I500126) is recorded as a full link on Claude's ruling in this pull request's thread: the act names the father Isac and the mother Fromet, the child carries the couple's surname, and the birth is in their town.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627259.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth entry no. 5 (Hene Kunstlinger)
+2 _TYPE Birth record
