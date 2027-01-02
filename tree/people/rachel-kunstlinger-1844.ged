@@ -5,16 +5,28 @@
 2 SOUR @S627962@
 3 PAGE Birth entry 40
 3 QUAY 3
+1 NAME רחל /קינסטלינגר/
+2 GIVN רחל
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
 1 SEX F
 1 BIRT
 2 DATE 23 MAR 1844
+3 SOUR @S627962@
+4 PAGE Birth entry 40, "23 detto" under the March entries; the year from the page mark at entry 54
+4 QUAY 2
 2 PLAC House 25, Nowy Wiśnicz, Galicia, Austrian Empire
 3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
-2 NOTE The row gives "23 detto" under the March entries, so 23 March. Its own date cell carries no year: the year 1844 is written in a later hand in the name column lower down the page, at entry 54, and the
-2 CONC  year is recorded here from that page mark.
-2 SOUR @S627962@
-3 PAGE Birth entry 40
-3 QUAY 2
+3 SOUR @S627962@
+4 PAGE Birth entry 40, house 25
+4 QUAY 3
+2 NOTE The row gives "23 detto" under the March entries, so 23 March. Its own date cell carries no year: the year 1844 is written
+2 CONC  in a later hand in the name column at entry 54. The page's entries run February to May in one sequence, with March at 38-40,
+2 CONC  April at 41-54 (26, 27 and 28 April at 51-53, Detto at 54) and May at 55-58, so no year boundary falls between entry 40 and
+2 CONC  entry 54, and the one year written on the page covers this row. The year comes from that page mark, so it is an inference,
+2 CONC  cited at QUAY 2.
 1 FAMC @F500046@
 2 _STAT challenged
 2 SOUR @S627962@
