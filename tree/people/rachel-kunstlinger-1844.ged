@@ -1,0 +1,31 @@
+0 @I627205@ INDI
+1 NAME Rachel /Künstlinger/
+2 GIVN Rachel
+2 SURN Künstlinger
+2 SOUR @S627962@
+3 PAGE Birth entry 40
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1844
+2 PLAC House 25, Nowy Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+2 NOTE The row gives "23 detto" under the March entries, so 23 March. Its own date cell carries no year: the year 1844 is written in a later hand in the name column lower down the page, at entry 54, and the
+2 CONC  year is recorded here from that page mark.
+2 SOUR @S627962@
+3 PAGE Birth entry 40
+3 QUAY 2
+1 FAMC @F500046@
+2 _STAT challenged
+2 SOUR @S627962@
+3 PAGE Birth entry 40, father "Izig", mother "Frumet"
+3 QUAY 2
+1 NOTE Recorded as a daughter of Isak Künstlinger (I500125) and Frymet (I500126) on an unproven link, drawn dashed in the viewer. The basis: her birth entry gives her the surname Künstlinger; her mother is
+2 CONC  named there "Frumet", the same name as Isak's wife; and her father is named "Izig", a Yiddish form of Yitzhak, the Hebrew name of Isak (Eisig, איציק). The entry writes no surname for either parent,
+2 CONC  so the link is an inference, not a statement of the act.
+1 NOTE Her entry sits in a Nowy Wiśnicz register, while the Künstlinger family as recorded in this tree is of Tarnów.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627205.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth entry 40 (Rachel Künstlinger)
+2 _TYPE Birth record
