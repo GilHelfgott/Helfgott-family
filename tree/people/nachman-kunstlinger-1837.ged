@@ -1,0 +1,37 @@
+0 @I627258@ INDI
+1 NAME Nachman /Kunstlinger/
+2 GIVN Nachman
+2 SURN Kunstlinger
+2 SOUR @S628398@
+3 PAGE Birth entry no. 1495/1837
+3 QUAY 3
+1 NAME נחמן /קינסטלינגר/
+2 GIVN נחמן
+2 SURN קינסטלינגר
+2 NOTE Hebrew alternate name is an AI transliteration of the attested Latin name; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 12 OCT 1837
+2 PLAC House 67, Nowy Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+2 NOTE Born in house 67 in Nowy Wiśnicz and registered as the legitimate (ehelich) son of Isaac and Frumet. The date cell reads "12." with the month and year carried down by ditto from the entry above ("11
+2 CONC  8br 1837"); 8br is the register's abbreviation for October.
+2 SOUR @S628398@
+3 PAGE Birth entry no. 1495/1837
+3 QUAY 3
+1 FAMC @F500046@
+2 SOUR @S628398@
+3 PAGE Birth entry no. 1495/1837, father Isaac, mother Frumet
+3 QUAY 2
+1 NOTE The act writes the surname Kunstlinger. The family is recorded in this tree as Künstlinger (Basche, I500124) and Künstliker (Mathel, I600109): the same rare name in another spelling, in the same town.
+1 NOTE The parents are given by given names only, Isaac and Frumet, with no surname, age or trade, and the row states no surname for either of them. The link to Isak Künstlinger
+2 CONC  (I500125) and Frymet (I500126) is recorded as a full link on Claude's ruling in this pull request's thread: the act names the father Isaac and the mother Frumet. It rests on those
+2 CONC  given names, on the child's surname Kunstlinger, and on Nowy Wiśnicz, the couple's recorded place: their daughter Mathel's marriage entry of 1850 names her parents as "Isaac and Frommet
+2 CONC  Künstliker of Wiśnicz", and their daughter Basche's death act of 1901 names them Izak and Frymeta Kinzlinger.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627258.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth entry no. 1495 (Nachman Kunstlinger)
+2 _TYPE Birth record
