@@ -1,0 +1,10 @@
+0 @S628400@ SOUR
+1 DATA
+2 AGNC Archiwum Narodowe w Krakowie
+1 TITL Nowy Wiśnicz Jewish civil register, birth entry no. 40, page 100 (Rafael Kunstlinger)
+1 PUBL Archiwum Narodowe w Krakowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Wiśniczu, sygn. 29/4076/0/-/2 (Metryka urodzonych dla okręgu metrykalnego izraelickiego w Wiśniczu od r. 1826 do r. 1859, Tom II), page 100, birth entry no. 40; scan https://photos.szukajwarchiwach.gov.pl/327cc930805a5e3069ece033154c942b27c31174981560719dc9be5e3f928e9c_max (unit 3058298, scan 198) read in the original image, 2 Jan 2027.
+1 TEXT Page 100, entry no. 40. Date cell "23 detto": the month is carried down by ditto from entry 39 ("21 detto") under entry 38, which reads "12 1/2 Marz", so the birth is on 23 March; the 25 in the row is the house ("Haus No.") 25, not a day. The page carries no year at its head, and the year is the one Claude verified in this pull request's thread, 1845; a later hand has written "1844" in the margin beside entry 54. Child ("Namen der Geborenen"): "Rafael Kunstlinger", with a stroke in the "mannlich" column and a stroke in the "ehelich" column, so the register records a legitimate male child. Father ("Vater"): "Eizig". Mother ("Mutter"): a capital letter that is not S, T or P but the same closed loop without a crossbar with which this scribe writes F: the mother is "Fromet", the name the couple's other children's entries carry. The comparison is set against the scribe's own "Fromet" in the same column of this page and against "Fradel" on scan 206 of the same unit, where the F is written with the same closed loop and no crossbar. "Eizig" (Itzig) is the standard Yiddish kinnui of Isaac, the father's name in the rest of the family's records. The row gives the parents by given name only, with no surname, age or trade. The page has no witness or remarks column.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627260.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth entry no. 40 (Rafael Kunstlinger)
