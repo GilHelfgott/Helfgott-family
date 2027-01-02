@@ -1,0 +1,31 @@
+0 @I627253@ INDI
+1 NAME Dawid /Aufgang/
+2 GIVN Dawid
+2 SURN Aufgang
+2 SOUR @S628393@
+3 PAGE Death act 69/1916, the deceased
+3 QUAY 3
+1 NAME דוד /אופגנג/
+2 GIVN דוד
+2 SURN אופגנג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Dawid /Aufgang/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 DEAT Y
+2 DATE 27 JUL 1916
+2 PLAC Mińsk Mazowiecki, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 CAUS Nephritis (zapalenie nerek)
+2 SOUR @S628393@
+3 PAGE Death act 69/1916
+3 QUAY 3
+1 NOTE Son of Aron and Dwojra née Skórnik, as the act names them. It gives his age as 9, so he was born about 1907. No link is made to anyone already in the tree.
+2 SOUR @S628393@
+3 PAGE Death act 69/1916
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627253.jpg
+2 TITL Mińsk Mazowiecki Jewish civil register, death act 69/1916 (Dawid Aufgang)
+2 _TYPE Death record
