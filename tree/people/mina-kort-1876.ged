@@ -14,40 +14,39 @@
 3 QUAY 2
 1 SEX F
 1 BIRT
-2 DATE 8 NOV 1876
-2 PLAC Laudenbach (Karlstadt), Bavaria, Germany
-2 NOTE The German Federal Archives list on her Yad Vashem person page gives a different birth: 04/01/1876 in Fürth, German citizen. The date and place entered here rest on the deportation list; the conflict is recorded, not resolved.
+2 DATE 4 JAN 1876
+2 PLAC Fürth, Bavaria, Germany
 2 SOUR @S600332@
-3 PAGE Deportation list item 11566487, born 08/11/1876 Laudenbach (Karlstadt); Page item 640493 gives the year 1876; German Federal Archives list gives 04/01/1876 Fuerth
+3 PAGE Page of Testimony item 640493, born 4 January 1876 Fuerth; German Federal Archives list item 11566486 agrees, 04/01/1876 Fuerth
 3 QUAY 2
 1 RESI
-2 PLAC Nürnberg, Bavaria, Germany
+2 PLAC Petzoldtstr. 12, Nürnberg, Bavaria, Germany
 2 SOUR @S600332@
-3 PAGE Deportation list item 11566487, residence Nuernberg
+3 PAGE Page of Testimony item 640493, residence before the war Nuernberg, Petzoldtstr. 12
 3 QUAY 2
 1 EVEN
 2 TYPE Deportation
 2 DATE 10 SEP 1942
-2 PLAC Nürnberg, Bavaria, Germany to Theresienstadt, Protectorate of Bohemia and Moravia
-2 NOTE Deported to Theresienstadt, prisoner number in transport 1264, on the same date as her husband Herman Kort. Her Page of Testimony records her as murdered in the Shoah; no death date or place is given, so none is entered.
+2 PLAC to Theresienstadt, Protectorate of Bohemia and Moravia
+2 NOTE Deported to Theresienstadt on 10 September 1942, as the German Federal Archives list states (origin field blank; her residence was Nürnberg).
 2 SOUR @S600332@
-3 PAGE Deportation list item 11566487; Page item 640493, murdered
+3 PAGE German Federal Archives list item 11566486, deported to Theresienstadt 10/09/1942
 3 QUAY 2
 1 EVEN
 2 TYPE Deportation
 2 DATE 18 DEC 1943
 2 PLAC Theresienstadt, Protectorate of Bohemia and Moravia to Auschwitz, Poland
-2 NOTE Onward deportation from Theresienstadt to Auschwitz, as the German Federal Archives list on her Yad Vashem person page states; that list gives her status as declared dead, while her Page of Testimony records her as murdered, and the cause of death entered here rests on the Page.
+2 NOTE Deported on from Theresienstadt to Auschwitz on 18 December 1943, as the German Federal Archives list states; that list records her status as declared dead. Her Page of Testimony leaves the circumstances of death unknown (Yad Vashem summary: murdered); no death date or place is given, so none is entered.
 2 SOUR @S600332@
-3 PAGE German Federal Archives list: Theresienstadt 10/09/1942, then Auschwitz 18/12/1943, declared dead
+3 PAGE German Federal Archives list item 11566486, deported to Auschwitz 18/12/1943, declared dead; Page item 640493, murdered
 3 QUAY 2
 1 DEAT Y
 2 CAUS Murdered in the Holocaust
 2 SOUR @S600332@
-3 PAGE Page of Testimony item 640493, murdered in the Shoah; no date or place shown
+3 PAGE Page of Testimony item 640493, circumstances of death unknown on the form; no date or place shown
 3 QUAY 2
 1 FAMS @F619161@
-1 NOTE Named as Herman Kort's spouse on his Page of Testimony submitted in or after 1953, as Mina Kort née Strauss. Her own Page of Testimony, item 640493, was submitted by her daughter Frances Frieda Kort Willner and signed 20 August 2008. A portrait photograph of her, Yad Vashem Photos item 14239507, submitted by Frances Willner, is cited by URL only in the source record and is not stored in this repository.
+1 NOTE Named as Herman Kort's spouse on his Page of Testimony submitted in or after 1953, as Mina Kort née Strauss. Her own Page of Testimony, item 640493, was submitted by her daughter Frances (Frieda) Willner née Kort (form's place/date line blank) and names her mother as Rosa, father not known; Rosa is recorded here only, not added as a person. A portrait photograph of her, Yad Vashem Photos item 14239507, submitted by Frances Willner, is cited by URL only in the source record and is not stored in this repository.
 2 SOUR @S627974@
 3 QUAY 2
 2 SOUR @S600332@
