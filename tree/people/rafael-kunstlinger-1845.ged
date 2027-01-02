@@ -1,0 +1,27 @@
+0 @I627260@ INDI
+1 NAME Rafael /Kunstlinger/
+2 GIVN Rafael
+2 SURN Kunstlinger
+2 SOUR @S628400@
+3 PAGE Birth entry no. 40/1845 (page 100)
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE 23 MAR 1845
+2 PLAC House 25, Nowy Wiśnicz, Galicia, Austrian Empire
+3 NOTE Today: Nowy Wiśnicz, Lesser Poland Voivodeship, Poland.
+2 NOTE Born on 23 March in house 25 in Nowy Wiśnicz, registered as the legitimate (ehelich) son of Eizig and Fromet. The date cell reads "23 detto": the month is carried down by ditto from entry 39 ("21 detto", under "12 1/2 Marz" at entry 38), and the 25 in the row is the house number, not the day. The page carries no year at its head; the year recorded here is the one Claude verified in this pull request's thread.
+2 SOUR @S628400@
+3 PAGE Birth entry no. 40 (page 100), 23 March
+3 QUAY 3
+1 FAMC @F500046@
+2 SOUR @S628400@
+3 PAGE Birth entry no. 40, father Eizig, mother Fromet
+3 QUAY 2
+1 NOTE The act writes the surname Kunstlinger. The family is recorded in this tree as Künstlinger (Basche, I500124) and Künstliker (Mathel, I600109): the same rare name in another spelling, in the same town.
+1 NOTE The father is written "Eizig", not Isaac: Eizig (Itzig) is the standard Yiddish kinnui of Isaac, and this act is the only one in the family that uses it. The link to Isak Künstlinger (I500125) and Frymet (I500126) is recorded as a full link on Claude's ruling in this pull request's thread, which reads the mother cell as Fromet on the handwriting comparison set out in the source.
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627260.jpg
+2 TITL Nowy Wiśnicz Jewish civil register, birth entry no. 40 (Rafael Kunstlinger)
+2 _TYPE Birth record
