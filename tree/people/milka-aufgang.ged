@@ -1,0 +1,31 @@
+0 @I627252@ INDI
+1 NAME Milka /Aufgang/
+2 GIVN Milka
+2 SURN Aufgang
+2 SOUR @S628392@
+3 PAGE Death act 58/1916, the deceased
+3 QUAY 3
+1 NAME מילכה /אופגנג/
+2 GIVN מילכה
+2 SURN אופגנג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Milka /Aufgang/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX F
+1 DEAT Y
+2 DATE 23 JUN 1916
+2 PLAC Mińsk Mazowiecki, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 CAUS Nephritis (zapalenie nerek)
+2 SOUR @S628392@
+3 PAGE Death act 58/1916
+3 QUAY 3
+1 NOTE Daughter of Lejbus and Sura née Skórnik, as the act names them. It gives her age as 11, so she was born about 1905. No link is made to anyone already in the tree.
+2 SOUR @S628392@
+3 PAGE Death act 58/1916
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627252.jpg
+2 TITL Mińsk Mazowiecki Jewish civil register, death act 58/1916 (Milka Aufgang)
+2 _TYPE Death record
