@@ -1,0 +1,46 @@
+0 @I600243@ INDI
+1 NAME Salomon /Kort/
+2 GIVN Salomon
+2 SURN Kort
+2 SOUR @S600331@
+3 PAGE Page of Testimony item 638988
+3 QUAY 2
+1 NAME שלמה /קורט/
+2 GIVN שלמה
+2 SURN קורט
+2 NOTE Hebrew alternate name is an AI translation of the attested name Salomon /Kort/. The Page of Testimony form (item 638988) was checked on 2 January 2027: it is filled typewritten in Latin script, with no Hebrew-letter name entry, so the Hebrew form itself is not attested and keeps the AI-translation marking.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 6 MAY 1910
+2 PLAC Nürnberg, Bavaria, Germany
+2 SOUR @S600331@
+3 PAGE Deportation list item 11566488, born 06/05/1910 Nuernberg; Page item 638988 gives the year 1910 and Nuernberg
+3 QUAY 2
+1 RESI
+2 PLAC Nürnberg, Bavaria, Germany
+2 SOUR @S600331@
+3 PAGE Deportation list item 11566488, residence Nuernberg
+3 QUAY 2
+1 EVEN
+2 TYPE Deportation
+2 DATE 29 NOV 1941
+2 PLAC Nürnberg, Bavaria, Germany to Riga, Latvia
+2 NOTE Deported to Riga, prisoner number in transport 1008, as the deportation list states. The Page of Testimony records him as single and murdered in the Shoah; no death date or place is given, so none is entered. A third record on his Yad Vashem person page, the German Federal Archives list of murdered Jews from Germany, gives a conflicting version: Salo Kort, born 28/05/1910 in Nürnberg, German citizen, in Izbica ghetto, deported to Izbica on 24/03/1942, murdered. Same town and year, with the day and month transposed against the deportation list's 06/05/1910, so it is probably the same man in two data versions; the Riga transport entered here rests on the deportation list, and the Izbica version is recorded in this note rather than entered as a second deportation.
+2 SOUR @S600331@
+3 PAGE Deportation list item 11566488; Page item 638988, single, murdered
+3 QUAY 2
+1 DEAT Y
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600331@
+3 PAGE Page of Testimony item 638988, murdered in the Shoah; no date or place shown
+3 QUAY 2
+1 FAMC @F619161@
+2 SOUR @S600331@
+3 PAGE Page of Testimony item 638988, father Hermann Kort and mother Mina Kort
+3 QUAY 2
+1 NOTE Son of Herman Kort and Mina née Strauss: his Page of Testimony names his father as Hermann Kort and his mother as Mina Kort, and was submitted by Frances Frieda Kort Willner, Herman's daughter, signed 20 August 2008. A portrait photograph of him, Yad Vashem Photos item 14239395, submitted by Frances Willner, is cited by URL only in the source record and is not stored in this repository.
+2 SOUR @S600331@
+3 PAGE Page of Testimony item 638988; portrait Photos item 14239395
+3 QUAY 2
