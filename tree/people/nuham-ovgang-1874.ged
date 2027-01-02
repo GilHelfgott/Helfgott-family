@@ -1,0 +1,35 @@
+0 @I600242@ INDI
+1 NAME Nuham /Ovgang/
+2 GIVN Nuham
+2 SURN Ovgang
+2 SOUR @S600328@
+3 PAGE Item 1897742
+3 QUAY 2
+1 NAME נחום /אופגנג/
+2 GIVN נחום
+2 SURN אופגנג
+2 NOTE Hebrew given name נחום is attested on the Page itself (item 1897742), where the submitter filled the Hebrew-name field in Hebrew and spelled the family name אויפגאנג; the entered surname spelling אופגנג is a normalisation of that form and keeps the AI-translation marking.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 BIRT
+2 DATE 1874
+2 PLAC Mińsk Mazowiecki, Poland
+2 SOUR @S600328@
+3 PAGE Item 1897742
+3 QUAY 2
+1 RESI
+2 PLAC Warszawa, Poland
+2 SOUR @S600328@
+3 PAGE Item 1897742, residence
+3 QUAY 2
+1 DEAT Y
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600328@
+3 PAGE Item 1897742, murdered; no place or year shown
+3 QUAY 2
+1 FAMC @F500026@
+1 NOTE Son of Shlomo Zalman Aufgang and Lea, and a brother of Dov Aufgang: his Page names his parents Shlomo and Lea and his birth in Minsk Mazowiecki, the same parent pair and town as the Pages for Dov (items 1266484 and 1826530) and Mose (item 1855903), forming the 1870s Minsk Mazowiecki sibling cohort. Submitted by Tzipora Perlman, stated relationship cousin; her stated relationships vary across these Pages, so the link rests on the parents and birthplace, not on that word. No portrait photograph is attached.
+2 SOUR @S600328@
+3 PAGE Item 1897742
+3 QUAY 2
