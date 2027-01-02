@@ -1,0 +1,31 @@
+0 @I627254@ INDI
+1 NAME Josek /Aufgang/
+2 GIVN Josek
+2 SURN Aufgang
+2 SOUR @S628394@
+3 PAGE Death act 45/1916, the deceased
+3 QUAY 3
+1 NAME יוסק /אופגנג/
+2 GIVN יוסק
+2 SURN אופגנג
+2 NOTE Hebrew alternate name is an AI transliteration of the attested name Josek /Aufgang/; this Hebrew form is not attested.
+2 SOUR @S690001@
+3 QUAY 0
+1 SEX M
+1 DEAT Y
+2 DATE 25 MAY 1916
+2 PLAC Mińsk Mazowiecki, Government General of Warsaw (German-occupied Kingdom of Poland)
+3 NOTE Today: Mińsk Mazowiecki, Masovian Voivodeship, Poland.
+2 CAUS Rickets (krzywica)
+2 SOUR @S628394@
+3 PAGE Death act 45/1916
+3 QUAY 3
+1 NOTE Son of Lejba Aufgang, as the act names him; the marginal note writes the child's name as Urek Josek. The act gives his age as 3, so he was born about 1913. No link is made to anyone already in the tree.
+2 SOUR @S628394@
+3 PAGE Death act 45/1916
+3 QUAY 3
+1 OBJE
+2 FORM jpg
+2 FILE photos/I627254.jpg
+2 TITL Mińsk Mazowiecki Jewish civil register, death act 45/1916 (Josek Aufgang)
+2 _TYPE Death record
