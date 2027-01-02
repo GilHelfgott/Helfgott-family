@@ -13,7 +13,34 @@
 2 SOUR @S627974@
 3 QUAY 2
 1 SEX F
+1 BIRT
+2 DATE 8 NOV 1876
+2 PLAC Laudenbach (Karlstadt), Bavaria, Germany
+2 SOUR @S600332@
+3 PAGE Deportation list item 11566487, born 08/11/1876 Laudenbach (Karlstadt); Page item 640493 gives the year 1876
+3 QUAY 2
+1 RESI
+2 PLAC Nürnberg, Bavaria, Germany
+2 SOUR @S600332@
+3 PAGE Deportation list item 11566487, residence Nuernberg
+3 QUAY 2
+1 EVEN
+2 TYPE Deportation
+2 DATE 10 SEP 1942
+2 PLAC Nürnberg, Bavaria, Germany to Theresienstadt, Protectorate of Bohemia and Moravia
+2 NOTE Deported to Theresienstadt, prisoner number in transport 1264, on the same date as her husband Herman Kort. Her Page of Testimony records her as murdered in the Shoah; no death date or place is given, so none is entered.
+2 SOUR @S600332@
+3 PAGE Deportation list item 11566487; Page item 640493, murdered
+3 QUAY 2
+1 DEAT Y
+2 CAUS Murdered in the Holocaust
+2 SOUR @S600332@
+3 PAGE Page of Testimony item 640493, murdered in the Shoah; no date or place shown
+3 QUAY 2
 1 FAMS @F619161@
-1 NOTE Named as Herman Kort's spouse on the Page of Testimony submitted in or after 1953, as Mina Kort née Strauss. Nothing further about her is recorded there.
+1 NOTE Named as Herman Kort's spouse on his Page of Testimony submitted in or after 1953, as Mina Kort née Strauss. Her own Page of Testimony, item 640493, was submitted by her daughter Frances Frieda Kort Willner and signed 20 August 2008. A portrait photograph of her, Yad Vashem Photos item 14239507, submitted by Frances Willner, is cited by URL only in the source record and is not stored in this repository.
 2 SOUR @S627974@
+3 QUAY 2
+2 SOUR @S600332@
+3 PAGE Page of Testimony item 640493; portrait Photos item 14239507
 3 QUAY 2
