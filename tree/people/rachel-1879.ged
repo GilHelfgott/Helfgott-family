@@ -5,11 +5,17 @@
 2 _MARNM Winer
 2 SOUR @S690002@
 3 QUAY 1
+2 SOUR @S600021@
+3 PAGE Item 1548803: "Rachel (Rakhel) Viner", daughter of Noakh and Hinda
+3 QUAY 2
 1 NAME רחל //
 2 GIVN רחל
 2 NOTE Hebrew alternate name for bilingual search (#124): exact Hebrew form רחל attested in her own file (רחל בת ה…).
 2 SOUR @S690002@
 3 QUAY 1
+2 SOUR @S600098@
+3 PAGE 1923, entry 3: the bride's mother written "רחל בת ה' נח"
+3 QUAY 3
 1 SEX F
 1 BIRT
 2 DATE 1879
@@ -17,6 +23,9 @@
 3 NOTE Today: Voranava, Grodno Region, Belarus.
 2 SOUR @S690002@
 3 QUAY 1
+2 SOUR @S600021@
+3 PAGE Item 1548803: born 1879 in Woronowo
+3 QUAY 2
 1 RESI
 2 PLAC Woronowo, Lida County, Nowogródek Voivodeship, Second Polish Republic
 3 NOTE Undated; the place is given as it was between the world wars.
